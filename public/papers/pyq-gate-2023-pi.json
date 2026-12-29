@@ -1,0 +1,1991 @@
+{
+  "id": "pyq-gate-2023-pi",
+  "title": "GATE 2023 — PI",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565677345,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2023-pi-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "“You are delaying the completion of the task. Send _______ contributions at the\nearliest.”",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4802,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "you are"
+        },
+        {
+          "id": "B",
+          "text": "your"
+        },
+        {
+          "id": "C",
+          "text": "you’re"
+        },
+        {
+          "id": "D",
+          "text": "yore"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "References : ______ : : Guidelines : Implement\n(By word meaning)",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5376,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sight"
+        },
+        {
+          "id": "B",
+          "text": "Site"
+        },
+        {
+          "id": "C",
+          "text": "Cite"
+        },
+        {
+          "id": "D",
+          "text": "Plagiarise Page 1 of 32"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, PQRS is a parallelogram with PS = 7 cm, PT = 4 cm and\nPV = 5 cm. What is the length of RS in cm? (The diagram is representative.)\nP 7\n5 90 °\n4\n90 ° V\nQ T R",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20 7"
+        },
+        {
+          "id": "B",
+          "text": "28 5"
+        },
+        {
+          "id": "C",
+          "text": "9 2"
+        },
+        {
+          "id": "D",
+          "text": "35 4 Page 2 of 32"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In 2022, June Huh was awarded the Fields medal, which is the highest prize in\nMathematics.\nWhen he was younger, he was also a poet. He did not win any medals in the\nInternational Mathematics Olympiads. He dropped out of college.\nBased only on the above information, which one of the following statements can be\nlogically inferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Every Fields medalist has won a medal in an International Mathematics Olympiad."
+        },
+        {
+          "id": "B",
+          "text": "Everyone who has dropped out of college has won the Fields medal."
+        },
+        {
+          "id": "C",
+          "text": "All Fields medalists are part-time poets."
+        },
+        {
+          "id": "D",
+          "text": "Some Fields medalists have dropped out of college. Page 3 of 32"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)\nP N\nM\nQ",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 4 of 32"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Human beings are one among many creatures that inhabit an imagined world. In\nthis imagined world, some creatures are cruel. If in this imagined world, it is given\nthat the statement “Some human beings are not cruel creatures” is FALSE, then\nwhich of the following set of statement(s) can be logically inferred with certainty ?\n(i) All human beings are cruel creatures.\n(ii) Some human beings are cruel creatures.\n(iii) Some creatures that are cruel are human beings.\n(iv) No human beings are cruel creatures.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5351,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only (i)"
+        },
+        {
+          "id": "B",
+          "text": "only (iii) and (iv)"
+        },
+        {
+          "id": "C",
+          "text": "only (i) and (ii)"
+        },
+        {
+          "id": "D",
+          "text": "(i), (ii) and (iii)"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To construct a wall, sand and cement are mixed in the ratio of 3:1. The cost of sand\nand that of cement are in the ratio of 1:2.\nIf the total cost of sand and cement to construct the wall is 1000 rupees, then what\nis the cost (in rupees) of cement used?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5792,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "400"
+        },
+        {
+          "id": "B",
+          "text": "600"
+        },
+        {
+          "id": "C",
+          "text": "800"
+        },
+        {
+          "id": "D",
+          "text": "200 Page 5 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Lanka, which is battling its worst economic crisis in decades, until the country has\nan adequate macroeconomic policy framework in place. In a statement, the World\nBank said Sri Lanka needed to adopt structural reforms that focus on economic\nstabilisation and tackle the root causes of its crisis. The latter has starved it of\nforeign exchange and led to shortages of food, fuel, and medicines. The bank is\nrepurposing resources under existing loans to help alleviate shortages of essential\nitems such as medicine, cooking gas, fertiliser, meals for children, and cash for\nvulnerable households.\nBased only on the above passage, which one of the following statements can be\ninferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.6096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "According to the World Bank, the root cause of Sri Lanka’s economic crisis is that it does not have enough foreign exchange."
+        },
+        {
+          "id": "B",
+          "text": "The World Bank has stated that it will advise the Sri Lankan government about how to tackle the root causes of its economic crisis."
+        },
+        {
+          "id": "C",
+          "text": "According to the World Bank, Sri Lanka does not yet have an adequate macroeconomic policy framework."
+        },
+        {
+          "id": "D",
+          "text": "The World Bank has stated that it will provide Sri Lanka with additional funds for essentials such as food, fuel, and medicines."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The coefficient of 𝑥 4 in the polynomial (𝑥 − 1) 3 (𝑥 − 2) 3 is equal to _______.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6305,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "̶ 3"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "21 Page 6 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following shapes can be used to tile (completely cover by\nrepeating) a flat plane, extending to infinity in all directions, without leaving any\nempty spaces in between them? The copies of the shape used to tile are identical\nand are not allowed to overlap.",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "circle"
+        },
+        {
+          "id": "B",
+          "text": "regular octagon"
+        },
+        {
+          "id": "C",
+          "text": "regular pentagon"
+        },
+        {
+          "id": "D",
+          "text": "rhombus Page 7 of 32"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given matrices\n1 −1 4 𝐵 11 𝐵 12 𝐵 13\n𝐴 = [ 3 2 −1 ] and 𝐵 = [ 𝐵 21 𝐵 22 𝐵 23 ] ;\n2 1 −1 𝐵 31 𝐵 32 𝐵 33\nB is skew-symmetric matrix of A . B 13 is",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5015,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−3"
+        },
+        {
+          "id": "B",
+          "text": "−2"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The non-linear differential equation from the following options is",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5318,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑑 2 𝑦 𝑑𝑦 + 10𝑦 = 0 + 𝑑𝑥 2 𝑑𝑥"
+        },
+        {
+          "id": "B",
+          "text": "𝑑 2 𝑦 𝑑𝑦 2 + ( ) + 10𝑦 = 0 𝑑𝑥 2 𝑑𝑥"
+        },
+        {
+          "id": "C",
+          "text": "𝑑 2 𝑦 𝑑𝑦 + + 10𝑥 = 0 𝑑𝑥 2 𝑑𝑥"
+        },
+        {
+          "id": "D",
+          "text": "𝑑 2 𝑦 𝑑𝑦 + + 10𝑥𝑦 = 0 𝑑𝑥 2 𝑑𝑥 Page 8 of 32"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The power series expansion of a function is given as\n1\nln(1 + 𝑥) = 1 + 𝑏𝑥 + 𝑐𝑥 2 + ⋯\n𝑥\nfor 0 < 𝑥 ≤ 1 .\nThe values of constants b and c , respectively, are",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 1 − and 2 3"
+        },
+        {
+          "id": "B",
+          "text": "1 1 and − 2 3"
+        },
+        {
+          "id": "C",
+          "text": "1 − 1 and 2"
+        },
+        {
+          "id": "D",
+          "text": "1 1 and − 2 Page 9 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Three unbiased coins are tossed. Provided that at least two outcomes are tails, the\nprobability of having all three outcomes as tails is",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4602,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 8"
+        },
+        {
+          "id": "B",
+          "text": "1 4"
+        },
+        {
+          "id": "C",
+          "text": "1 3"
+        },
+        {
+          "id": "D",
+          "text": "1 2"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two plane parallel surfaces exchange heat by thermal radiation. A radiation shield\nis placed in between at equal distance from the two surfaces to reduce heat transfer.\nAll surfaces are black with infinite length and width. The ratio of heat transfer rate\nbetween surfaces with and without radiation shield is",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4889,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 2"
+        },
+        {
+          "id": "B",
+          "text": "1 4"
+        },
+        {
+          "id": "C",
+          "text": "1 6"
+        },
+        {
+          "id": "D",
+          "text": "1 8 Page 10 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "As per the ANSI marking system, a grinding wheel with alumina as abrasive is\ndesignated as\n51 A 36 K 5 V 23\nHere, K indicates that",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4572,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "abrasive used in the wheel is aluminum oxide"
+        },
+        {
+          "id": "B",
+          "text": "hardness of the wheel is medium"
+        },
+        {
+          "id": "C",
+          "text": "bonding material of the wheel is shellac"
+        },
+        {
+          "id": "D",
+          "text": "structure of the wheel is dense"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The combination of Directrix and Generatrix in a machining operation is shown in\nfigure. The surface produced is\nGeneratrix\nDirectrix",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4875,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "cylindrical"
+        },
+        {
+          "id": "B",
+          "text": "planar"
+        },
+        {
+          "id": "C",
+          "text": "helical"
+        },
+        {
+          "id": "D",
+          "text": "parabolic Page 11 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In NC machine, the function of interpolator is to",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "compute and maintain the tool feed rate"
+        },
+        {
+          "id": "B",
+          "text": "compute and maintain the velocity of the slide"
+        },
+        {
+          "id": "C",
+          "text": "generate warning signal based on the error"
+        },
+        {
+          "id": "D",
+          "text": "generate reference signals prescribing the shape of the produced part"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Vacuum in the machining zone is an essential requirement for",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Electric Discharge Machining"
+        },
+        {
+          "id": "B",
+          "text": "Chemical Machining"
+        },
+        {
+          "id": "C",
+          "text": "Electro Chemical Machining"
+        },
+        {
+          "id": "D",
+          "text": "Electron Beam Machining Page 12 of 32"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The qualitative method of forecasting amongst the given options is",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Linear Regression"
+        },
+        {
+          "id": "B",
+          "text": "Weighted Moving Average"
+        },
+        {
+          "id": "C",
+          "text": "Delphi"
+        },
+        {
+          "id": "D",
+          "text": "Exponential Smoothing"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Transformation matrix to translate a point P from (10, 15) to (15, 25) is",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 0 5 [ 0 1 10 ] 0 0 1"
+        },
+        {
+          "id": "B",
+          "text": "1 0 10 [ 0 1 5 ] 0 0 1"
+        },
+        {
+          "id": "C",
+          "text": "5 0 0 [ 0 10 0 ] 0 0 1"
+        },
+        {
+          "id": "D",
+          "text": "10 0 0 [ 0 5 0 ] 0 0 1 Page 13 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A copper rod of 200 mm diameter and 400 mm length is extruded to the final\ndiameter of 100 mm. The extrusion ratio is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A symbol for surface texture parameters is shown in figure. The difference between\nmaximum and minimum values of surface roughness ( R a ) is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.499 μm"
+        },
+        {
+          "id": "B",
+          "text": "0.508 μm"
+        },
+        {
+          "id": "C",
+          "text": "0.762 μm"
+        },
+        {
+          "id": "D",
+          "text": "1.524 μm Page 14 of 32"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A thin cylinder has length L , diameter d , and thickness 𝑡 . It is made of a material\nwith modulus of elasticity E and Poisson’s ratio 𝜇 . When the cylinder is subjected\nto an internal pressure P , the change in length is",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4579,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑃𝑑𝐿 1 ( − 𝜇 ) 2 𝑡 𝐸 2"
+        },
+        {
+          "id": "B",
+          "text": "𝑃𝑑𝐿 (2 − 𝜇 ) 2 𝑡 𝐸"
+        },
+        {
+          "id": "C",
+          "text": "𝑃𝑑𝐿 (1 − 2 𝜇 ) 2 𝑡 𝐸"
+        },
+        {
+          "id": "D",
+          "text": "𝑃𝑑𝐿 1 − ) ( 𝜇 4 𝑡 𝐸 2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Creep of mild steel at elevated temperature involves",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4874,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "elastic deformation under constant load"
+        },
+        {
+          "id": "B",
+          "text": "elastic deformation under dynamic load"
+        },
+        {
+          "id": "C",
+          "text": "plastic deformation under constant load"
+        },
+        {
+          "id": "D",
+          "text": "plastic deformation under dynamic load Page 15 of 32"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Number of minimum control points required to generate a quadratic B-Spline\ncurve is",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-pi-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The Euler’s method is used to solve\n𝑑𝑦\n= 𝑥 3 𝑦 − 4, 𝑦 (0) = 1\n𝑑𝑥\nThe step size is 0.1. The approximate value of 𝑦 (0.1) is _____ ( round off to 2\ndecimal places ).",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.5974,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.7
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A solid circular disk of 0.025 m thickness is used as flywheel. The density of the\ndisk material is 7800 kg/m 3 and the mass moment of inertia of the disk about its\ncenter is 4.36 kg-m 2 . The radius, in m, of the disk is _____( round off to 2 decimal\nplaces ).",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6278,
+        "yEnd": 0.7376,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.32,
+        "max": 0.36
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The standard time for completing a job on a machine is 10 minutes. Number of\nmachines available is 5, each machine is available for 300 hours/month, and average\nmachine utilization is 80 %. The maximum number of jobs that can be produced in\na month is _____ ( in integer ).\nPage 16 of 32",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7679,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 7200,
+        "max": 7200
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Travel details of two persons P and Q travelling from city X to city Y are given as\nMonetary worth of functions Ticket cost,\nPerson Mode of travel (travel time and comfort), in Rupees\nin Rupees\nP Aircraft 8000 4000\nQ Train 2000 2000\nThe positive difference in value of travel between the two modes\nis _____ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3313,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A wooden cubical block of side 0.1 m has specific gravity (SG) of 0.75. It is held\nsubmerged in a pool of oil and water by a massless rigid wire as shown in figure.\nThe density of water is 1000 kg/m 3 and acceleration due to gravity is 9.8 m/s 2 .\nThe tension, in N, in the wire is _____ ( round off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3616,
+        "yEnd": 0.5902,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.3,
+        "max": 2.6
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Under steady state conditions, superheated steam enters the turbine with enthalpy,\nh 1 = 3200 kJ/kg and wet steam leaves the turbine at pressure 𝑝 2 = 0.1 bar. The heat\nloss is 100 kJ/kg and work output is 1000 kJ/kg. Kinetic and potential energies for\ninflow and outflow are neglected. At pressure 0.1 bar, the enthalpy of saturated\nliquid is 200 kJ/kg and the enthalpy of vaporization is 2400 kJ/kg. The dryness\nfraction of the steam at the exit of the turbine is _____ ( round off to 2 decimal\nplaces ).\nPage 17 of 32",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7394,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.75,
+        "max": 0.85
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The total number of nonconformities is 420 from 30 samples. The size of each\nsample is 100. The lower control limit for the control chart for number of\nnonconformities is _____ ( round off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2075,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.6,
+        "max": 2.95
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two metal sheets are joined using resistance spot welding. A welding current of\n4500 A is applied for 0.2 s. The effective contact resistance at the sheet interface is\n400 × 10 −6 Ω . The thermal efficiency of the welding process is 50 %. The amount\nof heat, in J, used for producing a spot weld is _____( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2607,
+        "yEnd": 0.4024,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 810,
+        "max": 810
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A metal rod of diameter 14 mm is subjected to a tensile test. After the test, its\ncross-sectional diameter at the fractured end is 12 mm. The ductility, in % ,\nis _____ ( round off to 2 decimal places ).\nPage 18 of 32",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4567,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 25,
+        "max": 28
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given, 𝑧 (𝑥, 𝑦) = 𝑒 𝑥−2𝑦 , where 𝑥(𝑡) = 𝑒 𝑡 and 𝑦(𝑡) = 𝑒 −𝑡 . All the variables are\n𝑑𝑧\nreal. The total differential is\n𝑑𝑡",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.118,
+        "yEnd": 0.4801,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−𝑧(𝑥 + 2𝑦)"
+        },
+        {
+          "id": "B",
+          "text": "−𝑧(𝑥 − 2𝑦)"
+        },
+        {
+          "id": "C",
+          "text": "𝑧(𝑥 + 2𝑦)"
+        },
+        {
+          "id": "D",
+          "text": "𝑧(𝑥 − 2𝑦)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two cards are drawn one after the other from a regular deck of 52 playing cards\nwithout replacement. The probability that the drawn cards are of different suits is",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5104,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "39 51"
+        },
+        {
+          "id": "B",
+          "text": "13 52"
+        },
+        {
+          "id": "C",
+          "text": "2 52"
+        },
+        {
+          "id": "D",
+          "text": "2 51 Page 19 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the machine elements with their functions.\nMachine element\nP Collet\nQ Dividing head\nR Lead screw\n.",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.44,
+        "yStart": 0.0914,
+        "yEnd": 0.5806,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 3, Q – 2, R – 1"
+        },
+        {
+          "id": "B",
+          "text": "P – 3, Q – 1, R – 2"
+        },
+        {
+          "id": "C",
+          "text": "P – 2, Q – 1, R – 3"
+        },
+        {
+          "id": "D",
+          "text": "P – 1, Q – 3, R – 2"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A massless beam is fixed at one end and supported on a roller at other end. A point\nforce P is applied at the midpoint of the beam as shown in figure. The reaction at\nthe roller support is",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5𝑃 16"
+        },
+        {
+          "id": "B",
+          "text": "2𝑃 3"
+        },
+        {
+          "id": "C",
+          "text": "4𝑃 9"
+        },
+        {
+          "id": "D",
+          "text": "9𝑃 25 Page 21 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Six jobs (1, 2, 3, 4, 5, 6) undergo drilling, followed by reaming operation. The time\nrequired for each operation is given as\nJob Drilling\n(min)\n1 30\n2 30\n3 60\n4 20\n5 35\n6 45\nThe sequence of processing the jobs, using the Johnson’s rule, is",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 – 1 – 6 – 3 – 5 – 2"
+        },
+        {
+          "id": "B",
+          "text": "4 – 6 – 1 – 5 – 3 – 2"
+        },
+        {
+          "id": "C",
+          "text": "2 – 1 – 6 – 3 – 5 – 4"
+        },
+        {
+          "id": "D",
+          "text": "2 – 1 – 3 – 6 – 5 – 4 Page 22 of 32"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The dual of a LPP is\n𝑀𝑖𝑛𝑖𝑚𝑖𝑧𝑒 𝑤 = 4𝑤 1 + 6𝑤 2 + 5𝑤 3 − 𝑤 4\nsubject to,\n𝑤 1\n𝑤\n[ 1 0 1 0 ] [ 2 ] ≥ [ 3 ]\n0 0 1 −1 𝑤 3 −2\n𝑤 4\nand 𝑤 𝑖 ≥ 0 for 𝑖 = 1, 2, 3, 4\nThe objective function of the primal is",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑀𝑎𝑥𝑖𝑚𝑖𝑧𝑒 𝑧 = −3𝑥 1 + 2𝑥 2"
+        },
+        {
+          "id": "B",
+          "text": "𝑀𝑎𝑥𝑖𝑚𝑖𝑧𝑒 𝑧 = 𝑥 1 + 𝑥 3"
+        },
+        {
+          "id": "C",
+          "text": "𝑀𝑎𝑥𝑖𝑚𝑖𝑧𝑒 𝑧 = 𝑥 3 − 𝑥 4"
+        },
+        {
+          "id": "D",
+          "text": "𝑀𝑎𝑥𝑖𝑚𝑖𝑧𝑒 𝑧 = 3𝑥 1 − 2𝑥 2 Page 26 of 32"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "There are four locations (P, Q, R, S) and four factors to be considered for setting up\na facility. The scores (on a scale of 0 to 10, with 10 being the maximum) for the\ngiven locations and the weight assigned to each factor are given as\nFactor Weight P Q R S\nAvailability of raw material 0.4 6 8 5 4\nAvailability of skilled labor 0.3 7 4 10 6\nInfrastructure 0.2 8 3 10 8\nProximity to market 0.1 10 8 7 5\nThe best location for setting up the facility is",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S Page 27 of 32"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "As per the Fe-C phase diagram, the microstructure of plain carbon steel with\n0.4 wt.% carbon at room temperature contains",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "proeutectoid ferrite and pearlite"
+        },
+        {
+          "id": "B",
+          "text": "proeutectoid cementite and pearlite"
+        },
+        {
+          "id": "C",
+          "text": "ferrite and austenite"
+        },
+        {
+          "id": "D",
+          "text": "austenite and cementite"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The most appropriate process for manufacturing of plastic chair is",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.7143,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "injection molding"
+        },
+        {
+          "id": "B",
+          "text": "extrusion"
+        },
+        {
+          "id": "C",
+          "text": "calendering"
+        },
+        {
+          "id": "D",
+          "text": "blow molding"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-pi-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The following equation is solved using Newton-Raphson method\n𝑥 5 − 15 = 0\nwith initial value 𝑥 0 = 1.0 .\nThe value of first approximation 𝑥 1 is _____( round off to 2 decimal places ).\nPage 28 of 32",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7446,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3.75,
+        "max": 3.85
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For the matrix [ 4 2 ] , eigenvalue corresponding to the eigenvector [ 2 ]\n3 3 −3\nis _____( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0898,
+        "yEnd": 0.1805,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The work sampling study, with 100 observations, revealed 25 % idle time of a\nworker. The number of observations required for ±10 % accuracy and 95.45 %\nconfidence level is _____ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.211,
+        "yEnd": 0.3043,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 71,
+        "max": 76
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The information of two products P and Q is given as\nProduct Annual Ordering cost Holding cost\ndemand per order per unit per year\n(units) (Rupees) (Rupees)\nP 2500 60 30\nQ 3600 80 40\nThe value of Economic Order Quantity of product P is _____ ( round off to 2\nEconomic Order Quantity of product Q\ndecimal places ).",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3347,
+        "yEnd": 0.6198,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.82,
+        "max": 0.84
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A system shown in figure has seven components with reliabilities R A = 0.96,\nR B = 0.92, R C = 0.94, R D = 0.89, R E = 0.95, R F = 0.88, and R G = 0.90.\nThe reliability of the system is _____ ( round off to 2 decimal places ).\nPage 29 of 32",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6543,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.8,
+        "max": 0.84
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Details of activities of a project are given as\nActivity A B C D E F G H I J\nTime (days) 8 10 8 7 16 15 18 14 9 4\nPredecessors - - - A A B, D C C F, G E, I, H\nThe time required, in days, to complete the project along the critical path\nis _____ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3504,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 43,
+        "max": 43
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A system has 10 essential components. Each component has an exponential\ntime-to-failure distribution with constant failure rate of 0.04 per 4000 hours.\nThe mean-time-to-failure, in hours, of the system is _____ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.4741,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10000,
+        "max": 10000
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A CNC water jet cutting machine is used to cut a straight slot between the\npoints (2, 1) and (10, 10) on the XY plane (dimensions are in mm). If the feed rate\nis 1.5 mm/s, the time, in s, required to machine the slot following the shortest path,\nis _____ ( round off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5045,
+        "yEnd": 0.6143,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 8.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In an orthogonal cutting with a tool of rake angle 0°, the value of the cutting force\nis two times of the thrust force. The coefficient of friction is _____ ( round off to 1\ndecimal place ).",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6447,
+        "yEnd": 0.7381,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The solidification of a cubical casting of side 100 mm takes place with volumetric\nsolidification shrinkage and solid contraction of 10 % each. The shape of the casting\nis retained on cooling to room temperature. The side of the cubical cast, in mm, at\nroom temperature is _____ ( round off to 2 decimal places ).\nPage 30 of 32",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7685,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 88,
+        "max": 95
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A straight turning operation is carried out at the feed rate of 100 mm/min using a\nsingle point cutting tool with signature 8 – 8 – 5 – 5 – 7 – 25 – 0 (ASA).\nThe spindle speed is 1600 rpm. The roughness, in μm , of the machined surface in\nterms of peak-to-valley height is _____ ( round off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2015,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 7.1,
+        "max": 7.4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An arc welding operation is performed at 25 V and 200 A at welding speed of\n2 mm/s. The heat used for melting is 80 % of the total heat generated. The unit\nmelting energy of the metal to be joined is 10 J/mm 3 . The volume of the weld metal\nproduced per unit time, in mm 3 /s, is _____ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2319,
+        "yEnd": 0.3417,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 200,
+        "max": 200
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Water flows through a pipe of diameter 0.02 m. The Reynolds number of the flow\nis 1000. The pipe is heated from outside with a uniform heat flux. The flow and heat\ntransfer in the pipe are steady and fully developed. The thermal conductivity of\nwater is 0.66 W/(m-K). The convective heat transfer coefficient, in W/(m 2 -K),\nis _____ ( round off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.372,
+        "yEnd": 0.4982,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 142,
+        "max": 146
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In an ideal air-standard Brayton cycle, air enters the compressor at 100 kPa and\n300 K. Thermal efficiency of the cycle is 50 %. The heat added to air is\n1000 kJ/kg. Air has constant specific heat 𝑐 𝑝 = 1.0 kJ/(kg-K) and 𝛾 = 1.4 .\nAir temperature, in K, at the turbine inlet is ______ ( round off to 2 decimal places ) .",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5286,
+        "yEnd": 0.6403,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1595,
+        "max": 1605
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A key of width and height of 6 mm each is used to fix a gear on a shaft of 20 mm\ndiameter. The shaft is used to transmit 10 kW power at 600 rpm to the gear.\nPermissible shear stress in the key is 80 N/mm 2 , while compressive stress in the key\nis neglected. The minimum length of the key, in mm, is _____ ( round off to 2\ndecimal places ).\nPage 31 of 32",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6707,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 32,
+        "max": 34
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cylindrical casting has 10 cm diameter and a mass of 12.56 kg. The material\ndensity is 7.85 × 10 −3 kg/cm 3 . The value of exponent ‘n’ is 2 and solidification\ntime is 12 min. The Chvorinov’s constant, in min/cm 2 , is ______ ( round off to 2\ndecimal places ).",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2244,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.8,
+        "max": 3.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A pair of spur gears is designed to transmit 20 kW power at a pitch line velocity of\n10 m/s. Diameter of the driving gear is 0.5 m. The tangential force, in N, between\nthe driver and the driven gear is _____( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2775,
+        "yEnd": 0.3937,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1998,
+        "max": 2002
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-pi-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two products, P and Q , are sold in the ratio of 10:1. The fixed cost is Rs. 1,40,000.\nThe selling price of P is Rs. 10/unit and Q is Rs. 40/unit. The variable costs of P and\nQ are Rs. 5/unit and Rs. 20/unit, respectively. The break-even point in terms of\nrevenue, in Rs., is _____( in integer ).\nEND OF QUESTION PAPER\nPage 32 of 32",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4467,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 280000,
+        "max": 280000
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2023::PI",
+    "contentHash": "062cf118fa8c5d1708c6746d62a47cf38cf83f39cea4597fbc61b6a613ae6e1d",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/pi_2023.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/PI_ANS_GATE2023.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:37.345Z"
+  },
+  "metadata": {
+    "year": "2023",
+    "language": "English",
+    "totalMarks": 94
+  }
+}

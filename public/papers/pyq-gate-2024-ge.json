@@ -1,0 +1,3074 @@
+{
+  "id": "pyq-gate-2024-ge",
+  "title": "GATE 2024 — GE",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565672814,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-ge-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[smile → giggle → laugh] is analogous to [disapprove → ________ → chide].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4981,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "reprove"
+        },
+        {
+          "id": "B",
+          "text": "praise"
+        },
+        {
+          "id": "C",
+          "text": "reprise"
+        },
+        {
+          "id": "D",
+          "text": "grieve"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Find the odd one out in the set: {19, 37, 21, 17, 23, 29, 31, 11}",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5284,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "29"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "23 Page 1 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the following series, identify the number that needs to be changed to form the\nFibonacci series.\n1, 1, 2, 3, 6, 8, 13, 21,…",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4265,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The real variables 𝑥 , 𝑦 , 𝑧 , and the real constants 𝑝 , 𝑞 , 𝑟 satisfy\n𝑥 𝑦 𝑧\n=\n=\n𝑝𝑞 − 𝑟 2\n𝑞𝑟 − 𝑝 2 𝑟𝑝 − 𝑞 2\nGiven that the denominators are non-zero, the value of 𝑝𝑥 + 𝑞𝑦 + 𝑟𝑧 is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4569,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "𝑝𝑞𝑟"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 2 + 𝑞 2 + 𝑟 2 Page 2 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Take two long dice (rectangular parallelepiped), each having four rectangular faces\nlabelled as 2, 3, 5, and 7. If thrown, the long dice cannot land on the square faces\nand has 1/4 probability of landing on any of the four rectangular faces. The label on\nthe top face of the dice is the score of the throw.\nIf thrown together, what is the probability of getting the sum of the two long dice\nscores greater than 11?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3/8"
+        },
+        {
+          "id": "B",
+          "text": "1/8"
+        },
+        {
+          "id": "C",
+          "text": "1/16"
+        },
+        {
+          "id": "D",
+          "text": "3/16 Page 3 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given text, the blanks are numbered (i) − (iv). Select the best match for all the\nblanks.\nProf. P (i) merely a man who narrated funny stories. (ii) in his blackest\nmoments he was capable of self-deprecating humor.\nProf. Q (iii) a man who hardly narrated funny stories. (iv) in his blackest\nmoments was he able to find humor.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5832,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) was (ii) Only (iii) wasn’t (iv) Even"
+        },
+        {
+          "id": "B",
+          "text": "(i) wasn’t (ii) Even (iii) was (iv) Only"
+        },
+        {
+          "id": "C",
+          "text": "(i) was (ii) Even (iii) wasn’t (iv) Only"
+        },
+        {
+          "id": "D",
+          "text": "(i) wasn’t (ii) Only (iii) was (iv) Even"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "How many combinations of non-null sets A, B, C are possible from the subsets of\n{2, 3, 5} satisfying the conditions: (i) A is a subset of B, and (ii) B is a subset of C?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6135,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "19 Page 4 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The bar chart gives the batting averages of VK and RS for 11 calendar years from\n2012 to 2022. Considering that 2015 and 2019 are world cup years, which one of\nthe following options is true?\n140\n120\n100 VK RS\n80\n60\n40\nBatting Average 20\n0\n2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022\nCalendar Year",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "RS has a higher yearly batting average than that of VK in every world cup year."
+        },
+        {
+          "id": "B",
+          "text": "VK has a higher yearly batting average than that of RS in every world cup year."
+        },
+        {
+          "id": "C",
+          "text": "VK’s yearly batting average is consistently higher than that of RS between the two world cup years."
+        },
+        {
+          "id": "D",
+          "text": "RS’s yearly batting average is consistently higher than that of VK in the last three years. Page 5 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A planar rectangular paper has two V -shaped pieces attached as shown below.\nThis piece of paper is folded to make the following closed three-dimensional object.\nThe number of folds required to form the above object is",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "8 Page 6 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Four equilateral triangles are used to form a regular closed three-dimensional object\nby joining along the edges. The angle between any two faces is",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "30°"
+        },
+        {
+          "id": "B",
+          "text": "60°"
+        },
+        {
+          "id": "C",
+          "text": "45°"
+        },
+        {
+          "id": "D",
+          "text": "90° Page 7 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following options best\nmeasurement?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.1458,
+        "yEnd": 0.4502,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It includes both random and gross errors"
+        },
+        {
+          "id": "B",
+          "text": "It includes only systematic errors"
+        },
+        {
+          "id": "C",
+          "text": "It includes both systematic and gross errors"
+        },
+        {
+          "id": "D",
+          "text": "It includes both random and systematic errors"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A distance was measured as 200 m ± 0.1 m. The relative precision of this\nmeasurement is",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.4807,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1:20"
+        },
+        {
+          "id": "B",
+          "text": "1:200"
+        },
+        {
+          "id": "C",
+          "text": "1:2000"
+        },
+        {
+          "id": "D",
+          "text": "1:20000 Page 8 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following options describes the CORRECT relationship for a\nGaussian distributed random error?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1078,
+        "yEnd": 0.4123,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Probable error < Average error < Standard error < 90% error"
+        },
+        {
+          "id": "B",
+          "text": "Standard error < Average error < Probable error < 90% error"
+        },
+        {
+          "id": "C",
+          "text": "Average error < Probable error < 90% error < Standard error"
+        },
+        {
+          "id": "D",
+          "text": "Probable error < 90% error < Average error < Standard error"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Chi-square distribution is used for comparing the",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4426,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "population variance with the sample variance for a given degree of freedom"
+        },
+        {
+          "id": "B",
+          "text": "population mean with the sample mean for a given degree of freedom"
+        },
+        {
+          "id": "C",
+          "text": "population median with the sample median for a given degree of freedom"
+        },
+        {
+          "id": "D",
+          "text": "population mean and standard deviation with the sample mean and standard deviation for a given degree of freedom Page 9 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Water bodies appear in dark tone in Near Infrared (NIR) image, because water\n________ most of the NIR radiations incident on it.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "absorbs"
+        },
+        {
+          "id": "B",
+          "text": "emits"
+        },
+        {
+          "id": "C",
+          "text": "reflects"
+        },
+        {
+          "id": "D",
+          "text": "scatters"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The approximate altitude (above earth surface) of polar sun-synchronous orbits of\nISRO’s remote sensing satellites is",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "< 90 km"
+        },
+        {
+          "id": "B",
+          "text": "90 km to 200 km"
+        },
+        {
+          "id": "C",
+          "text": "200 km to 400 km"
+        },
+        {
+          "id": "D",
+          "text": "> 400 km Page 10 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Hyperspectral sensor consists of",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0771,
+        "yEnd": 0.3652,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "large number of wide and discrete bands"
+        },
+        {
+          "id": "B",
+          "text": "small number of wide and contiguous bands"
+        },
+        {
+          "id": "C",
+          "text": "large number of narrow and contiguous bands"
+        },
+        {
+          "id": "D",
+          "text": "small number of narrow and discrete bands"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Part of the solar radiation incident on the water surface gets refracted as per",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3956,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rayleigh’s law"
+        },
+        {
+          "id": "B",
+          "text": "Snell’s law"
+        },
+        {
+          "id": "C",
+          "text": "Moore’s law"
+        },
+        {
+          "id": "D",
+          "text": "Newton’s law Page 11 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following mathematical principles is applied for finding a\ngeographic position on Earth’s surface using GPS?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Triangulation"
+        },
+        {
+          "id": "B",
+          "text": "Analytical traversing"
+        },
+        {
+          "id": "C",
+          "text": "Trilateration"
+        },
+        {
+          "id": "D",
+          "text": "Analytical leveling"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following is NOT a segment of GPS to determine position and time?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Space segment"
+        },
+        {
+          "id": "B",
+          "text": "Control segment"
+        },
+        {
+          "id": "C",
+          "text": "Launch segment"
+        },
+        {
+          "id": "D",
+          "text": "User segment Page 12 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Dilution of Precision (DOP) in GPS based survey is primarily used to assess the\nquality of",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "satellite’s altitude"
+        },
+        {
+          "id": "B",
+          "text": "satellite’s geometry"
+        },
+        {
+          "id": "C",
+          "text": "satellite’s atomic clocks"
+        },
+        {
+          "id": "D",
+          "text": "satellite’s velocity"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "How many NAVSTAR GPS satellites in standard constellation are operational\nand provide uninterrupted service?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "36 Page 13 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Identify the type of digitizing error in the following figure.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.474,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dangling arc"
+        },
+        {
+          "id": "B",
+          "text": "Overshoot"
+        },
+        {
+          "id": "C",
+          "text": "Undershoot"
+        },
+        {
+          "id": "D",
+          "text": "Missing label"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following is NOT a derivative of digital elevation model (DEM)?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5043,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Slope"
+        },
+        {
+          "id": "B",
+          "text": "Aspect"
+        },
+        {
+          "id": "C",
+          "text": "Contour"
+        },
+        {
+          "id": "D",
+          "text": "Emissivity Page 14 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following is a core vector GIS operation?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Overlaying"
+        },
+        {
+          "id": "B",
+          "text": "Contrast stretching"
+        },
+        {
+          "id": "C",
+          "text": "Histogram equalization"
+        },
+        {
+          "id": "D",
+          "text": "Band ratioing"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The wavelength at which maximum energy is radiated or emitted from the forest\nfire at temperature of 700 °C is ______ μm ( rounded off to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.4869,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The standard error of a unit weight for a set of angle observations is 10″.\nThe minimum number of observations required to reduce the standard error of the\nmean for this set of observations to 2″ is ______ ( in integer ).\nPage 15 of 44",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5173,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An angle is observed independently twice, and the values are as follows:\n60°30′10′′ ± 10′′\n60°30′20′′ ± 20′′\nThe most probable value (MPV) of the angle is",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5005,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "60°30′12′′"
+        },
+        {
+          "id": "B",
+          "text": "60°30′15′′"
+        },
+        {
+          "id": "C",
+          "text": "60°30′18′′"
+        },
+        {
+          "id": "D",
+          "text": "60°30′14′′"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the figure, d 1 , d 2 , d 3 are three independently measured distances for estimating\nthe unknown distances x and y . The correlation coefficient between the unknown\nestimates approximately equals to\nd 1 = 100 m  1 cm\nd 2 = 150 m  2 cm\nd 3 = 175 m  3 cm",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5309,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "+ 0.325"
+        },
+        {
+          "id": "B",
+          "text": "− 0.496"
+        },
+        {
+          "id": "C",
+          "text": "+ 0.755"
+        },
+        {
+          "id": "D",
+          "text": "− 0.592 Page 16 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Independent angles AOB , BOC and AOC were observed as shown in figure. The\nstandard error of all observations is same. The adjusted values of these angles\nusing the least squares adjustment are\nAOB = 30  00  20 \nBOC = 30  00  05 \nAOC = 60  00  10 ",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "AOB = 30  00  15  , BOC = 30  00  00  , AOC = 60  00  15 "
+        },
+        {
+          "id": "B",
+          "text": "AOB = 30  00  10  , BOC = 30  00  05  , AOC = 60  00  15 "
+        },
+        {
+          "id": "C",
+          "text": "AOB = 30  00  05  , BOC = 30  00  10  , AOC = 60  00  15 "
+        },
+        {
+          "id": "D",
+          "text": "AOB = 30  00  10  , BOC = 30  00  10  , AOC = 60  00  20  Page 17 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To reduce the slope distance ( S ) to an equivalent horizontal distance ( H ) as shown\nin the figure given below, the following independent observations were taken.\n𝑆 = 29.95 m ± 0.01 m; 𝜃 = 4  30 ′ ± 10'\nThe required precision of computed horizontal distance is ± 0.005 m. Assume a\n“balanced accuracy” where the contribution to precision of the horizontal distance\ncomes equally from the slope distance and angle measurements. The minimum\nnumber of angle observations to achieve the desired precision is\n(Given 1 radian = 206265 seconds)",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1226,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4 Page 18 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Find the best match between Column A and Column B\nColumn A\n(P) Radiant flux\n(Q) Radiant energy\n(R) Radiant Exitance\n(S) Reflectance\n(A) P − 5, Q − 4, R − 3, S − 1\n(B) P − 5, Q − 4, R − 2, S − 3\n(C) P − 3, Q − 1, R −2 , S −4\n(D) P − 2, Q − 3, R − 4, S − 1\nQ.34\nobservations?\n(A) Total electron count in the ionosphere\n(B) Carrier signal frequency\n(C) Size of GPS receivers\n(D) Size and accuracy of atomic clocks\nPage 20 of",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.53,
+        "yStart": 0.1226,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are CORRECT in the context of GPS data\ncollection methods?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.5069,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CORS (Continuously Operating Reference Station) can be used as a reference (base) GPS receiver"
+        },
+        {
+          "id": "B",
+          "text": "Reference (base) receiver should record the observations for longer period as compared to remote (rover) GPS receiver for applying corrections"
+        },
+        {
+          "id": "C",
+          "text": "Remote (rover) GPS receiver must always be placed on a known location for applying the corrections of reference (base) GPS receiver"
+        },
+        {
+          "id": "D",
+          "text": "Reference (base) and remote (rover) GPS receivers must be placed on top of each other for applying corrections"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following errors is/are corrected in Differential GPS (DGPS)?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5373,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tropospheric delays"
+        },
+        {
+          "id": "B",
+          "text": "Orbital errors"
+        },
+        {
+          "id": "C",
+          "text": "Ionospheric delays"
+        },
+        {
+          "id": "D",
+          "text": "Ambiguity in atomic clocks Page 21 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1226,
+        "yEnd": 0.4107,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Network analysis can be done with vector data."
+        },
+        {
+          "id": "B",
+          "text": "Linear features are clearly identified as discrete features in vector database."
+        },
+        {
+          "id": "C",
+          "text": "Satellite images are in vector format."
+        },
+        {
+          "id": "D",
+          "text": "Digital elevation model is in raster format."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In GIS, buffer is a zone with a specified width surrounding a spatial feature. Which\nof the following statements regarding buffer is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.441,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "For a point feature, buffer is an ellipse with minor and major axes as buffer distances"
+        },
+        {
+          "id": "B",
+          "text": "For a line feature, buffer is a band with a specified distance created around the line conforming to the line’s curve"
+        },
+        {
+          "id": "C",
+          "text": "Buffer zones are polylines"
+        },
+        {
+          "id": "D",
+          "text": "For a polygon feature, buffer is a belt of a specified distance from the edge of the polygon and conforming to its shape Page 22 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements about the Triangulated Irregular Network\n(TIN) model is/are INCORRECT?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "TIN contains irregularly spaced sampled points."
+        },
+        {
+          "id": "B",
+          "text": "Triangulation is performed to form network of triangles."
+        },
+        {
+          "id": "C",
+          "text": "In the TIN model, the edges represent features such as peaks and depression."
+        },
+        {
+          "id": "D",
+          "text": "In the TIN model, the vertices represent features such as peaks and depression."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are INCORRECT in the context of GIS?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CLIP erases a part of one of the input layers."
+        },
+        {
+          "id": "B",
+          "text": "SPLIT overlays polygons and keeps all areas in both layers."
+        },
+        {
+          "id": "C",
+          "text": "INTERSECT overlays polygons and keeps only the common portions of both layers."
+        },
+        {
+          "id": "D",
+          "text": "UNION overlays polygons and keeps all areas in both layers. Page 23 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following is/are method(s) used for compact storage of raster GIS\ndata?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Chain code"
+        },
+        {
+          "id": "B",
+          "text": "Run-length code"
+        },
+        {
+          "id": "C",
+          "text": "Quadtree"
+        },
+        {
+          "id": "D",
+          "text": "Decision-tree"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CARTOSAT-1 satellite can acquire across-track stereoscopic pairs of images of a geographical region on the same day."
+        },
+        {
+          "id": "B",
+          "text": "CARTOSAT-1 satellite can acquire across-track stereoscopic pairs of images of a geographical region on successive days."
+        },
+        {
+          "id": "C",
+          "text": "CARTOSAT-1 satellite can acquire along-track stereoscopic pairs of images of a geographical region on the same day."
+        },
+        {
+          "id": "D",
+          "text": "CARTOSAT-1 satellite can acquire along-track stereoscopic pairs of images of a geographical region on successive days. Page 24 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are CORRECT for satellite image\ninterpretation?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "SWIR band is sensitive to moisture in soil and vegetation"
+        },
+        {
+          "id": "B",
+          "text": "Blue band is not useful to discriminate between water and snow"
+        },
+        {
+          "id": "C",
+          "text": "NIR band is useful to discriminate between land and water"
+        },
+        {
+          "id": "D",
+          "text": "Green band is useful to discriminate between cloud and snow"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following CANNOT be used as visual interpretation key(s) for\nsatellite images?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Texture"
+        },
+        {
+          "id": "B",
+          "text": "Projection"
+        },
+        {
+          "id": "C",
+          "text": "Pattern"
+        },
+        {
+          "id": "D",
+          "text": "Association Page 25 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following parts of the electromagnetic spectrum is/are used in\nsatellite remote sensing for earth observation?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Visible wavelengths"
+        },
+        {
+          "id": "B",
+          "text": "Thermal Infrared wavelengths"
+        },
+        {
+          "id": "C",
+          "text": "Radio wavelengths"
+        },
+        {
+          "id": "D",
+          "text": "Gamma wavelengths"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Using the following data, the spatial resolution of a push-broom sensor\nis ______ m ( in integer ).\nData :\nOrbital altitude (above earth surface) = 1000 km\nNumber of spectral bands = 5\nNumber of detectors/CCDs (charged coupled devices) in a row = 4000\nGround swath = 20 km\nPage 26 of 44",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If the plotting accuracy of a map is 0.25 mm and the scale of the same map is\n1:100000, what will be the minimum ground distance that can be plotted on the\nmap?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.4659,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.5 m"
+        },
+        {
+          "id": "B",
+          "text": "25 m"
+        },
+        {
+          "id": "C",
+          "text": "250 m"
+        },
+        {
+          "id": "D",
+          "text": "2500 m"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝐷\nThe Survey of India toposheet number 43 covers ground area of\n6",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4956,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1° by 1°"
+        },
+        {
+          "id": "B",
+          "text": "25′ by 25′"
+        },
+        {
+          "id": "C",
+          "text": "15′ by 15′"
+        },
+        {
+          "id": "D",
+          "text": "7.5′ by 7.5′ Page 27 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Universal Transverse Mercator (UTM) is a",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "conical projection"
+        },
+        {
+          "id": "B",
+          "text": "azimuthal projection"
+        },
+        {
+          "id": "C",
+          "text": "polyconic projection"
+        },
+        {
+          "id": "D",
+          "text": "cylindrical projection"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Change Point (CP) in levelling refers to a location where",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only backsight reading is taken"
+        },
+        {
+          "id": "B",
+          "text": "both backsight and foresight readings are taken"
+        },
+        {
+          "id": "C",
+          "text": "survey work ends"
+        },
+        {
+          "id": "D",
+          "text": "staff reading is taken on a benchmark Page 28 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "At a fixed instrument location in levelling, if the backsight reading at a point P is\nmore than the foresight reading at a point Q, then",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "point P has lower elevation than point Q"
+        },
+        {
+          "id": "B",
+          "text": "point P has higher elevation than point Q"
+        },
+        {
+          "id": "C",
+          "text": "the elevation difference between P and Q depends on height of the instrument"
+        },
+        {
+          "id": "D",
+          "text": "the elevation difference between P and Q depends on benchmark elevation"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "“Transit the telescope” of a theodolite involves",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "rotating the theodolite about its vertical axis"
+        },
+        {
+          "id": "B",
+          "text": "rotating the telescope about its trunnion axis"
+        },
+        {
+          "id": "C",
+          "text": "rotating the telescope about its line of collimation"
+        },
+        {
+          "id": "D",
+          "text": "rotating the theodolite by 90° in horizontal plane Page 29 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Scale of a vertical aerial photograph of an undulating terrain is",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "directly proportional to the height of terrain"
+        },
+        {
+          "id": "B",
+          "text": "inversely proportional to the focal length of camera lens"
+        },
+        {
+          "id": "C",
+          "text": "directly proportional to the flying height of aircraft"
+        },
+        {
+          "id": "D",
+          "text": "uniform throughout the photograph"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Isocentre of a tilted photograph is",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "intersection of the optical axis of the aerial camera with the plane of the photograph"
+        },
+        {
+          "id": "B",
+          "text": "the point of aerial photograph where a plumb line dropped from exposure station pierces the photograph"
+        },
+        {
+          "id": "C",
+          "text": "angle of tilt of the photograph"
+        },
+        {
+          "id": "D",
+          "text": "the point on the photograph where the bisector of the angle of tilt meets the photograph Page 30 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The magnetic bearing of a line in the year 1990 was found to be N 40°30′ W and\nmagnetic declination was 3°30′ E. If the present magnetic declination is 2°10′ W,\nthe magnetic bearing now (in reduced bearing system) would be",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4395,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "S 30°50′ W"
+        },
+        {
+          "id": "B",
+          "text": "N 30°50′ W"
+        },
+        {
+          "id": "C",
+          "text": "S 34°50′ W"
+        },
+        {
+          "id": "D",
+          "text": "N 34°50′ W"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Map (A) represents all the roads, street lights, trees and buildings of a campus of\n5 km 2 . Another map (B) represents the forest and agricultural area of a district of\n10000 km 2 . Considering the physical size of both the maps (A) & (B) same, which\nof the following statements is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4698,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Map (A) is at relatively large scale"
+        },
+        {
+          "id": "B",
+          "text": "Map (B) is at relatively large scale"
+        },
+        {
+          "id": "C",
+          "text": "Both maps are at same scale"
+        },
+        {
+          "id": "D",
+          "text": "Both maps are not at same scale Page 31 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.445,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Triangulation is preferred in plain areas, whereas trilateration is preferred in hilly areas"
+        },
+        {
+          "id": "B",
+          "text": "Triangulation is preferred in hilly areas, whereas trilateration is preferred in plain areas"
+        },
+        {
+          "id": "C",
+          "text": "In triangulation, the angles are measured with greater accuracy, while in trilateration, sides are measured with greater accuracy"
+        },
+        {
+          "id": "D",
+          "text": "In trilateration, the angles are measured with greater accuracy, while in triangulation, sides of triangles are measured with greater accuracy"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4754,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bowditch rule in traverse adjustment is particularly useful, where angular and linear measurements are equally precise"
+        },
+        {
+          "id": "B",
+          "text": "Transit rule in traverse adjustment is particularly useful, where angular measurements are more precise than linear measurements"
+        },
+        {
+          "id": "C",
+          "text": "In Bowditch rule, the traverse adjustment is done using arithmetic sum of latitudes or departures of the traverse"
+        },
+        {
+          "id": "D",
+          "text": "In Transit rule, the traverse adjustment is done using perimeter of the traverse Page 32 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a point A on the surface of Earth, its elevation with respect to EGM2008\n(geoid) is 95.5 m. The geoidal undulation at point A is 4.5 m. The orthometric height\nof point A is ______ m ( rounded off to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.1847,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If the longitudinal overlap in aerial photographs is kept as 65%, the common overlap\n(superlap) between three successive photographs is ________ % ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2151,
+        "yEnd": 0.2922,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Representative Fraction (RF) of the graphical scale given below is 1/X, where\nX is ______ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3226,
+        "yEnd": 0.4433,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The combined correction for curvature of Earth and refraction in levelling for a\ndistance of 6 km would be ______ m ( rounded off to two decimal places ).\nAssume the radius of earth is 6370 km.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5175,
+        "yEnd": 0.6415,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In tangential method of tacheometry, two vanes in a staff were fixed at a distance\nof 1.0 m with the bottom vane fixed at 1.0 m. The levelling staff was held vertical\nat a point P and the vertical angles of the vanes observed were 5°30′ and 3°15′,\nrespectively. The vertical distance between the instrument axis and the bottom vane\nwould be _____ m ( rounded off to two decimal places ).\nPage 33 of 44",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6718,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A line measures 15 cm on an aerial photograph, while it measures 5 cm on a map\nat 1:24000 scale. The photograph was taken using a camera lens of 20 cm focal\nlength. Average elevation of terrain is 240 m above mean sea level. The flying\nheight of the aircraft above mean sea level is______ m ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2011,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A high tower appeared on an aerial photograph taken at 1000 m above mean sea\nlevel with a camera lens of 15 cm focal length. The radial distances of the top and\nbottom images of the tower from principal point of photograph are 92.6 mm and\n78.3 mm, respectively. If the average elevation of terrain is 300 m above mean sea\nlevel, then the height of the tower above ground is ______ m ( rounded off to the\nnearest integer ).\nPage 34 of 44",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2315,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q66",
+      "number": 66,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "per pixel depth of the image is 2 bytes. The total number of bytes required to store\nthis image on the disk in the Band Interleaved by Line (BIL) format will be",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.4485,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "33328"
+        },
+        {
+          "id": "B",
+          "text": "32338"
+        },
+        {
+          "id": "C",
+          "text": "33823"
+        },
+        {
+          "id": "D",
+          "text": "33283"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q67",
+      "number": 67,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A one-dimensional normalized kernel 1  1 2 1  is convolved with an image to\n4\nproduce an intermediate result. The intermediate image of this operation is again\nconvolved with the same kernel to produce a final result. The equivalent kernel to\nachieve the same final result in one step from the original image is given as",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4754,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1  1 4 6 4 1  16"
+        },
+        {
+          "id": "B",
+          "text": "1  1 2 1 2 1  16"
+        },
+        {
+          "id": "C",
+          "text": "1  1 2 4 2 1  8"
+        },
+        {
+          "id": "D",
+          "text": "1  1 2 4 2 1  10 Page 35 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q68",
+      "number": 68,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "a truly uniform histogram of the transformed image due to",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "discrete nature of pixel values"
+        },
+        {
+          "id": "B",
+          "text": "poor contrast of the original image"
+        },
+        {
+          "id": "C",
+          "text": "low frequency image information"
+        },
+        {
+          "id": "D",
+          "text": "presence of edges Page 36 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q69",
+      "number": 69,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which type of contrast stretching is represented by the following figure?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5841,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Linear contrast stretch"
+        },
+        {
+          "id": "B",
+          "text": "Multiple linear stretch"
+        },
+        {
+          "id": "C",
+          "text": "Logarithmic stretch"
+        },
+        {
+          "id": "D",
+          "text": "Gaussian stretch"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q70",
+      "number": 70,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Contrast enhancement is a type of ______ enhancement.",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6145,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "spectral"
+        },
+        {
+          "id": "B",
+          "text": "spatial"
+        },
+        {
+          "id": "C",
+          "text": "radiometric"
+        },
+        {
+          "id": "D",
+          "text": "temporal Page 37 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q71",
+      "number": 71,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "______ is a raster image resampling technique that DOES NOT alter any of the\noutput cell values from the input raster dataset.",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.4413,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nearest neighbor"
+        },
+        {
+          "id": "B",
+          "text": "Cubic convolution"
+        },
+        {
+          "id": "C",
+          "text": "Bilinear"
+        },
+        {
+          "id": "D",
+          "text": "Kriging"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q72",
+      "number": 72,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "De-stripping in radiometric correction is used to correct a type of",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4717,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "sensor defect"
+        },
+        {
+          "id": "B",
+          "text": "atmospheric effect"
+        },
+        {
+          "id": "C",
+          "text": "path radiance"
+        },
+        {
+          "id": "D",
+          "text": "geometric error Page 38 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q73",
+      "number": 73,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The figure given below shows the Fourier spectrum obtained by applying filter on\na remote sensing image in frequency domain. Zone A represents the location of\n______ components.",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "low frequency"
+        },
+        {
+          "id": "B",
+          "text": "mid frequency"
+        },
+        {
+          "id": "C",
+          "text": "mid to high frequency"
+        },
+        {
+          "id": "D",
+          "text": "high frequency Page 39 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q74",
+      "number": 74,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For the following covariance matrix ( ∑ ) of a multispectral image, which of the\nstatements is/are INCORRECT ?\nband-1 band-2 band-3\nband-1  34.14 46.71 40.68 \n = band-2   46.71 68.83 69.59  \nband-3   40.68 69.59 248.40  ",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5333,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "band-1 and band-2 have maximum correlation"
+        },
+        {
+          "id": "B",
+          "text": "band-2 and band-3 are least correlated"
+        },
+        {
+          "id": "C",
+          "text": "band-3 conveys the maximum information content"
+        },
+        {
+          "id": "D",
+          "text": "band-1 conveys the minimum information content Which of the following statistical measures CANNOT be computed from the"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q75",
+      "number": 75,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "multispectral image histograms?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5253,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mean, skewness, kurtosis"
+        },
+        {
+          "id": "B",
+          "text": "Covariance matrix"
+        },
+        {
+          "id": "C",
+          "text": "Co-occurrence matrix"
+        },
+        {
+          "id": "D",
+          "text": "Correlation matrix Page 40 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q76",
+      "number": 76,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements about Principal Component Analysis (PCA)\nis/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4287,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A two-dimensional data set can have up to four principal components."
+        },
+        {
+          "id": "B",
+          "text": "The first principal component accounts for the majority of conceivable data variation."
+        },
+        {
+          "id": "C",
+          "text": "The second principal component attempts to encapsulate the mode of the data."
+        },
+        {
+          "id": "D",
+          "text": "The transformed principal components are linear combinations of the original variables and are orthogonal."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q77",
+      "number": 77,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the context of satellite image classification, which of the following statements\nis/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.459,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both ANN and Fuzzy C-means clustering are parametric classifiers"
+        },
+        {
+          "id": "B",
+          "text": "Both ANN and Fuzzy C-means clustering are non-parametric classifiers"
+        },
+        {
+          "id": "C",
+          "text": "ANN can be both supervised and unsupervised classification method"
+        },
+        {
+          "id": "D",
+          "text": "Fuzzy C-means clustering is a supervised classification method Page 41 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q78",
+      "number": 78,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following filters can be used to suppress the low frequency component\nof a raster image?",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i)"
+        },
+        {
+          "id": "B",
+          "text": "(ii)"
+        },
+        {
+          "id": "C",
+          "text": "(iii)"
+        },
+        {
+          "id": "D",
+          "text": "(iv) Page 42 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q79",
+      "number": 79,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements about image ratio is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It cannot be used to suppress the effects of topography"
+        },
+        {
+          "id": "B",
+          "text": "It cannot be used to suppress the effects of differential sun-illumination"
+        },
+        {
+          "id": "C",
+          "text": "It helps in suppressing the effects of differential sun-illumination"
+        },
+        {
+          "id": "D",
+          "text": "It helps in suppressing the effects of topography"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q80",
+      "number": 80,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statistical classification algorithms is/are represented by the\nfigure given below?",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Minimum distance to mean classification"
+        },
+        {
+          "id": "B",
+          "text": "Parallelepiped classification"
+        },
+        {
+          "id": "C",
+          "text": "Maximum likelihood classification"
+        },
+        {
+          "id": "D",
+          "text": "k-means clustering Page 43 of 44"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q81",
+      "number": 81,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Using the given 3 × 3 pixel kernel and original image and applying the concept of\nconvolution, the value of central pixel of the output image is ______ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.2791,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q82",
+      "number": 82,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A four-band multispectral image with pixel size of 50 m × 50 m covers a ground\narea of 20 km × 20 km. If the radiometric resolution of the satellite data is 8 bits,\nthen the uncompressed satellite image contains ______ kilobytes (kB) of data ( in\ninteger ).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3748,
+        "yEnd": 0.4845,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q83",
+      "number": 83,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In spatial interpolation using coordinate transformations for image-to-map\nrectification, the minimum number of ground control points (GCPs) required to\nperform a third-order transformation is ______ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5149,
+        "yEnd": 0.6083,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ge-q84",
+      "number": 84,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an image with 6-bit quantization level, the pixel values of a scene are between 25\nand 55. A linear contrast stretch is applied to the image covering the full dynamic\nrange. A pixel value 40 in the original image will be mapped to ______ ( rounded\noff to nearest integer ) in the stretched image.\nPage 44 of 44",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6387,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::GE",
+    "contentHash": "3f594e0e522f275f8ef581f9830b2039eb2530ab82eb20901da0752ab6f5000b",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/GE24S2.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:32.814Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "language": "English",
+    "totalMarks": 82
+  }
+}

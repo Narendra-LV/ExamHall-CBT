@@ -1,0 +1,2313 @@
+{
+  "id": "pyq-gate-2026-bm",
+  "title": "GATE 2026 — BM",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565363251,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-bm-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘The team ______ more than 300 runs in 20 overs ___________ rains.\nHowever, some players needed to improve their batting skills.’\nChoose the option with the correct sequence of words to fill the blanks.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4767,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "score; despite"
+        },
+        {
+          "id": "B",
+          "text": "scoring; instead of"
+        },
+        {
+          "id": "C",
+          "text": "scored; despite"
+        },
+        {
+          "id": "D",
+          "text": "scoring; in spite of"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If a positive real 𝑥 satisfies the following equation\nlog 2 𝑥 + log √2 𝑥 = 48 ,\nthen the value of 𝑥 is _________________",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4394,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 16"
+        },
+        {
+          "id": "B",
+          "text": "4 16"
+        },
+        {
+          "id": "C",
+          "text": "2 14"
+        },
+        {
+          "id": "D",
+          "text": "4 14"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The next figure (indicated by ‘?’) in the sequence is\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.7506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘All the mangoes in the basket are good.’\nIf the above statement is false , then which one of the following statements is\nnecessarily true?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4223,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All the mangoes in the basket are not good."
+        },
+        {
+          "id": "B",
+          "text": "No mango in the basket is good."
+        },
+        {
+          "id": "C",
+          "text": "In the basket, some of the mangoes are good and some are not good."
+        },
+        {
+          "id": "D",
+          "text": "There exists at least one mango in the basket that is not good."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following statements about four numbers:\n(S1) The average of the four numbers is 25\n(S2) Each number is at most 40\n(S3) Each number is at least 20\nChoose the option that is necessarily correct.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4978,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(S1) and (S2) together imply (S3)"
+        },
+        {
+          "id": "B",
+          "text": "(S2) and (S3) together imply (S1)"
+        },
+        {
+          "id": "C",
+          "text": "(S1) and (S3) together imply (S2)"
+        },
+        {
+          "id": "D",
+          "text": "(S1) implies (S3)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘People are crowding around ___ pit into which ___ elephant has fallen. I have\nnever seen an elephant looking more bewildered ___ miserable. Here it is in a\nmost undignified position, thrust into a pit and made to look up ___ a vast,\ncuriosity-stricken crowd.’\nChoose the option with the correct sequence of words to fill the blanks.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4823,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an; a; at; and"
+        },
+        {
+          "id": "B",
+          "text": "a; an; and; at"
+        },
+        {
+          "id": "C",
+          "text": "and; a; an; at"
+        },
+        {
+          "id": "D",
+          "text": "at; a; an; and"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The table lists the unit selling price of five products P, Q, R, S, and T. On a\nparticular day, 250 items were sold with the average selling price of Rs. 60.\nThe following observations were made:\n(i) The quantity of S sold was twice that of T.\n(ii) The quantity of R sold was thrice that of T.\n(iii) The quantity of Q sold was four times that of T.\nProduct P Q R S T\nUnit selling price (Rs.) 100 50 40 60 60\nWhat is the quantity of product P sold on that day?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.628,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a string P of length 𝑙 that is laid out as a straight-line segment. Another\nstring K is laid out as a semicircular arc with string P as its diameter, as\nrepresented in Figure (i). When both the strings are shortened by a length 𝑥 they\ncan be re-arranged such that the shortened string K forms a full circle with the\nshortened string P as its diameter, as represented in Figure (ii). The value of 𝑥/𝑙\nis __________",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7081,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜋"
+        },
+        {
+          "id": "B",
+          "text": "𝜋−1 2𝜋"
+        },
+        {
+          "id": "C",
+          "text": "𝜋 2(𝜋−1)"
+        },
+        {
+          "id": "D",
+          "text": "𝜋 𝜋−1"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Roman senator Meritorius, his brother, his son, and his daughter have\nvarying oratory skill levels. They are seated in rows and columns as shown\nin the figure with exactly one person sitting in each box. It is known that\n(i) Meritorius’ daughter and his brother are seated in the same column.\n(ii) His son is seated diagonally across the sibling of the worst orator.\n(iii) The best and worst orators are seated in the same row.\nWho is the best orator?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7196,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Meritorius"
+        },
+        {
+          "id": "B",
+          "text": "Meritorius’ brother"
+        },
+        {
+          "id": "C",
+          "text": "Meritorius’ son"
+        },
+        {
+          "id": "D",
+          "text": "Meritorius’ daughter"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the patterns labelled P, Q, R, and S is used to generate the following\nfigure?\nP Q\nR S",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8206,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following will not coagulate when placed on a glass slide that\ndoes not have any surface coatings?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4452,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Blood serum"
+        },
+        {
+          "id": "B",
+          "text": "Fresh blood obtained from an artery"
+        },
+        {
+          "id": "C",
+          "text": "Fresh blood obtained from a vein"
+        },
+        {
+          "id": "D",
+          "text": "Blood depleted of neutrophils alone"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options represents the tissues/organs of a healthy adult\nhuman, arranged in the correct decreasing order of their Young’s modulus?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4755,
+        "yEnd": 0.7537,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bone > Cartilage > Liver > Lung"
+        },
+        {
+          "id": "B",
+          "text": "Bone > Cartilage > Lung > Liver"
+        },
+        {
+          "id": "C",
+          "text": "Bone > Lung > Cartilage > Liver"
+        },
+        {
+          "id": "D",
+          "text": "Bone > Lung > Liver > Cartilage"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is not a polymer?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4244,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "DNA"
+        },
+        {
+          "id": "B",
+          "text": "Albumin"
+        },
+        {
+          "id": "C",
+          "text": "Cholesterol"
+        },
+        {
+          "id": "D",
+          "text": "Dextran"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Electrostatic interaction between a positively charged polymer and a negatively\ncharged polymer in an aqueous medium most likely results in the formation\nof a _______________.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4775,
+        "yEnd": 0.7721,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "chemical-crosslinked hydrogel"
+        },
+        {
+          "id": "B",
+          "text": "complex coacervate"
+        },
+        {
+          "id": "C",
+          "text": "photo-crosslinked hydrogel"
+        },
+        {
+          "id": "D",
+          "text": "liposome"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The eigenvalues of the matrix 𝑃 = ( 1 −2 ) are\n3 −4",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1123,
+        "yEnd": 0.4151,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−1 and −2"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2"
+        },
+        {
+          "id": "C",
+          "text": "0 and −1"
+        },
+        {
+          "id": "D",
+          "text": "0 and 1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝑋 is a random variable whose mean is 3 and standard deviation is 2. A new\nrandom variable 𝑌 is defined as:\n𝑋−3\n𝑌 =\n4\nThe standard deviation of 𝑌 is ____",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4455,
+        "yEnd": 0.8016,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let 𝑓 be a function of real variables 𝑥 and 𝑦 , defined as:\n𝑓(𝑥, 𝑦) = 𝑥 2 𝑦 + 3𝑦 2 𝑥\nThe value of 𝜕 2 𝑓 at 𝑥 = 1, 𝑦 = 1 is __________\n𝜕𝑥 2",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4803,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An invertible 𝑛 × 𝑛 matrix 𝑃 satisfies 𝑃 3 = 𝐼 , where 𝐼 is the identity matrix of\nsize 𝑛 . Which one of the following options is true?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5103,
+        "yEnd": 0.7925,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑃 5 = 𝑃"
+        },
+        {
+          "id": "B",
+          "text": "𝑃 5 = 𝑃 −1"
+        },
+        {
+          "id": "C",
+          "text": "𝑃 4 = 𝑃 −1"
+        },
+        {
+          "id": "D",
+          "text": "𝑃 4 = 𝑃 2"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following cell types is the most abundant in healthy adult\nhuman blood?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Erythrocytes"
+        },
+        {
+          "id": "B",
+          "text": "Lymphocytes"
+        },
+        {
+          "id": "C",
+          "text": "Basophils"
+        },
+        {
+          "id": "D",
+          "text": "Neutrophils"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider an incompressible cylindrical tissue with a diameter of 2 cm and a height\nof 3 cm. If this tissue is stretched by 10% in the axial direction, its diameter in the\nstretched configuration is _________ cm.\nAssume homogeneous deformation of the tissue.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7899,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.4"
+        },
+        {
+          "id": "B",
+          "text": "2.2"
+        },
+        {
+          "id": "C",
+          "text": "1.6"
+        },
+        {
+          "id": "D",
+          "text": "1.9"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A biased coin has a probability of heads equal to 1/3 and a probability of tails\nequal to 2/3 . A binary random variable 𝑋 assumes a value 1 for heads\nand −1 for tails. The variance of 𝑋 is ______",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4369,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/3"
+        },
+        {
+          "id": "B",
+          "text": "5/9"
+        },
+        {
+          "id": "C",
+          "text": "8/9"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options represents the correct order of the speed of\nultrasound wave propagation in bone, air, and soft tissue?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.467,
+        "yEnd": 0.7452,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "bone > air > soft tissue"
+        },
+        {
+          "id": "B",
+          "text": "bone > soft tissue > air"
+        },
+        {
+          "id": "C",
+          "text": "air > bone > soft tissue"
+        },
+        {
+          "id": "D",
+          "text": "soft tissue > bone > air"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The three curves shown in the figure represent the trends in Stress-Strain\nrelationship in Bone, Glass and Steel. Which one of the following options\ncorrectly matches the curve labels ( 𝑃, 𝑄, and 𝑅) with these three materials?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.619,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑃 -Bone; 𝑄 -Glass; 𝑅 -Steel"
+        },
+        {
+          "id": "B",
+          "text": "𝑃 -Steel; 𝑄 -Bone; 𝑅 -Glass"
+        },
+        {
+          "id": "C",
+          "text": "𝑃 -Steel; 𝑄 -Glass; 𝑅 -Bone"
+        },
+        {
+          "id": "D",
+          "text": "𝑃 -Glass; 𝑄 -Bone; 𝑅 -Steel"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A control system shown in the figure below has a forward gain 𝐺 = 100 .\nAn input 𝑉 𝑖𝑛 = 5 volts is supplied to the system. What is the absolute error\nbetween the output 𝑉 𝑜𝑢𝑡 and input 𝑉 𝑖𝑛 in volts?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5584,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.00"
+        },
+        {
+          "id": "B",
+          "text": "0.05"
+        },
+        {
+          "id": "C",
+          "text": "0.50"
+        },
+        {
+          "id": "D",
+          "text": "1.00"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The circuit given below is initially in steady-state with the switch S open.\nImmediately after the switch S is closed, the voltage 𝑉 𝐴 is _______ volts.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5784,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "-10"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A standard n-type MOSFET, biased in the saturation region, has the following\nparasitic capacitances:\n1. C GS : gate to source capacitance\n2. C GD : gate to drain capacitance\n3. C DS : drain to source capacitance\nWhich one of the following options is correct?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5127,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "C GS > C GD > C DS"
+        },
+        {
+          "id": "B",
+          "text": "C GD > C DS > C GS"
+        },
+        {
+          "id": "C",
+          "text": "C DS > C GD > C GS"
+        },
+        {
+          "id": "D",
+          "text": "C GD > C GS > C DS"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝑥[𝑛] is a real and odd signal. Which one of the following statements is true about\nits Discrete Time Fourier Transform (DTFT) 𝑋(𝑒 𝑗𝜔 ) ?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5425,
+        "yEnd": 0.8263,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑋(𝑒 𝑗𝜔 ) is real and even"
+        },
+        {
+          "id": "B",
+          "text": "𝑋(𝑒 𝑗𝜔 ) is imaginary and even"
+        },
+        {
+          "id": "C",
+          "text": "𝑋(𝑒 𝑗𝜔 ) is real and odd"
+        },
+        {
+          "id": "D",
+          "text": "𝑋(𝑒 𝑗𝜔 ) is imaginary and odd"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The 𝐼 − 𝑉 characteristics of a diode with a knee voltage 𝑉 𝑘𝑛𝑒𝑒 = 0.8 volts is\nshown in Figure 1. This diode is used in the circuit shown in Figure 2, in which an\ninput signal of 𝑉 𝑖𝑛 = 100sin(1000𝑡) volts is applied. What is the voltage\n𝑉 𝑜𝑢𝑡 (in volts) across the capacitor at steady state?\nAssume that the capacitor is initially discharged and the reverse breakdown\nvoltage of the diode is much greater than 100 volts.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6881,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "99.2"
+        },
+        {
+          "id": "B",
+          "text": "99.2cos(1000𝑡)"
+        },
+        {
+          "id": "C",
+          "text": "99.2sin(1000𝑡)"
+        },
+        {
+          "id": "D",
+          "text": "−99.2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is the Thevenin voltage (in volts) across the\nresistor 𝑅 𝐿𝑜𝑎𝑑 in the circuit given below?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5459,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7.5"
+        },
+        {
+          "id": "B",
+          "text": "5.0"
+        },
+        {
+          "id": "C",
+          "text": "15.0"
+        },
+        {
+          "id": "D",
+          "text": "10.0"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In humans, the pyloric sphincter is located between __________.",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4016,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "esophagus and stomach"
+        },
+        {
+          "id": "B",
+          "text": "stomach and duodenum"
+        },
+        {
+          "id": "C",
+          "text": "mouth and esophagus"
+        },
+        {
+          "id": "D",
+          "text": "ileum and large intestine"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following epithelial cell types is primarily located in the tracheal\nmucosa of a healthy adult human?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4321,
+        "yEnd": 0.7365,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Transitional"
+        },
+        {
+          "id": "B",
+          "text": "Keratinized stratified squamous"
+        },
+        {
+          "id": "C",
+          "text": "Simple squamous"
+        },
+        {
+          "id": "D",
+          "text": "Ciliated pseudostratified columnar"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-bm-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The shell of a hollow spherical nanoparticle has a uniform thickness of\n3 nanometers (nm). The outer radius of the nanoparticle is 5 nm. The ratio of the\nvolume of the shell to the volume of the hollow core is ________\n(Round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7669,
+        "yEnd": 0.8503,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 14,
+        "max": 15
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An MRI signal acquired from a tissue has a transverse relaxation time (T 2 ) of\n100 milliseconds (ms). If the signal intensity at time 𝑡 = 0 ms is 500 a.u., the\nsignal intensity at 𝑡 = 50 ms is ______________ a.u.\n(Round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2009,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 300,
+        "max": 305
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The gyromagnetic ratio of 31 P nucleus is 17.23 MHz/Tesla. The Larmor frequency\nof 31 P nucleus in an MRI scanner with a field strength of 3 Tesla is ______ MHz.\n(Round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2081,
+        "yEnd": 0.2795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 51,
+        "max": 52
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The vital capacity, tidal volume, and inspiratory reserve volume of the lungs of a\nhealthy individual are 4600 milliliters (mL), 500 mL, and 2500 mL, respectively.\nThe expiratory reserve volume of the lungs of this individual is _______ mL.\n(Round off to the nearest integer)",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2871,
+        "yEnd": 0.3705,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1600,
+        "max": 1600
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A drug is loaded in a polymeric device through a process. Which one of the\nfollowing ratios defines the drug encapsulation efficiency of this process?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.5219,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Amount of drug successfully loaded Amount of polymer in the device"
+        },
+        {
+          "id": "B",
+          "text": "Amount of drug successfully loaded Amount of drug used in the process"
+        },
+        {
+          "id": "C",
+          "text": "Amount of drug used in the process Amount of drug successfully loaded"
+        },
+        {
+          "id": "D",
+          "text": "Amount of polymer in the device Amount of drug used in the process"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following complement system pathways is most likely to be\nactivated on biomaterials implanted in a healthy human?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5521,
+        "yEnd": 0.8301,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "classical pathway"
+        },
+        {
+          "id": "B",
+          "text": "lectin pathway"
+        },
+        {
+          "id": "C",
+          "text": "alternative pathway"
+        },
+        {
+          "id": "D",
+          "text": "extrinsic pathway"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose one of the following options that correctly fills the blanks labelled as I and\nII in the paragraph below.\nLower critical solution temperature (LCST) polymers exhibit a decrease in their\nwater solubility with an increase in temperature. This happens because, at low\ntemperatures, the hydrogen bonding between the I segments of polymer\nchain and the water molecules dominates. At high temperatures, the interactions\nbetween the II segments dominate.",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.514,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I-hydrophilic; II-hydrophobic"
+        },
+        {
+          "id": "B",
+          "text": "I-hydrophobic; II-hydrophilic"
+        },
+        {
+          "id": "C",
+          "text": "I-hydrophilic; II-polar"
+        },
+        {
+          "id": "D",
+          "text": "I-hydrophobic; II-polar"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Newton-Raphson method is used to find the roots of the equation 𝑥 = 𝑒 −2𝑥 .\nIf the initial guess 𝑥 0 = 0 , the estimate of the root after the first iteration,\n𝑥 1 = _____",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5441,
+        "yEnd": 0.8419,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1/2"
+        },
+        {
+          "id": "C",
+          "text": "1/3"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let 𝑓 be a function of two real variables 𝑥 and 𝑦 , defined as:\n𝑓(𝑥, 𝑦) = 𝑥 2 + 𝑦 2\nThe value of the line integral ∫ 𝛻⃗ 𝑓 ∙ 𝑑𝑙 from point P to point Q along the path 𝐿\nshown in the figure below is ______\nHere 𝛻⃗ = 𝑥̂ 𝜕 + 𝑦̂ 𝜕 , with 𝑥̂ and 𝑦̂ as the unit vectors along X and Y axes,\n𝜕𝑥 𝜕𝑦\nrespectively.\nY\n(0,1) Path 𝐿: Quarter of\nPoint Q a unit circle\n(1,0) X\nPoint P",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6924,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "-1"
+        },
+        {
+          "id": "D",
+          "text": "π"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The output 𝑦[𝑛] of a digital moving average filter for an input 𝑥[𝑛] is given by\n1\n𝑦[𝑛] = (𝑥[𝑛] + 2𝑥[𝑛 − 1] + 𝑥[𝑛 − 2])\n4\nWhich one of the following options is a correct statement about the transfer\nfunction of this filter?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4689,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It has two poles and two zeros"
+        },
+        {
+          "id": "B",
+          "text": "It has two poles and no zeros"
+        },
+        {
+          "id": "C",
+          "text": "It has no poles and two zeros"
+        },
+        {
+          "id": "D",
+          "text": "It has one pole and one zero"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A uniform shear force of magnitude 0.01 Newton (N) is applied to the top surface\nof a cubical tissue sample with side of length 1 cm (marked with dashed lines in\nthe figure below). In the deformed configuration (marked with solid lines), the\nangle θ = 5 degrees.\nThe shear modulus of the tissue is _________ kilopascals (kPa).\nAssume the tissue to be a linear, isotropic and homogenous elastic solid.\nUndeformed 0.01 N Deformed\nconfiguration configuration\nθ θ\n1 cm\n1 cm Rigid surface",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6578,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.14"
+        },
+        {
+          "id": "B",
+          "text": "10.40"
+        },
+        {
+          "id": "C",
+          "text": "5.14"
+        },
+        {
+          "id": "D",
+          "text": "3.14"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The table below shows the average values of the power spectral density (PSD) of\nan EEG signal in different frequency bands.\nFrequency bands Average PSD\n(Hertz) (microvolts 2 /Hertz)\n0.4 − 4.0 3\n4.0 − 8.0 4\n8.0 − 13.0 8\n13.0 − 30.0 5\n30.0 − 100.0 3\nThe PSD of the EEG signal has a noise floor of 2 microvolts 2 /Hertz. The signal to\nnoise ratio for the alpha-band, expressed in decibels, is ________",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.761,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.76"
+        },
+        {
+          "id": "B",
+          "text": "3.01"
+        },
+        {
+          "id": "C",
+          "text": "6.02"
+        },
+        {
+          "id": "D",
+          "text": "3.98"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options correctly matches the ECG signals in Panel-1\nwith the cardiac conditions in Panel-2?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6156,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "X-(i); Y-(iii); Z-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "X-(i); Y-(ii); Z-(iii)"
+        },
+        {
+          "id": "C",
+          "text": "X-(ii); Y-(i); Z-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "X-(ii); Y-(iii); Z-(i)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An ultrasound wave is incident normal to the interface of muscle and bone. The\nacoustic impedances of muscle and bone are 1.7 × 10 −4 kg m -2 sec -1 and\n6.1 × 10 −4 kg m -2 sec -1 , respectively. The fraction of the incident energy that is\nreflected is _______",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4516,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.98"
+        },
+        {
+          "id": "B",
+          "text": "0.32"
+        },
+        {
+          "id": "C",
+          "text": "0.50"
+        },
+        {
+          "id": "D",
+          "text": "0.65"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An ultrasound beam traversing through 5 cm of a material is attenuated at a rate of\n2 dB/cm. The intensity of the beam at the exit of the material is 𝐼 𝑒𝑥𝑖𝑡 and the\nintensity at the entry into the material is 𝐼 𝑒𝑛𝑡𝑟𝑦 .\n𝐼\nThe ratio 𝑒𝑥𝑖𝑡 = _______\n𝐼 𝑒𝑛𝑡𝑟𝑦",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.482,
+        "yEnd": 0.8161,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "0.9"
+        },
+        {
+          "id": "C",
+          "text": "0.1"
+        },
+        {
+          "id": "D",
+          "text": "0.7"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A Magnetic Resonance Imaging (MRI) sequence is shown in the figure below,\nwherein 𝑇 𝑅 is the repetition time and 𝑇 𝐸 is the echo time. Which one of the\nfollowing options is the correct name of this MRI sequence?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5567,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Spin echo sequence"
+        },
+        {
+          "id": "B",
+          "text": "Echo planar imaging sequence"
+        },
+        {
+          "id": "C",
+          "text": "Inversion recovery sequence"
+        },
+        {
+          "id": "D",
+          "text": "Saturation recovery sequence"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If the operational amplifier in the circuit below is ideal, the input impedance\nlooking into terminal 𝑉 𝑖𝑛 is __________",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6308,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∞"
+        },
+        {
+          "id": "B",
+          "text": "− 𝑅 × 𝑅 1 𝑅 𝐹"
+        },
+        {
+          "id": "C",
+          "text": "𝑅 × 𝑅 𝐹 𝑅 1"
+        },
+        {
+          "id": "D",
+          "text": "𝑅"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure below shows the Karnaugh map (K-map) for a truth table with\n4 variables 𝐴 , 𝐵 , 𝐶 and 𝐷 . Which one of the following expressions represents the\nminimum sum of products? Note: The empty cells in the K-map are 0’s.",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6602,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐵𝐶 + 𝐴̅𝐵𝐷 + 𝐴𝐶𝐷̅ + 𝐴𝐵𝐷̅"
+        },
+        {
+          "id": "B",
+          "text": "𝐴𝐵𝐶̅𝐷̅ + 𝐴̅𝐵𝐶̅𝐷 + 𝐴𝐵̅𝐶𝐷̅ + 𝐵𝐶"
+        },
+        {
+          "id": "C",
+          "text": "𝐵𝐶 + 𝐴𝐶𝐷̅ + 𝐴̅𝐵𝐷 + 𝐴𝐵𝐶̅𝐷̅"
+        },
+        {
+          "id": "D",
+          "text": "𝐴𝐵𝐷̅ + 𝐴̅𝐵𝐷 + 𝐴𝐶𝐷̅ + 𝐵𝐶𝐷 + 𝐵𝐶𝐷̅"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options correctly matches the cell types (Panel-1)\nwith the organs in which they are primarily located (Panel-2)?\nPanel-1 Panel-2\n(p) Microglia (i) Brain\n(q) Mesangial cells (ii) Kidney\n(r) Microfold cells (iii) Small intestine",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.621,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(p)-(i); (q)-(ii); (r)-(iii)"
+        },
+        {
+          "id": "B",
+          "text": "(p)-(i); (q)-(iii); (r)-(ii)"
+        },
+        {
+          "id": "C",
+          "text": "(p)-(ii); (q)-(i); (r)-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "(p)-(iii); (q)-(ii); (r)-(i)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options correctly matches the lobes of the cerebral\ncortex of a healthy human being (Panel-1) with their canonical sensory function\n(Panel-2)?\nPanel-1 Panel-2\n(p) Parietal lobe (i) Sight\n(q) Occipital lobe (ii) Touch\n(r) Temporal lobe (iii) Hearing",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6674,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(p)-(i); (q)-(ii); (r)-(iii)"
+        },
+        {
+          "id": "B",
+          "text": "(p)-(ii); (q)-(i); (r)-(iii)"
+        },
+        {
+          "id": "C",
+          "text": "(p)-(iii); (q)-(i); (r)-(ii)"
+        },
+        {
+          "id": "D",
+          "text": "(p)-(i); (q)-(iii); (r)-(ii)"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-bm-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following cells is/are primarily located in the epidermis of healthy\nhuman skin?",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Keratinocytes"
+        },
+        {
+          "id": "B",
+          "text": "Melanocytes"
+        },
+        {
+          "id": "C",
+          "text": "Oxyntic cells"
+        },
+        {
+          "id": "D",
+          "text": "Goblet cells"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following conditions result(s) in a higher statistical power for\ncomparing means of two samples using t-test?",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7272,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "An increase in the sizes of both the samples from 100 to 1000"
+        },
+        {
+          "id": "B",
+          "text": "An increase in the significance level from 𝛼 = 0.01 to 𝛼 = 0.2"
+        },
+        {
+          "id": "C",
+          "text": "A decrease in the significance level from 𝛼 = 0.2 to 𝛼 = 0.01"
+        },
+        {
+          "id": "D",
+          "text": "A decrease in the sizes of both the samples from 1000 to 100"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Select the peptide hormone(s) from the following options.",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3752,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cortisol"
+        },
+        {
+          "id": "B",
+          "text": "Testosterone"
+        },
+        {
+          "id": "C",
+          "text": "Oxytocin"
+        },
+        {
+          "id": "D",
+          "text": "Insulin"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The circuit shown below is used as an instrumentation amplifier. Among the\nresistors used in the input stage, the value of resistance of one of the resistors ( 𝑹 ∗ )\nis slightly mismatched from that of the rest of the resistors ( 𝑅 ). Assume all\noperational amplifiers are ideal.\nWhich of the following statements is/are true?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7309,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The resistance mismatch introduces a gain error"
+        },
+        {
+          "id": "B",
+          "text": "The resistance mismatch degrades the common mode rejection ratio (CMRR)"
+        },
+        {
+          "id": "C",
+          "text": "The resistance mismatch introduces an offset error"
+        },
+        {
+          "id": "D",
+          "text": "𝑉 𝑜𝑢𝑡 is not sensitive to any resistance mismatch"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A resistor with 60 ± 2 Ω resistance is part of a circuit. The voltage measured\nacross this resistor is 120 ± 10 mV (millivolts). The uncertainty in the estimation\nof the power dissipated by the resistor is __________________ mW (milliwatts).\n( Round off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2012,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A photodiode is in series with a 10 kΩ resistor. A laser beam with wavelength\n532 nanometer shines on this photodiode such that the entire beam is incident on\nits active area. The photodiode responsivity is 0.5 ampere per watt (A/W) at this\nwavelength. If a voltage of 10 millivolts (mV) is developed across the 10 kΩ\nresistor, the laser power incident on the photodiode is ________ microwatts ( 𝜇 W).\n( Round off to one decimal place).\nAssume that the dark current of the photodiode is zero.",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2088,
+        "yEnd": 0.3671,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If ( 2 ) is an eigenvector corresponding to the smallest eigenvalue of the\n𝑎\nmatrix ( 1 2 ) , the value of a is ____________ ( Answer in integer)\n2 1",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3823,
+        "yEnd": 0.4639,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": -2,
+        "max": -2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "There is a steady laminar blood flow in a tapered cylindrical vessel of circular\ncross-section, as shown in the figure below. Two cross-sections, labeled A and B\nin the figure, have radii 0.5 centimeter (cm) and 0.45 cm, respectively. If the\naverage flow speed of the blood at cross-section A is 1 cm/second, the average\nflow speed at cross-section B is _________cm/second.\n( Round off to one decimal place).\nAssume blood to be an incompressible fluid.\n0.5 cm 0.45 cm\nB\nA",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4697,
+        "yEnd": 0.7444,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.1,
+        "max": 1.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Figure 1 depicts an arm holding a ball in static equilibrium. Figure 2 shows the\nfree-body diagram of the lower arm where F is the force applied by the biceps\nmuscle at an angle of θ = 60 degrees with respect to the lower arm, and R 1 and R 2\nare the reaction forces acting at point O. The weights of the ball and the lower arm\nare W 1 = 50 Newtons (N) and W 2 = 20 N, respectively . The force exerted by the\nbiceps muscle is F = __________ N. ( Round off to the nearest integer)\nAssume the lower arm to be a rigid body.",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3648,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 550,
+        "max": 560
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The concentration 𝑝 (in μg/dL i.e., micrograms/deciliter) of a hormone, as a\nfunction of time 𝑡 (in hours) is governed by the following differential equation\nfor 𝑡 ≥ 0\n𝑑𝑝\n= 𝑒 −0.1𝑡 – 0.1 𝑝\n𝑑𝑡\nIf 𝑝(0) = 20 μg/dL, then 𝑝(10) = __________ μg/dL.\n( Round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4733,
+        "yEnd": 0.6389,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10.8,
+        "max": 11.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The half-life of 113m In nuclei is 1.7 hours, and the 99m Tc nuclei is\n6.0 hours. If the initial activity levels of 113m In and 99m Tc in their respective\nsamples are 100 Gigabecquerels (GBq) and 20 GBq, the time at which their\nactivity levels become equal is _______ hours.\n( Round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6462,
+        "yEnd": 0.7467,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 5.2,
+        "max": 5.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The figure below shows the impulse response of a linear time-invariant (LTI)\nsystem, ℎ[𝑛] = [0, 0.6, 0.8, 0.5, 0.3, 0] . For an input 𝑥[𝑛] = [1, 0.6, 0, 0, 0, 0] ,\nthe maximum value of its output 𝑦[𝑛] is ____________\n( Round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2933,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.1,
+        "max": 1.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the following digital circuit, the delay of both the NAND gates is\n4 nanoseconds (ns) and the delay of the NOT gate is 1 ns. If a 10 MHz clock\nsignal with 50% duty cycle is provided as the input, the duty cycle of the\noutput is _________%\n(Answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.393,
+        "yEnd": 0.5662,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 55,
+        "max": 55
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-bm-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Solid polymeric particles of diameter 20 micrometers (μm) are suspended in water\nsuch that the concentration of polymeric particles in the solution is\n1% weight/volume (w/v). If the mass density of the polymeric particle is 1 g/cm 3 ,\nthe number of polymeric particles present in 1 mL of this solution is ______ × 10 6 .\n(Round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6436,
+        "yEnd": 0.7437,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::BM",
+    "contentHash": "d22841b4440118d865d748abee79f078720a2a620a24f27827d6323257c499b4",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/BM.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/BM_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:29:23.251Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 100
+  }
+}

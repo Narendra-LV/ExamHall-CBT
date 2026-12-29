@@ -1,0 +1,2243 @@
+{
+  "id": "pyq-gate-2023-tf",
+  "title": "GATE 2023 — TF",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565677544,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2023-tf-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "“You are delaying the completion of the task. Send _______ contributions at the\nearliest.”",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4802,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "you are"
+        },
+        {
+          "id": "B",
+          "text": "your"
+        },
+        {
+          "id": "C",
+          "text": "you’re"
+        },
+        {
+          "id": "D",
+          "text": "yore"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "References : ______ : : Guidelines : Implement\n(By word meaning)",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5376,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sight"
+        },
+        {
+          "id": "B",
+          "text": "Site"
+        },
+        {
+          "id": "C",
+          "text": "Cite"
+        },
+        {
+          "id": "D",
+          "text": "Plagiarise Page 1 of 31"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, PQRS is a parallelogram with PS = 7 cm, PT = 4 cm and\nPV = 5 cm. What is the length of RS in cm? (The diagram is representative.)\nP 7\n5 90°\n4\n90° V\nQ T R",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.6,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20 7"
+        },
+        {
+          "id": "B",
+          "text": "28 5"
+        },
+        {
+          "id": "C",
+          "text": "9 2"
+        },
+        {
+          "id": "D",
+          "text": "35 4 Page 2 of 31"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In 2022, June Huh was awarded the Fields medal, which is the highest prize in\nMathematics.\nWhen he was younger, he was also a poet. He did not win any medals in the\nInternational Mathematics Olympiads. He dropped out of college.\nBased only on the above information, which one of the following statements can\nbe logically inferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Every Fields medalist has won a medal in an International Mathematics Olympiad."
+        },
+        {
+          "id": "B",
+          "text": "Everyone who has dropped out of college has won the Fields medal."
+        },
+        {
+          "id": "C",
+          "text": "All Fields medalists are part-time poets."
+        },
+        {
+          "id": "D",
+          "text": "Some Fields medalists have dropped out of college. Page 3 of 31"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be\ncoloured black, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)\nP N\nM\nQ",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 4 of 31"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Human beings are one among many creatures that inhabit an imagined world. In\nthis imagined world, some creatures are cruel. If in this imagined world, it is given\nthat the statement “Some human beings are not cruel creatures” is FALSE, then\nwhich of the following set of statement(s) can be logically inferred with certainty ?\n(i) All human beings are cruel creatures.\n(ii) Some human beings are cruel creatures.\n(iii) Some creatures that are cruel are human beings.\n(iv) No human beings are cruel creatures.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5351,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only (i)"
+        },
+        {
+          "id": "B",
+          "text": "only (iii) and (iv)"
+        },
+        {
+          "id": "C",
+          "text": "only (i) and (ii)"
+        },
+        {
+          "id": "D",
+          "text": "(i), (ii) and (iii)"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To construct a wall, sand and cement are mixed in the ratio of 3:1. The cost of\nsand and that of cement are in the ratio of 1:2.\nIf the total cost of sand and cement to construct the wall is 1000 rupees, then what\nis the cost (in rupees) of cement used?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5792,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "400"
+        },
+        {
+          "id": "B",
+          "text": "600"
+        },
+        {
+          "id": "C",
+          "text": "800"
+        },
+        {
+          "id": "D",
+          "text": "200 Page 5 of 31"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Lanka, which is battling its worst economic crisis in decades, until the country has\nan adequate macroeconomic policy framework in place. In a statement, the World\nBank said Sri Lanka needed to adopt structural reforms that focus on economic\nstabilisation and tackle the root causes of its crisis. The latter has starved it of\nforeign exchange and led to shortages of food, fuel, and medicines. The bank is\nrepurposing resources under existing loans to help alleviate shortages of essential\nitems such as medicine, cooking gas, fertiliser, meals for children, and cash for\nvulnerable households.\nBased only on the above passage, which one of the following statements can be\ninferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.6096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "According to the World Bank, the root cause of Sri Lanka’s economic crisis is that it does not have enough foreign exchange."
+        },
+        {
+          "id": "B",
+          "text": "The World Bank has stated that it will advise the Sri Lankan government about how to tackle the root causes of its economic crisis."
+        },
+        {
+          "id": "C",
+          "text": "According to the World Bank, Sri Lanka does not yet have an adequate macroeconomic policy framework."
+        },
+        {
+          "id": "D",
+          "text": "The World Bank has stated that it will provide Sri Lanka with additional funds for essentials such as food, fuel, and medicines."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The coefficient of 𝑥 4 in the polynomial (𝑥 − 1) 3 (𝑥 − 2) 3 is equal to _______.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6305,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "̶ 3"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "21 Page 6 of 31"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following shapes can be used to tile (completely cover by\nrepeating) a flat plane, extending to infinity in all directions, without leaving any\nempty spaces in between them? The copies of the shape used to tile are identical\nand are not allowed to overlap.",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "circle"
+        },
+        {
+          "id": "B",
+          "text": "regular octagon"
+        },
+        {
+          "id": "C",
+          "text": "regular pentagon"
+        },
+        {
+          "id": "D",
+          "text": "rhombus Page 7 of 31"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The value of x for which the inverse of the following matrix does not exist is\n1 3 0\n[ 2 𝑥 4 ]\n−1 0 2",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4355,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The value of y for which the following limit exists is\n2𝑥 2 − 𝑦𝑥 − 𝑥 + 3\nlim\n𝑥→1 3𝑥 2 − 5𝑥 + 2",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4658,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5 Page 8 of 31"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The probability of the standard normal variable taking values between 0 and 1 is\n0.3413, between 0 and 2 is 0.4772, and between 0 and 3 is 0.4987. The average of\nmarks in an examination is 68 and the standard deviation is 10. The percentage of\nexaminees getting less than 48 marks is",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3832,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.28"
+        },
+        {
+          "id": "B",
+          "text": "10.31"
+        },
+        {
+          "id": "C",
+          "text": "47.72"
+        },
+        {
+          "id": "D",
+          "text": "52.78"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The amide linkage is NOT present in",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4135,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Wool"
+        },
+        {
+          "id": "B",
+          "text": "Aramid"
+        },
+        {
+          "id": "C",
+          "text": "Lyocell"
+        },
+        {
+          "id": "D",
+          "text": "Nylon 66 Page 9 of 31"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the amorphous phase, polymer chains\nconformation to",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.595,
+        "yStart": 0.0914,
+        "yEnd": 0.3504,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Maximize entropy"
+        },
+        {
+          "id": "B",
+          "text": "Maximize enthalpy"
+        },
+        {
+          "id": "C",
+          "text": "Minimize entropy"
+        },
+        {
+          "id": "D",
+          "text": "Minimize enthalpy"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The spinning system that inserts false twist is",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.595,
+        "yStart": 0.3807,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ring spinning"
+        },
+        {
+          "id": "B",
+          "text": "Compact spinning"
+        },
+        {
+          "id": "C",
+          "text": "Air-jet spinning"
+        },
+        {
+          "id": "D",
+          "text": "Air-vortex spinning Page 10 of 31"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a bobbin leading roving frame, the correct relationship between spindle speed\nand bobbin speed is",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bobbin speed Spindle speed Rotational speed Bobbin diameter"
+        },
+        {
+          "id": "B",
+          "text": "Bobbin speed Rotational speed Spindle speed Bobbin diameter"
+        },
+        {
+          "id": "C",
+          "text": "Bobbin speed Spindle speed Rotational speed Bobbin diameter"
+        },
+        {
+          "id": "D",
+          "text": "Bobbin speed Spindle speed Rotational speed Bobbin diameter Page 11 of 31"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The bonding process followed for production of highloft nonwoven is",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Needle punching"
+        },
+        {
+          "id": "B",
+          "text": "Hydroentanglement"
+        },
+        {
+          "id": "C",
+          "text": "Calendar bonding"
+        },
+        {
+          "id": "D",
+          "text": "Through-air bonding"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A drum-driven winder is fitted with a 3-diamond drum. The number of revolutions\nof the drum for single traverse is",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.5"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "9 Page 12 of 31"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The cut length of a staple polyester fibre is approximately equal to the effective\nlength of a specific variety of long staple cotton fibre. When these two types of\nfibres are blended in nearly equal proportion, the typical comb sorter diagram of\nthe blended fibre-tuft is\n(A)\n(B)\n(C)\n(D)\nPage 13 of 31",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "During the measurement of cotton fibre fineness (micronaire) by air flow method,\na higher quantity of cotton fibre is taken by mistake than specified. The reading of\nmicronaire value from the instrument will be",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3668,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Higher for any fibre fineness"
+        },
+        {
+          "id": "B",
+          "text": "Lower for any fibre fineness"
+        },
+        {
+          "id": "C",
+          "text": "Lower for only coarser fibres"
+        },
+        {
+          "id": "D",
+          "text": "Lower for only finer fibres"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Amongst the following, hydrolytic desizing agents attack starch at",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3971,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "α -1, 4 glucosidic linkage"
+        },
+        {
+          "id": "B",
+          "text": "Six membered ring"
+        },
+        {
+          "id": "C",
+          "text": "Hydroxyl group"
+        },
+        {
+          "id": "D",
+          "text": "Carboxyl group Page 14 of 31"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In resist style of printing, the preferred arrangement for dyeing is",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiss roll applicator"
+        },
+        {
+          "id": "B",
+          "text": "Nip padding"
+        },
+        {
+          "id": "C",
+          "text": "Immersion padding with vertical roller arrangement"
+        },
+        {
+          "id": "D",
+          "text": "Immersion padding with horizontal roller arrangement"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-tf-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "If twist factor is same for a set of cotton yarns, then the yarns have same",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Linear density"
+        },
+        {
+          "id": "B",
+          "text": "Turns per metre"
+        },
+        {
+          "id": "C",
+          "text": "Packing density"
+        },
+        {
+          "id": "D",
+          "text": "Angle of twist of surface fibres Page 15 of 31"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Copolymers are present in",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nylon 6 fibre"
+        },
+        {
+          "id": "B",
+          "text": "Nylon 66 fibre"
+        },
+        {
+          "id": "C",
+          "text": "Acrylic fibre"
+        },
+        {
+          "id": "D",
+          "text": "PET fibre"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Amongst the following weft knitted structures, double jersey structure(s) is/are",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rib"
+        },
+        {
+          "id": "B",
+          "text": "Interlock"
+        },
+        {
+          "id": "C",
+          "text": "Single cross tuck"
+        },
+        {
+          "id": "D",
+          "text": "Eight lock Page 16 of 31"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For the same turns per unit length, as the yarn becomes coarser",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Twist angle decreases"
+        },
+        {
+          "id": "B",
+          "text": "Twist angle increases"
+        },
+        {
+          "id": "C",
+          "text": "Twist multiplier decreases"
+        },
+        {
+          "id": "D",
+          "text": "Twist multiplier increases"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In flame retardant finishing of cotton fabric, the correct statement(s) is/are",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.6398,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The finishing material forms an insulating layer around the fibre at a temperature above the fibre pyrolysis temperature"
+        },
+        {
+          "id": "B",
+          "text": "The finishing material forms an insulating layer around the fibre at a temperature below the fibre pyrolysis temperature"
+        },
+        {
+          "id": "C",
+          "text": "The finishing material crosslinks cellulose and alters the pyrolysis route"
+        },
+        {
+          "id": "D",
+          "text": "The finishing material dehydrates the cellulose"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The Newton-Raphson method is being used for two iterations to find an\napproximate solution of the equation 𝑒 𝑥 − 1 = 0 with an initial guess of 1. The\ndifference between the actual and approximate solutions ( rounded off to 2 decimal\nplaces ) is __________________.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6701,
+        "yEnd": 0.7799,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.05,
+        "max": 0.07
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The area under the curve 𝑦 = 𝑥 2 + 2𝑥 between x = 0 and x = 4, using the\ntrapezoidal rule with a step size of one, ( in integer ) is __________________.\nPage 17 of 31",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.81,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 38,
+        "max": 38
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A PET sample with 40 % crystallinity shows only a melting endotherm in the first\nheating cycle of DSC with a melting enthalpy of 50 J/g. The degree of\ncrystallinity (%) of another PET sample which also shows only a melting\nendotherm but with a melting enthalpy of 80 J/g is ( in integer )\n___________________.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2172,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 64,
+        "max": 64
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If the twist multiplier in the indirect system is 4.8 tpi/Ne 0.5 , then the twist factor in\nthe direct system (tpm tex 0.5 ) ( rounded off to 2 decimal places ) is\n______________________.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2472,
+        "yEnd": 0.3413,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4590,
+        "max": 4594
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A plain woven fabric with 20 ends per cm and 30 picks per cm is prepared with 30\ntex warp yarns and 25 tex weft yarns. Neglecting yarn crimp, the areal density\n(g/m 2 ) of the fabric ( in integer ) is ___________________.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3718,
+        "yEnd": 0.4651,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 134,
+        "max": 136
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A ring spun yarn with mean linear density of 32 tex is produced from 2 denier\npolyester staple fibre. If the standard deviation of the yarn linear density is 3.2 tex,\nthen the index of irregularity of the yarn ( up to 1 decimal place ) is\n______________.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4955,
+        "yEnd": 0.6053,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.1,
+        "max": 1.3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cotton fabric is to be dyed with 2 % shade (on the weight of fabric). If dye\nconcentration is 0.4 g/L, then the material-to-liquor ratio is 1 : X . The value of X\n( in integer ) is _________________.\nPage 18 of 31",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6356,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 50,
+        "max": 50
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two eigenvalues of the following matrix are 3 and 6. The third eigenvalue is\n−2 −4 2\n[ −2 1 2 ]\n4 2 5",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4376,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "− 5"
+        },
+        {
+          "id": "B",
+          "text": "− 1"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two vertical poles of height 6 m and 18 m are 10 m apart on a flat ground. A\nstring needs to be connected from the top of one pole to a peg on the ground and\nthen on to the top of the other pole. The minimum length (m) of the string is",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.468,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "27"
+        },
+        {
+          "id": "D",
+          "text": "28 Page 19 of 31"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following statements regarding Nylon 6 production from\ncaprolactam using water as a catalyst.\nP. The first reaction involving ring-opening of caprolactam with water is an\nendothermic reaction\nQ. Increase in water concentration during the polycondensation results in\na higher molecular weight polymer\nR. The polycondensation is an irreversible reaction\nS. Increase in temperature during the polycondensation results in a lower\nmolecular weight polymer\nThe correct combination of TRUE statements is",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5528,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P and Q"
+        },
+        {
+          "id": "B",
+          "text": "Q and R"
+        },
+        {
+          "id": "C",
+          "text": "R and S"
+        },
+        {
+          "id": "D",
+          "text": "S and P"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and Reason\n[r].\n[a]: In boiling water, polyester POY shows higher shrinkage than polyester FDY\n[r]: Molecular chain orientation is higher in polyester FDY than in polyester POY",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5832,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both [a] and [r] are true and [r] is the correct reason for [a]"
+        },
+        {
+          "id": "B",
+          "text": "Both [a] and [r] are true but [r] is not the correct reason for [a]"
+        },
+        {
+          "id": "C",
+          "text": "Both [a] and [r] are false"
+        },
+        {
+          "id": "D",
+          "text": "[a] is true but [r] is false Page 20 of 31"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following activities on a carding machine\nP. Lowering surface speed of feed roller\nQ. Increasing rotational speed of taker-in\nR. Increasing linear density of feed material\nS. Use of shorter and finer fibres\nThe correct combination of the above activities to obtain more number of taker-in\nteeth acting per fibre is",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P and Q"
+        },
+        {
+          "id": "B",
+          "text": "Q and R"
+        },
+        {
+          "id": "C",
+          "text": "R and S"
+        },
+        {
+          "id": "D",
+          "text": "S and P Page 21 of 31"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following statements with regard to the timing diagram of a cotton\ncombing machine.\nP. In forward feed system, feeding mostly takes place when nippers are\nclosing\nQ. Cylinder comb starts combing after feeding ends\nR. Detaching rollers move backward during forward movement of nipper\nassembly\nS. Top comb is not combing when detaching rollers move forward\nThe correct combination of TRUE statements is",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P and Q"
+        },
+        {
+          "id": "B",
+          "text": "Q and R"
+        },
+        {
+          "id": "C",
+          "text": "R and S"
+        },
+        {
+          "id": "D",
+          "text": "S and P Page 22 of 31"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following reasons of shuttle loom stoppage.\nP. Breakage of warp yarns\nQ. Entrapment of shuttle inside the shed\nR. Flying of shuttle out of the shed\nS. Slackening of a warp yarn\nThe correct combination that triggers the warp protector motion is",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4872,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P and Q"
+        },
+        {
+          "id": "B",
+          "text": "Q and R"
+        },
+        {
+          "id": "C",
+          "text": "R and S"
+        },
+        {
+          "id": "D",
+          "text": "S and P"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In warp knitting, the lapping movement having only under-lap is",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5176,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Closed lap"
+        },
+        {
+          "id": "B",
+          "text": "Open lap"
+        },
+        {
+          "id": "C",
+          "text": "Laying-in"
+        },
+        {
+          "id": "D",
+          "text": "Miss-lapping Page 23 of 31"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and Reason\n[r]\n[a]: MgCl 2 is used in the formulation of anti-crease finishing of cotton fabric with\nDMDHEU\n[r]: MgCl 2 is an acidic salt and acts as a catalyst",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4281,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both [a] and [r] are true and [r] is the correct reason for [a]"
+        },
+        {
+          "id": "B",
+          "text": "Both [a] and [r] are true but [r] is not correct reason for [a]"
+        },
+        {
+          "id": "C",
+          "text": "Both [a] and [r] false"
+        },
+        {
+          "id": "D",
+          "text": "[a] is true but [r] is false"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and Reason\n[r]\n[a]: A partially scoured cotton fabric bleached with H 2 O 2 exhibits higher water\nabsorbancy than that bleached with NaClO 2\n[r]: Bleaching with H 2 O 2 also facilitates scouring",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4584,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both [a] and [r] are true and [r] is the correct reason for [a]"
+        },
+        {
+          "id": "B",
+          "text": "Both [a] and [r] are true but [r] is not correct reason for [a]"
+        },
+        {
+          "id": "C",
+          "text": "Both [a] and [r] false"
+        },
+        {
+          "id": "D",
+          "text": "[a] is true but [r] is false Page 24 of 31"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-tf-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In wet spinning of acrylic fibres",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Two-way mass transfer is involved"
+        },
+        {
+          "id": "B",
+          "text": "One-way mass transfer is involved"
+        },
+        {
+          "id": "C",
+          "text": "Coagulation bath having spinneret contains only solvent"
+        },
+        {
+          "id": "D",
+          "text": "Coagulation bath having spinneret contains both solvent and non-solvent"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Drafting force in drawframe, when fibres are sliding, reduces with higher",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Draft"
+        },
+        {
+          "id": "B",
+          "text": "Roller setting"
+        },
+        {
+          "id": "C",
+          "text": "Fibre length"
+        },
+        {
+          "id": "D",
+          "text": "Number of fibres in feed sliver Page 25 of 31"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The force exerted by the reed on the cloth-fell at the instant of beat-up (weaving\nresistance) depends on",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3504,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Free length of warp yarn"
+        },
+        {
+          "id": "B",
+          "text": "Elastic modulus of loom-state fabric"
+        },
+        {
+          "id": "C",
+          "text": "Elastic modulus of warp yarn"
+        },
+        {
+          "id": "D",
+          "text": "Elastic modulus of weft yarn"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "With reference to KES-FB and FAST systems, the same low stress mechanical\nproperty is measured by",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "KES-FB1 and FAST 1"
+        },
+        {
+          "id": "B",
+          "text": "KES-FB2 and FAST 2"
+        },
+        {
+          "id": "C",
+          "text": "KES-FB3 and FAST 1"
+        },
+        {
+          "id": "D",
+          "text": "KES-FB2 and FAST 3 Page 26 of 31"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "With reference to the work factor (WF) and work of rupture (WR) of two yarns\nwith same breaking load and same breaking elongation, the correct statement(s)\nis/are",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3668,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The WR of yarn with WF = 0.3 is more than that with WF = 0.5"
+        },
+        {
+          "id": "B",
+          "text": "The WR of yarn with WF = 0.3 is less than that with WF = 0.5"
+        },
+        {
+          "id": "C",
+          "text": "If breakage takes place within the Hooke’s region, then the WF is more than 0.5"
+        },
+        {
+          "id": "D",
+          "text": "If breakage takes place within the Hooke’s region, then the WF is equal to 0.5"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Amongst the Classimat faults A2, B1, D4, H2 and I1, the correct statement(s)\nis/are",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3971,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "D4 and A2 are the thickest fault and the shortest fault, respectively"
+        },
+        {
+          "id": "B",
+          "text": "I1 and H2 are the longest fault and the thinnest fault, respectively"
+        },
+        {
+          "id": "C",
+          "text": "D4 and I1 are the thickest fault and the thinnest fault, respectively"
+        },
+        {
+          "id": "D",
+          "text": "B1 and H2 are the most objectionable fault and the longest fault, respectively Page 27 of 31"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A sample of cotton fabric is dyed with vat dye at 60  C till equilibrium dye uptake\nis reached. Another sample of the same cotton fabric is dyed with the same dye at\n90  C till equilibrium, keeping all other parameters same. Amongst the following,\nthe correct statement(s) is/are",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3896,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dye exhaustion will be higher at 90  C as compared to that at 60  C"
+        },
+        {
+          "id": "B",
+          "text": "Dye exhaustion will be lower at 90  C as compared to that at 60  C"
+        },
+        {
+          "id": "C",
+          "text": "Levelness achieved at 90  C will be higher as compared to that at 60  C"
+        },
+        {
+          "id": "D",
+          "text": "Levelness achieved at 90  C will be lower as compared to that at 60  C"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In pigment printing of cotton fabric, the pigment (along with binder) can be fixed\nby using",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4199,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Saturated steam at 102  C for 4 min"
+        },
+        {
+          "id": "B",
+          "text": "Dry heat at 140  C for 4 min"
+        },
+        {
+          "id": "C",
+          "text": "Dry heat at 60  C for 4 min"
+        },
+        {
+          "id": "D",
+          "text": "Super-heated steam at 180  C for 4 min 1 Q.54 If 𝑑𝑦 = 8𝑦 2 𝑥 3 and 𝑦(2) = 1 , then ( in integer ) is ______________. 𝑑𝑥 𝑦(0) Page 28 of 31"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If the values of x are 1, 2 and 3 and the corresponding values of y are 9, 8 and 10,\nrespectively, then the slope of the line of regression equation of y on x is ( up to 1\ndecimal place ) ________________.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.1847,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Three monodisperse Nylon 6 samples with molar masses 10000 g/mol,\n30000 g/mol and 60000 g/mol are mixed in a proportion of 1:1:2 by number of\nchains. The polydispersity index of the resulting sample ( rounded off to 2 decimal\nplaces ) is ______________.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2151,
+        "yEnd": 0.3249,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.27,
+        "max": 1.29
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In melt spinning of a monofilament, a polymer is being extruded at a volumetric\nflow rate of 5×10 -5 m 3 /s through a spinneret of circular cross-section. If the take\nup velocity of the first winder is 100 m/s with a draw ratio of 50, then the diameter\n(mm) of the spinneret orifice ( rounded off to 2 decimal places ) is\n________________.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3554,
+        "yEnd": 0.4815,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 5.6,
+        "max": 5.7
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a roving frame, the ratio of the diameter of the top (driver) cone-drum to the\ndiameter of the bottom (driven) cone-drum is inversely proportional to bobbin\ndiameter.\nAt an instant,\nTop cone-drum diameter = 212 mm\nBottom cone-drum diameter = 108 mm\nBobbin diameter = 54 mm\nWhen the bobbin diameter becomes 100 mm, the ratio of the top cone-drum\ndiameter to the bottom cone-drum diameter ( up to 2 decimal places ) is\n____________________.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5119,
+        "yEnd": 0.7913,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.04,
+        "max": 1.08
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a ring frame, the speeds of traveller at 50 mm bobbin diameter (near the base of\nthe cop) and at 25 mm bobbin diameter (near the tip of the cop) are 13500 rpm\nand 13400 rpm, respectively. The nominal twist (tpm) ( rounded off to 2 decimal\nplaces ) is _____________________.\nPage 29 of 31",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8217,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 863,
+        "max": 867
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A circular knitting machine of 26 inch diameter and 20 gauge with 120 feeders is\nrunning at 30 rpm to produce a plain knitted fabric by using 30 tex yarn. If the\nloop length is 3 mm, then the rate of production (kg/h) of the machine ( rounded\noff to 1 decimal place ) is _______________.",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2011,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 29,
+        "max": 33
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A square jammed plain cotton woven fabric is produced from 10 Ne yarn of\ncircular cross-section. Assuming density of yarn as 0.91 g/cm 3 , the number of\nthreads per inch in the fabric ( rounded off to the nearest integer ) is\n______________.",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2315,
+        "yEnd": 0.3413,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 49,
+        "max": 53
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a guarded hot plate, the dimension of the square test plate is 15 cm × 15 cm.\nKeeping the temperatures of the test plate and the air at 35  C and 20  C,\nrespectively, the power losses from the test plate with and without fabric specimen\nare 16 W and 40 W, respectively. The intrinsic transmittance [W/(m 2 K)] of the\nfabric ( rounded off to 2 decimal places ) is _________________.",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3718,
+        "yEnd": 0.499,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 77,
+        "max": 81
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 36 Ne ring spun yarn is produced from 1.2 Ne roving. The total draft and the\nbreak draft of the roving frame are 12 and 1.2, respectively. The diameters of back\nbottom roller, middle bottom roller and front bottom roller of the roving frame are\n28 mm, 25 mm and 28 mm, respectively. If the middle bottom roller of the roving\nframe is eccentric, then the wavelength (m) of the periodic fault in the yarn,\nneglecting twist contraction, ( rounded off to 2 decimal places ) is\n__________________.",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5294,
+        "yEnd": 0.6883,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 23,
+        "max": 24
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 30 tex cotton yarn is made into a lea of 120 yards for determining CSP. If the\nlea strength is 500 N, then the CSP of the yarn ( rounded off to the nearest integer )\nis __________________.\nPage 30 of 31",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7187,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2190,
+        "max": 2230
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-tf-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a continuous scouring operation, a desized fabric (with 40 % wet expression) is\ndipped into a saturator (alkali bath) before it enters a J-box for scouring. After\nsaturation in the alkali bath, the wet expression increases to 100 %. The required\nalkali concentration (w/v) of the liquor present in the fabric exiting the saturator is\n6 %. Considering no liquor interchange in the saturator, the alkali concentration\n(w/v) in percentage in the saturator ( in integer ) is __________________.\nEND OF QUESTION PAPER\nPage 31 of 31",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2023::TF",
+    "contentHash": "734950f6fb74998dff332abea89b45149f17a1b689cee20e4e261f2644fb909c",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/tf_2023.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/TF_ANS_GATE2023.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:37.544Z"
+  },
+  "metadata": {
+    "year": "2023",
+    "language": "English",
+    "totalMarks": 98
+  }
+}

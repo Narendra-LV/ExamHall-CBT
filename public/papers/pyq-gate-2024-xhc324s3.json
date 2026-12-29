@@ -1,0 +1,2408 @@
+{
+  "id": "pyq-gate-2024-xhc324s3",
+  "title": "GATE 2024 — XHC324S3",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565674560,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-xhc324s3-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[simmer → seethe → smolder] is analogous to [break → raze → ________ ].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "obfuscate"
+        },
+        {
+          "id": "B",
+          "text": "obliterate"
+        },
+        {
+          "id": "C",
+          "text": "fracture"
+        },
+        {
+          "id": "D",
+          "text": "fissure Page 1 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a locality, the houses are numbered in the following way:\nThe house-numbers on one side of a road are consecutive odd integers starting from\n301, while the house-numbers on the other side of the road are consecutive even\nnumbers starting from 302. The total number of houses is the same on both sides of\nthe road.\nIf the difference of the sum of the house-numbers between the two sides of the road\nis 27, then the number of houses on each side of the road is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5055,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑝 𝑝 𝑝 𝑝\n( 𝑞 −1)\nFor positive integers 𝑝 and 𝑞 , with ≠ 1 , ( ) 𝑞 = 𝑝\n. Then,\n𝑞 𝑞",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.535,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑞 𝑝 = 𝑝 𝑞"
+        },
+        {
+          "id": "B",
+          "text": "𝑞 𝑝 = 𝑝 2𝑞"
+        },
+        {
+          "id": "C",
+          "text": "√𝑞 = √𝑝"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 √𝑞 = √𝑝 𝑞 Page 2 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the given options is a possible value of x in the following sequence?\n3, 7, 15, x , 63, 127, 255",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0912,
+        "yEnd": 0.4337,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "On a given day, how many times will the second-hand and the minute-hand of a\nclock cross each other during the clock time 12:05:00 hours to 12:55:00 hours?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4794,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "55 Page 3 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given text, the blanks are numbered (i) − (iv). Select the best match for\nall the blanks.\nFrom the ancient Athenian arena to the modern Olympic stadiums,\nathletics (i) the potential for a spectacle. The crowd (ii) with bated\nbreath as the Olympian artist twists his body, stretching the javelin behind him.\nTwelve strides in, he begins to cross-step. Six cross-steps (iii) in an abrupt\nstop on his left foot. As his body (iv) like a door turning on a hinge, the\njavelin is launched skyward at a precise angle.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) hold (ii) waits (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "B",
+          "text": "(i) holds (ii) wait (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "C",
+          "text": "(i) hold (ii) wait (iii) culminate (iv) pivots"
+        },
+        {
+          "id": "D",
+          "text": "(i) holds (ii) waits (iii) culminate (iv) pivots Page 4 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three distinct sets of indistinguishable twins are to be seated at a circular table that\nhas 8 identical chairs. Unique seating arrangements are defined by the relative\npositions of the people.\nHow many unique seating arrangements are possible such that each person is sitting\nnext to their twin?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "28 Page 5 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The chart given below compares the Installed Capacity (MW) of four power\ngeneration technologies, T1 , T2 , T3 , and T4 , and their Electricity Generation\n(MWh) in a time of 1000 hours (h).\nInstalled Capacity Electricity Generation\n14000 70\n13000 65\n12000 60\n11000 55\n10000 50\n9000 45\n8000 40\n7000 35\n6000 30\n5000 25\n4000 20\n3000 15 Installed Capacity (MW)\nElectricity Generation (MWh) 2000 10\n1000 5\n0 0\nT1 T2 T3 T4\nPower Generation Technology\nThe Capacity Factor of a power generation technology is:\nElectricity Generation (MWh)\nCapacity Factor =\nInstalled Capacity (MW) × 1000 (h)\nWhich one of the given technologies has the highest Capacity Factor?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1"
+        },
+        {
+          "id": "B",
+          "text": "T2"
+        },
+        {
+          "id": "C",
+          "text": "T3"
+        },
+        {
+          "id": "D",
+          "text": "T4 Page 6 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the 4 × 4 array shown below, each cell of the first three columns has either a\ncross ( X ) or a number, as per the given rule.\nRule: The number in a cell represents the count of crosses around its immediate\nneighboring cells (left, right, top, bottom, diagonals).\nAs per this rule, the maximum number of crosses possible in the empty column is",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3 Page 7 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "During a half-moon phase, the Earth-Moon-Sun form a right triangle. If the\nMoon-Earth-Sun angle at this half-moon phase is measured to be 89.85°, the ratio\nof the Earth-Sun and Earth-Moon distances is closest to",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "328"
+        },
+        {
+          "id": "B",
+          "text": "382"
+        },
+        {
+          "id": "C",
+          "text": "238"
+        },
+        {
+          "id": "D",
+          "text": "283 Page 8 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Amma’s tone in the context of the given passage is that of:\nFor Amma, the difference between men and women was a kind of discrimination\nand inequality; she felt strongly about women’s rights but was not familiar with\nconcepts like gender and patriarchy. She would have dismissed Betty Friedan\nbecause she was predominantly dealing with the problems of white middle-class\nwomen in the United States. Amma, and women of her generation, could de-link\nthe oppression of women from the wider struggle for the liberation of human beings\nfrom class exploitation and imperialism. So Amma continued to play her role as\nmother and wife, but would often complain: ‘I am a doormat on which everyone\nwipes their emotional dirt off’.",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.177,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Compromise"
+        },
+        {
+          "id": "B",
+          "text": "Protest"
+        },
+        {
+          "id": "C",
+          "text": "Contentment"
+        },
+        {
+          "id": "D",
+          "text": "Resignation Page 9 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Fill in the blanks by choosing the correct sequence for the following passage:\nI am wearing for the first time some (i)________ that I have never been able to wear\nfor long at a time, as they are horribly tight. I usually put them on just before giving\na lecture. The painful pressure they exert on my feet goads my oratorical capacities\nto their utmost. This sharp and overwhelming pain makes me sing like a nightingale\nor like one of those Neapolitan singers who also wear (ii)____ that are too tight.\nThe visceral physical longing, the overwhelming torture provoked by my\n(iii)_____, forces me to extract from words distilled and sublime truths, generalized\nby the supreme inquisition of the pain my (iv)____ suffer.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) patent-leather belt (ii) belts (iii) patent-leather belt (iv) waist"
+        },
+        {
+          "id": "B",
+          "text": "(i) patent-leather shoes (ii) bands (iii) patent-leather bands (iv) wrist"
+        },
+        {
+          "id": "C",
+          "text": "(i) patent-leather shoes (ii) shoes (iii) patent-leather shoes (iv) feet"
+        },
+        {
+          "id": "D",
+          "text": "(i) patent-leather jacket (ii) jacket (iii) patent-leather jacket (iv) body"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The appropriate synonym for the word ‘ignite’ in the following passage will be:\nSpirituality must be integrated with education. Self-realization is the focus. Each\none of us must become aware of our higher self. We are links of a great past to a\ngrand future. We should ignite our dormant inner energy and let it guide our lives.\nThe radiance of such minds embarked on constructive endeavor will bring peace,\nprosperity and bliss to this nation.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5675,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Encourage"
+        },
+        {
+          "id": "B",
+          "text": "Simulate"
+        },
+        {
+          "id": "C",
+          "text": "Dissipate"
+        },
+        {
+          "id": "D",
+          "text": "Engross Page 10 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following sentences is punctuated correctly?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.459,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "One day, I’ll write a book, ‘I said’. Not just a thriller but a real book, about real people."
+        },
+        {
+          "id": "B",
+          "text": "‘One day I’ll write a book’, I said, ‘not just a thriller, but a real book, about real people.’"
+        },
+        {
+          "id": "C",
+          "text": "‘One day I’ll write a book’, I said. ‘Not just a thriller but, a real book, about real people’."
+        },
+        {
+          "id": "D",
+          "text": "‘One day I’ll write a book’, I said, not just a thriller, but a real book, about real people.’"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Fill in the blanks with the correct combination of tenses for the given sentence:\nDarwin’s work (i)______ a related effect that (ii)______ influenced the\ndevelopment of environmental politics – a ‘decentering’ of the human being.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5032,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) have (ii) had"
+        },
+        {
+          "id": "B",
+          "text": "(i) had (ii) have"
+        },
+        {
+          "id": "C",
+          "text": "(i) had (ii) has"
+        },
+        {
+          "id": "D",
+          "text": "(i) has (ii) have Page 11 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following options holds similar relationship as the words, ‘Music:\nNotes’?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Water: Cold drink"
+        },
+        {
+          "id": "B",
+          "text": "Paper: Class Notes"
+        },
+        {
+          "id": "C",
+          "text": "House: Bricks"
+        },
+        {
+          "id": "D",
+          "text": "Graphite: Charcoal"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a particular code, if “RAMAN” is written as 52 and “MAP” is written as 33,\nthen how will you code “CLICK”?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4536,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "37"
+        },
+        {
+          "id": "B",
+          "text": "43"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "38 Page 12 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "On the basis of the statements given below, which valid assumption(s) can be\nmade?\nStatements:\n• Life has suffering\n• Desire is the cause of suffering\n• The end of desire is the end of suffering\n• Desire can be reduced by following the noble eightfold path\nAssumptions:\n1. Suffering is because of wants\n2. Life is not always full of suffering\n3. The eightfold path can reduce suffering\n4. Suffering is caused by life",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only 1, 3 and 4"
+        },
+        {
+          "id": "B",
+          "text": "Only 1, 2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "Only 1 and 4"
+        },
+        {
+          "id": "D",
+          "text": "Only 2 and 3 Page 13 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘KARAMCHAND’ is coded as ‘ICPCKEFCLF’ what should be the code of\n‘CREATION’?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ATCCRKMP"
+        },
+        {
+          "id": "B",
+          "text": "ETGCVKQP"
+        },
+        {
+          "id": "C",
+          "text": "APCCRJMP"
+        },
+        {
+          "id": "D",
+          "text": "ETCGKRPM Page 14 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given an input line of numbers and words, a machine rearranges them following a\nparticular rule in each step. Here is an illustration of an input and rearrangement\nsequence (Step 1 to Step 5):\nInput: 61 wb ob 48 45 29 34 sb pb lb\nStep 1: lb wb ob 48 45 29 34 sb pb 61\nStep 2: lb ob wb 45 29 34 sb pb 61 48\nStep 3: lb ob pb wb 29 34 sb 61 48 45\nStep 4: lb ob pb sb wb 29 61 48 45 34\nStep 5: lb ob pb sb wb 61 48 45 34 29\nStep 5 is the last step of the above arrangement.\nBased on the rules followed in the above steps, answer the following question:\nInput: cb kb eb 58 49 23 38 jb nb gb 69 82\nWhich of the following represents the position of 58 in the fourth step? (Step-5 is\nthe last step of the arrangement.)",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Second from the left"
+        },
+        {
+          "id": "B",
+          "text": "Fourth from the right"
+        },
+        {
+          "id": "C",
+          "text": "Third from the right"
+        },
+        {
+          "id": "D",
+          "text": "Seventh from the left Page 15 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘they score maximum points’ is written as ‘gb lb mb kv’; ‘cricket score earned\npoints’ is written as ‘mb gv kb kv’ and ‘points are earned together’ is written as\n‘kv mv ob gv.’\nWhat is the code for ‘earned maximum points’?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1182,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "gv gb kv"
+        },
+        {
+          "id": "B",
+          "text": "mv kb mb"
+        },
+        {
+          "id": "C",
+          "text": "lb iv ob"
+        },
+        {
+          "id": "D",
+          "text": "ob mb iv Page 16 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the statement(s) about the passage weaken(s) the argument presented?\nScientists associate large brains with greater intelligence. However, in the\nevolutionary context it has also been identified that beyond a point, the size of the\nbrain has not increased and yet after a particular period, in spite of no significant\nchange in brain size humans have made significant progress. Certain researchers\npropose that this is because, while the overall brain size may not have changed,\nmarked structural changes can be noticed in specific structures that run parallel to\nincrease in human intelligence.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Recent studies refute the hypothesis that region-specific brain development is necessarily associated with rapid human progress"
+        },
+        {
+          "id": "B",
+          "text": "Neanderthal people’s extinction was probably because of their brain size"
+        },
+        {
+          "id": "C",
+          "text": "Homo Sapiens and its destruction in the future may happen because of its rapid brain development"
+        },
+        {
+          "id": "D",
+          "text": "Recent studies show that Neanderthal people, with relatively smaller brains, were capable of complex language and social activities Page 17 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The narrator’s use of ‘I’ in the given passage is/are:\nI have never been any good at the more lurid sort of writing. Psychopathic killers,\nimpotent war-heroes, self-tortured film stars, and seedy espionage agents must exist\nin the world, but strangely enough I do not come across them, and I prefer to write\nabout the people and places I have known and the lives of those whose paths I have\ncrossed. This crossing of paths makes for stories rather than novels, and although I\nhave worked in both mediums, I am happier being a short-story writer than a\nnovelist.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4794,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Self-conscious"
+        },
+        {
+          "id": "B",
+          "text": "Apologetic and regretful"
+        },
+        {
+          "id": "C",
+          "text": "Confessional and communicating"
+        },
+        {
+          "id": "D",
+          "text": "Egotistical and vain"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following recommended action(s) seem to be appropriate with the\nstated problem?\nStated problem : Many students at educational institutes do not attend classes in the\npost-pandemic scenario.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5234,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Disciplinary action against all students should be taken as a warning."
+        },
+        {
+          "id": "B",
+          "text": "Counselling sessions should be organized to address the issues such students face."
+        },
+        {
+          "id": "C",
+          "text": "Surveys should be conducted to identify the reasons for their absence."
+        },
+        {
+          "id": "D",
+          "text": "Course content should immediately be changed. Page 18 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Read the passage and identify the statement(s) which follow(s) from it:\nThe purpose of this work is to inform educators about the brain science related to\nemotion and learning, and, more important, to offer strategies to apply these\nunderstandings to their own teaching. Although many of the approaches I describe\nwill be familiar, integrating the lens of emotion and the brain may be a new concept.\nAs an educator I had been trained in how to deliver content and organize my lessons,\nbut I had not been taught how to design learning experiences that support emotions\nfor learning.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5243,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The author wishes, through his work, to inform us about brain science and learning."
+        },
+        {
+          "id": "B",
+          "text": "The author, through his work, wishes to offer strategies to apply our learnings to our teaching."
+        },
+        {
+          "id": "C",
+          "text": "The author feels that the newness of his approach lies in linking emotion oriented approach to brain."
+        },
+        {
+          "id": "D",
+          "text": "The author wants to use emotions as a strategy for learning."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If A says that his mother is the daughter of B’s mother, then how is B related to\nA?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5683,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Uncle"
+        },
+        {
+          "id": "B",
+          "text": "Aunt"
+        },
+        {
+          "id": "C",
+          "text": "Father"
+        },
+        {
+          "id": "D",
+          "text": "Brother Page 19 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is an error of grammatical competence ?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1759,
+        "yEnd": 0.464,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Colourful white flags waved the wind."
+        },
+        {
+          "id": "B",
+          "text": "The snake walked down the stairs."
+        },
+        {
+          "id": "C",
+          "text": "I gave them a piece of my mind."
+        },
+        {
+          "id": "D",
+          "text": "The purple sollies were gordly lombing."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the sentences below does NOT have syntactic recursion in it?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4944,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The wolves ran on steadily."
+        },
+        {
+          "id": "B",
+          "text": "The wolves ran in the night."
+        },
+        {
+          "id": "C",
+          "text": "The deer avoided the wolves."
+        },
+        {
+          "id": "D",
+          "text": "The deer quietly stood nearby. Page 20 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The following sentences are examples of Hinglish. What term is used to describe\nsuch productions?\ni. Yaar, if you don’t come now, ticket nahin milega.\nii. Sahi direction mein utha har kadam…after all life is all about the next step.\niii. Pepsi- Yeh Dil Maange More!",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.5048,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Code mixing"
+        },
+        {
+          "id": "B",
+          "text": "Code transference"
+        },
+        {
+          "id": "C",
+          "text": "Code violation"
+        },
+        {
+          "id": "D",
+          "text": "Code breaking"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Human beings can talk about their present, past and future. This property of\nlanguage is called:",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5351,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Displacement"
+        },
+        {
+          "id": "B",
+          "text": "Arbitrariness"
+        },
+        {
+          "id": "C",
+          "text": "Duality"
+        },
+        {
+          "id": "D",
+          "text": "Productivity Page 21 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following statements is CORRECT in the context of child\nlanguage acquisition?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4614,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Young children demonstrate linguistic creativity and productivity by producing grammatical errors which are not found in parental productions."
+        },
+        {
+          "id": "B",
+          "text": "Young children demonstrate linguistic creativity and productivity by producing grammatical errors which they find in parental productions."
+        },
+        {
+          "id": "C",
+          "text": "Young children demonstrate linguistic creativity and productivity by deleting all the inflectional morphemes that are needed in complete productions."
+        },
+        {
+          "id": "D",
+          "text": "Young children demonstrate linguistic creativity and productivity by reproducing nursery rhymes, stories and songs learnt from their caregivers."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Identify the type of ‘linguistic deficit’ that the patient displays in the interaction\nshown below:\nDoctor: “Can you tell me about this picture? What is there or what is happening?”\nPatient: “I can’t say what… I know what it is… But I don’t know where it is and I\ndon’t know what it is under. This one here, I can’t say and that one, also.”",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4918,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Anomia"
+        },
+        {
+          "id": "B",
+          "text": "Agrammatism"
+        },
+        {
+          "id": "C",
+          "text": "Auditory aphasia"
+        },
+        {
+          "id": "D",
+          "text": "Asphyxia Page 22 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Identify the sentence where the verb is in the third person plural in the simple\npresent tense.",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.56,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Are they here in school now?"
+        },
+        {
+          "id": "B",
+          "text": "They have walked to school."
+        },
+        {
+          "id": "C",
+          "text": "Are you not in school yet?"
+        },
+        {
+          "id": "D",
+          "text": "He is here in school now."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the following conversation, the\nconversation gives rise to humour?\nRam: I got a new car for my son.\nShyam: That is a great exchange!",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.56,
+        "yStart": 0.4262,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Maxim of Relation"
+        },
+        {
+          "id": "B",
+          "text": "Maxim of Quality"
+        },
+        {
+          "id": "C",
+          "text": "Maxim of Quantity"
+        },
+        {
+          "id": "D",
+          "text": "Maxim of Manner Page 23 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Examine the following statements and choose the right option.\nStatement (I): A spectrogram shows the frequency components in a frequency over\ntime display.\nStatement (II): In a spectrogram, high vowels can be identified by a low F1, while\na back vowel can be identified by a low F2.",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4736,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both statement (I) and statement (II) are correct"
+        },
+        {
+          "id": "B",
+          "text": "Both statement (I) and statement (II) are incorrect"
+        },
+        {
+          "id": "C",
+          "text": "Statement (I) is correct but statement (II) is incorrect"
+        },
+        {
+          "id": "D",
+          "text": "Statement (I) is incorrect but statement (II) is correct"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is NOT a correct statement about pidgins and creoles?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5039,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pidginisation expands grammatical rules and creolisation reduces them."
+        },
+        {
+          "id": "B",
+          "text": "Pidgins have little or no grammar."
+        },
+        {
+          "id": "C",
+          "text": "A stabilised pidgin can lead to the formation of a creole."
+        },
+        {
+          "id": "D",
+          "text": "Creoles are standardised pidgins. Page 24 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which word in the options below would be affected by the following phonological\nrule?\n[+alveolar, +nasal] → [+dental] / _____ [+dental, +fricative]",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "panther"
+        },
+        {
+          "id": "B",
+          "text": "length"
+        },
+        {
+          "id": "C",
+          "text": "warmth"
+        },
+        {
+          "id": "D",
+          "text": "another"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The label ‘Compound Verb’ applies to",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "two verbs with one composite meaning"
+        },
+        {
+          "id": "B",
+          "text": "two verbs used for two different events"
+        },
+        {
+          "id": "C",
+          "text": "one main verb and a modal auxiliary"
+        },
+        {
+          "id": "D",
+          "text": "one noun or an adjective with a verb Page 25 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the idiom ‘Time flies like an arrow’. Which idiom below is closest in\nmeaning to this one?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Time and tide wait for no man."
+        },
+        {
+          "id": "B",
+          "text": "Time is money."
+        },
+        {
+          "id": "C",
+          "text": "Time is a great healer."
+        },
+        {
+          "id": "D",
+          "text": "God made time, man made haste."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following are myths about language?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "There are primitive languages that cannot express complex ideas effectively."
+        },
+        {
+          "id": "B",
+          "text": "Swearing, texting, slang and colloquialisms degrade a language and its grammar."
+        },
+        {
+          "id": "C",
+          "text": "There is no difference between languages with and without scripts."
+        },
+        {
+          "id": "D",
+          "text": "Grammar textbooks prescribe rules and norms of usage in a language. Page 26 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In which of the following frame or frames would it be appropriate to use a noun ?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "in_______ of"
+        },
+        {
+          "id": "B",
+          "text": "terrible _______________"
+        },
+        {
+          "id": "C",
+          "text": "have not ______________ yet"
+        },
+        {
+          "id": "D",
+          "text": "was slowly ______________"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the sentences in the options given are NOT an entailment of the sentence\nbelow?\nSimba was a lion in the movie ‘The Lion King’.",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Simba is a big cat."
+        },
+        {
+          "id": "B",
+          "text": "Simba is a male."
+        },
+        {
+          "id": "C",
+          "text": "Simba is a king."
+        },
+        {
+          "id": "D",
+          "text": "Simba is an African name. Page 27 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A United States House member used malapropisms (inappropriate words used in\nplace of the appropriate ones) as in the following:\n‘peach tree dish’ instead of petri dish\n‘gazpacho police’ instead of gestapo\n‘fragrantly violated’ instead of flagrantly violated\nSuch malapropisms show which of the following?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5038,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lexical access uses sound similarity."
+        },
+        {
+          "id": "B",
+          "text": "Mental lexicon is arranged by sound."
+        },
+        {
+          "id": "C",
+          "text": "Words are arbitrary pairings of sound and meaning."
+        },
+        {
+          "id": "D",
+          "text": "Borrowed words are not part of the lexicon."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following sets of languages are part of the 8 th Schedule of the\nConstitution of India?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5338,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Assamese, Konkani, Nepali, Sindhi"
+        },
+        {
+          "id": "B",
+          "text": "Malayalam, Maithili, Manipuri, Marathi"
+        },
+        {
+          "id": "C",
+          "text": "Hindi, Sanskrit, English, Awadhi"
+        },
+        {
+          "id": "D",
+          "text": "Tamil, Toda, Telugu, Bhojpuri Page 28 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following sentence:\nThe historian will put the paintings in his house on the wall in the museum.\nWhich interpretation is NOT possible among the following?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The paintings were on the museum wall."
+        },
+        {
+          "id": "B",
+          "text": "The wall was in the museum."
+        },
+        {
+          "id": "C",
+          "text": "The paintings were in his house."
+        },
+        {
+          "id": "D",
+          "text": "The historian will put the paintings on the wall. Page 29 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the predicate calculus expression, ∀ xP(x) → ∃ x P(x).\nWhich of the following English sentences with respect to a club called Sunshine\nis/are equivalent to this predicate calculus expression?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4205,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "If somebody in Sunshine plays cricket, then everybody in Sunshine plays cricket."
+        },
+        {
+          "id": "B",
+          "text": "Even though nobody plays billiards in Sunshine, somebody in Sunshine sometimes plays billiards."
+        },
+        {
+          "id": "C",
+          "text": "If everybody plays hockey in Sunshine, then somebody plays hockey in Sunshine."
+        },
+        {
+          "id": "D",
+          "text": "Nobody plays football in Sunshine, while all play cricket in Sunshine."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match each of the word formation processes given in Column X with an example\nthat is given in Column Y and select the correctly matched sequence.\nColumn X Column Y\nP. calque i. braille\nQ. eponym ii. instagram\nR. blend iii. karaoke\nS. coinage iv. worldview\nT. borrowing v. google",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4281,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-iv; Q-i; R-ii; S-v; T-iii"
+        },
+        {
+          "id": "B",
+          "text": "P-iii; Q-v; R-iv; S-i; T-ii"
+        },
+        {
+          "id": "C",
+          "text": "P-v; Q-iv; R-iii; S-ii; T-i"
+        },
+        {
+          "id": "D",
+          "text": "P-i; Q-ii; R-iii; S-v; T-iv Page 31 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two sentences are given below:\nI. I was in Boston last winter, and I found it really cold there .\nII. Here , have some tea!\nPick the CORRECT option with respect to the underlined adverbs .",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.49,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "In sentence I, the adverb has an endophoric reference, while in sentence II the adverb has an exophoric reference."
+        },
+        {
+          "id": "B",
+          "text": "In both sentences I and II, the adverbs have endophoric references."
+        },
+        {
+          "id": "C",
+          "text": "In sentence I, the adverb has exophoric reference, while in sentence II the adverb has an endophoric reference."
+        },
+        {
+          "id": "D",
+          "text": "In both sentences I and II, the adverbs have exophoric references."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following observations can be accounted for by\nB.F. Skinner’s theory of language development?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5203,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Children produce errors that adults around them never produce."
+        },
+        {
+          "id": "B",
+          "text": "Children acquire language without negative evidence."
+        },
+        {
+          "id": "C",
+          "text": "Children acquire grammatical features not present in the input."
+        },
+        {
+          "id": "D",
+          "text": "Children learn language by imitating the adults around them. Page 32 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Many English words at one time had meanings that were quite different from their\ncurrent ones. Match each of the semantic changes in Column X to an example given\nin Column Y and select the appropriate sequence.\nNote: The older meanings of the words of Column Y are provided in the\ncorresponding row in Column Z.\nColumn X Column Y Column Z\nP. narrowing i. silly ‘happy, prosperous’\nQ. broadening ii. pretty ‘tricky, sly, cunning’\nR. amelioration iii. bead ‘prayer’\nS. pejoration iv. aunt ‘father’s sister’",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-iii; Q-iv; R-ii; S-i"
+        },
+        {
+          "id": "B",
+          "text": "P-iv; Q-ii; R-i; S-iii"
+        },
+        {
+          "id": "C",
+          "text": "P-ii; Q-iv; R-iii; S-i"
+        },
+        {
+          "id": "D",
+          "text": "P-i; Q-iii; R-iv; S-ii Page 33 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Choose from the options given, the word(s) that give rise to (or trigger)\npresuppositions when reading the following lines:\nA Jewish physicist, Robert Oppenheimer, directed the development of a new kind\nof bomb in a project called Trinity. He regretted the building of the bomb because\nof the cost to mankind. After the war, he was suspected of having communist\nsympathies and he quickly lost popular support.",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4855,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "regretted"
+        },
+        {
+          "id": "B",
+          "text": "Oppenheimer"
+        },
+        {
+          "id": "C",
+          "text": "after"
+        },
+        {
+          "id": "D",
+          "text": "directed"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "One, a sign language user with Broca’s aphasia has difficulty producing signs. But\nthe same signer has no difficulty in drawing pictures or picking up an object.\nTwo, a hearing person becomes paralysed in an accident and loses all motor ability,\nbut is able to speak fluently.\nWhat conclusions can we draw from these two cases about how language is\nrepresented in the brain?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5159,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The motor control required for language is independent of general motor skills."
+        },
+        {
+          "id": "B",
+          "text": "Broca’s aphasia causes loss of fluency for signers."
+        },
+        {
+          "id": "C",
+          "text": "Language localisation in the brain is different for signers and speakers."
+        },
+        {
+          "id": "D",
+          "text": "The pathways for vocal tract movement and gesturing are the same. Page 34 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "With reference to the tree diagram given below for the sentence ‘ John wants him\nto be a doctor’ , which of the following statements are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T of TP 1 assigns case to NP 1 in the Specifier position of TP 1"
+        },
+        {
+          "id": "B",
+          "text": "T of TP 2 assigns case to NP 2 in the Specifier position of TP 2"
+        },
+        {
+          "id": "C",
+          "text": "V of VP 1 assigns case to NP 2 in the Specifier position of TP 2"
+        },
+        {
+          "id": "D",
+          "text": "V of VP 2 assigns case to NP 2 in the Specifier position of TP 2 Page 35 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A study on the use of the sounds in a language L was carried out in three\ngeographical regions across both adult speakers and children below the age of 6\nyears. The palatal glide [ j ] and the retroflex lateral [ ɭ ] are variants (or allophones)\nof the standard sound [ ɻ ], a retroflex glide. The table below describes usage of the\nthree sounds across the three regions and the two populations. Which of the\nfollowing conclusions are valid given the results of the study?\nRegion 1 Region 2 Region 3\nSounds\nin L Adults Children Adults Children Adults Children\n[ j ] 1 % 75 % 28 % 80 % 25 % 78 %\n[ ɭ ] 11 % 23 % 45 % 18 % 74 % 22 %\n[ ɻ ] 88 % 2 % 27 % 2 % 1 % 0 %",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Children across all three regions prefer to substitute [ j ] and [ ɭ ] for [ ɻ ]."
+        },
+        {
+          "id": "B",
+          "text": "As we move from Region 1 to Region 2 to Region 3, there is a dialect shift with a progressive loss of [ ɻ ]."
+        },
+        {
+          "id": "C",
+          "text": "Children diverge from the adult patterns in all three regions and choose [ j ] preferentially."
+        },
+        {
+          "id": "D",
+          "text": "Children’s choice of a variant can be directly correlated to the dominant variant that the adults of each dialect use. Page 36 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The following data from Sinhala contains TWO pairs of sentences, 1 and 2. Each\nmember of the pair is marked A and B and they differ in specific ways from each\nother. Identify the changes that are observed across each pair.\n1. A: B:\nlamea kataawə ahanəwa lameaʈə kataawə æhenəwa\nchild story hear child story hear\n(The) child listens (actively) to (The) child hears the story (despite\nthe story. himself).\n2. A: B:\nmalli nitərəmə aňɖənəwa malliʈə nitərəmə æňɖənəwa\nbrother always cries brother always cries\nBrother always cries. Brother always bursts into tears\n(despite himself).",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The grammatical form of the subject NP changes from A to B."
+        },
+        {
+          "id": "B",
+          "text": "The thematic grid of the verb changes from A to B."
+        },
+        {
+          "id": "C",
+          "text": "The verb exhibits change in phonological shape from A to B."
+        },
+        {
+          "id": "D",
+          "text": "The valency of the verb changes from A to B. Page 37 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For the sentence\nLi knows [CP 1 that you believe [CP 2 that Mo thinks [CP 3 that Jo likes Kai]]]\nwhich of the following statements can be held to apply?",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CP 3 is embedded within CP 2 and CP 2 is embedded within CP 1 ."
+        },
+        {
+          "id": "B",
+          "text": "The sentence demonstrates the use of CP-recursion."
+        },
+        {
+          "id": "C",
+          "text": "In this complex sentence, the matrix verb takes CP 1 as an object."
+        },
+        {
+          "id": "D",
+          "text": "CP 3 is the object of the embedded verb think but CP 2 is not an object. Page 38 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the underlined NPs in the following three sentences.\ni. John broke the window\nii. The window broke\niii. The stone broke the window\nChoose the correct values for the grammatical roles (X 1-3 ) and for the semantic roles\n(Y 1-3 ) of these NPs from the options given below.\nSentence No. Syntactic Roles Semantic Roles\ni. X 1 Y 1\nii. X 2 Y 2\niii. X 3 Y 3",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "X 1 : subject, Y 1 : agent"
+        },
+        {
+          "id": "B",
+          "text": "X 2 : subject, Y 2 : object"
+        },
+        {
+          "id": "C",
+          "text": "X 3 : subject, Y 3 : instrument"
+        },
+        {
+          "id": "D",
+          "text": "X 2 : object, Y 2 : agent Page 39 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following sentence:\nKing Puru of the Pauravas, the lion, fought Alexander the emperor in the\nbattlefield of Jhelum (Hydaspes).\nIdentify all the CORRECT lexico-semantic relations that appear in the given\nsentence from the options provided.",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4281,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Metonymy: King Puru - Lion"
+        },
+        {
+          "id": "B",
+          "text": "Hypernymy: Emperor - Alexander"
+        },
+        {
+          "id": "C",
+          "text": "Meronymy: Battlefield - Jhelum"
+        },
+        {
+          "id": "D",
+          "text": "Holonymy: Lion - King Puru"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A logician proves that (P ∧ Q) → (P ∨ Q) is a tautology in the following steps:\ni. (P ∧ Q) → (P ∨ Q)\nii. <X> <OP> (P ∨ Q)\niii. ( ~ P ∨ P ∨ Q ∨ ~ Q)\niv. T\nwhere the last expression T stands for TRUE.\nOther symbols are standard logic operators:\n~ stands for NEGATION; ∧ for AND; ∨ for OR; and → for IMPLIES\nWhich of the following is/are the set of correct values of X and OP?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4584,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "~ P ∨ ~ Q and ∨"
+        },
+        {
+          "id": "B",
+          "text": "~ (P ∧ Q) and ∨"
+        },
+        {
+          "id": "C",
+          "text": "~ (P ∧ Q) and ∧"
+        },
+        {
+          "id": "D",
+          "text": "~ P ∨ ~ Q and ∧ Page 40 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Examine the following data from Swahili, a Bantu language, and choose the correct\nstatements.\nSwahili Meaning\nni-na-soma I am reading\na-na-soma She/he is reading\ntu-na-soma We are reading\nni-li-soma I read [past]\na-li-soma She/he read [past]\nni-ta-soma I will read\ntu-ta-soma We will read",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Swahili third person pronoun is gender neutral."
+        },
+        {
+          "id": "B",
+          "text": "Swahili has different markers for past, present and future."
+        },
+        {
+          "id": "C",
+          "text": "Swahili pronouns are not marked for number (singular/plural)."
+        },
+        {
+          "id": "D",
+          "text": "In Swahili, tu-li-soma would mean ‘We read [past]’. Page 41 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The structures below represent two interpretations of the compound noun ‘Greek\nhistory teacher’. Which of the following statements is/are CORRECT?\nDIAGRAM I DIAGRAM II",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5247,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "In diagram (I), ‘teacher’ is the head of both N 1 and N 3 ."
+        },
+        {
+          "id": "B",
+          "text": "In diagram (II), ‘history’ is the head of N 2 , and ‘teacher’ is the head of N 1 ."
+        },
+        {
+          "id": "C",
+          "text": "In diagram (I), ‘Greek’ is the head of N 1 , and ‘teacher’ is the head of N 3 ."
+        },
+        {
+          "id": "D",
+          "text": "In diagram (II), ‘teacher’ is the head of both N 1 and N 2 ."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following sentence:\nGuna found Jiya in the park with the children from her neighbourhood .\nIdentify the descriptions that apply to this sentence.",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5545,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "This sentence has 1 determiner."
+        },
+        {
+          "id": "B",
+          "text": "This sentence has 1 VP and 5 NPs."
+        },
+        {
+          "id": "C",
+          "text": "This sentence has 1 subject, 1 object, and 3 adjuncts."
+        },
+        {
+          "id": "D",
+          "text": "This sentence has 3 PPs used as 3 adjuncts. Page 42 of 43"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following four ungrammatical sentences. Pay attention to the co-\nindexation.\ni. *Gopal i gifted him i a piano.\nii. *Himself i likes Gopal i .\niii. *Gopal i thinks that Radha will marry himself i .\niv. *Radha i ’s mother i loves herself i .\nWhich of the following statements are CORRECT with reference to Principles A,\nB and C of the Binding Theory?",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5605,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The sentence in (i) violates Principle-B of the Binding Theory."
+        },
+        {
+          "id": "B",
+          "text": "The sentence in (ii) violates Principle-A of the Binding Theory."
+        },
+        {
+          "id": "C",
+          "text": "The sentences in (iii) and (iv) violate the requirement that the antecedent and the anaphor must be contained in the same binding domain."
+        },
+        {
+          "id": "D",
+          "text": "The sentences in (i) and (iii) both violate Principle-C of the Binding Theory."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc324s3-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A linguist was asked to develop a syllabic writing system for a toy language\nHadada with ONLY the following words (given in phonetic transcription).\n[hɑ], [hə], [dɑ], [hrɔ], [dru], [hu], [dru.hu], [hə.dɑ], [duk], [hɑ.dɑ.dɑ], [ɑ.dɑ]\nThe number of separate symbols that the linguist needs to create in order to write\nall the words of this toy language is _____________ .\nPage 43 of 43",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5909,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::XHC324S3",
+    "contentHash": "bf03029232c0a6f6153212b1aa0d885da5ffff149b42d17817191dd4be929eb5",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/XHC324S3.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:34.560Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

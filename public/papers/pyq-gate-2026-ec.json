@@ -1,0 +1,2194 @@
+{
+  "id": "pyq-gate-2026-ec",
+  "title": "GATE 2026 — EC",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565372041,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-ec-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Among the following options, the antonym of the word ‘nocturnal’ is _________.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4297,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "normal"
+        },
+        {
+          "id": "B",
+          "text": "diurnal"
+        },
+        {
+          "id": "C",
+          "text": "abnormal"
+        },
+        {
+          "id": "D",
+          "text": "exceptional"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The statements (S1), (S2), and (S3) pertain to the scores obtained by students in\nan exam. The maximum possible marks in the exam is 150.\n(S1) The highest score is 100.\n(S2) The fourth highest score is 76.\n(S3) There are at least four students whose scores are within 25 of each other.\nWhich one of the following options is necessarily correct?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5142,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(S1) and (S2) together imply (S3)"
+        },
+        {
+          "id": "B",
+          "text": "(S1) and (S3) together imply (S2)"
+        },
+        {
+          "id": "C",
+          "text": "(S2) and (S3) together imply (S1)"
+        },
+        {
+          "id": "D",
+          "text": "(S1) implies (S3)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Real numbers 𝑦 , 𝑝 , and 𝑛 (all greater than 1) satisfy\n(log 𝑝 1/𝑛 𝑦)(log 𝑦 1/𝑛 𝑝) = 16 ,\nwhere the logarithms are taken to the bases 𝑝 1/𝑛 and 𝑦 1/𝑛 .\nThe value of 𝑛 is ________",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1403,
+        "yEnd": 0.5003,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The following observation is made about the scores obtained by 100 students in an\nexam:\n‘For each student, there exists another student in the class such that their scores are\nat most ten marks away.’\nIf the above statement is false , which one of the following statements is necessarily\ntrue?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5349,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "For each student, the scores of all the other students are more than 10 marks away."
+        },
+        {
+          "id": "B",
+          "text": "There exists at least one student in the class for whom the scores of all the other students are more than 10 marks away."
+        },
+        {
+          "id": "C",
+          "text": "There is exactly one student in the class for whom the scores of some students are more than 10 marks away."
+        },
+        {
+          "id": "D",
+          "text": "For each student, the score of exactly one other student is more than 10 marks away."
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Each one of the following clues contains a keyword that is partially filled.\nClue 1: Synonym of recognize (8 letters): _ D _ NT_ FY\nClue 2: A story long enough to fill a book (5 letters): _ _ _ EL\nClue 3: Two of something (6 letters): _ _ _ PLE\nClue 4: A fraction of something, split equally into two parts (4 letters): _ _ _ F\nThe first letter of each of the keywords can be rearranged to form a four-letter\nword.\nWhich one of the options below is a possible choice for the four-letter word?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.6027,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CHIN"
+        },
+        {
+          "id": "B",
+          "text": "COIN"
+        },
+        {
+          "id": "C",
+          "text": "ITCH"
+        },
+        {
+          "id": "D",
+          "text": "NOSE"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three children P, Q, R and two grown-ups X, Y play a badminton doubles\ntournament. X and Y are parents to two of the children playing. The child of X is\nnot the same as the child of Y. Exactly one of the children does not have a parent\nplaying in the tournament. The following rules are followed:\n(i) A parent and his/her child cannot be on the same team.\n(ii) A match can feature at most one parent and his/her child, that is, a\nmaximum of one parent-child pair can play in a match.\nThe following matches were played:\nTEAM 1 TEAM 2\nMATCH 1 P and X Q and R\nMATCH 2 P and R X and Y\nMATCH 3 R and X Q and Y\nWhich one of the following options is correct?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2224,
+        "yEnd": 0.8548,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P does not have any parent playing"
+        },
+        {
+          "id": "B",
+          "text": "Q does not have any parent playing"
+        },
+        {
+          "id": "C",
+          "text": "R does not have any parent playing"
+        },
+        {
+          "id": "D",
+          "text": "X does not have a child playing"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑃 𝑘 represent the perimeter of a square with sides of length 𝑘 . The value of the\nexpression 𝑃 1 + 𝑃 2 + 𝑃 3 + ⋯ + 𝑃 10 is __________",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4087,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "55"
+        },
+        {
+          "id": "B",
+          "text": "110"
+        },
+        {
+          "id": "C",
+          "text": "220"
+        },
+        {
+          "id": "D",
+          "text": "440"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The city of Atlantis was crafted by the God of the seas, Poseidon. It was made\nof alternating concentric circular rings of land (shaded) and water (not shaded)\nas represented in the figure (not to scale). The radius of Inner Island was\n2.5 stades (a unit of length used in ancient Greece). The water surrounding\nInner Island was one stade wide (length AB). This was surrounded by two pairs\nof alternating rings of land and water. The first pair of land and water was two\nstades wide each (lengths BC and CD), and the outer pair is three stades wide\neach (lengths DE and EF).\nThe ratio of the surface area of the land to that of the water in the city of Atlantis\nis _________ (round off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8277,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.45"
+        },
+        {
+          "id": "B",
+          "text": "0.60"
+        },
+        {
+          "id": "C",
+          "text": "0.75"
+        },
+        {
+          "id": "D",
+          "text": "0.90"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If\nThen\nP Q\nR S",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.7955,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A surface is given by 𝑧 2 = 2𝑥 2 − 𝑦 2 and 𝑛⃗ and −𝑛⃗ are unit normal vectors to\nthe surface at the point 𝑃⃗ = 𝒊̂ + √2 𝒌̂ .\nWhich of the following vectors can be 𝑛⃗ , where 𝒊̂, 𝒋̂ and 𝒌̂ are the unit vectors\nalong x, y and z axes, respectively?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.113,
+        "yEnd": 0.5745,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝒊̂ − √2 𝒌̂"
+        },
+        {
+          "id": "B",
+          "text": "2 1 𝒊̂ − 𝒌̂ 3 3"
+        },
+        {
+          "id": "C",
+          "text": "√2𝒊̂ − √3 𝒌̂"
+        },
+        {
+          "id": "D",
+          "text": "√2𝒊̂ − 𝒌̂ √3"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Laplace Transform of the signal 𝑥(𝑡) = 𝑢(𝑡 − 2) ∗ (𝑡𝑢(𝑡)) is given by\nwhich of the following expressions?\n[“ ∗ ” represents convolution operator]",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5891,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑒 −2𝑠 𝑠 2 (𝑠 − 2)"
+        },
+        {
+          "id": "B",
+          "text": "𝑒 −2(𝑠−2) 𝑠 3"
+        },
+        {
+          "id": "C",
+          "text": "𝑠𝑒 −2𝑠 (𝑠 − 2) 2"
+        },
+        {
+          "id": "D",
+          "text": "𝑒 −2𝑠 𝑠 3"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider carrier transport in a Zener diode in the breakdown region.\nWhich is the dominant transport mechanism for current flow in this case?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4223,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Drift"
+        },
+        {
+          "id": "B",
+          "text": "Diffusion"
+        },
+        {
+          "id": "C",
+          "text": "Tunneling"
+        },
+        {
+          "id": "D",
+          "text": "Ballistic transport"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "1\n𝐹 𝑠 = 40 Hz, where\n𝑥 1 (𝑡) = 𝑐𝑜𝑠(20𝜋𝑡), 𝑡 ≥ 0, and 𝑥 2 (𝑡) = 𝑐𝑜𝑠(100𝜋𝑡), 𝑡 ≥ 0.\nThe first ten samples (starting from t = 0 ) are considered for the analysis.\nWhich of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1078,
+        "yEnd": 0.6297,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All of the first three samples of 𝑥 1 (𝑡) are greater than the corresponding samples of 𝑥 2 (𝑡)."
+        },
+        {
+          "id": "B",
+          "text": "All of the last three samples of 𝑥 1 (𝑡) are greater than the corresponding samples of 𝑥 2 (𝑡) ."
+        },
+        {
+          "id": "C",
+          "text": "All of the samples of 𝑥 2 (𝑡) are greater than the corresponding samples of 𝑥 1 (𝑡) ."
+        },
+        {
+          "id": "D",
+          "text": "All of the fourth to seventh samples of 𝑥 1 (𝑡) are equal to the corresponding samples of 𝑥 2 (𝑡) ."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The response of a discrete time system y [ n ] obeys the following relation:\n𝑦[𝑛] = 5 𝑦[𝑛 − 1] − 1 𝑦[𝑛 − 2] + 𝑥[𝑛] .\n6 6\nThe input to the system is 𝑥[𝑛] = 𝛿[𝑛] − 1 𝛿[𝑛 − 1].\n3\nWhich of the following options is TRUE for 𝑦[𝑛] ?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.5745,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Stable and causal response"
+        },
+        {
+          "id": "B",
+          "text": "Stable and non-causal response"
+        },
+        {
+          "id": "C",
+          "text": "Unstable and causal response"
+        },
+        {
+          "id": "D",
+          "text": "Unstable and non-causal response"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The ideal OP-AMP circuit shown in the Figure produces output voltage 𝑉 𝑜 = 𝑥\nwhen the Switch, S, is open.\nWhich of the options represents the output voltage when S is closed?\nS\n2 kΩ\n1 kΩ 1 kΩ\n-\nV\n+ o\nV i = 1 V",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7634,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥"
+        },
+        {
+          "id": "B",
+          "text": "2 𝑥 3"
+        },
+        {
+          "id": "C",
+          "text": "3 𝑥 4"
+        },
+        {
+          "id": "D",
+          "text": "1 𝑥 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the circuit shown in the Figure with 𝑉 𝑖 = 3 V and 𝑉 𝐶𝐶 = 12 V.\nAssume 𝑉 𝐵𝐸 = 0.7 V and 𝛽 𝑑𝑐 = 99 for the BJT.\nWhich of the following options is the correct value of the current 𝑰 𝒐 ?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.734,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "60 μA"
+        },
+        {
+          "id": "B",
+          "text": "6 μA"
+        },
+        {
+          "id": "C",
+          "text": "3 μA"
+        },
+        {
+          "id": "D",
+          "text": "30 μA"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A control system is shown in the Figure.\nWhich option represents the correct transfer function of the system?\n+\n( ) ∑ ( )\n−\n+\n− ∑",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6816,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 (𝑠+4) 2"
+        },
+        {
+          "id": "B",
+          "text": "1 (𝑠+4)"
+        },
+        {
+          "id": "C",
+          "text": "2 (𝑠+4)"
+        },
+        {
+          "id": "D",
+          "text": "1 (𝑠 2 +8𝑠+17)"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the circuit shown in the Figure, A and B are logic inputs and Y is the logic\noutput.\nWhich of the following logic operations is realized by the circuit?\n+V DD\nA\nB\nY",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7821,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "NOR"
+        },
+        {
+          "id": "B",
+          "text": "OR"
+        },
+        {
+          "id": "C",
+          "text": "XOR"
+        },
+        {
+          "id": "D",
+          "text": "AND"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the Friis’ transmission equation 𝑃 𝑅 = (𝑃 𝑇 𝐺 𝑇 𝐺 𝑅 𝜆 2 ) (4𝜋𝐷) ⁄ 2 , where\n𝑃 𝑅 and 𝑃 𝑇 are the received and the transmitted powers, respectively.\n𝐺 𝑇 and 𝐺 𝑅 are the gain of transmitting and receiving antennas, respectively, 𝐷 is\nthe distance between the transmitting and receiving antennas, and 𝜆 is the\nwavelength in free space.\nGiven: 𝐺 𝑇 = 𝐺 𝑅 = 1.0, 𝜆 = 0.30 m and P T = +10 dBm.\nChoose the distance ( D ), in km, from the following options at which the received\npower, P R = −90 dBm?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.113,
+        "yEnd": 0.7439,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15 4𝜋"
+        },
+        {
+          "id": "B",
+          "text": "15 2𝜋"
+        },
+        {
+          "id": "C",
+          "text": "75 2𝜋"
+        },
+        {
+          "id": "D",
+          "text": "3 4𝜋"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a discrete memoryless source with an alphabet of four source symbols.\ns ( t ) is a multi-level (-1, 0, +1, +2) signal representing a long sequence of random\nsymbols from the above source which is generating 10 4 symbols per second.\nWhich of the following options is the correct value of equivalent Nyquist\nbandwidth of s ( t ) ?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.548,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10 kHz"
+        },
+        {
+          "id": "B",
+          "text": "64 kHz"
+        },
+        {
+          "id": "C",
+          "text": "5 kHz"
+        },
+        {
+          "id": "D",
+          "text": "20 kHz"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ec-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider a p-n junction diode when it is forward biased with 2 V.\nWhich of the following is/are the correct magnitude(s) of the energy difference\nbetween quasi Fermi-levels, E fn in the n -side and E fp in the p -side?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.4824,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 eV"
+        },
+        {
+          "id": "B",
+          "text": "1 eV"
+        },
+        {
+          "id": "C",
+          "text": "2 V"
+        },
+        {
+          "id": "D",
+          "text": "1 V"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "2 1 1\nConsider the matrix M = [ 1 3 0 ] .\n−1 𝑎 𝑏\nWhich of the following options is/ are TRUE if det(M) ≠ 0 ?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1115,
+        "yEnd": 0.5276,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 1 𝑎 = − and 𝑏 = − 2 2"
+        },
+        {
+          "id": "B",
+          "text": "1 1 𝑎 = and 𝑏 = 2 2"
+        },
+        {
+          "id": "C",
+          "text": "𝑎 = −3 and 𝑏 = 0"
+        },
+        {
+          "id": "D",
+          "text": "1 𝑎 = and 𝑏 = −3 2"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A binary ripple counter is designed to count (0) 10 to (64) 10 .\nWhich of the following is/are the number of flip-flops required to design the\ncounter?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.477,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which option(s) represents/ represent the dielectric loss tangent of a substrate?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4005,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ratio of the real to imaginary parts of the total displacement current"
+        },
+        {
+          "id": "B",
+          "text": "(𝜔𝜖 ′′ + 𝜎) (𝜔𝜖′) ⁄"
+        },
+        {
+          "id": "C",
+          "text": "Ratio of the electric susceptibility to permittivity"
+        },
+        {
+          "id": "D",
+          "text": "Ratio of the polarization vector 𝑃⃗ to the displacement vector 𝐷⃗⃗"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Figure shows the output characteristics of two different Bipolar Junction\nTransistors (BJT), BJT 1 with magnitude of Early voltage | V A 1 | , and BJT 2 with\nmagnitude of Early voltage | V A 2 | .\nWhich of the following options is/are correct regarding the Early voltages?\nBJT 1\nI C\nBJT 2\nI B = constant\nV CE",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7688,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "| V A 1 | > | V A 2 |"
+        },
+        {
+          "id": "B",
+          "text": "| V A 1 | is infinitely large"
+        },
+        {
+          "id": "C",
+          "text": "| V A 1 | < | V A 2 |"
+        },
+        {
+          "id": "D",
+          "text": "| V A 2 | is finite"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The output voltage V o (in Volt) for the network given in the Figure is __.\n( rounded off to two decimal places )\n1 kΩ 1 kΩ +\nV o\n1 mA 6 V\n1 kΩ 1 kΩ -",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.4106,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.95,
+        "max": 1.05
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the circuit shown in the Figure, where the input v i ( t ) is in Volt.\nThe average power (in mW) dissipated in the load resistance of 1 kΩ at the\nresonant frequency is __.\n( rounded off to two decimal places )\nv i ( t )\n1 μF 2.2 mH 1 kΩ\nv i ( t ) = 12 sin( ωt )",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4258,
+        "yEnd": 0.7676,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 71.5,
+        "max": 72.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A wireless digital transmission scheme is using 16-QAM over an additive white\nGaussian noise channel and a maximum-likelihood receiver. Consider the\ninformation bit rate from source to be 4 × 10 6 bits per second.\nThe minimum transmission bandwidth (in MHz) of the modulated signal\nnecessary for optimum recovery of information at the receiver is __.\n( rounded off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3172,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.95,
+        "max": 1.05
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The cutoff frequency (in GHz) for the dominant TE 10 mode of an air-filled\nrectangular waveguide of inner dimension 0.28 inch × 0.14 inch is __.\n( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3259,
+        "yEnd": 0.431,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 20.5,
+        "max": 21.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a lossless passive two-port network, | S 11 | and | S 21 | intersect at –3 dB.\nFor a lossy passive two-port network, | S 11 | and | S 21 | intersect at – 4 dB. .\nThe percentage of power dissipated in the lossy network at the intersection\nfrequency is __.\n( rounded off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4396,
+        "yEnd": 0.616,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 20,
+        "max": 21
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The negative edge triggered JK flip-flop in the Figure has J and K inputs tied to\nLogic High and a square wave of 10 cycles/second is applied to its clock (C)\ninput.\nThe frequency of the output Q (in cycles/second) is __.\n( rounded off to two decimal places )\nC\nK",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.428,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4.9,
+        "max": 5.1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the two series, S A and S B , where\n2\n𝑆 𝐴 = ∑ ∞ 𝑛\n𝑛=1 2 𝑛\n𝑆 𝐵 = 1 + 1 + 1 + 1 + 1 + 1 + 1 + ⋯\n2 8 16 64 128 512\nWhich of the following statements is correct for the two given series?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1405,
+        "yEnd": 0.5987,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both S A and S B converge."
+        },
+        {
+          "id": "B",
+          "text": "Neither S A nor S B converges."
+        },
+        {
+          "id": "C",
+          "text": "S A converges but S B does not converge."
+        },
+        {
+          "id": "D",
+          "text": "S B converges but S A does not converge."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The continuous time signal x ( t ) is real, periodic with period T and satisfies the\nDirichlet conditions.\n2𝜋𝑛𝑡\nThe Fourier series representation of 𝑥(𝑡) = ∑ ∞ −∞ 𝑎 𝑛 𝑒 𝑗( )\n𝑇 and x ( t ) satisfies\nthe following: 𝑥 (𝑡 − 𝑇 ) = −𝑥(𝑡) .\n2\nFor any integer m , which of the following options is correct?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.6056,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a 2m = 0"
+        },
+        {
+          "id": "B",
+          "text": "a 2m = 1"
+        },
+        {
+          "id": "C",
+          "text": "a 2m = a 2m+1"
+        },
+        {
+          "id": "D",
+          "text": "a 2m = -1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let X , N , Y and Z be random variables. The variables X and N are independent of\neach other. X is uniformly distributed between -1 and 1; N follows Normal\ndistribution with zero mean and unity variance.\nY and Z are defined as, 𝑌 = 𝑋 + 𝑁 and 𝑍 = 𝑋 2 + 𝑁 .\nWhich of the following pairs represents the values of correlation between X and Y\nand that between X and Z ?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5905,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/3 and 0"
+        },
+        {
+          "id": "B",
+          "text": "1/3 and 1/9"
+        },
+        {
+          "id": "C",
+          "text": "1/3 and 1/3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 0"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the given circuit, L = 1 μH and C = 1 μF. The phasor diagram for I C and I L is\nalso shown. Assume that the phase ( θ 1 + θ 2 ) is 90 o at a frequency of 159.15 kHz.\nAmong the following options, what is the nearest integer value of R C × R L ?\n+ I C I L I C\nV R C R L θ 1 V\nθ 2\n- C L\nI L",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6674,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For the control system shown in the Figure, the transfer function of a plant,\n𝐺(𝑠) = 1 is connected in cascade with a compensator\n(𝑠+1)(𝑠+2)\n𝐶(𝑠) = 𝐾 (𝑠 + 𝛼), where 𝐾 and 𝛼 are positive real valued constants.\nWhich of the following pairs ( 𝐾, 𝛼 ) represent the correct values for the closed\nloop system to have poles at (−3 ± 𝑗√5) ?\n∑",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6573,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2, 3"
+        },
+        {
+          "id": "B",
+          "text": "3, 4"
+        },
+        {
+          "id": "C",
+          "text": "2, 4"
+        },
+        {
+          "id": "D",
+          "text": "3, 3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The state and output equations for a control system are:\n𝑥̇ = [ −4 −1.5 ] 𝑥 + [ 2 ] 𝑢\n4 0 0\n𝑦 = [1.5 0.625] 𝑥\nWhich of the following expressions correctly represents the transfer function 𝑌(𝑠)\n𝑈(𝑠)\nof the system with zero initial conditions?",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6329,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3𝑠 𝑠 2 +4𝑠−6"
+        },
+        {
+          "id": "B",
+          "text": "3𝑠+5 𝑠 2 +4𝑠−6"
+        },
+        {
+          "id": "C",
+          "text": "3𝑠+5 𝑠 2 +4𝑠+6"
+        },
+        {
+          "id": "D",
+          "text": "3𝑠 𝑠 2 +4𝑠+6"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The address of the first location of a 256 kilo byte (KB) memory is (2500) H .\nChoose the correct address of the last location of the memory.",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4398,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(2FFF) H"
+        },
+        {
+          "id": "B",
+          "text": "(124FF) H"
+        },
+        {
+          "id": "C",
+          "text": "(424FF) H"
+        },
+        {
+          "id": "D",
+          "text": "(324FF) H"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a real signal x ( t ), -∞ < t < ∞, such that\nx ( t ) = 0 for t <0, x ( t ) = 2 for 0 ≤ t < 1 and x ( t ) = 0 for t ≥ 1.\nLet 𝐸[𝑥(𝑡)] = ∫ −∞ ∞ [𝑥(𝑡)] 2 𝑑𝑡 .\nWhich of the following options correctly represents the ratio,\n𝐸[𝑥(𝑡)] 𝐸[3 𝑥(−3𝑡 + 5)] ⁄ ?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5717,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "1/3"
+        },
+        {
+          "id": "D",
+          "text": "1/9"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A QPSK modulated signal from an additive white Gaussian noise (AWGN)\nchannel is received with an E b / N o = 8.4 dB at the input of a coherent QPSK\ndemodulator. A maximum-likelihood reception method is used in the\ndemodulator.\nAssume the complimentary error function\n𝑒𝑟𝑓𝑐(𝑢) ≅ [1 (𝑢√𝜋) ⁄ ]𝑒𝑥𝑝(−𝑢 2 ) .\nWhich is the nearest bit error rate (BER) at the output of the demodulator?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6616,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10 -3"
+        },
+        {
+          "id": "B",
+          "text": "10 -4"
+        },
+        {
+          "id": "C",
+          "text": "10 -5"
+        },
+        {
+          "id": "D",
+          "text": "10 -6"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "What is the 10′𝑠 complement of (47) 10 ?",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3923,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "52"
+        },
+        {
+          "id": "B",
+          "text": "53"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a real baseband signal 𝑥(𝑡) = 𝑒 −2𝑡 , for t (in seconds) ≥ 0.\nIf 99% of energy of x ( t ) lies within B Hz, then which of the following options is\nTRUE for the value of B ?",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.113,
+        "yEnd": 0.4836,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "B > 1 kHz"
+        },
+        {
+          "id": "B",
+          "text": "63/π Hz < B < 64/π Hz"
+        },
+        {
+          "id": "C",
+          "text": "126/π Hz < B < 128/π Hz"
+        },
+        {
+          "id": "D",
+          "text": "B < 1 Hz"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the discrete time system (S) with input x [ n ] and output y [ n ] as shown in\nthe Figure. The two sub-systems represented by their impulse responses ℎ 1 [𝑛]\nand ℎ 2 [𝑛] are linear and time invariant.\nWhich of the following statements is necessarily TRUE?\nn] ∑\n∑ n]",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6627,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "S is causal."
+        },
+        {
+          "id": "B",
+          "text": "S is linear and time invariant."
+        },
+        {
+          "id": "C",
+          "text": "S is linear and time varying."
+        },
+        {
+          "id": "D",
+          "text": "S is non-linear."
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A Boolean function, f ( x,y,z ) with x as MSB and z as LSB is realized by 4:1\nmultiplexer (MUX) with select lines, S 1 and S 0 ( S 1 is MSB, S 0 is LSB) and inputs,\nI 0 , I 1 , I 2 , I 3 as shown in the Figure.\nWhich of the following options is the correct expression of f ( x,y,z )?\n1 I 0\n0 I 1 4:1\nI f(x,y,z)\n2 MUX\ny I 3\nS 1 S 0\nx\nz",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.771,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥𝑧 + 𝑦"
+        },
+        {
+          "id": "B",
+          "text": "𝑥𝑦̅ + 𝑧"
+        },
+        {
+          "id": "C",
+          "text": "𝑥𝑦 + 𝑧̅"
+        },
+        {
+          "id": "D",
+          "text": "𝑥̅𝑦 + 𝑧̅"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A shift-left Shift Register (SR) and a D flip-flop are connected to a synchronized\nclock as shown in the Figure. Assume that the SR and D flip-flops are initially\ncleared and the XOR gate has no propagation delay.\nWhich of the following options gives the correct binary representation\n(b 7 b 6 b 5 b 4 b 3 b 2 b 1 b 0 ) of the content of the shift register immediately after the\n5 th clock transition (positive edge)?\nSR (Shift Left)\nb 7 b 6 b 5 b 4 b 3 b 2 b 1 b 0\nD Q\nC ̅ 1\nClock pulse",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8362,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "00011111"
+        },
+        {
+          "id": "B",
+          "text": "10111111"
+        },
+        {
+          "id": "C",
+          "text": "00111111"
+        },
+        {
+          "id": "D",
+          "text": "11000011"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A small signal source, 𝑉 𝑖 (𝑡) = 𝐴 cos(10 5 𝑡) + 𝐵 sin(10 7 𝑡) is applied to a\nBJT circuit as shown in the Figure.\nAssume zero source resistance, V BE = 0.7 V, β dc = 99, Early voltage = 100 V and\nThermal voltage = 25 mV . Effect of internal parasitic capacitances of the BJT\nmay be neglected .\nWhich expression is the best approximation of the output voltage 𝑉 𝑜 (𝑡) ?",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.8352,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−9.1[𝐴 cos(10 5 𝑡) + 𝐵 sin(10 7 𝑡)]"
+        },
+        {
+          "id": "B",
+          "text": "9.1[𝐴 cos(10 5 𝑡) − 𝐵 sin(10 7 𝑡)]"
+        },
+        {
+          "id": "C",
+          "text": "−190.4[𝐴 cos(10 5 𝑡) + 𝐵 sin(10 7 𝑡)]"
+        },
+        {
+          "id": "D",
+          "text": "190.4[𝐴 cos(10 5 𝑡) − 𝐵 sin(10 7 𝑡)]"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the two-port network as shown in the Figure.\nWhich of the following options provides the correct set of values of\nA, B, C and D parameters?\n1 kΩ 1 kΩ\nP1 1 kΩ P2",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6265,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A = 1/2, B = 3 × 10 3 Ω, C = 10 -3 Ω -1 , D = 1/2"
+        },
+        {
+          "id": "B",
+          "text": "A = 2, B = 3 Ω, C = 1 Ω -1 , D = 2"
+        },
+        {
+          "id": "C",
+          "text": "A = 2, B = 6 × 10 3 Ω, C = 2 × 10 -3 Ω -1 , D = 2"
+        },
+        {
+          "id": "D",
+          "text": "A = 2, B = 3 × 10 3 Ω, C = 10 -3 Ω -1 , D = 2"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A complex load (in Ω) is represented as Γ 𝐿 = 0.5∠30 𝑜 on the Smith chart.\nA co-axial cable with a characteristic impedance of 50 Ω is connected to the load.\nThe new input impedance of the load now moves to a diametrically opposite point\non the same Γ circle on the Smith chart.\nWhich option is the nearest input impedance of the cable connected load (in Ω)?",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1129,
+        "yEnd": 0.5393,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20.7 − 𝑗5.1"
+        },
+        {
+          "id": "B",
+          "text": "17.7 − 𝑗11.8"
+        },
+        {
+          "id": "C",
+          "text": "97.5 − 𝑗65.0"
+        },
+        {
+          "id": "D",
+          "text": "97.5 + 𝑗65.0"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A circuit using an ideal OP-AMP is shown in the Figure.\nWhich of the following options gives the correct value of the current 𝐼 𝑋 ?",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6023,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.0 mA"
+        },
+        {
+          "id": "B",
+          "text": "1.5 mA"
+        },
+        {
+          "id": "C",
+          "text": "3.0 mA"
+        },
+        {
+          "id": "D",
+          "text": "0 mA"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ec-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider an LED based on a direct bandgap semiconductor material with energy\nbandgap 1.3 eV.\nGiven: Plank’s constant, ℎ = 6.63 × 10 −34 J s and speed of light in free space is\n3 × 10 8 m s −1 .\nIn which of the following wavelength ranges the LED will NOT emit?",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5528,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1410 ± 20 nm"
+        },
+        {
+          "id": "B",
+          "text": "1090 ± 20 nm"
+        },
+        {
+          "id": "C",
+          "text": "950 ± 20 nm"
+        },
+        {
+          "id": "D",
+          "text": "510 ± 20 nm"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let the relevant bandwidth ( B ) of a digital communication system be 1 MHz and\nkT = − 174 dBm/Hz, where k is Boltzmann’s constant and ‘ T ’ is equivalent noise\ntemperature of the receiver. The power ( S ) of signal received through an additive\nGaussian channel is − 80 dBm.\nWhich of the following options is/are TRUE about Shannon capacity ( C ) of the\nchannel?",
+      "pdfMeta": {
+        "pageNumber": 52,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5875,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "C = B"
+        },
+        {
+          "id": "B",
+          "text": "C = 2 B"
+        },
+        {
+          "id": "C",
+          "text": "C > 3 B"
+        },
+        {
+          "id": "D",
+          "text": "C < B"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the four-variable Boolean function,\n𝑓(𝑤, 𝑥, 𝑦, 𝑧) = ∑ 𝑚(0,2,5,7,8,10,13,14,15) with ‘ w ’ as MSB and ‘ z ’ as LSB.\nWhich of the following expressions is/are the valid form(s) of 𝑓(𝑤, 𝑥, 𝑦, 𝑧) ?",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4993,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥̅𝑧̅ + 𝑥𝑧 + 𝑤𝑥𝑦"
+        },
+        {
+          "id": "B",
+          "text": "𝑥𝑧 + 𝑤𝑥𝑦 + 𝑤𝑥̅𝑧̅ + 𝑤𝑥𝑦𝑧̅"
+        },
+        {
+          "id": "C",
+          "text": "𝑥̅𝑧̅ + 𝑤𝑥𝑦 + 𝑤𝑥̅𝑧̅ + 𝑤 𝑥𝑦𝑧̅"
+        },
+        {
+          "id": "D",
+          "text": "𝑥̅𝑧̅ + 𝑥𝑧 + 𝑤𝑦𝑧̅"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider a real, narrowband signal 𝑥(𝑡) = 𝐴(𝑡)cos[2𝜋𝑓 𝑐 𝑡 + 𝜃(𝑡)] where the\nmaximum frequency components of A ( t ) and θ ( t ) are f M and f c (= 1000 f M ),\nrespectively.\nWhich of the following statements is/are correct for −∞ < 𝑡 < ∞ ?",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5111,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "x ( t ) represents a PSK modulated signal for suitable choices of A ( t ) and θ ( t )."
+        },
+        {
+          "id": "B",
+          "text": "x ( t ) represents an amplitude modulated signal for suitable choices of A ( t ) and θ ( t )."
+        },
+        {
+          "id": "C",
+          "text": "x ( t ) represents a band-limited Gaussian noise process."
+        },
+        {
+          "id": "D",
+          "text": "x ( t ) never represents a narrowband FM signal."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let 𝑥 1 (𝑡) = cos(2𝜋𝑛𝑡) and 𝑥 2 (𝑡) = 2sin(4𝜋𝑛𝑡) represent two sinusoids\nfor a positive integer n and −∞ < 𝑡 < ∞ .\nWhich of the following statements about 𝑥 1 (𝑡) and 𝑥 2 (𝑡) is/are valid?",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.5057,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 1 (𝑡) and 𝑥 2 (𝑡) are orthogonal to each other over 0 ≤ t < 1/ n ."
+        },
+        {
+          "id": "B",
+          "text": "𝑥 1 (𝑡) and 𝑥 2 (𝑡) are orthonormal to each other over 0 ≤ t < 1/ n ."
+        },
+        {
+          "id": "C",
+          "text": "𝑥 2 (𝑡) is a harmonic of 𝑥 1 (𝑡) ."
+        },
+        {
+          "id": "D",
+          "text": "𝑥 1 (𝑡) and 𝑥 2 (𝑡) are non-orthogonal to each other over 0 ≤ t < 1/(2 n ) ."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the unity negative feedback control system shown in the Figure.\nThe value of gain K (>0) at which the given system will remain marginally stable\nis __.\n( Answer in integer )\n∑",
+      "pdfMeta": {
+        "pageNumber": 56,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3247,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1386,
+        "max": 1386
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An n -channel MOSFET is connected as shown in the Figure.\nAssume 𝑉 𝑇𝐻 = 1 V, 𝑉 𝐷𝐷 = 5 V, and 𝜇𝐶 𝑜𝑥 ( 𝑊 ) = 2 mA V −2 and neglect\n𝐿\nchannel length modulation effects.\nThe gate voltage (𝑉 𝐺 ) of the n -channel MOSFET (in Volt) is __.\n( rounded off to two decimal places )\n+ V DD\n1 kΩ\nV G",
+      "pdfMeta": {
+        "pageNumber": 56,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3534,
+        "yEnd": 0.7057,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.5,
+        "max": 2.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the square region R in the X - Y plane as shown with the dark shading in\nthe Figure. The value of ∬ 𝑅 (𝑥 2 + 𝑦 2 − 1)𝑑𝑥𝑑𝑦 is ____.\n( rounded off to two decimal places )\ny\nR\nx\n0,0 1 2",
+      "pdfMeta": {
+        "pageNumber": 57,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4409,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.6,
+        "max": 0.7
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider an ideal OP-AMP circuit as shown in the Figure.\nThe resistances R 1 = R 2 = R 3 = R 4 = 50 kΩ.\nThe magnitude of the closed loop gain is ___.\n( rounded off to two decimal places )\nR 2 R 3\nR 4\nR 1\nv i -\nv o\n+",
+      "pdfMeta": {
+        "pageNumber": 57,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4626,
+        "yEnd": 0.7801,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.9,
+        "max": 3.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The average bit error rate at the input of a (7, 4, 1) Hamming decoder is 0.10.\nThe probability that the decoder will fail to decode a received word correctly is\n__.\n( rounded off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 58,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.2331,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.1,
+        "max": 0.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider that the concentration of electrons in a semiconductor bar varies linearly\nfrom 2 × 10 17 cm −3 at x = 1  m to 1 × 10 16 cm −3 at x = 4  m along the\nx -direction. Assume that the concentration of electrons is not varying along other\ndirections (that is along y - and z -directions).\n[Given: the mobility of electron is 1400 cm 2 V −1 s −1 , thermal voltage is 25 mV\nand electronic charge is 1.6 × 10 −19 Coulomb .]\nThe density of electron diffusion current (in A/mm 2 ) is __.\n( rounded off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 58,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2413,
+        "yEnd": 0.4726,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": -36.5,
+        "max": -34.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ec-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the ideal diodes D1 and D2 as shown in the Figure with cut-in voltage\nV γ = 0 Volt and v i ( t ) is in Volt.\nThe maximum voltage (Volt) of the output v o ( t ) is __.\n( rounded off to two decimal places )\n10 kΩ\n+\n10 kΩ\nv i ( t ) D1 D2 v o ( t )\n2 V 4 V -\nv i ( t ) = 6 sin( ωt )",
+      "pdfMeta": {
+        "pageNumber": 58,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4771,
+        "yEnd": 0.8778,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3.7,
+        "max": 4.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::EC",
+    "contentHash": "ba2ca8d147480695485cea9411020d5f7b6ff5766529bd8f95b6a0b850ca0773",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:29:32.041Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 96
+  }
+}

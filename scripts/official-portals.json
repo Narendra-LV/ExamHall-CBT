@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 3,
+  "defaultMinYear": 2016,
+  "description": "Multi-source 10-year PYQ archive portals (Tier-1 Official Indian Govt/IIT/NTA/UPSC portals + Tier-2 Open Public-Domain Archives). Automatically deduplicated by canonical exam key + SHA-256 content hash.",
+  "portals": [
+    {
+      "id": "gate-2026-iitg",
+      "sourceTier": "official",
+      "authority": "IIT Guwahati (GATE 2026)",
+      "portalUrl": "https://gate2026.iitg.ac.in",
+      "discoveryMode": "wildcard",
+      "crawlSubpages": true,
+      "maxSubpages": 20,
+      "enabled": true,
+      "examType": "GATE",
+      "defaultSkin": "gate",
+      "titlePrefix": "GATE",
+      "durationMinutes": 180,
+      "defaultYear": "2026",
+      "marking": { "positive": 1, "negative": 0.33 },
+      "sections": [
+        { "id": "ga", "name": "General Aptitude", "defaultMarks": 1, "defaultNegative": 0.33 },
+        { "id": "core", "name": "Core Subject", "defaultMarks": 2, "defaultNegative": 0.67 }
+      ]
+    },
+    {
+      "id": "gate-2025-iitr",
+      "sourceTier": "official",
+      "authority": "IIT Roorkee (GATE 2025)",
+      "portalUrl": "https://gate2025.iitr.ac.in/question-papers-and-answer-keys.html",
+      "extraUrls": [
+        "https://gate2025.iitr.ac.in/download.html",
+        "https://gate2025.iitr.ac.in/"
+      ],
+      "discoveryMode": "wildcard",
+      "crawlSubpages": true,
+      "maxSubpages": 25,
+      "enabled": true,
+      "examType": "GATE",
+      "defaultSkin": "gate",
+      "titlePrefix": "GATE",
+      "durationMinutes": 180,
+      "defaultYear": "2025",
+      "marking": { "positive": 1, "negative": 0.33 },
+      "sections": [
+        { "id": "ga", "name": "General Aptitude", "defaultMarks": 1, "defaultNegative": 0.33 },
+        { "id": "core", "name": "Core Subject", "defaultMarks": 2, "defaultNegative": 0.67 }
+      ]
+    },
+    {
+      "id": "gate-2024-iisc",
+      "sourceTier": "official",
+      "authority": "IISc Bengaluru (GATE 2024)",
+      "portalUrl": "https://gate2024.iisc.ac.in/?page_id=2447",
+      "extraUrls": [
+        "https://gate2024.iisc.ac.in/?page_id=2472"
+      ],
+      "discoveryMode": "wildcard",
+      "crawlSubpages": false,
+      "enabled": true,
+      "examType": "GATE",
+      "defaultSkin": "gate",
+      "titlePrefix": "GATE",
+      "durationMinutes": 180,
+      "defaultYear": "2024",
+      "marking": { "positive": 1, "negative": 0.33 },
+      "sections": [
+        { "id": "ga", "name": "General Aptitude", "defaultMarks": 1, "defaultNegative": 0.33 },
+        { "id": "core", "name": "Core Subject", "defaultMarks": 2, "defaultNegative": 0.67 }
+      ]
+    },
+    {
+      "id": "gate-historic-iitkgp",
+      "sourceTier": "official",
+      "authority": "IIT Kharagpur (GATE Archive)",
+      "portalUrl": "https://gate.iitkgp.ac.in/old_question_papers.html",
+      "extraUrls": [
+        "https://gate.iitkgp.ac.in/"
+      ],
+      "discoveryMode": "wildcard",
+      "crawlSubpages": true,
+      "maxSubpages": 25,
+      "enabled": true,
+      "examType": "GATE",
+      "defaultSkin": "gate",
+      "titlePrefix": "GATE",
+      "durationMinutes": 180,
+      "marking": { "positive": 1, "negative": 0.33 },
+      "sections": [
+        { "id": "ga", "name": "General Aptitude", "defaultMarks": 1, "defaultNegative": 0.33 },
+        { "id": "core", "name": "Core Subject", "defaultMarks": 2, "defaultNegative": 0.67 }
+      ]
+    },
+    {
+      "id": "jee-advanced-official-archive",
+      "sourceTier": "official",
+      "authority": "IITs / JAB (JEE Advanced Archive)",
+      "portalUrl": "https://jeeadv.ac.in/archive.html",
+      "extraUrls": [
+        "https://jeeadv.ac.in/"
+      ],
+      "discoveryMode": "wildcard",
+      "crawlSubpages": true,
+      "maxSubpages": 30,
+      "enabled": true,
+      "examType": "JEE_ADV",
+      "region": "National",
+      "defaultSkin": "nta",
+      "titlePrefix": "JEE Advanced",
+      "durationMinutes": 180,
+      "marking": { "positive": 4, "negative": 1 },
+      "sections": [
+        { "id": "phy", "name": "Physics", "defaultMarks": 4, "defaultNegative": 1 },
+        { "id": "chem", "name": "Chemistry", "defaultMarks": 4, "defaultNegative": 1 },
+        { "id": "math", "name": "Mathematics", "defaultMarks": 4, "defaultNegative": 1 }
+      ]
+    },
+    {
+      "id": "upsc-official-archive",
+      "sourceTier": "official",
+      "authority": "UPSC (Official PYQ Archive)",
+      "portalUrl": "https://www.upsc.gov.in/exam-documents/question-papers/",
+      "extraUrls": [
+        "https://www.upsc.gov.in/examinations/previous-question-papers",
+        "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+        "https://www.upsc.gov.in/examinations/answer-keys"
+      ],
+      "discoveryMode": "wildcard",
+      "crawlSubpages": true,
+      "maxSubpages": 30,
+      "enabled": true,
+      "examType": "UPSC",
+      "defaultSkin": "tcs-ion",
+      "titlePrefix": "UPSC",
+      "durationMinutes": 120,
+      "includeUrlOrLabelPattern": "civil|csp|csat|general[\\s_-]*studies|cds|nda|capf|ese",
+      "marking": { "positive": 2, "negative": 0.67 },
+      "sections": [
+        { "id": "gs", "name": "General Studies / Aptitude", "defaultMarks": 2, "defaultNegative": 0.67 }
+      ]
+    },
+    {
+      "id": "nta-jee-main-archive",
+      "sourceTier": "official",
+      "authority": "NTA (JEE Main Official Archive)",
+      "portalUrl": "https://jeemain.nta.nic.in/question-papers-2025/",
+      "extraUrls": [
+        "https://jeemain.nta.nic.in/2026-archive/",
+        "https://jeemain.nta.nic.in/"
+      ],
+      "discoveryMode": "wildcard",
+      "crawlSubpages": true,
+      "maxSubpages": 20,
+      "enabled": true,
+      "examType": "JEE_MAIN",
+      "defaultSkin": "nta",
+      "titlePrefix": "JEE Main",
+      "durationMinutes": 180,
+      "includeUrlOrLabelPattern": "jee|main|shift|session|paper|answer[\\s_-]*key",
+      "marking": { "positive": 4, "negative": 1 },
+      "sections": [
+        { "id": "phy", "name": "Physics", "defaultMarks": 4, "defaultNegative": 1 },
+        { "id": "chem", "name": "Chemistry", "defaultMarks": 4, "defaultNegative": 1 },
+        { "id": "math", "name": "Mathematics", "defaultMarks": 4, "defaultNegative": 1 }
+      ]
+    },
+    {
+      "id": "nta-neet-ug-archive",
+      "sourceTier": "official",
+      "authority": "NTA (NEET UG Official Archive)",
+      "portalUrl": "https://neet.nta.nic.in/",
+      "discoveryMode": "wildcard",
+      "crawlSubpages": true,
+      "maxSubpages": 20,
+      "enabled": true,
+      "examType": "NEET_UG",
+      "defaultSkin": "nta",
+      "titlePrefix": "NEET UG",
+      "durationMinutes": 200,
+      "includeUrlOrLabelPattern": "neet|question[\\s_-]*paper|answer[\\s_-]*key|code|booklet",
+      "marking": { "positive": 4, "negative": 1 },
+      "sections": [
+        { "id": "phy", "name": "Physics", "defaultMarks": 4, "defaultNegative": 1 },
+        { "id": "chem", "name": "Chemistry", "defaultMarks": 4, "defaultNegative": 1 },
+        { "id": "bio", "name": "Biology", "defaultMarks": 4, "defaultNegative": 1 }
+      ]
+    }
+  ]
+}

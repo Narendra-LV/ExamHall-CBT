@@ -1,0 +1,2150 @@
+{
+  "id": "pyq-gate-2026-ce2",
+  "title": "GATE 2026 — CE2",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565365082,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-ce2-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘The team ______ more than 300 runs in 20 overs ___________ rains.\nHowever, some players needed to improve their batting skills.’\nChoose the option with the correct sequence of words to fill the blanks.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4767,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "score; despite"
+        },
+        {
+          "id": "B",
+          "text": "scoring; instead of"
+        },
+        {
+          "id": "C",
+          "text": "scored; despite"
+        },
+        {
+          "id": "D",
+          "text": "scoring; in spite of"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If a positive real 𝑥 satisfies the following equation\nlog 2 𝑥 + log √2 𝑥 = 48 ,\nthen the value of 𝑥 is _________________",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4394,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 16"
+        },
+        {
+          "id": "B",
+          "text": "4 16"
+        },
+        {
+          "id": "C",
+          "text": "2 14"
+        },
+        {
+          "id": "D",
+          "text": "4 14"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The next figure (indicated by ‘?’) in the sequence is\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.7506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘All the mangoes in the basket are good.’\nIf the above statement is false , then which one of the following statements is\nnecessarily true?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4223,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All the mangoes in the basket are not good."
+        },
+        {
+          "id": "B",
+          "text": "No mango in the basket is good."
+        },
+        {
+          "id": "C",
+          "text": "In the basket, some of the mangoes are good and some are not good."
+        },
+        {
+          "id": "D",
+          "text": "There exists at least one mango in the basket that is not good."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following statements about four numbers:\n(S1) The average of the four numbers is 25\n(S2) Each number is at most 40\n(S3) Each number is at least 20\nChoose the option that is necessarily correct.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4978,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(S1) and (S2) together imply (S3)"
+        },
+        {
+          "id": "B",
+          "text": "(S2) and (S3) together imply (S1)"
+        },
+        {
+          "id": "C",
+          "text": "(S1) and (S3) together imply (S2)"
+        },
+        {
+          "id": "D",
+          "text": "(S1) implies (S3)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘People are crowding around ___ pit into which ___ elephant has fallen. I have\nnever seen an elephant looking more bewildered ___ miserable. Here it is in a\nmost undignified position, thrust into a pit and made to look up ___ a vast,\ncuriosity-stricken crowd.’\nChoose the option with the correct sequence of words to fill the blanks.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4823,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an; a; at; and"
+        },
+        {
+          "id": "B",
+          "text": "a; an; and; at"
+        },
+        {
+          "id": "C",
+          "text": "and; a; an; at"
+        },
+        {
+          "id": "D",
+          "text": "at; a; an; and"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The table lists the unit selling price of five products P, Q, R, S, and T. On a\nparticular day, 250 items were sold with the average selling price of Rs. 60.\nThe following observations were made:\n(i) The quantity of S sold was twice that of T.\n(ii) The quantity of R sold was thrice that of T.\n(iii) The quantity of Q sold was four times that of T.\nProduct P Q R S T\nUnit selling price (Rs.) 100 50 40 60 60\nWhat is the quantity of product P sold on that day?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.628,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a string P of length 𝑙 that is laid out as a straight-line segment. Another\nstring K is laid out as a semicircular arc with string P as its diameter, as\nrepresented in Figure (i). When both the strings are shortened by a length 𝑥 they\ncan be re-arranged such that the shortened string K forms a full circle with the\nshortened string P as its diameter, as represented in Figure (ii). The value of 𝑥/𝑙\nis __________",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7081,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜋"
+        },
+        {
+          "id": "B",
+          "text": "𝜋−1 2𝜋"
+        },
+        {
+          "id": "C",
+          "text": "𝜋 2(𝜋−1)"
+        },
+        {
+          "id": "D",
+          "text": "𝜋 𝜋−1"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Roman senator Meritorius, his brother, his son, and his daughter have\nvarying oratory skill levels. They are seated in rows and columns as shown\nin the figure with exactly one person sitting in each box. It is known that\n(i) Meritorius’ daughter and his brother are seated in the same column.\n(ii) His son is seated diagonally across the sibling of the worst orator.\n(iii) The best and worst orators are seated in the same row.\nWho is the best orator?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7196,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Meritorius"
+        },
+        {
+          "id": "B",
+          "text": "Meritorius’ brother"
+        },
+        {
+          "id": "C",
+          "text": "Meritorius’ son"
+        },
+        {
+          "id": "D",
+          "text": "Meritorius’ daughter"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the patterns labelled P, Q, R, and S is used to generate the following\nfigure?\nP Q\nR S",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8206,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Matrix A has the eigenvalues 1, 2, and 3. The Trace of A 2 is",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.14,
+        "yEnd": 0.4025,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A fifth-degree polynomial in 𝑥 is defined for 𝑥 > 0. All coefficients of the\npolynomial are positive. The first derivative of the polynomial is obtained\nnumerically at a point by using the first-order forward as well as the first-order\nbackward difference methods. Identical step lengths are used for both the methods.\nFollowing statements are made.\n(I) Forward difference method underestimates the true derivative.\n(II) Backward difference method overestimates the true derivative.\nWhich one of the following options is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5523,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both statements (I) and (II) are FALSE."
+        },
+        {
+          "id": "B",
+          "text": "Both statements (I) and (II) are TRUE."
+        },
+        {
+          "id": "C",
+          "text": "Statement (I) is TRUE and statement (II) is FALSE."
+        },
+        {
+          "id": "D",
+          "text": "Statement (I) is FALSE and statement (II) is TRUE."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Periodic function 𝑓(𝑥) is given below.\n𝑓(𝑥) = { −1, when − 𝜋 < 𝑥 < 0 } ; 𝑓(𝑥 + 2𝜋) = 𝑓(𝑥)\n1, when 0 < 𝑥 < 𝜋\nThe CORRECT option representing the Fourier series expansion of 𝑓(𝑥) is:",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5285,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 sin3𝑥 sin5𝑥 𝑓(𝑥) = [sin 𝑥 + + + ⋯ ] 𝜋 3 5"
+        },
+        {
+          "id": "B",
+          "text": "4 sin3𝑥 sin5𝑥 𝑓(𝑥) = − [sin 𝑥 + + + ⋯ ] 𝜋 3 5"
+        },
+        {
+          "id": "C",
+          "text": "4 sin3𝑥 sin5𝑥 𝑓(𝑥) = 1 + [sin 𝑥 + + + ⋯ ] 𝜋 3 5"
+        },
+        {
+          "id": "D",
+          "text": "4 sin3𝑥 sin5𝑥 𝑓(𝑥) = 1 − [sin 𝑥 + + + ⋯ ] 𝜋 3 5"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A rectangular singly reinforced concrete beam has a width of 300 mm and an\neffective depth of 550 mm. The grades of steel and concrete are Fe500 and M25,\nrespectively. The area of steel in tension is 1963 mm 2 . The depth of neutral axis is\n302 mm. The ratio of the limiting depth of the neutral axis ( 𝑥 𝑢,𝑚𝑎𝑥 ) to the effective\ndepth ( d ) of the beam is 0.456.\nThe most probable mode of failure of the beam is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4729,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "compression failure"
+        },
+        {
+          "id": "B",
+          "text": "bond failure"
+        },
+        {
+          "id": "C",
+          "text": "shear failure"
+        },
+        {
+          "id": "D",
+          "text": "ductile failure"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "As per IS:800-2007, design of a cantilever steel beam section for its moment\ncapacity requires fulfilment of an upper bound, expressed as:\n𝑓\n𝑀 𝑑 ≤ 1.5𝑍 𝑒 𝑦\n𝛾 𝑚0\nThe reason for such upper bound is to",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4988,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "control deflection"
+        },
+        {
+          "id": "B",
+          "text": "restrain lateral-torsional buckling"
+        },
+        {
+          "id": "C",
+          "text": "avoid plastic deformation under working load"
+        },
+        {
+          "id": "D",
+          "text": "avoid yielding at ultimate load"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A plane strain problem (in X-Y plane) must satisfy the condition:",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5291,
+        "yEnd": 0.7986,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜎 𝑧𝑧 = 0"
+        },
+        {
+          "id": "B",
+          "text": "𝜖 𝑧𝑧 = 𝜖 𝑥𝑧 = 𝜖 𝑦𝑧 = 0"
+        },
+        {
+          "id": "C",
+          "text": "𝜎 𝑥𝑥 ≠ 𝜎 𝑥𝑦 ≠ 𝜎 𝑥𝑧 ≠ 0"
+        },
+        {
+          "id": "D",
+          "text": "𝜖 𝑥𝑥 ≠ 𝜀 𝑦𝑦 ≠ 𝜖 𝑥𝑦 ≠ 0"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following stress conditions represents the state of pure shear\nstress?\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7216,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The horizontal beam shown in the figure has fixed supports at F and L. Internal\nhinges are provided at locations G and J. The beam supports vertically downward\nconcentrated loads as well as uniformly distributed loads, as shown in the figure.\n(Figure not to scale)\nThe upward vertical reaction (in kN) at the support L is",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6529,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "23"
+        },
+        {
+          "id": "B",
+          "text": "33"
+        },
+        {
+          "id": "C",
+          "text": "43"
+        },
+        {
+          "id": "D",
+          "text": "58"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Culturable Command Area (CCA) for a canal is 10000 hectares. The base\nperiod for a crop in the CCA is 140 days. Watering depth for the crop is 40 cm. The\noutlet discharge (in m 3 /s) lies between",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4344,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3 and 4"
+        },
+        {
+          "id": "B",
+          "text": "13 and 14"
+        },
+        {
+          "id": "C",
+          "text": "23 and 24"
+        },
+        {
+          "id": "D",
+          "text": "33 and 34"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Following statements are made with respect to the mass curve of rainfall:\n(I) Slope at a point on the curve can be positive.\n(II) Slope at a point on the curve can be zero.\nWhich one of the following options is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4649,
+        "yEnd": 0.8042,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both statements (I) and (II) are TRUE."
+        },
+        {
+          "id": "B",
+          "text": "Both statements (I) and (II) are FALSE."
+        },
+        {
+          "id": "C",
+          "text": "Statement (I) is TRUE and statement (II) is FALSE."
+        },
+        {
+          "id": "D",
+          "text": "Statement (I) is FALSE and statement (II) is TRUE."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Based on the Casagrande’s plasticity chart, plasticity index (in %) of inorganic clays\nhaving a liquid limit of 40 %, ranges between",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3916,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18.0 and 28.8"
+        },
+        {
+          "id": "B",
+          "text": "14.6 and 28.8"
+        },
+        {
+          "id": "C",
+          "text": "14.6 and 23.4"
+        },
+        {
+          "id": "D",
+          "text": "18.0 and 43.8"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Information related to foundation design is provided in table below.\nColumn 1 Column 2\n(I) Converse-Labarre formula (P) Pile capacity from dynamic formula\n(II) Hiley formula (Q) Pile group efficiency\n(III) Newmark’s influence chart (R) Bearing capacity factor of saturated\nclay\n(IV) Skempton’s equation (S) Increase in vertical stress below footing\nOption giving the CORRECT match between Column 1 and Column 2 is:",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6664,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(I) – (Q) ; (II) – (P) ; (III) – (S) ; (IV) – (R)"
+        },
+        {
+          "id": "B",
+          "text": "(I) – (R) ; (II) – (S) ; (III) – (Q) ; (IV) – (P)"
+        },
+        {
+          "id": "C",
+          "text": "(I) – (P) ; (II) – (Q) ; (III) – (S) ; (IV) – (R)"
+        },
+        {
+          "id": "D",
+          "text": "(I) – (R) ; (II) – (S) ; (III) – (P) ; (IV) – (Q)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An incident occurred on one side of a median on a four-lane dual carriageway road\nsection. This incident disrupted the traffic movement in one direction. Traffic police\ndiverted the traffic from disrupted side to the other side through an opening in a\nmedian. The desired sight distance on the four-lane dual carriageway was kept as\n360 m under normal conditions. The Stopping Sight Distance (SSD, in m), which\nshould be available on the operating road section after the incident, is",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4836,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "360"
+        },
+        {
+          "id": "B",
+          "text": "240"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "720"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.514,
+        "yEnd": 0.8412,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cant deficiency is related to train moving faster, and Cant excess is related to train moving slower."
+        },
+        {
+          "id": "B",
+          "text": "Cant deficiency is related to train moving slower, and Cant excess is related to train moving faster."
+        },
+        {
+          "id": "C",
+          "text": "Cant deficiency is related to train moving on the main line, and Cant excess is related to train moving on the branch line."
+        },
+        {
+          "id": "D",
+          "text": "Cant deficiency is related to train moving on the branch line, and Cant excess is related to train moving on the main line."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The primary purpose of the Windrose diagram is for the design of",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4016,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "length of a runway."
+        },
+        {
+          "id": "B",
+          "text": "orientation of a runway."
+        },
+        {
+          "id": "C",
+          "text": "width of a runway."
+        },
+        {
+          "id": "D",
+          "text": "gradient of a runway."
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements is TRUE with respect to levelling survey?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4321,
+        "yEnd": 0.6937,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A level surface at all points is normal to the direction of the force of gravity."
+        },
+        {
+          "id": "B",
+          "text": "Two level surfaces can cross each other."
+        },
+        {
+          "id": "C",
+          "text": "Ellipsoid is an irregular surface approximating the physical surface of the Earth."
+        },
+        {
+          "id": "D",
+          "text": "Geoid is a regular surface approximating the physical surface of the Earth."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Column I presents common air pollutants, and column II presents treatment\ntechnologies commonly employed to control air pollutants.\nAir pollutant Treatment technology\n1 Dust (size 5-25 μm) P Cyclone separator\n2 Carbon monoxide (CO) Q Wet lime-water scrubber\n3 Sulfur dioxide (SO 2 ) R Electrostatic precipitator\n4 Fly ash (size ˂ 2.5 μm) S Catalytic converter\nThe option that CORRECTLY matches the air pollutant with its treatment\ntechnology is:",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.688,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1  P ; 2  S ; 3  Q ; 4  R"
+        },
+        {
+          "id": "B",
+          "text": "1  P ; 2  R ; 3  S ; 4  Q"
+        },
+        {
+          "id": "C",
+          "text": "1  R ; 2  Q ; 3  P ; 4  S"
+        },
+        {
+          "id": "D",
+          "text": "1  R ; 2  Q ; 3  S ; 4  P"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "One-third of the solid matter in a sludge containing 90 % water is composed of fixed\nmineral solids with specific gravity 2.5, and two-third is composed of volatile solids\nwith specific gravity 1.0.\nSpecific gravity of all solids lies between",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4651,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.2 and 1.3"
+        },
+        {
+          "id": "B",
+          "text": "1.5 and 1.6"
+        },
+        {
+          "id": "C",
+          "text": "1.7 and 1.8"
+        },
+        {
+          "id": "D",
+          "text": "2.0 and 2.1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The grown algae are useful in the operation of",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4955,
+        "yEnd": 0.7571,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "oxidation pond."
+        },
+        {
+          "id": "B",
+          "text": "slow sand filter."
+        },
+        {
+          "id": "C",
+          "text": "cyclone separator."
+        },
+        {
+          "id": "D",
+          "text": "septic tank."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A partial differential equation is given below.\n𝜕 2 𝑢 𝜕 2 𝑢\n−\n= 0\n𝜕𝑥 2\n𝜕𝑦 2\nPossible solution(s) is/are:",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5079,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(𝑥 + 𝑦) 5"
+        },
+        {
+          "id": "B",
+          "text": "(𝑥 − 2𝑦) 3"
+        },
+        {
+          "id": "C",
+          "text": "cos(𝑥 + 𝑦)"
+        },
+        {
+          "id": "D",
+          "text": "sin(𝑥 − 2𝑦)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "2 −3.5 6\nThe eigenvalues of [𝐴] = [ 3.5 5 2 ] are\n8 1 8.5\n 1 =  1.547,  2 = 12.330, and  3 = 4.711.\nThe absolute value of the determinant of matrix 𝐴 is ______ ( rounded off to two\ndecimal places ).",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.538,
+        "yEnd": 0.685,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 89,
+        "max": 91
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The probability (in %) that a storm having return period of 15 years may occur in\nthe next 10 years is ______ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6927,
+        "yEnd": 0.7469,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 45,
+        "max": 55
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A fully saturated sandy soil deposit has water content 20 % and specific gravity\n2.65.\nThe critical hydraulic gradient for seepage through the soil to create the quicksand\ncondition is _____________ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7545,
+        "yEnd": 0.8522,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1.15
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A downgrade of 1 in 100 meets an upgrade of 1 in 125 on a road. If the rate of\nchange of grade is 0.10 % per 30 m, the length (in m) of the vertical curve between\nthe two grades is ______ ( rounded off to the nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.1842,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 540,
+        "max": 540
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A tourist visiting a city holds a map prepared at a scale of 1:25000. The tourist\nmeasures the distance between place A and place B in the city as 12.0 cm on the\nmap. Assuming both the places are connected by a straight road, the distance\n(in km) the tourist needs to walk from A to B is __________ ( rounded off to the\nnearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1919,
+        "yEnd": 0.2917,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝑥 3 sin 𝑥 cos 𝑥\nLet 𝑓(𝑥) = | 6 −1 0 |\n𝑝 𝑝 2 𝑝 3\nwhere p is a constant.\n𝑑 3\n𝑓(𝑥)\nThe value of at x = 0 is\n𝑑𝑥 3",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1403,
+        "yEnd": 0.5248,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6 p 3"
+        },
+        {
+          "id": "B",
+          "text": "p + p 2"
+        },
+        {
+          "id": "C",
+          "text": "p + p 3"
+        },
+        {
+          "id": "D",
+          "text": "independent of p"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Vector field 𝑉⃗ is defined as\n𝑉⃗ = 3𝑥 2 𝑦𝑧 𝑖̂ − 5𝑥𝑦 𝑗̂ + 6𝑦𝑧 2 𝑘̂\nThe curl of 𝑉⃗ at point (2,  1,1) is",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4867,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6𝑖̂ − 12𝑗̂ − 7𝑘̂"
+        },
+        {
+          "id": "B",
+          "text": "−12𝑖̂ − 10𝑗̂ − 12𝑘̂"
+        },
+        {
+          "id": "C",
+          "text": "− 34"
+        },
+        {
+          "id": "D",
+          "text": "−12 12 −12 [ 5 −10 0 ] 0 6 −12"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A simply supported, linearly elastic, homogeneous, prismatic beam of length L and\nflexural rigidity EI is shown in the figure.\n𝑥\nA B\n𝜃 𝐵 ( 𝑥 )\nL\nThe expression for the Influence Line Diagram (ILD) of the rotation 𝜃 𝐵 (𝑥) at the\nsupport B is",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6865,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 (𝑥 2 − 𝐿 2 ) 6𝐸𝐼"
+        },
+        {
+          "id": "B",
+          "text": "1 (𝑥 3 − 𝐿 2 𝑥) 6𝐸𝐼𝐿"
+        },
+        {
+          "id": "C",
+          "text": "1 (𝑥 2 − 𝐿𝑥) 3𝐸𝐼"
+        },
+        {
+          "id": "D",
+          "text": "1 (𝑥 3 − 𝐿 2 𝑥) 3𝐸𝐼𝐿"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The plane truss shown in the figure is hinge-supported at E and F. The truss is\nsubjected to vertical downward force at R and horizontal force at G.\n(Figure not to scale)\nThe force (in kN) along with its nature in member JF is",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.742,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10√2 compression"
+        },
+        {
+          "id": "B",
+          "text": "10√2 tension"
+        },
+        {
+          "id": "C",
+          "text": "25√2 compression"
+        },
+        {
+          "id": "D",
+          "text": "25√2 tension"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following statements with respect to rigid pavements:\nStatement-1: Bottom-up cracking (BUC) in rigid pavements is caused at the edge\nof the slab due to combined effect of single or tandem rear axle load\nand positive temperature differential.\nStatement-2: Top-down fatigue cracking (TDC) in rigid pavements is caused due to\nrepeated cycles of axle loads and negative temperature differential.\nThe CORRECT option is:",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5164,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both statements are TRUE."
+        },
+        {
+          "id": "B",
+          "text": "Statement-1 is TRUE, but Statement-2 is FALSE."
+        },
+        {
+          "id": "C",
+          "text": "Statement-1 is FALSE, but Statement-2 is TRUE."
+        },
+        {
+          "id": "D",
+          "text": "Both statements are FALSE."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For the traverse given below, the benchmark is at ground point L. The Reduced\nLevel (RL) of L is 150.000 m. The direction of the traverse is from L to N. The\nreadings on levelling staff using the same levelling instrument kept at Stations S1\nand S2 during the traversing are shown in the figure.\nColumn 1\n(I) Sum of Back Sights\n(II) Sum of Fore Sights\n(III) RL of Point N\nMatching the information given under Column 1 and Column 2, which one of the\nfollowing options is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.58,
+        "yStart": 0.1136,
+        "yEnd": 0.8583,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(I)  (P) ; (II)  (S) ; (III)  (R)"
+        },
+        {
+          "id": "B",
+          "text": "(I)  (P) ; (II)  (Q) ; (III)  (R)"
+        },
+        {
+          "id": "C",
+          "text": "(I)  (S) ; (II)  (P) ; (III)  (T)"
+        },
+        {
+          "id": "D",
+          "text": "(I)  (S) ; (II)  (Q) ; (III)  (T)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The 2.4 ml of raw sewage is diluted to 240 ml. The Dissolved Oxygen (DO) of the\ndiluted sample at the beginning of Biochemical Oxygen Demand (BOD) test was\n8 mg/l and it was 6 mg/l after 5-day incubation at 20  C.\nThe BOD 5 (in mg/l) of the raw sewage is",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4398,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "200"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "250"
+        },
+        {
+          "id": "D",
+          "text": "150"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Types of flood routing and methods are given in the table below.\nColumn 1\nType of Flood Routing\n(P) Hydrologic routing\n(Q) Hydraulic routing\n(R) Reservoir routing\n(S) Channel routing",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.505,
+        "yStart": 0.1136,
+        "yEnd": 0.6261,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(P) – (i) ; (Q) – (iii) ; (R) – (ii)"
+        },
+        {
+          "id": "B",
+          "text": "(Q) – (i) ; (R) – (iii) ; (S) – (ii)"
+        },
+        {
+          "id": "C",
+          "text": "(P) – (i) ; (R) – (ii) ; (S) – (i)"
+        },
+        {
+          "id": "D",
+          "text": "(P) – (ii) ; (Q) – (iii) ; (R) – (ii)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A shallow footing is subjected to a vertical load. Within the elastic limit of the\nunderlying soil, the TRUE statement(s) is/are:",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4836,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Vertical displacement below a rigid shallow footing is uniform in clay as well as sand."
+        },
+        {
+          "id": "B",
+          "text": "Vertical contact pressure below a rigid shallow footing is uniform in clay as well as sand."
+        },
+        {
+          "id": "C",
+          "text": "Vertical displacement below a flexible shallow footing is uniform in clay as well as sand."
+        },
+        {
+          "id": "D",
+          "text": "Vertical contact pressure below a flexible shallow footing is uniform in clay as well as sand."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements is/are TRUE with respect to the type of stresses\nto be considered for the design of rigid pavements?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.514,
+        "yEnd": 0.8576,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Warping stress due to temperature differential between the top and bottom of the pavement slab as a result of daily variation in temperature"
+        },
+        {
+          "id": "B",
+          "text": "Frictional stress due to the overall increase or decrease in temperature of the pavement slab as a result of seasonal variation in temperature"
+        },
+        {
+          "id": "C",
+          "text": "Critical stress obtained as the maximum of the wheel load stress, the warping stress, and the frictional stress"
+        },
+        {
+          "id": "D",
+          "text": "Critical stress obtained as the sum of wheel load stresses at edge, interior, and corner of the pavement slab"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider differential equation 𝑑𝑥 + 𝑥𝑦 = 𝑥 with the condition as y = 0 at x = 0.\nThe value of y at x = 1.0 is ______ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1183,
+        "yEnd": 0.18,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.37,
+        "max": 0.42
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The age (in years) of a population is normally distributed with a mean of 36 and\nstandard deviation of 12. The height (in cm) of the same population is also normally\ndistributed with a mean of 160 and standard deviation of 10.\nIf the probability of age greater than 50 years is equal to the probability of height\ngreater than h , the value of h (in cm) is ______ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1876,
+        "yEnd": 0.3053,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 170,
+        "max": 173
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 250 mm wide × 600 mm deep rectangular concrete beam is prestressed by means\nof 4 high-tensile tendons, each of 14 mm diameter. The centre of the tendons is\n200 mm from the soffit of the beam. The effective stress in each tendon is\n700 N/mm 2 .\nThe maximum bending moment (in kN-m), that can be applied to the section\nwithout causing tension at the soffit of the beam due to prestressing only, is ______\n( rounded off to one decimal place ).\nUse  = 3.14",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3129,
+        "yEnd": 0.4915,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 85.5,
+        "max": 87.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A rigid-jointed portal frame, shown in the figure, consists of beam and columns of\nequal length L . The frame has a fixed support at one end and a roller support at the\nother end. The frame is subjected to a uniformly distributed load w and a lateral load\nP as shown in the figure. The plastic moment capacity of the beam and column\nsections is 𝑀 𝑝 . Consider a combined beam-column mechanism for plastic collapse.\nBy applying the virtual work equation corresponding to the combined plastic\ncollapse mechanism, 𝑀 𝑝 is expressed as\n𝑀 𝑝 = 𝐶 1 𝑃𝐿 + 𝐶 2 𝑤𝐿 2\nwhere C 1 and C 2 are constants.\nw per unit length w/m\nP P\nL\nL L\nThe value of ( C 1 / C 2 ) is ______ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5323,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Linearly elastic, homogeneous, uniform bars BCD and FG shown in the figure have\nfixed supports at B and G, respectively. For both the bars, axial rigidity is\n20000 kN. A gap of 2 mm exists between D and F prior to application of any load\n(i.e. P = 0). Small deformation and infinitesimal strain assumptions are valid for the\ngiven bars.\n(Figure not to scale)\nThe magnitude of the horizontal reaction (in kN) at B after application of the axial\nforce P of 20 kN at C is ______ ( rounded off to the nearest integer ) .",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4612,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 16,
+        "max": 16
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A simply-supported rectangular reinforced concrete beam has a width 250 mm and\nan overall depth 600 mm. The effective span of the beam is 6.23 m. The beam\ncarries a live load of 5 kN/m and super imposed dead load of 5 kN/m, in addition to\nits own weight. The unit weight of reinforced concrete is 25 kN/m 3 . Consider the\nload factor of 1.5 for all stated loads.\nThe design bending moment (in kN-m) for the limit state of collapse is ______\n( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4689,
+        "yEnd": 0.6189,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 98,
+        "max": 102
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Width (in m) of a rectangular channel required to carry a discharge of 96 m 3 /s at a\ncritical depth of 9.8 m is _____ ( rounded off to two decimal places ).\nUse acceleration due to gravity = 9.8 m/s 2",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6262,
+        "yEnd": 0.7082,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.9,
+        "max": 1.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The cross section of a 0.5 m wide vertical gate holding water and oil is shown in\nthe figure. The unit weights of water and oil are 10 kN/m 3 and 7.5 kN/m 3 ,\nrespectively.\n(Figure not to scale)\nThe horizontal hydrostatic force (in kN) acting on the vertical gate\nis _________ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5081,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4.75,
+        "max": 5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A centrifugal pump is delivering water from an underground tank to an overhead\nreservoir against a static head of 35 m through a 2 km long, 250 mm diameter pipe.\nThe head-discharge characteristic of the pump is given by\n𝐻 = 140 − 9000𝑄 2\nwhere 𝐻 is the head (in m) generated by the pump and 𝑄 is the discharge (in m 3 /s)\nof the pump.\nNeglecting all minor losses, the head (in m) generated by the pump is ______\n( rounded off to the nearest integer ).\nUse: Darcy-Weisbach friction factor f = 0.04\nAcceleration due to gravity = 9.81 m/s 2\n = 3.14",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5157,
+        "yEnd": 0.7975,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 78,
+        "max": 82
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The flow depth for a discharge of 10 m 3 /s in a wide rectangular channel is 2.0 m.\nAssume that the flow is uniform.\nIf the discharge is doubled, the flow depth (in m) in this channel is _________\n( rounded off to two decimal places ) .",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8047,
+        "yEnd": 0.9031,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a clayey soil stratum, the time required for degree of consolidation from 25 %\nto 50 % is 30 days.\nThe total time (in days) required for 90 % degree of consolidation of the same soil\nstratum is ______ ( rounded off to the nearest integer ) .",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2148,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 170,
+        "max": 174
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The ultimate bearing capacity of a 1 m wide strip footing is 532.80 kPa, when it is\nembedded at 1 m depth in dry cohesionless soil. The soil has a unit weight of\n18 kN/m 3 . The ultimate bearing capacity is 864 kPa when the depth of embedment\nbecomes 2 m.\nNeglecting the effect of the depth factor, the bearing capacity factor N q is ______\n( rounded off to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2225,
+        "yEnd": 0.3566,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 18.2,
+        "max": 18.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A building is proposed in an area having thick deposit of silty clay. The water table\nis at the ground surface. The saturated unit weight of soil is 18 kN/m 3 and unit\nweight of water is 10 kN/m 3 . The maximum vertical load ( P ) on a column of the\nproposed building is 2000 kN.\nConsider 𝜎 𝑧 ≤ 0.1 𝜎 𝑣 ′ for computation of the minimum depth of soil exploration.\n𝜎 𝑣 ′ is the effective vertical overburden stress. 𝜎 𝑧 is the increase in the vertical stress\nat depth z below load P as per the Boussinesq’s stress theory.\nBased on above, the minimum depth (in m) of soil exploration required for the\nfoundation design is ________ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3642,
+        "yEnd": 0.5849,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 11.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A soil sample has following properties:\nNatural water content = 30 %\nPlasticity index = 40 %\nLiquidity index = 50 %\nThe estimated plastic limit (in %) of the soil is ________ ( rounded off to one\ndecimal place ).",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5926,
+        "yEnd": 0.7658,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a given traffic stream, the speed-density relationship is given as:\n𝑣 = 𝑣 𝑜 ln ( 𝑘 𝑗 )\n𝑘\nwhere 𝑣 is the mean speed (in km/h), and 𝑘 is the density (in veh/km).\nConsidering 𝑣 𝑜 as 45 km/h, and 𝑘 𝑗 as 200 veh/km, the maximum flow (in veh/h) for\nthe given stream is __________ ( rounded off to the nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2758,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3300,
+        "max": 3350
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A vertical curve is formed by a descending gradient of 1 in 40 meeting an ascending\ngradient of 1 in 50. Consider the following:\nStopping Sight Distance (SSD) = 90 m\nHeight of headlight of a vehicle above the road surface = 0.75 m\nHeadlight beam angle with respect to the longitudinal axis of the vehicle = 1.2 o\nBased on the sight distance criteria, the design length (in m) of the vertical curve is\n__________ ( rounded off to the nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2834,
+        "yEnd": 0.4767,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 60,
+        "max": 67
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Interior angles measured at the locations of a closed traverse ABCDA are given in\ntable below.\nLocation Interior angle\nA 71 o 1 ′ 40 ′′\nB 104 o 54 ′ 23 ′′\nC 107 o 54 ′ 10 ′′\nD 76 o 20 ′ 42 ′′\nThe total error in the measured angles (in degrees) is ______________ ( rounded off\nto three decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4844,
+        "yEnd": 0.8255,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.18,
+        "max": 0.184
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The analysis of major cations and anions in a water sample collected from a city’s\nwater supply is given below. Ions present in minor concentrations are not given.\nAnions 𝐶𝑙 − 𝑆𝑂 4 2− 𝐻𝐶𝑂 3 − 𝐶𝑂 3 2−\nConcentration (mM) 1.5 0.5 1.0 0.01\nCations Na + Ca 2+ Mg 2+ K +\nConcentration (mM) 2 0.5 0.25 0.02\n𝐻𝐶𝑙 ⇌ 𝐻 + + 𝐶𝑙 − 𝑝𝐾 = −3\n𝐻 2 𝑆𝑂 4 2− ⇌ 2𝐻 + + 𝑆𝑂 4 2− 𝑝𝐾 = −3\n𝐻 2 𝐶𝑂 3 ⇌ 𝐻 + + 𝐻𝐶𝑂 3 − 𝑝𝐾 = 6.3\n𝐻𝐶𝑂 3 − ⇌ 𝐻 + + 𝐶𝑂 3 2− 𝑝𝐾 = 10.3\n𝐻𝑂𝐶𝑙 ⇌ 𝐻 + + 𝑂𝐶𝑙 − 𝑝𝐾 = 7.5\n𝐻𝑂𝐶𝑙 (in %) present in the total free chlorine in the water is _____ ( rounded off to\nthe nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5389,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 13,
+        "max": 15
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Anaerobic bacteria are being utilized for the destruction of biodegradable organic\ncontent of wastewater measured in terms of Chemical Oxygen Demand (COD). The\nyield coefficient (Y) is 0.06 gram Volatile Suspended Solids (VSS) per gram of\nCOD. Bacterial biomass forms the sludge during the process. The proximate\nchemical formula of anaerobic bacteria is C 6 H 7 NO 2 .\nThe COD (in %) converted into bacterial biomass is ______ ( rounded off to the\nnearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5465,
+        "yEnd": 0.6971,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 10
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ce2-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In an industry, a cyclone collector with 80 % efficiency is installed for air\npurification, followed by an electrostatic precipitator with 50 % efficiency. The\nconcentration of particles entering the cyclone collector is 10 mg/m 3 .\nThe concentration (in mg/m 3 ) of particles exiting the precipitator is __________\n( rounded off to two decimal places ) .",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7048,
+        "yEnd": 0.8187,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.9,
+        "max": 1.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::CE2",
+    "contentHash": "2bab990467d80119af5ea287702eb1b591b9543d8598bc99e8126e6d22ed8e81",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CE_2.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CE2_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:29:25.082Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "shift": "Shift 2",
+    "language": "English",
+    "totalMarks": 100
+  }
+}

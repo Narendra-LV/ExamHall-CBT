@@ -1,0 +1,2371 @@
+{
+  "id": "pyq-gate-2024-xhc124s3",
+  "title": "GATE 2024 — XHC124S3",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565674382,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-xhc124s3-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[simmer → seethe → smolder] is analogous to [break → raze → ________ ].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "obfuscate"
+        },
+        {
+          "id": "B",
+          "text": "obliterate"
+        },
+        {
+          "id": "C",
+          "text": "fracture"
+        },
+        {
+          "id": "D",
+          "text": "fissure Page 1 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a locality, the houses are numbered in the following way:\nThe house-numbers on one side of a road are consecutive odd integers starting from\n301, while the house-numbers on the other side of the road are consecutive even\nnumbers starting from 302. The total number of houses is the same on both sides of\nthe road.\nIf the difference of the sum of the house-numbers between the two sides of the road\nis 27, then the number of houses on each side of the road is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5055,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑝 𝑝 𝑝 𝑝\n( 𝑞 −1)\nFor positive integers 𝑝 and 𝑞 , with ≠ 1 , ( ) 𝑞 = 𝑝\n. Then,\n𝑞 𝑞",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.535,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑞 𝑝 = 𝑝 𝑞"
+        },
+        {
+          "id": "B",
+          "text": "𝑞 𝑝 = 𝑝 2𝑞"
+        },
+        {
+          "id": "C",
+          "text": "√𝑞 = √𝑝"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 √𝑞 = √𝑝 𝑞 Page 2 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the given options is a possible value of x in the following sequence?\n3, 7, 15, x , 63, 127, 255",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0912,
+        "yEnd": 0.4336,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "On a given day, how many times will the second-hand and the minute-hand of a\nclock cross each other during the clock time 12:05:00 hours to 12:55:00 hours?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4794,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "55 Page 3 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given text, the blanks are numbered (i) − (iv). Select the best match for\nall the blanks.\nFrom the ancient Athenian arena to the modern Olympic stadiums,\nathletics (i) the potential for a spectacle. The crowd (ii) with bated\nbreath as the Olympian artist twists his body, stretching the javelin behind him.\nTwelve strides in, he begins to cross-step. Six cross-steps (iii) in an abrupt\nstop on his left foot. As his body (iv) like a door turning on a hinge, the\njavelin is launched skyward at a precise angle.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) hold (ii) waits (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "B",
+          "text": "(i) holds (ii) wait (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "C",
+          "text": "(i) hold (ii) wait (iii) culminate (iv) pivots"
+        },
+        {
+          "id": "D",
+          "text": "(i) holds (ii) waits (iii) culminate (iv) pivots Page 4 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three distinct sets of indistinguishable twins are to be seated at a circular table that\nhas 8 identical chairs. Unique seating arrangements are defined by the relative\npositions of the people.\nHow many unique seating arrangements are possible such that each person is sitting\nnext to their twin?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "28 Page 5 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The chart given below compares the Installed Capacity (MW) of four power\ngeneration technologies, T1 , T2 , T3 , and T4 , and their Electricity Generation\n(MWh) in a time of 1000 hours (h).\nInstalled Capacity Electricity Generation\n14000 70\n13000 65\n12000 60\n11000 55\n10000 50\n9000 45\n8000 40\n7000 35\n6000 30\n5000 25\n4000 20\n3000 15 Installed Capacity (MW)\nElectricity Generation (MWh) 2000 10\n1000 5\n0 0\nT1 T2 T3 T4\nPower Generation Technology\nThe Capacity Factor of a power generation technology is:\nElectricity Generation (MWh)\nCapacity Factor =\nInstalled Capacity (MW) × 1000 (h)\nWhich one of the given technologies has the highest Capacity Factor?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1"
+        },
+        {
+          "id": "B",
+          "text": "T2"
+        },
+        {
+          "id": "C",
+          "text": "T3"
+        },
+        {
+          "id": "D",
+          "text": "T4 Page 6 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the 4 × 4 array shown below, each cell of the first three columns has either a\ncross ( X ) or a number, as per the given rule.\nRule: The number in a cell represents the count of crosses around its immediate\nneighboring cells (left, right, top, bottom, diagonals).\nAs per this rule, the maximum number of crosses possible in the empty column is",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3 Page 7 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "During a half-moon phase, the Earth-Moon-Sun form a right triangle. If the\nMoon-Earth-Sun angle at this half-moon phase is measured to be 89.85°, the ratio\nof the Earth-Sun and Earth-Moon distances is closest to",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "328"
+        },
+        {
+          "id": "B",
+          "text": "382"
+        },
+        {
+          "id": "C",
+          "text": "238"
+        },
+        {
+          "id": "D",
+          "text": "283 Page 8 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Amma’s tone in the context of the given passage is that of:\nFor Amma, the difference between men and women was a kind of discrimination\nand inequality; she felt strongly about women’s rights but was not familiar with\nconcepts like gender and patriarchy. She would have dismissed Betty Friedan\nbecause she was predominantly dealing with the problems of white middle-class\nwomen in the United States. Amma, and women of her generation, could de-link\nthe oppression of women from the wider struggle for the liberation of human beings\nfrom class exploitation and imperialism. So Amma continued to play her role as\nmother and wife, but would often complain: ‘I am a doormat on which everyone\nwipes their emotional dirt off’.",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Compromise"
+        },
+        {
+          "id": "B",
+          "text": "Protest"
+        },
+        {
+          "id": "C",
+          "text": "Contentment"
+        },
+        {
+          "id": "D",
+          "text": "Resignation Page 9 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Fill in the blanks by choosing the correct sequence for the following passage:\nI am wearing for the first time some (i)________ that I have never been able to wear\nfor long at a time, as they are horribly tight. I usually put them on just before giving\na lecture. The painful pressure they exert on my feet goads my oratorical capacities\nto their utmost. This sharp and overwhelming pain makes me sing like a nightingale\nor like one of those Neapolitan singers who also wear (ii)____ that are too tight.\nThe visceral physical longing, the overwhelming torture provoked by my\n(iii)_____, forces me to extract from words distilled and sublime truths, generalized\nby the supreme inquisition of the pain my (iv)____ suffer.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) patent-leather belt (ii) belts (iii) patent-leather belt (iv) waist"
+        },
+        {
+          "id": "B",
+          "text": "(i) patent-leather shoes (ii) bands (iii) patent-leather bands (iv) wrist"
+        },
+        {
+          "id": "C",
+          "text": "(i) patent-leather shoes (ii) shoes (iii) patent-leather shoes (iv) feet"
+        },
+        {
+          "id": "D",
+          "text": "(i) patent-leather jacket (ii) jacket (iii) patent-leather jacket (iv) body"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The appropriate synonym for the word ‘ignite’ in the following passage will be:\nSpirituality must be integrated with education. Self-realization is the focus. Each\none of us must become aware of our higher self. We are links of a great past to a\ngrand future. We should ignite our dormant inner energy and let it guide our lives.\nThe radiance of such minds embarked on constructive endeavor will bring peace,\nprosperity and bliss to this nation.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5675,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Encourage"
+        },
+        {
+          "id": "B",
+          "text": "Simulate"
+        },
+        {
+          "id": "C",
+          "text": "Dissipate"
+        },
+        {
+          "id": "D",
+          "text": "Engross Page 10 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following sentences is punctuated correctly?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.459,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "One day, I’ll write a book, ‘I said’. Not just a thriller but a real book, about real people."
+        },
+        {
+          "id": "B",
+          "text": "‘One day I’ll write a book’, I said, ‘not just a thriller, but a real book, about real people.’"
+        },
+        {
+          "id": "C",
+          "text": "‘One day I’ll write a book’, I said. ‘Not just a thriller but, a real book, about real people’."
+        },
+        {
+          "id": "D",
+          "text": "‘One day I’ll write a book’, I said, not just a thriller, but a real book, about real people.’"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Fill in the blanks with the correct combination of tenses for the given sentence:\nDarwin’s work (i)______ a related effect that (ii)______ influenced the\ndevelopment of environmental politics – a ‘decentering’ of the human being.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5032,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) have (ii) had"
+        },
+        {
+          "id": "B",
+          "text": "(i) had (ii) have"
+        },
+        {
+          "id": "C",
+          "text": "(i) had (ii) has"
+        },
+        {
+          "id": "D",
+          "text": "(i) has (ii) have Page 11 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following options holds similar relationship as the words, ‘Music:\nNotes’?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Water: Cold drink"
+        },
+        {
+          "id": "B",
+          "text": "Paper: Class Notes"
+        },
+        {
+          "id": "C",
+          "text": "House: Bricks"
+        },
+        {
+          "id": "D",
+          "text": "Graphite: Charcoal"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a particular code, if “RAMAN” is written as 52 and “MAP” is written as 33,\nthen how will you code “CLICK”?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4536,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "37"
+        },
+        {
+          "id": "B",
+          "text": "43"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "38 Page 12 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "On the basis of the statements given below, which valid assumption(s) can be\nmade?\nStatements:\n• Life has suffering\n• Desire is the cause of suffering\n• The end of desire is the end of suffering\n• Desire can be reduced by following the noble eightfold path\nAssumptions:\n1. Suffering is because of wants\n2. Life is not always full of suffering\n3. The eightfold path can reduce suffering\n4. Suffering is caused by life",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only 1, 3 and 4"
+        },
+        {
+          "id": "B",
+          "text": "Only 1, 2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "Only 1 and 4"
+        },
+        {
+          "id": "D",
+          "text": "Only 2 and 3 Page 13 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘KARAMCHAND’ is coded as ‘ICPCKEFCLF’ what should be the code of\n‘CREATION’?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ATCCRKMP"
+        },
+        {
+          "id": "B",
+          "text": "ETGCVKQP"
+        },
+        {
+          "id": "C",
+          "text": "APCCRJMP"
+        },
+        {
+          "id": "D",
+          "text": "ETCGKRPM Page 14 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given an input line of numbers and words, a machine rearranges them following a\nparticular rule in each step. Here is an illustration of an input and rearrangement\nsequence (Step 1 to Step 5):\nInput: 61 wb ob 48 45 29 34 sb pb lb\nStep 1: lb wb ob 48 45 29 34 sb pb 61\nStep 2: lb ob wb 45 29 34 sb pb 61 48\nStep 3: lb ob pb wb 29 34 sb 61 48 45\nStep 4: lb ob pb sb wb 29 61 48 45 34\nStep 5: lb ob pb sb wb 61 48 45 34 29\nStep 5 is the last step of the above arrangement.\nBased on the rules followed in the above steps, answer the following question:\nInput: cb kb eb 58 49 23 38 jb nb gb 69 82\nWhich of the following represents the position of 58 in the fourth step? (Step-5 is\nthe last step of the arrangement.)",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Second from the left"
+        },
+        {
+          "id": "B",
+          "text": "Fourth from the right"
+        },
+        {
+          "id": "C",
+          "text": "Third from the right"
+        },
+        {
+          "id": "D",
+          "text": "Seventh from the left Page 15 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘they score maximum points’ is written as ‘gb lb mb kv’; ‘cricket score earned\npoints’ is written as ‘mb gv kb kv’ and ‘points are earned together’ is written as\n‘kv mv ob gv.’\nWhat is the code for ‘earned maximum points’?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1182,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "gv gb kv"
+        },
+        {
+          "id": "B",
+          "text": "mv kb mb"
+        },
+        {
+          "id": "C",
+          "text": "lb iv ob"
+        },
+        {
+          "id": "D",
+          "text": "ob mb iv Page 16 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the statement(s) about the passage weaken(s) the argument presented?\nScientists associate large brains with greater intelligence. However, in the\nevolutionary context it has also been identified that beyond a point, the size of the\nbrain has not increased and yet after a particular period, in spite of no significant\nchange in brain size humans have made significant progress. Certain researchers\npropose that this is because, while the overall brain size may not have changed,\nmarked structural changes can be noticed in specific structures that run parallel to\nincrease in human intelligence.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Recent studies refute the hypothesis that region-specific brain development is necessarily associated with rapid human progress"
+        },
+        {
+          "id": "B",
+          "text": "Neanderthal people’s extinction was probably because of their brain size"
+        },
+        {
+          "id": "C",
+          "text": "Homo Sapiens and its destruction in the future may happen because of its rapid brain development"
+        },
+        {
+          "id": "D",
+          "text": "Recent studies show that Neanderthal people, with relatively smaller brains, were capable of complex language and social activities Page 17 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The narrator’s use of ‘I’ in the given passage is/are:\nI have never been any good at the more lurid sort of writing. Psychopathic killers,\nimpotent war-heroes, self-tortured film stars, and seedy espionage agents must exist\nin the world, but strangely enough I do not come across them, and I prefer to write\nabout the people and places I have known and the lives of those whose paths I have\ncrossed. This crossing of paths makes for stories rather than novels, and although I\nhave worked in both mediums, I am happier being a short-story writer than a\nnovelist.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4794,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Self-conscious"
+        },
+        {
+          "id": "B",
+          "text": "Apologetic and regretful"
+        },
+        {
+          "id": "C",
+          "text": "Confessional and communicating"
+        },
+        {
+          "id": "D",
+          "text": "Egotistical and vain"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following recommended action(s) seem to be appropriate with the\nstated problem?\nStated problem : Many students at educational institutes do not attend classes in the\npost-pandemic scenario.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5234,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Disciplinary action against all students should be taken as a warning."
+        },
+        {
+          "id": "B",
+          "text": "Counselling sessions should be organized to address the issues such students face."
+        },
+        {
+          "id": "C",
+          "text": "Surveys should be conducted to identify the reasons for their absence."
+        },
+        {
+          "id": "D",
+          "text": "Course content should immediately be changed. Page 18 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Read the passage and identify the statement(s) which follow(s) from it:\nThe purpose of this work is to inform educators about the brain science related to\nemotion and learning, and, more important, to offer strategies to apply these\nunderstandings to their own teaching. Although many of the approaches I describe\nwill be familiar, integrating the lens of emotion and the brain may be a new concept.\nAs an educator I had been trained in how to deliver content and organize my lessons,\nbut I had not been taught how to design learning experiences that support emotions\nfor learning.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5243,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The author wishes, through his work, to inform us about brain science and learning."
+        },
+        {
+          "id": "B",
+          "text": "The author, through his work, wishes to offer strategies to apply our learnings to our teaching."
+        },
+        {
+          "id": "C",
+          "text": "The author feels that the newness of his approach lies in linking emotion oriented approach to brain."
+        },
+        {
+          "id": "D",
+          "text": "The author wants to use emotions as a strategy for learning."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If A says that his mother is the daughter of B’s mother, then how is B related to\nA?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5683,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Uncle"
+        },
+        {
+          "id": "B",
+          "text": "Aunt"
+        },
+        {
+          "id": "C",
+          "text": "Father"
+        },
+        {
+          "id": "D",
+          "text": "Brother Page 19 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following measures in the Keynesian framework is adopted to\ntame inflation in an economy?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1708,
+        "yEnd": 0.455,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduction in government spending"
+        },
+        {
+          "id": "B",
+          "text": "Reduction in the bank rate"
+        },
+        {
+          "id": "C",
+          "text": "Reduction in the repo rate"
+        },
+        {
+          "id": "D",
+          "text": "Increase in merchandise exports If the difference between actual GDP and the trend output varies inversely with the"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "difference between actual unemployment rate and the natural rate of\nunemployment, then such a relationship is called the",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4482,
+        "yEnd": 0.6595,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Okun’s law"
+        },
+        {
+          "id": "B",
+          "text": "New Keynesian aggregate supply curve"
+        },
+        {
+          "id": "C",
+          "text": "Taylor Rule"
+        },
+        {
+          "id": "D",
+          "text": "New Keynesian Phillips curve"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the sticky-price model of aggregate supply, if none of the firms in the market\nhave flexible prices, then the short-run aggregate supply curve will be",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6638,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "horizontal"
+        },
+        {
+          "id": "B",
+          "text": "vertical"
+        },
+        {
+          "id": "C",
+          "text": "steeper than it would be if some firms had flexible prices"
+        },
+        {
+          "id": "D",
+          "text": "upward sloping to the right Page 20 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "poorer” individual, then such a transfer is known as",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1357,
+        "yEnd": 0.3978,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Regressive transfer"
+        },
+        {
+          "id": "B",
+          "text": "Additive transfer"
+        },
+        {
+          "id": "C",
+          "text": "Direct transfer"
+        },
+        {
+          "id": "D",
+          "text": "Indirect transfer"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the context of the Harris-Todaro model of rural-urban migration, which one of\nthe following is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4051,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Unemployment in the urban sector emerges because rural-urban migration occurs primarily due to the higher expected wage income in the urban sector"
+        },
+        {
+          "id": "B",
+          "text": "Unemployment in the urban sector emerges because rural workers migrate to the cities and towns due to the expected shortage of unskilled labour in the urban sector"
+        },
+        {
+          "id": "C",
+          "text": "Unemployment in the urban sector emerges because the rural wage rate is institutionally fixed by the local body at a higher level than the urban wage rate"
+        },
+        {
+          "id": "D",
+          "text": "Unemployment in the rural sector emerges because urban workers migrate to the rural sector due to the higher expected wage income in the advanced economies Page 21 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "of which one among the following Commissions?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3529,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Commission for Agricultural Costs and Prices"
+        },
+        {
+          "id": "B",
+          "text": "Commission for Farmers’ Benefits and Costs"
+        },
+        {
+          "id": "C",
+          "text": "Commission for Agricultural Subsidy Costs and Prices"
+        },
+        {
+          "id": "D",
+          "text": "Commission for Agricultural Subsidy Benefits and Costs"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an economy, the dependency ratio is the ratio of",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3602,
+        "yEnd": 0.5774,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "non-working age group population to the working age group population"
+        },
+        {
+          "id": "B",
+          "text": "number of children to adults in the total population"
+        },
+        {
+          "id": "C",
+          "text": "number of unemployed to employed workers in the total labour force"
+        },
+        {
+          "id": "D",
+          "text": "total foreign aids and grants to the total (net) factor income from abroad"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is NOT a source of finance of the Government of India?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5847,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Land revenue"
+        },
+        {
+          "id": "B",
+          "text": "Income tax"
+        },
+        {
+          "id": "C",
+          "text": "Corporate tax"
+        },
+        {
+          "id": "D",
+          "text": "Import duty Page 22 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the Keynesian closed economy IS - LM model, where interest rate is plotted along\nthe vertical axis and output is plotted along the horizontal axis, the product market\nschedule will be",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3408,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "relatively steeper if the interest elasticity of investment is low"
+        },
+        {
+          "id": "B",
+          "text": "relatively steeper, the higher the marginal propensity to save"
+        },
+        {
+          "id": "C",
+          "text": "relatively steeper if the interest elasticity of investment is very high"
+        },
+        {
+          "id": "D",
+          "text": "relatively flatter when the interest elasticity of money demand is very high"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the Keynesian system, the speculative demand for money arises because of",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3481,
+        "yEnd": 0.5653,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "uncertainty of future interest rates"
+        },
+        {
+          "id": "B",
+          "text": "uncertainty regarding bond prices and associated capital gains"
+        },
+        {
+          "id": "C",
+          "text": "unexpected out-of-pocket expenditure"
+        },
+        {
+          "id": "D",
+          "text": "the gap that emerges between income and sudden eventual expenditure"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5726,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A firm experiences economies of scale when an increase in its output of a good or service brings a reduction in the average total cost of production"
+        },
+        {
+          "id": "B",
+          "text": "A firm experiences economies of scope when an increase in its range of goods produced brings down the average total cost of production"
+        },
+        {
+          "id": "C",
+          "text": "A firm experiences economies of scale when an increase in the range of products produced brings down the short-run average total cost of production"
+        },
+        {
+          "id": "D",
+          "text": "A firm experiences economies of scope when an increase in its output of a good or service brings a reduction in the marginal cost of production Page 23 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "where both the mean ( 𝜇 ) and variance ( 𝜎 2 ) are unknown. Let 𝑥̅ be the sample mean.\nThe maximum likelihood estimator (MLE) of the variance ( 𝜎̂ 𝑀𝐿𝐸 2 ) is/are then\ncharacterized by",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1237,
+        "yEnd": 0.4433,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜎̂ 𝑀𝐿𝐸 2 = 1 ∑ 𝑛 𝑖=1 (𝑥 2 − 𝑥̅) which is a biased estimator of 𝜎 2 𝑛 𝑖"
+        },
+        {
+          "id": "B",
+          "text": "𝜎̂ 𝑀𝐿𝐸 2 = 1 ∑ 𝑛 (𝑥 2 2 − 𝑥̅) which is a consistent estimator of 𝜎 2 𝑛 𝑖=1 𝑖"
+        },
+        {
+          "id": "C",
+          "text": "𝜎̂ 𝑀𝐿𝐸 2 = 1 ∑ 𝑛 (𝑥 𝑖 − 𝑥̅) 2 which is an unbiased estimator of 𝜎 2 𝑛−1 𝑖=1"
+        },
+        {
+          "id": "D",
+          "text": "𝜎̂ 𝑀𝐿𝐸 2 = 1 ∑ 𝑛−1 𝑖=1 (𝑥 − 𝑥̅) 2 𝜎 2 which is an unbiased and consistent estimator of 𝑛−1 𝑖"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a simple pooled regression model: 𝑦 𝑖𝑡 = 𝛽 0 + 𝛽 1 𝑥 𝑖𝑡 + 𝑣 𝑖𝑡 where 𝑣 𝑖𝑡 =\n𝜇 𝑖 + 𝜖 𝑖𝑡 and 𝐶𝑜𝑣(𝑥 𝑖𝑡 , 𝜇 𝑖 ) ≠ 0 . Here, 𝜇 𝑖 captures the unknown individual specific\neffects and 𝜖 𝑖𝑡 is the idiosyncratic error uncorrelated with both 𝑥 𝑖𝑡 and 𝜇 𝑖 . If the\nparameters of this model are estimated using the ordinary least squares (OLS)\nmethod, then the estimated slope coefficient will be",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4467,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "biased"
+        },
+        {
+          "id": "B",
+          "text": "inconsistent"
+        },
+        {
+          "id": "C",
+          "text": "unbiased but consistent"
+        },
+        {
+          "id": "D",
+          "text": "unbiased but efficient Page 24 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following factor(s) do NOT affect output and employment in the\nclassical macroeconomic model?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3694,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Quantity of money"
+        },
+        {
+          "id": "B",
+          "text": "Level of government spending"
+        },
+        {
+          "id": "C",
+          "text": "Level of demand for investment goods"
+        },
+        {
+          "id": "D",
+          "text": "Technological progress"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For the following function 𝑓(𝑥) to be a probability density function , the value of c\nwill be _____________ ( rounded off to two decimal places ).\n𝑐 ; 0 < 𝑥 < 4 and 𝑐 > 0\n𝑓(𝑥) = { √𝑥\n0; otherwise\nA six-face fair die is rolled once, with 𝑋 being the number that appeared on the",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3769,
+        "yEnd": 0.5793,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "uppermost surface. Then the variance of 𝑋 is _________ ( rounded off to three\ndecimal places ).\nConsider a Cobb-Douglas utility function given as 𝑈(𝐻) = (24 − 𝐻) 1−𝑎 (𝑤𝐻) 𝑎 ,\nwhere 𝐻 is the number of hours spent working per day, and 𝑤 is the wage rate per\nQ. 43\nhour. If 𝑎 = 1 , then the corresponding labour supply (in hours) is______ ( in\n2\ninteger ).",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5723,
+        "yEnd": 0.778,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For a given foreign currency, if the forward exchange rate of delivery is 20 and the\ncurrent value of spot exchange rate is 8, then the forward premium will be\n_________ ( rounded off to two decimal places ).\nPage 25 of 36",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7853,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two friends Aditi and Raju are deciding independently whether to watch a movie\nor go to a music concert that evening. Both friends would prefer to spend the\nevening together than apart. Aditi would prefer that they watch a movie together,\nwhile Raju would prefer that they go to the concert together. The payoff matrix\narising from their actions is presented below. 𝑝 and (1 − 𝑝) are the probabilities\nthat Aditi will decide in favour of the movie and concert, respectively. Similarly, 𝑞\nand (1 − 𝑞) are the probabilities that Raju will decide in favour of the movie and\nconcert, respectively. Which one of the following options correctly contains all the\nNash Equilibria?\nRaju\nMovie Concert\nAditi Movie 2,1 0,0\nConcert 0,0 1,2",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1452,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(𝑝 = 0 , 𝑞 = 0); (𝑝 = 1, 𝑞 = 1); (𝑝 = 2 , 𝑞 = 1 ) 3 3"
+        },
+        {
+          "id": "B",
+          "text": "(𝑝 = 0 , 𝑞 = 1); (𝑝 = 1, 𝑞 = 0); (𝑝 = 2 , 𝑞 = 1 ) 3 3"
+        },
+        {
+          "id": "C",
+          "text": "(𝑝 = 0, 𝑞 = 0); (𝑝 = 1, 𝑞 = 1); (𝑝 = 1 , 𝑞 = 2 ) 3 3"
+        },
+        {
+          "id": "D",
+          "text": "(𝑝 = 0 , 𝑞 = 1); (𝑝 = 1, 𝑞 = 0); (𝑝 = 1 , 𝑞 = 2 ) 3 3 Page 26 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a two good economy where 𝑎 denotes consumption of apricots and 𝑏\ndenotes consumption of bananas. Anu’s utility function is 𝑈 𝐴𝑛𝑢 (𝑎, 𝑏) = 𝑎 + 2𝑏 ,\nand Binu’s utility function is 𝑈 𝐵𝑖𝑛𝑢 (𝑎, 𝑏) = min{𝑎, 2𝑏} . Anu initially has no\napricots and 12 bananas. Binu initially has 12 apricots and no bananas. In the\ncompetitive equilibrium, which one of the following will be Anu’s optimal\nconsumption bundle?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6 apricots and 9 bananas"
+        },
+        {
+          "id": "B",
+          "text": "9 apricots and 9 bananas"
+        },
+        {
+          "id": "C",
+          "text": "4 apricots and 10 bananas"
+        },
+        {
+          "id": "D",
+          "text": "0 apricots and 12 bananas Page 27 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A dual economy consisting of a manufacturing sector ( 𝑀 ) and an agricultural sector\n( 𝐴) is depicted in the figure below. 𝑂 𝑀 𝑂 𝐴 is the total labour available in the\neconomy of which 𝑂 𝑀 𝐿𝑆 𝑀 is the labour supply in the manufacturing sector before\nany migration was allowed among the labourers. The vertical axis in the left (right)\nside measures the wage in the manufacturing, 𝑊 𝑀 (agricultural, 𝑊 𝐴 ) sector.\n𝐿𝐷 𝑀 (𝐿𝐷 𝐴 ) is the demand of labour in the manufacturing (agricultural) sector with\nrespect to 𝑂 𝑀 (𝑂 𝐴 ) as the origin. If wages are flexible, and labour is allowed to\nmigrate between these two sectors, then it will be TRUE that\n𝑊 𝑀 𝑊 𝐴\n𝑊 1 𝑊 1\n𝑊 2 𝑊 2\n𝑊 3 𝑊 3\n𝐿𝐷 𝐴 𝐿𝐷 𝑀\n𝑂 𝑀 𝐿𝑆 𝑂 𝐴\n𝑀 𝐿 𝐴",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.084,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Total amount of labour that will migrate from the agricultural sector to the manufacturing sector will be 𝐿 𝐴 𝐿𝑆 𝑀"
+        },
+        {
+          "id": "B",
+          "text": "Total amount of labour that will migrate from the manufacturing sector to the agricultural sector will be 𝐿𝑆 𝑀 𝐿 𝐴"
+        },
+        {
+          "id": "C",
+          "text": "The wage in the manufacturing sector will be 𝑊 3"
+        },
+        {
+          "id": "D",
+          "text": "The wage in the agricultural sector will be 𝑊 1 Page 28 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If 𝑋 and 𝑌 are two random variables with the joint probability density function\n2 (𝑥 + 2𝑦); for 0 < 𝑥, 𝑦 < 1\n3\n𝑓(𝑥, 𝑦) = ,\n0; otherwise\n{\n1 ]\nthen 𝐸 [𝑋|𝑌 =\nwill be\n2",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5 9"
+        },
+        {
+          "id": "B",
+          "text": "4 9"
+        },
+        {
+          "id": "C",
+          "text": "1 3"
+        },
+        {
+          "id": "D",
+          "text": "2 3 Page 29 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If a discrete random variable 𝑋 follows the uniform distribution and assumes only\nthe values 8, 9, 11, 15, 18, and 20, then 𝑃(|𝑋 − 14| < 5) is",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0825,
+        "yEnd": 0.4364,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 2"
+        },
+        {
+          "id": "B",
+          "text": "1 5"
+        },
+        {
+          "id": "C",
+          "text": "1 4"
+        },
+        {
+          "id": "D",
+          "text": "2 3"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Assume the following probabilities for two events, 𝐴 and 𝐵 : 𝑃(𝐴) = 0.50 ,\n𝑃(𝐵) = 0.70 , and 𝑃(𝐴 ∪ 𝐵) = 0.85 . Then we can conclude that",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4613,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐴 and 𝐵 are mutually independent"
+        },
+        {
+          "id": "B",
+          "text": "𝐴 and 𝐵 are equally likely"
+        },
+        {
+          "id": "C",
+          "text": "𝐴 and 𝐵 are not mutually independent"
+        },
+        {
+          "id": "D",
+          "text": "𝐴 and 𝐵 are mutually exclusive Page 30 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The following table provides different statistical model specifications along with\nthe elasticity of 𝑦 𝑡 with respect to 𝑥 𝑡\nRow Statistical Model\n1\n1 𝑦 𝑡 = 𝛽 1 + 𝛽 2 + 𝜀\n𝑥 𝑡 𝑡\n2 𝑦 𝑡 = 𝛽 1 − 𝛽 2 ln(𝑥 𝑡 ) + 𝜀 𝑡\n3 ln(𝑦 𝑡 ) = 𝛽 1 + 𝛽 2 ln( 𝑥 𝑡 ) + 𝜀\n4 ln(𝑦 𝑡 ) = 𝛽 1 + 𝛽 2 𝑥 𝑡 + 𝜀 𝑡\n5 ln(𝑦 𝑡 ) = 𝛽 1 + 𝛽 2 ln( 𝑥 𝑡 ) + 𝜀\n6 ln(𝑦 𝑡 ) = 𝛽 1 + 𝛽 2 𝑥 𝑡 + 𝜀 𝑡",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.6,
+        "yStart": 0.0824,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only rows 3 and 4 are correct"
+        },
+        {
+          "id": "B",
+          "text": "Only rows 1 and 2 are correct"
+        },
+        {
+          "id": "C",
+          "text": "Only rows 3 and 5 are correct"
+        },
+        {
+          "id": "D",
+          "text": "Only rows 4 and 6 are correct Page 31 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An incumbent firm ( 𝐼 ) faces the possibility of entry by a challenger firm ( 𝐶 ). If 𝐶\nenters, 𝐼 may either accommodate or fight. If 𝐶 does not enter, its payoff is 1 , while\n𝐼 ’s payoff is 2 . If 𝐶 enters, and 𝐼 accommodates, their payoffs are 2 and 1,\nrespectively. However, if 𝐶 ’s entry is met with a fight by 𝐼 , their payoffs are 0 and\n1 , respectively. Which one of the following is a s ubgame perfect Nash equilibrium\n(SPNE) under perfect information?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.084,
+        "yEnd": 0.4401,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "enter; accommodate"
+        },
+        {
+          "id": "B",
+          "text": "enter; fight"
+        },
+        {
+          "id": "C",
+          "text": "not enter; accommodate"
+        },
+        {
+          "id": "D",
+          "text": "not enter; fight"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For the function 𝐹: ℝ 2 → ℝ specified as 𝐹(𝑥, 𝑦) = 𝑥 3 − 𝑦 3 + 9𝑥𝑦 , which of the\nfollowing options is/are correct",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4653,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "one saddle point"
+        },
+        {
+          "id": "B",
+          "text": "one strict local minimum"
+        },
+        {
+          "id": "C",
+          "text": "one strict local maximum"
+        },
+        {
+          "id": "D",
+          "text": "one global maximum Page 32 of 36"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A decrease in the income tax rate has a _______ effect on the labour supply if\nthe _______ effect dominates.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0825,
+        "yEnd": 0.3529,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "negative; income"
+        },
+        {
+          "id": "B",
+          "text": "positive; substitution"
+        },
+        {
+          "id": "C",
+          "text": "positive; income"
+        },
+        {
+          "id": "D",
+          "text": "negative; substitution"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are FALSE?\nThe arbitrage pricing theory says that the prices which producers in different",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3602,
+        "yEnd": 0.7026,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "countries set for a particular product will be the same if the prices are expressed in the same currency using the current exchange rate"
+        },
+        {
+          "id": "B",
+          "text": "The interest rate parity theory says that the interest rates on similar assets in two countries will always be the same The Purchasing Power Parity theory says that the total prices of any basket of"
+        },
+        {
+          "id": "C",
+          "text": "products which apply in two different countries will be the same, if the prices are expressed in the same currency using the current exchange rate The real exchange rate between two countries is the rate at which a particular basket of products produced in one country can be traded with a similar basket produced"
+        },
+        {
+          "id": "D",
+          "text": "in another country Consider the Solow growth model in which output ( 𝑌 ) is determined by the"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "production function 𝑌\n𝑡 = 0.2𝐾 𝑡 + 0.8𝐿 𝑡 , where 𝐾 and 𝐿 denote capital and labour\nused in the production process, and 𝑡 depicts time. The depreciation is given by  𝐾 𝑡 ,\nwhere  = 0.2 . Saving is given by 𝑠𝑌 𝑡 , where 𝑠 = 0.5 . Assume that the\npopulation does not grow with time. The steady state capital per unit of labour is\n__________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6921,
+        "yEnd": 0.8033,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Suppose XYZ Corp. is totally financed by equity; it is earning Rs. 2.50 per share;\nits capitalization rate is 20%. There are 10,000 shares outstanding, and the\nreplacement cost of the firm’s real assets is Rs. 1,25,000. XYZ Corp.’s value of\nTobin’s q is _________ ( in integer ).\nPage 33 of 36",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8105,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "functions are 𝑇𝐶 1 = 4𝑞 1 and 𝑇𝐶 2 = 4𝑞 2 , where 𝑇𝐶 1 and 𝑇𝐶 2 are total costs of firm\n1 and 2, respectively. If firm 2 is a Stackelberg Leader, and firm 1 is a Follower,\nthen the profit of the Stackelberg Leader will be ________ ( rounded off to two\ndecimal places ).\nLet 𝑥 and 𝑦 be two dummy variables that take the values of either 0 or 1, and follow\nthe bivariate frequency distribution as given below. If a logit regression is estimated",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1783,
+        "yEnd": 0.3489,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "with 𝑦 as the dependent variable and 𝑥 as the independent variable, then the\nestimated coefficient of 𝑥 is _______ ( rounded off to two decimal places ).\n𝒙 𝟎 𝟏 Total\n𝒚\n0 6 11 17\n1 6 7 13\nTotal 12 18 30",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3408,
+        "yEnd": 0.547,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Based on the table given below, the current account deficit in nominal terms as a\npercentage of GDP during 2012-13 will be _________ ( rounded off to three decimal\nplaces ).\nExpenditure on Gross Domestic Product (Rupees in Crores)\nAt Current Prices 2009-10 2010-11 2011-12 2012-13\n1. Final Consumption Expenditures 448 525 617 696\n2. Gross Fixed Capital Formation 206 241 286 307\n3. Change in Inventory Stocks 18 27 17 17\n4. Export of Goods & Services 130 171 215 243\n5. Import of Goods & Services 165 205 272 311\nAt Constant 2004-05 Prices 2009-10 2010-11 2011-12 2012-13\n1. Final Consumption Expenditures 340 368 400 421\n2. Gross Fixed Capital Formation 159 117 199 200\n3. Change in Inventory Stocks 14 21 12 11\n4. Export of Goods & Services 100 120 138 145\n5. Import of Goods & Services 133 154 187 199\nPage 34 of 36",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5864,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an economy, the effort level of a worker in firm 𝑖 is denoted by 𝑒 𝑖 and depends\non the wage 𝑊 𝑖 received by the worker from the firm, and the minimum wage 𝑊 0\nis set by the government. The effort function is given by\n𝑒 𝑖 (𝑊 𝑖 , 𝑊 𝑜 ) = √𝑊 𝑖 − 𝑊 0\nIf the firm employs 𝑁 𝑖 unit of workers, then the efficiency unit of labour employed\nby the firm is 𝑒 𝑖 𝑁 𝑖 . The production is based on only the efficiency unit of labour,\nand the production function is given by\n𝐹(𝑒 𝑖 𝑁 𝑖 ) = log 𝑒 (𝑒 𝑖 𝑁 𝑖 )\nIf the minimum wage set by the government is 10 , and the profit maximizing firms\nsell the good in a competitive market at price 𝑃 by choosing 𝑊 𝑖 and 𝑁 𝑖 , then the\nprofit maximizing wage set by the firm will be _________ ( rounded off to one\ndecimal place ).\nIn a perfectly competitive market, suppose the market demand curve is given by\nQ.62\n𝑃 = 10 + 𝑊 − 𝑄 , where 𝑃 is the market price, 𝑊 is the average wealth of the\nconsumers in the market, and 𝑄 is the industry output. The total cost function for a\nrepresentative firm is given by 𝐶(𝑞) = 𝑞 3 − 2𝑞 2 + 5𝑞 , where 𝑞 is the output of a\nfirm. If 𝑊 = 80 , then the total number of firms in this industry in the long-run will\nbe _________ ( in integer ).\nThe estimated results of a Probit model is given in the table below, where 𝑌 is a",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1452,
+        "yEnd": 0.5933,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "binary variable taking the value either 0 or 1 , and 𝑋 is an integer. The probability\nthat 𝑌 = 1 when 𝑋 = 30 is __________ ( rounded off to two decimal places ).\nVariable Coefficient Standard Error Z-Statistic Probability\nConstant −0.064 0.399 −0.161 0.871\n𝑋 0.029 0.010 2.916 0.003\nPage 35 of 36",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5852,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "given below. The Herfindahl-Hirschman Index (HHI) for this industry will be\n_______ ( in integer ).\nFirm Market Share\nF1 30%\nF2 20%\nF3 15%\nF4 15%\nF5 10%\nF6 10%",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1283,
+        "yEnd": 0.3327,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-xhc124s3-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a duopoly market where Firm 1 and Firm 2 produce differentiated\nproducts such that the demand function of each firm is given by:\n𝑞 1 (𝑝 1 , 𝑝 2 ) = 18 − 𝑝 1 + 𝑝 2\n𝑞 2 (𝑝 1 , 𝑝 2 ) = 18 + 𝑝 1 − 𝑝 2\nHere, 𝑞 1 and 𝑞 2 are the outputs produced by Firm 1 and Firm 2, respectively, and\n𝑝 1 and 𝑝 2 are the corresponding per unit prices.\nCost of production for the 𝑖 𝑡ℎ firm is given by 𝐶 𝑖 (𝑞 𝑖 ) = 2𝑞 𝑖 ∀ 𝑖 = 1, 2\nThe firms compete in prices. The price set by Firm 2 such that the market is in Nash\nequilibrium will be _______ ( in integer ).\nPage 36 of 36",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.346,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::XHC124S3",
+    "contentHash": "03d2b0c92473a679afd9f126a63e0182a15d76ef59930cd0c19ee237eb558580",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/XHC124S3.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:34.382Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "language": "English",
+    "totalMarks": 63
+  }
+}

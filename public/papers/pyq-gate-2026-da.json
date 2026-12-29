@@ -1,0 +1,2247 @@
+{
+  "id": "pyq-gate-2026-da",
+  "title": "GATE 2026 — DA",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565369433,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-da-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Verbosity : Brevity :: Insolence :___________\nChoose the word that best fills the blank.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4867,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Innocence"
+        },
+        {
+          "id": "B",
+          "text": "Respect"
+        },
+        {
+          "id": "C",
+          "text": "Solace"
+        },
+        {
+          "id": "D",
+          "text": "Wealth"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The product of the digits of a three-digit number is 70. The sum of the digits of\nthis three-digit number is _____",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.517,
+        "yEnd": 0.7969,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The four pieces of a puzzle are shown in the figure below.\nWhich one of the figures labelled as P, Q, R, and S can be constructed by using\neach of the four pieces only once without overlaps?\nP Q\nR S",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8465,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider two distinct positive real numbers 𝑚, 𝑛, with 𝑚 > 𝑛 .\nLet 𝑥 = 𝑛 log 10 (𝑚) and 𝑦 = 𝑚 log 10 (𝑛) . The relation between 𝑥 and 𝑦 is _______.",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4367,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 > 𝑦"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 < 𝑦"
+        },
+        {
+          "id": "C",
+          "text": "𝑥 = 𝑦"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 = log 10 (𝑦)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘If his latest movie had been a commercial success, the actor would have made\nenough money to sponsor his next movie.’\nBased only on the above sentence, which one of the following statements is true?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4794,
+        "yEnd": 0.7882,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The actor will certainly sponsor his next movie."
+        },
+        {
+          "id": "B",
+          "text": "His latest movie was a commercial success."
+        },
+        {
+          "id": "C",
+          "text": "The actor made enough money from his latest movie."
+        },
+        {
+          "id": "D",
+          "text": "His latest movie was not commercially successful."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘My friend and I parted __ the door __ the cabin that I had rented __ the night.’\nChoose the option with the correct sequence of words to fill the blanks.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4867,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "at; of; for"
+        },
+        {
+          "id": "B",
+          "text": "for; at; of"
+        },
+        {
+          "id": "C",
+          "text": "of; for; in"
+        },
+        {
+          "id": "D",
+          "text": "in; of; for"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Five integers are picked from 0 to 20, with possible repetitions, such that their\nmean is 12, median is 18, and they have a single mode of 20.\nIgnoring permutations, the number of ways to pick these five integers is _____",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.517,
+        "yEnd": 0.8258,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Rishi and Swathi are students of Class 5. Pavan and Tanvi are students of Class 4.\nRishi and Pavan are boys. Swathi and Tanvi are girls. The four students played a\ntotal of three games of chess. The games were played one after another. A player\nwho lost a game did not participate in any more games. It was observed that:\n(i) the first game was the only game where two students of the same class\nplayed against each other,\n(ii) the students of Class 5 won more games than the students of Class 4,\nand\n(iii) the boys won two games and the girls won one game.\nThe student who did not lose any game is __________.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5513,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pavan"
+        },
+        {
+          "id": "B",
+          "text": "Rishi"
+        },
+        {
+          "id": "C",
+          "text": "Swathi"
+        },
+        {
+          "id": "D",
+          "text": "Tanvi"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑃 , 𝑄 , 𝑅 , 𝑆 , 𝑋 , and 𝑌 are distinct single-digit whole numbers taking values from\n0 to 9 .\n𝑃𝑄 is a two-digit number with 𝑄 being in the units place and 𝑃 in the tens place.\nSimilarly, 𝑅𝑆 is a two-digit number.\nIt is known that 𝑃𝑄 and 𝑅𝑆 are consecutive numbers and\n(𝑃𝑄) 2 + (𝑅𝑆) 2 = 𝑋𝑌𝑃 , with 𝑋𝑌𝑃 being a three-digit number.\nThe value of 𝑌 is __________",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5188,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, 𝑃 , 𝑄 , and 𝑅 are three points on a circle of radius 10 cm\nwith 𝑂 as its center, 𝑃𝑄̅̅̅̅ = 𝑅𝑄̅̅̅̅ , and ∠𝑃𝑄𝑅 = 45° . The figure is representative.\nThe area of the shaded region 𝑃𝑄𝑅𝑂 is ______________ cm 2 .",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.6932,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "25√2"
+        },
+        {
+          "id": "C",
+          "text": "50√2"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a classification problem, Principal Component Analysis (PCA) has been used\nto reduce the dimensionality of a feature space from 100 to 10.\nWhich of the following options is true about the angle 𝜃 between the first and the\ntenth principal components?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4905,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜃 = 0°"
+        },
+        {
+          "id": "B",
+          "text": "𝜃 = 90°"
+        },
+        {
+          "id": "C",
+          "text": "90° < 𝜃 ≤ 180°"
+        },
+        {
+          "id": "D",
+          "text": "0 < 𝜃 < 90°"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider that you are training a classifier for a 10-class classification problem.\nEach input is represented as a 512-dimensional vector. There are 1000 samples,\nout of which first 100 will be used for testing. Let Leave-One-Out-Cross-\nValidation (LOOCV) be used for selection of the classifier model before testing.\nWhich of the following options is the correct number of validation splits that will\nbe generated?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5172,
+        "yEnd": 0.8608,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "512"
+        },
+        {
+          "id": "C",
+          "text": "900"
+        },
+        {
+          "id": "D",
+          "text": "1000"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following algorithms is NOT an example of uninformed search?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4016,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Breadth First Search"
+        },
+        {
+          "id": "B",
+          "text": "Depth First Search"
+        },
+        {
+          "id": "C",
+          "text": "A* Search"
+        },
+        {
+          "id": "D",
+          "text": "Depth-limited Search"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following statements is NOT true?\n(The names of the predicates are intuitive.)",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4321,
+        "yEnd": 0.7258,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∀𝑥 ∀𝑦 𝐶𝑙𝑎𝑠𝑠𝑚𝑎𝑡𝑒(𝑥, 𝑦) ⇒ 𝐶𝑙𝑎𝑠𝑠𝑚𝑎𝑡𝑒(𝑦, 𝑥)"
+        },
+        {
+          "id": "B",
+          "text": "∀𝑥 𝐿𝑖𝑘𝑒𝑠(𝑥, 𝐼𝑐𝑒𝑐𝑟𝑒𝑎𝑚) ⇒ ¬∃𝑥 ¬𝐿𝑖𝑘𝑒𝑠(𝑥, 𝐼𝑐𝑒𝑐𝑟𝑒𝑎𝑚)"
+        },
+        {
+          "id": "C",
+          "text": "“ Each king is a person ” is equivalent to ∀𝑥 𝐼𝑠𝐾𝑖𝑛𝑔(𝑥) ⋀ 𝐼𝑠𝑃𝑒𝑟𝑠𝑜𝑛(𝑥)"
+        },
+        {
+          "id": "D",
+          "text": "“ All humans are mortal ” is equivalent to ∀𝑥 𝐼𝑠𝐻𝑢𝑚𝑎𝑛(𝑥) ⇒ 𝐼𝑠𝑀𝑜𝑟𝑡𝑎𝑙(𝑥)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider that the quick sort algorithm is used to sort an array of n distinct\nrandomly ordered elements. In every call, the pivot is chosen as the first element\nof the current subarray.\nLet 𝑇(𝑛) denote the expected time to sort the array. Assume that the time to\npartition is linear in the size of the current subarray.\nWhich of the following recurrence relations correctly represents 𝑇(𝑛) in this\nscenario?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5325,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑇(𝑛) = 𝑇(1) + 𝑇(𝑛 − 1) + 𝑂(𝑛)"
+        },
+        {
+          "id": "B",
+          "text": "𝑇(𝑛) = 𝑇 ( 𝑛 ) + 𝑇 ( 3𝑛 ) + 𝑂(𝑛) 4 4"
+        },
+        {
+          "id": "C",
+          "text": "𝑇(𝑛) = 2𝑇 ( 𝑛 ) + 𝑂(𝑛) 2"
+        },
+        {
+          "id": "D",
+          "text": "𝑇(𝑛) = 1 ∑ 𝑛−1 𝑛 𝑘=0 [𝑇(𝑘) + 𝑇(𝑛 − 𝑘 − 1)] + 𝑂(𝑛)"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the given Python program.\ndef append_to_lst(val, lst=[]):\nlst.append(val)\nreturn lst\nprint(append_to_lst(1))\nprint(append_to_lst(2))\nprint(append_to_lst(3, []))\nWhich of the following is the correct output of this program?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6711,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[1] [2] [3]"
+        },
+        {
+          "id": "B",
+          "text": "[1] [1, 2] [3]"
+        },
+        {
+          "id": "C",
+          "text": "[1] [2] [1, 2, 3]"
+        },
+        {
+          "id": "D",
+          "text": "[1] [1, 2] [1, 3]"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let R(A,B,C,D,E) be a relational schema with functional dependency set\nF={A  BC, CD  E, E  A} .\nWhich of the following statements is correct?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4516,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "AD , ED and CD are the only candidate keys of R ."
+        },
+        {
+          "id": "B",
+          "text": "AD and ED are the only candidate keys of R ."
+        },
+        {
+          "id": "C",
+          "text": "A , E and CD are the only candidate keys of R ."
+        },
+        {
+          "id": "D",
+          "text": "A and CD are the only candidate keys of R ."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider that the visualization of a 3-dimensional data cube is showing Sales\nQuantity for each combination of the attributes Product Type , Month and Country .\nFrom this, if we want to further visualize the Sales Quantity for each combination\nof Product Type , Month and State , which of the following OLAP operations\nshould be performed?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.482,
+        "yEnd": 0.8235,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Slicing"
+        },
+        {
+          "id": "B",
+          "text": "Dicing"
+        },
+        {
+          "id": "C",
+          "text": "Roll-up"
+        },
+        {
+          "id": "D",
+          "text": "Drill-down"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let 𝑀 be a randomly chosen non-empty subset of 𝑆 = {1,2,3, … ,2026}.\nWhich of the following is the probability that the product of all the elements of 𝑀\nis even?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4513,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 1013 (2 1013 − 1)/2 2026"
+        },
+        {
+          "id": "B",
+          "text": "2 1013 /2 2026"
+        },
+        {
+          "id": "C",
+          "text": "2 1013 (2 1013 − 1)/(2 2026 − 1)"
+        },
+        {
+          "id": "D",
+          "text": "1/(2 2026 − 1)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Suppose that a computer program provides a non-negative and integer-valued\nrandom solution to the equation 𝑛 1 + 𝑛 2 + 𝑛 3 + 𝑛 4 = 20.\nWhich of the following is the probability that all of 𝑛 1 , 𝑛 2 , 𝑛 3 , 𝑛 4 in the provided\nsolution are positive?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4815,
+        "yEnd": 0.827,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( 19 23 3 )/( 3 )"
+        },
+        {
+          "id": "B",
+          "text": "( 20 24 4 )/( 4 )"
+        },
+        {
+          "id": "C",
+          "text": "( 20 23 3 )/( 3 )"
+        },
+        {
+          "id": "D",
+          "text": "( 19 24 4 )/( 4 )"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let 𝑀 = ( 𝑐𝑜𝑠 𝜃 − 𝑠𝑖𝑛 𝜃 ) be a 2 × 2 matrix, where 𝜃 = 2π , and\n𝑠𝑖𝑛 𝜃 𝑐𝑜𝑠 𝜃 5\n𝐼 2 = ( 1 0 ) .\n0 1\nWhich of the following options is equal to 𝑀 2026 ?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1126,
+        "yEnd": 0.4907,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑀 2"
+        },
+        {
+          "id": "B",
+          "text": "𝑀"
+        },
+        {
+          "id": "C",
+          "text": "𝑀 −1"
+        },
+        {
+          "id": "D",
+          "text": "𝐼 2"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a set 𝑆 1 = { 𝑥 = ( 𝑥 1 , 𝑥 2 , 𝑥 3 ) 𝑇 ∈ ℝ 3 | 𝑥 𝑇 𝑥 ≤ 16 } . Let 𝑆 2 be another set\nwhich is a subspace of ℝ 3 with dimension two.\nWhich of the following gives the area of 𝑆 1 ∩ 𝑆 2 ?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5192,
+        "yEnd": 0.8317,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16𝜋"
+        },
+        {
+          "id": "B",
+          "text": "4𝜋"
+        },
+        {
+          "id": "C",
+          "text": "4𝜋 2"
+        },
+        {
+          "id": "D",
+          "text": "16𝜋 2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-da-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In the following table, the Task column lists a few tasks related to machine\nlearning. The Algorithm column lists a few algorithms.\nEach entry “ t ” from the Task column is to be matched with an appropriate entry\n“ a ” from the Algorithm column such that the task “ t ” can be solved using the\nalgorithm “ a ”. Denote such a match as t:a\nTask Algorithm\nT1 – Clustering A1 – Markov Chain Monte Carlo\nT2 – Classification A2 – K-Medoid\nT3 – Sampling A3 – Linear Discriminant Analysis\nT4 – Feature Extraction A4 – Naive Bayes\nWhich of the following options is/are the correct matching(s)?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.59,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1:A4, T2:A3, T3:A1, T4:A2"
+        },
+        {
+          "id": "B",
+          "text": "T1:A2, T2:A4, T3:A1, T4:A3"
+        },
+        {
+          "id": "C",
+          "text": "T1:A3, T2:A4, T3:A1, T4:A2"
+        },
+        {
+          "id": "D",
+          "text": "T1:A4, T2:A2, T3:A1, T4:A3"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Sentence 𝑋 is said to entail Sentence 𝑌 if whenever 𝑋 is 𝑇𝑅𝑈𝐸 , 𝑌 also must hold\n𝑇𝑅𝑈𝐸 .\nWhich of the following statements is/are correct if 𝑋 entails 𝑌 ?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4247,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑋 ⇒ 𝑌"
+        },
+        {
+          "id": "B",
+          "text": "𝑋 ⋀¬𝑌 is 𝐹𝐴𝐿𝑆𝐸"
+        },
+        {
+          "id": "C",
+          "text": "if 𝑋 then 𝑌"
+        },
+        {
+          "id": "D",
+          "text": "if 𝑌 then 𝑋"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "You are given the following Pre-order and In-order traversals of a Binary Tree T\nwith nodes E , F , G , P , Q , R , S .\nPre-order: P Q S E R\nIn-order: S Q E P F\nWhich of the following statements is/are true about the Binary Tree T?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.6,
+        "yStart": 0.1136,
+        "yEnd": 0.5175,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Node P is the root of T"
+        },
+        {
+          "id": "B",
+          "text": "The Post-order traversal of T is: S E Q F G R"
+        },
+        {
+          "id": "C",
+          "text": "Node Q has only one child"
+        },
+        {
+          "id": "D",
+          "text": "The left subtree of node R contains the node G"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider two relations r and s defined on the relational schemas R(A,B) and\nS(E,C) , respectively. A is the primary key of R and E is a foreign key of S\nreferencing A in R .\nWhich of the following operations will NEVER violate the foreign key\nconstraint?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4846,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Inserting records into relation r"
+        },
+        {
+          "id": "B",
+          "text": "Deleting records from relation s"
+        },
+        {
+          "id": "C",
+          "text": "Deleting records from relation r"
+        },
+        {
+          "id": "D",
+          "text": "Inserting records into relation s"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let 𝑓(𝑥) = 𝑥 3 − 3𝑥 2 + 2 be a function defined on ( −1, 3] .\nWhich of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5147,
+        "yEnd": 0.8096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑓(𝑥) has exactly two roots in [ −0.9, 0] ."
+        },
+        {
+          "id": "B",
+          "text": "𝑓(𝑥) has a minimum at 2 only."
+        },
+        {
+          "id": "C",
+          "text": "𝑓(𝑥) has maximum at 0 only."
+        },
+        {
+          "id": "D",
+          "text": "𝑓(𝑥) has a root at 1."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Suppose a random variable 𝑍 follows 𝑁𝑜𝑟𝑚𝑎𝑙(𝜇 = 0, 𝜎 2 = 1) distribution with\nprobability density function 𝑔(𝑧) and cumulative distribution function 𝐺(𝑧).\nAnother random variable 𝑌 follows 𝑡 1 distribution with probability density\nfunction ℎ(𝑦) and cumulative distribution function 𝐻(𝑦) . Let 𝑐 be the positive\nreal number for which 𝑔(𝑐) = ℎ(𝑐).\nWhich of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.113,
+        "yEnd": 0.4749,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐺(0) = 𝐻(0)"
+        },
+        {
+          "id": "B",
+          "text": "𝐺(𝑐) < 𝐻(𝑐)"
+        },
+        {
+          "id": "C",
+          "text": "𝐺(−𝑐) < 𝐻(−𝑐)"
+        },
+        {
+          "id": "D",
+          "text": "𝑔(0) = ℎ(0)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider that for a supervised learning task, the objective function being\nminimized is 𝑓 𝑤 (𝑥) = 𝑤𝑥 , where 𝑥 ∈ ℝ is the input and 𝑤 ∈ ℝ is the parameter.\nStochastic Gradient Descent with learning rate of 0.10 is used for parameter\nupdates.\nSuppose that at the end of iteration 𝑖 , the value of 𝑤 becomes 10.00.\nLet 𝑥 = 10.00 be the input for iteration (𝑖 + 1) .\nThe value of 𝑤 at the end of iteration (𝑖 + 1) is __________ . (Rounded off to\ntwo decimal places)",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3102,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 8.9,
+        "max": 9.1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the game tree for a two-player turn-taking minimax game as shown in\nthe figure. The value of a terminal node represents the utility of the game state if\nthe game ends there. The numbers written next to the edges denote the strategies.\nThere are two players MAX and MIN. At any particular state of the game, MAX\nprefers to move to a state of maximum value. On the other hand, MIN prefers to\nmove to a state of minimum value.\nSuppose MAX starts the game at the root and has three strategies: 1, 2 and 3.\nNext, MIN plays and also has three strategies: 1, 2 and 3. The game ends there.\nBoth players always take optimal strategies throughout the game.\nAt the root, the best strategy for MAX is ___________ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3179,
+        "yEnd": 0.6395,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let A be a sorted array containing 1000 distinct integers. You perform a recursive\nbinary search on A to find an element y . Suppose each comparison checks whether\nthe middle element computed during the current recursive step is equal to, less\nthan, or greater than y .\nThe maximum number of comparisons that may have to be performed if y is not\nan element of A is _______ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7407,
+        "yEnd": 0.8736,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a relational database, a B+ Tree Index is to be constructed for a relation on a\nkey field. In a B+ Tree, a Node Pointer points to a sub-tree and a Data Record\nPointer points to a block of database records.\nLet, Node size = 4096 bytes, Node Pointer size = 10 bytes, Search Key Field size\n= 11 bytes and Data Record Pointer size = 12 bytes.\nThe maximum number of Node Pointers that can be present in a non-leaf node of\nthe B+ Tree is ________ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2783,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 195,
+        "max": 195
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The number of bijections 𝑓(⋅) from the set 𝑆 = {1, 2, 3, 4} to itself such that\n𝑓(𝑓(𝑛)) = 𝑛 , for all 𝑛 ∈ 𝑆 , is __________ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.286,
+        "yEnd": 0.3409,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let 𝑋 be an exponentially distributed random variable with mean 𝜆(> 0). If\n𝑃(𝑋 > 5) = 0.35 , then the conditional probability 𝑃(𝑋 > 10|𝑋 > 5) is\n___________ . (Rounded off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3484,
+        "yEnd": 0.4196,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.34,
+        "max": 0.36
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The value of ∑ ∞ 𝑖=0 ∑ ∞ 𝑗=1 2 −𝑖 3 −𝑗 is ______________ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4271,
+        "yEnd": 0.4663,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let four points in three-dimensional space be:\nP1: [2, 3, −1] , P2: [3, 1, 1] , P3: [5, −2, 3] and P4: [3, 3, 3] .\nHierarchical Agglomerative Clustering is used to cluster the above points. If\nManhattan Distance is used as the distance metric during clustering, which of the\nfollowing options indicates the two points that will be merged first?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4985,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑃1, 𝑃2"
+        },
+        {
+          "id": "B",
+          "text": "𝑃2, 𝑃3"
+        },
+        {
+          "id": "C",
+          "text": "𝑃3, 𝑃4"
+        },
+        {
+          "id": "D",
+          "text": "𝑃2, 𝑃4"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following statements is true for Ridge Regression?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4642,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The regularizer in the objective function of Ridge Regression is used to guard against scenarios where the model works well for the test data, but poorly for the training data."
+        },
+        {
+          "id": "B",
+          "text": "The regularizer of Ridge Regression uses 𝐿 1 norm."
+        },
+        {
+          "id": "C",
+          "text": "Ridge Regression aims to reduce the number of parameters that have negative values."
+        },
+        {
+          "id": "D",
+          "text": "The regularizer of Ridge Regression may increase the bias of the model, but it helps in reducing the variance in predictions."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Assume that a Creative ( 𝐶 ) person will Succeed ( 𝑆 ) if the person is also\nDisciplined ( 𝐷 ), but will not succeed otherwise. Now, consider the following\nstatements:\n(i) 𝐶 ⋀ 𝑆 ⇔ 𝐷\n(ii) 𝐶 ⇒ (𝑆 ⟺ 𝐷)\n(iii) 𝐶 ⇔ ((𝐷 ⇒ 𝑆) ∨ ¬𝑆)\nWhich of the following options is correct?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4912,
+        "yEnd": 0.8596,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (i) and (ii) are TRUE"
+        },
+        {
+          "id": "B",
+          "text": "Only (ii) is TRUE"
+        },
+        {
+          "id": "C",
+          "text": "Both (ii) and (iii) are TRUE"
+        },
+        {
+          "id": "D",
+          "text": "Only (iii) is TRUE"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A recursive function in Python is given.\ndef mystery(n):\nif n <= 0:\nreturn 1\nelse:\nreturn mystery(n-1) + mystery(n-2)\nNow, consider the following function call:\nmystery(4)\nAssume that a typical runtime stack is used to manage function calls. Each\nfunction call is pushed onto the stack and removed only after it finishes execution.\nWhich of the following options denotes the total number of function calls (i.e., the\ntotal number of stack activations), including the initial call, to compute\nmystery(4) ?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6498,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a directed graph 𝐺 = (𝑉, 𝐸) , where 𝑉 is the finite set of vertices and 𝐸 is\nthe set of directed edges between the vertices. 𝐺 may contain cycles but there is no\nself-loop. Further, 𝐺 may not be strongly connected.\nLet 𝐺 𝑅 be the graph obtained by reversing the directions of all the edges in 𝐺\nwithout changing the set of vertices.\nAssume that Breadth First Search (BFS) or Depth First Search (DFS) from any\ngiven vertex 𝑣 of a graph visits only the reachable vertices from 𝑣 in that graph.\nWhich of the following statements must always be true, regardless of the structure\nof 𝐺 ?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6201,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "If 𝑢 is a reachable vertex in the BFS of 𝐺 𝑅 from 𝑣 , then 𝑢 is also a reachable vertex in the DFS of 𝐺 from 𝑣 ."
+        },
+        {
+          "id": "B",
+          "text": "In 𝐺 𝑅 , the BFS traversal from 𝑣 will visit exactly the same set of vertices as the DFS from 𝑣 in 𝐺 ."
+        },
+        {
+          "id": "C",
+          "text": "The order of vertices visited in the BFS of 𝐺 𝑅 from 𝑣 is the reverse of the order of vertices visited in the DFS of 𝐺 from 𝑣 ."
+        },
+        {
+          "id": "D",
+          "text": "If 𝑢 is a reachable vertex in the DFS of 𝐺 from 𝑣 , then 𝑣 is also a reachable vertex in the BFS of 𝐺 𝑅 from 𝑢 ."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a B+ Tree where the maximum number of key values in each leaf node\nis 2 and the maximum number of pointers in each non-leaf node is 3. Let the\ncontent of the B+ Tree be as shown in the figure.\nWhich of the following options denotes the key value(s) stored in the root node\nafter inserting a key value 3 in the given B+ Tree?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6217,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "3 and 5"
+        },
+        {
+          "id": "D",
+          "text": "3, 5 and 8"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the given relations 𝑋 , 𝑌 and 𝑍 . The relation 𝑋 has three columns 𝑃 , 𝑄\nand 𝑅 . The relation 𝑌 has three columns 𝑃 , 𝑄 and 𝑆 . The relation 𝑍 has two\ncolumns 𝑃 and 𝑇 .\n𝑋 𝑌 𝑍\n𝑃 𝑄 𝑅 𝑃 𝑄 𝑆 𝑃 𝑇\nP1 Q1 R1 P1 Q1 2 P1 T1\nP2 Q2 R2 P1 Q2 5 P3 T2\nP3 Q3 R2 P2 Q1 6 P4 T3\nP3 Q3 1 P4 NULL\nConsider the relational algebra expression\n∏ 𝑃𝑅𝑆 [(𝜎 (𝑄 = 𝑄3 ∨ 𝑅 = 𝑅2) [𝑋 ⨝ 𝑌])⨝(𝜎 (𝑆 > 1) [𝑌 ⨝ 𝑍])]\nwhere ⨝ denotes natural join operation.\nWhich of the following options is the correct output for the given expression?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6914,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Two rows (P1, R1, 2) and (P1, R1, 5)"
+        },
+        {
+          "id": "B",
+          "text": "Three rows (P1, R1, 2), (P1, R1, 5) and (P2, R2, 6)"
+        },
+        {
+          "id": "C",
+          "text": "One row (P1, R1, 2)"
+        },
+        {
+          "id": "D",
+          "text": "Zero rows"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the concept hierarchies as shown in the figure.\nWhich of the following options denotes the total number of possible data cuboids\nfrom these concept hierarchies?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5591,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 3"
+        },
+        {
+          "id": "B",
+          "text": "2 3"
+        },
+        {
+          "id": "C",
+          "text": "2!"
+        },
+        {
+          "id": "D",
+          "text": "4!"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let 𝑋 and 𝑌 be two independent random variables. 𝑋 follows 𝐵𝑒𝑟𝑛𝑜𝑢𝑙𝑙𝑖(𝑝 = 0.3)\ndistribution and 𝑌 follows 𝑁𝑜𝑟𝑚𝑎𝑙(𝜇 = 0, 𝜎 2 = 100) distribution.\nWhich of the following options is the variance of (2𝑋 − 1)𝑌 ?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4881,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "90"
+        },
+        {
+          "id": "C",
+          "text": "49"
+        },
+        {
+          "id": "D",
+          "text": "21 Let"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝑛 𝑒 −𝑛 𝑛 𝑘\n𝐿 = lim ∑\n𝑛→∞ 𝑘!\n𝑘=0\nWhich of the following is the value of 𝐿 ?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4801,
+        "yEnd": 0.8104,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "1.0"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "𝑒 −1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-da-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider that 20 stories of Author X and 10 stories of Author Y were kept together\nwithout mentioning the names of the authors. A classifier was then asked to\npredict the author ( X or Y ) of each of these stories. Let, out of X ’s stories, 6 were\nclassified as that of Y . On the other hand, out of Y ’s stories, 2 were classified as\nthat of X .\nConsidering X and Y as two classes, which of the following statements is/are true?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5014,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Accuracy of the classifier is 11/15."
+        },
+        {
+          "id": "B",
+          "text": "Precision of Class X is higher than the Precision of Class Y ."
+        },
+        {
+          "id": "C",
+          "text": "Recall of Class X is higher than the Recall of Class Y ."
+        },
+        {
+          "id": "D",
+          "text": "Accuracy of the classifier is 14/15."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let 𝑃(𝑥) be a predicate.\nWhich of the following statements is/are NOT valid in first-order logic?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5317,
+        "yEnd": 0.8261,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∀𝑥 𝑃(𝑥) ⇒ ∃𝑥 𝑃(𝑥)"
+        },
+        {
+          "id": "B",
+          "text": "∃𝑥 𝑃(𝑥) ⇒ ∀𝑥 𝑃(𝑥)"
+        },
+        {
+          "id": "C",
+          "text": "∃𝑥 𝑃(𝑥) ⇔ ∀𝑥 𝑃(𝑥)"
+        },
+        {
+          "id": "D",
+          "text": "∀𝑥 𝑃(𝑥) ⇒ ∃𝑥 ¬𝑃(𝑥)"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the problem of sorting the given array in ascending order:\nP = [1, 2, 3, 5, 4]\nConsider two sorting algorithms Bubble Sort (BS) and Insertion Sort (IS).\nLet N1 be the total number of comparisons done by BS on the elements of P and\nN2 be the total number of comparisons done by IS on the elements of P .\nWhich of the following options is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5339,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "N1 = 10, N2 = 4"
+        },
+        {
+          "id": "B",
+          "text": "N1 > N2"
+        },
+        {
+          "id": "C",
+          "text": "IS on P will perform only one swap"
+        },
+        {
+          "id": "D",
+          "text": "Both BS and IS on P will make at least one unnecessary comparison (i.e., comparing elements that are already in correct order)"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the given Python program.\ndef outer():\nx = []\ndef inner(val):\nx.append(val)\nreturn x\nreturn inner\nf1 = outer()\nf2 = outer()\nprint(f1(10)) # Line P\nprint(f1(20)) # Line Q\nprint(f2(30)) # Line R\nprint(f1(40)) # Line S\nWhich of the following options is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6224,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "f1 and f2 share the same list x"
+        },
+        {
+          "id": "B",
+          "text": "Output of Line Q is [10, 20]"
+        },
+        {
+          "id": "C",
+          "text": "Output of Line R is [10, 20, 30]"
+        },
+        {
+          "id": "D",
+          "text": "Output of Line S is [10, 20, 40]"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider a table Employee(EmpID, TeamID) , where the column EmpID (ID of\nan employee) is the primary key. The column TeamID denotes the team ID of the\nteam of which the employee is a member. TeamID is a NOT NULL column.\nWe want to display the size of the team (denoted as TeamSize ) in which each\nemployee is a member by using SQL. As an example, the desired output for the\ngiven Employee table is also shown in tabular form.\nWhich of the following is/are correct?\nEmployee Output\nEmpID TeamID EmpID TeamSize\n1 8 1 3\n2 8 2 3\n3 8 3 3\n4 7 4 2\n5 7 5 2\n6 9 6 1",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.822,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "SELECT E.EmpID, B.TeamSize FROM Employee AS E, (SELECT TeamID, COUNT(TeamID) AS TeamSize FROM Employee GROUP BY TeamID) AS B WHERE E.TeamID = B.TeamID"
+        },
+        {
+          "id": "B",
+          "text": "SELECT A.EmpID, COUNT(B.TeamID) AS TeamSize FROM Employee AS A, Employee AS B WHERE A.TeamID = B.TeamID AND A.EmpID = B.EmpID GROUP BY A.EmpID"
+        },
+        {
+          "id": "C",
+          "text": "SELECT B.EmpID, B.TeamSize FROM (SELECT EmpID, COUNT(TeamID) AS TeamSize FROM Employee GROUP BY EmpID) AS B"
+        },
+        {
+          "id": "D",
+          "text": "SELECT A.EmpID, B.TeamSize FROM Employee AS A, (SELECT COUNT(TeamID) AS TeamSize FROM Employee GROUP BY TeamID) AS B WHERE A.TeamID = B.TeamID"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let 𝑀 = (𝐼 𝑛 − 1 𝟏𝟏 𝑇 ) be a matrix, where 𝟏 = (1,1,1, … ,1) 𝑇 ∈ ℝ 𝑛 and 𝐼 is the\n𝑛 𝑛\nidentity matrix of order 𝑛 .\nWhich of the following options is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1132,
+        "yEnd": 0.4583,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑀 𝑇 = 𝑀"
+        },
+        {
+          "id": "B",
+          "text": "𝑀 2 = 𝐼 𝑛"
+        },
+        {
+          "id": "C",
+          "text": "𝑇𝑟𝑎𝑐𝑒(𝑀) = 𝑛"
+        },
+        {
+          "id": "D",
+          "text": "𝑀 is a projection matrix"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let 𝑋 1 , 𝑋 2 , … . , 𝑋 𝑛 be 𝑛 independent random variables. Each of the random\nvariables follows 𝑁𝑜𝑟𝑚𝑎𝑙(𝜇 = 0, 𝜎 2 = 1) distribution. Define 𝑋̅ = 1 ∑ 𝑛 𝑋\n.\n𝑛 𝑖=1 𝑖\nWhich of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4887,
+        "yEnd": 0.8151,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∑ 𝑛 𝑖=1 𝑋 𝑖 2 follows Chi-square distribution with 𝑛 degrees of freedom."
+        },
+        {
+          "id": "B",
+          "text": "∑ 𝑛 𝑖=1 (𝑋 𝑖 − 𝑋̅) 2 follows Chi-square distribution with (𝑛 − 1) degrees of freedom."
+        },
+        {
+          "id": "C",
+          "text": "𝑋 1 2 + 𝑋 𝑛 2 follows exponential distribution with mean 2 ."
+        },
+        {
+          "id": "D",
+          "text": "(√𝑛 𝑋̅) 2 follows Chi-square distribution with 2 degrees of freedom."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let 𝑋 be a discrete valued random variable with cumulative distribution function\n𝐹(𝑥).\nWhich of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5426,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐹(𝑥) is always a positive function."
+        },
+        {
+          "id": "B",
+          "text": "𝐹(𝑥) is a non-decreasing function."
+        },
+        {
+          "id": "C",
+          "text": "𝐹(𝑥) has jump discontinuity."
+        },
+        {
+          "id": "D",
+          "text": "𝐹(𝑥) is a left continuous function."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider that Linear Ridge Regression is being used to learn a prediction function\n𝑦 𝑝𝑟𝑒𝑑 = 𝑤 𝑇 𝑥 , where 𝑤, 𝑥 ∈ ℝ 2 and Mean Absolute Error (MAE) is used to\nmeasure the prediction error. A weight of 0.20 is associated with the regularizer.\nAt an intermediate step of the training process, assume that the parameter 𝑤 =\n[−3.00, 4.00] 𝑇 . In the next step, for the input 𝑥 = [1.00, 2.00] 𝑇 , the predicted\nvalue of 𝑦 is noted. Let the relation between 𝑥 = [𝑥 1 , 𝑥 2 ] 𝑇 and the true value of 𝑦\nbe 𝑦 𝑡𝑟𝑢𝑒 = 𝑥 1 + 𝑥 2 .\nThe value of the overall regularized loss function for this instance is _______ .\n(Rounded off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6649,
+        "yEnd": 0.8646,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 6.9,
+        "max": 7.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a fully-connected feed-forward multi-layer perceptron. It has 30 neurons\nin the input layer, followed by two hidden layers and an output layer. The first\nhidden layer has 4 neurons and the second hidden layer has 3 neurons. The output\nlayer has only one neuron. Assume that no bias parameters are used.\nThe number of learnable parameters in the multi-layer perceptron is __________ .\n(Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2619,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 135,
+        "max": 135
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A clinic specializes in testing for a disease D . The result of the test can be either\npositive or negative.\nA study revealed that if a person suffers from the disease D , the test result in that\nclinic comes out positive 80% of the time, and negative 20% of the time. If a\nperson is not suffering from the disease D , the test comes out positive 10% of the\ntime and negative 90% of the time. It is also known that among the general\npopulation, the disease D occurs in 30% of the individuals.\nIf a person tests positive for D in that clinic, the probability that he/she actually\nsuffers from the disease D is __________ . (Rounded off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2696,
+        "yEnd": 0.4842,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.76,
+        "max": 0.78
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the given Python program.\ndef fun(L, i=0):\nif i >= len(L)-1:\nreturn 0\nif L[i] > L[i+1]:\nL[i+1], L[i] = L[i], L[i+1]\nreturn 1+fun(L, i+1)\nelse:\nreturn fun(L, i+1)\ndata = [5, 3, 4, 1, 2]\ncount = 0\nfor _ in range(len(data)):\ncount += fun(data)\nprint(count)\nThe output of the program is __________ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4918,
+        "yEnd": 0.8187,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let there be two relations 𝑋 and 𝑌 as shown. 𝑋 has three columns 𝑃 , 𝑄 and 𝑅 . 𝑌\nhas two columns 𝑃 and 𝑆 .\n𝑋 𝑌\n𝑃 𝑄 𝑅 𝑃 𝑆\nP1 Q1 R1 P1 10\nP2 Q2 R2 P1 15\nP3 Q3 R2 P2 20\nP3 1\nConsider that the following tuple relational calculus expression is evaluated.\n{𝑡|𝑡 ∈ 𝑋 ⋀ ∃𝑧 ∈ 𝑋(𝑡[𝑃] = 𝑧[𝑃]) ⋀ ∃𝑚 ∈ 𝑌 (𝑚[𝑃] = 𝑡[𝑃] ⋀ 𝑚[𝑆] > 1)}\nThe number of tuples that will be returned is __________ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.417,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let Account be a relation as shown.\nAccount\nAccNo Balance\nA1 5000\nA2 5000\nA3 10000\nA4 15000\nA5 18000\nConsider the given SQL query.\nSELECT AccNo FROM Account AS A\nWHERE (SELECT COUNT(*) FROM Account AS B\nWHERE A.Balance < B.Balance) >= (SELECT COUNT(*)\nFROM Account AS C WHERE A.Balance > C.Balance)\nThe number of rows returned by the SQL query is __________ . (Answer in\ninteger )",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4246,
+        "yEnd": 0.7728,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider an ER model with the entities E1(A 11 ,A 12 ,A 13 ) and E2(A 21 ,A 22 ,A 23 ) ,\nwhere, A 11 , A 12 , A 13 are the attributes of E1 , and A 21 , A 22 , A 23 are the attributes of\nE2 . Let A 22 be a multi-valued attribute. A 11 and A 21 are the primary keys of E1 and\nE2, respectively.\nLet R12 be a many-to-many relationship between E1 and E2 . Participation of both\nE1 and E2 in R12 is total.\nThe minimum number of relations required to convert the ER model into\nrelational model (assuming there is no other functional dependency) where each\nrelation is in third normal form (3NF) is __________ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3136,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a given data set {𝑥 1 , 𝑥 2 , … . , 𝑥 𝑛 } , where 𝑛 = 100 , it is known that\n1 𝑛 𝑛\n∑ ∑(𝑥 𝑖 − 𝑥 𝑗 ) 2 = 99\n2000\n𝑖=1 𝑗=1\nLet us denote 𝑥̅ = 1 ∑ 𝑛 𝑥\n𝑛 𝑖=1 𝑖\nThe value of 1 ∑ 𝑛 (𝑥 2\n− 𝑥̅) is __________ . (Answer in integer )\n99 𝑖=1 𝑖",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3212,
+        "yEnd": 0.5004,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let 𝑋 be a random variable that follows 𝑈𝑛𝑖𝑓𝑜𝑟𝑚(−1,1) distribution. The\nconditional distribution of the random variable 𝑌 given 𝑋 = 𝑥 is the\n𝑈𝑛𝑖𝑓𝑜𝑟𝑚(𝑥 2 − 0.1, 𝑥 2 + 0.1) distribution.\nThe value of 𝑐𝑜𝑟𝑟𝑒𝑙𝑎𝑡𝑖𝑜𝑛(𝑋, 𝑌) is __________ . (Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5063,
+        "yEnd": 0.6091,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let 𝐴 5×5 be a matrix such that each of its elements follows 𝐵𝑒𝑟𝑛𝑜𝑢𝑙𝑙𝑖(𝑝 = 0.50)\ndistribution independently.\nThe probability that the row-sum of the second row and the column-sum of the\nthird column are both equal to 3 is ________ . (Rounded off to two decimal\nplaces)",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6167,
+        "yEnd": 0.7347,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.08,
+        "max": 0.12
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-da-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let 𝐴 = (𝐼\n1 𝟏𝟏 𝑇 ) be a matrix, where 𝟏 = (1,1,1, … ,1) 𝑇 ∈ ℝ 𝑛 and 𝐼 is the\n𝑛 −\n𝑛 𝑛\nidentity matrix of order 𝑛 .\nThe value of max 𝑥 𝑇 𝐴𝑥 , where 𝑆 = {𝑥 ∈ ℝ 𝑛 | 𝑥 𝑇 𝑥 = 1} , is __________ .\n𝑆\n(Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7424,
+        "yEnd": 0.8558,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::DA",
+    "contentHash": "4adb2f713433ec93748ff96bc04891dc10d877e8e4fb5fe7797e36ba87f298f3",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:29:29.433Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 98
+  }
+}

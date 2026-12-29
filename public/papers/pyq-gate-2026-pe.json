@@ -1,0 +1,2292 @@
+{
+  "id": "pyq-gate-2026-pe",
+  "title": "GATE 2026 — PE",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565662882,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-pe-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Expedite, Hasten, Hurry, __________\nFill the blank by choosing a word with a meaning similar to that of the words\ngiven above.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4767,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Accelerate"
+        },
+        {
+          "id": "B",
+          "text": "Retard"
+        },
+        {
+          "id": "C",
+          "text": "Provide"
+        },
+        {
+          "id": "D",
+          "text": "Disable"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A black square PQRS has been cut into two parts. One part of it is shown in\nPanel I. Which one of the shapes in Panel II is the other part?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7224,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i)"
+        },
+        {
+          "id": "B",
+          "text": "(ii)"
+        },
+        {
+          "id": "C",
+          "text": "(iii)"
+        },
+        {
+          "id": "D",
+          "text": "(iv)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A day can only be cloudy or sunny. The probability of a day being cloudy is 0.5,\nindependent of the condition on other days. What is the probability that in any\ngiven four days, there will be three cloudy days and one sunny day?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4387,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "2/3"
+        },
+        {
+          "id": "D",
+          "text": "3/8"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The values of Stock A and Stock B on a particular day are Rs. 50 and Rs. 80,\nrespectively. An investor invests Rs. 100 in Stock A and Rs. 80 in Stock B. He\nsells all the stocks the next day when the value of Stock A is Rs. 55 and Stock B\nis Rs. 70. The profit made by the investor is Rs. ________",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4508,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘When it is raining, peacocks dance.’\nBased only on this sentence, which one of the following options is necessarily\ntrue?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4813,
+        "yEnd": 0.7899,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Peacocks dance only when it is raining."
+        },
+        {
+          "id": "B",
+          "text": "When peacocks dance, it is raining."
+        },
+        {
+          "id": "C",
+          "text": "When peacocks are not dancing, it is not raining."
+        },
+        {
+          "id": "D",
+          "text": "When it is not raining, peacocks do not dance."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Water : P :: Food : Q\nChoose the P and Q combination from the options below to form a meaningful\nanalogy.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4495,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P = Thirst; Q = Hunger"
+        },
+        {
+          "id": "B",
+          "text": "P = Drink; Q = Hunger"
+        },
+        {
+          "id": "C",
+          "text": "P = Thirst; Q = Satiated"
+        },
+        {
+          "id": "D",
+          "text": "P = Wet; Q = Critic"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two tiles are missing in Panel I. Which one of the options in Panel II is the\nappropriate choice for the missing tiles?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7899,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i)"
+        },
+        {
+          "id": "B",
+          "text": "(ii)"
+        },
+        {
+          "id": "C",
+          "text": "(iii)"
+        },
+        {
+          "id": "D",
+          "text": "(iv)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Figures (i) and (ii) represent intercity highway systems. The black dots represent\ncities and the line segments between them represent intercity highways.\nA salesperson needs to make a trip. She needs to start from a city, visit each of the\nremaining cities exactly once, and finally return to the same city from which she\nstarted.\nWhich one of the following options is then true?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.702,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Such a trip is possible for (i), but not for (ii)."
+        },
+        {
+          "id": "B",
+          "text": "Such a trip is possible for (ii), but not for (i)."
+        },
+        {
+          "id": "C",
+          "text": "Such a trip is possible for both (i) and (ii)."
+        },
+        {
+          "id": "D",
+          "text": "Such a trip is possible neither for (i) nor for (ii)."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The figure in Panel I below is a grid of cells with four rows and four columns.\nThe numbers on the top and on the left represent the number of cells that are to\nbe shaded in that column and row, respectively. Which one of the options shown\nin Panel II below represents the grid shaded correctly?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7778,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i)"
+        },
+        {
+          "id": "B",
+          "text": "(ii)"
+        },
+        {
+          "id": "C",
+          "text": "(iii)"
+        },
+        {
+          "id": "D",
+          "text": "(iv)"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An unbiased six-faced dice whose faces are marked with numbers 1, 2, 3, 4, 5,\nand 6 is rolled twice in succession and the number on the top face is recorded\neach time. The probability that the sum of the two recorded numbers is a prime\nnumber is ________",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1951,
+        "yEnd": 0.5727,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3 36"
+        },
+        {
+          "id": "B",
+          "text": "13 36"
+        },
+        {
+          "id": "C",
+          "text": "15 36"
+        },
+        {
+          "id": "D",
+          "text": "19 36"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two identical cubic dice are rolled simultaneously. Which of the following is the\nprobability that at least one of the face values of the two dice is greater than 3?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1337,
+        "yEnd": 0.487,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 2"
+        },
+        {
+          "id": "B",
+          "text": "3 4"
+        },
+        {
+          "id": "C",
+          "text": "1 4"
+        },
+        {
+          "id": "D",
+          "text": "3 8"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following options is\nmatrix?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.425,
+        "yStart": 0.1136,
+        "yEnd": 0.4903,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " = 1, 1, 1"
+        },
+        {
+          "id": "B",
+          "text": " = 8, 5, 7"
+        },
+        {
+          "id": "C",
+          "text": " = 0, 0, 0"
+        },
+        {
+          "id": "D",
+          "text": " = 40, 1, 35"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "4 4\nFor a given matrix A = [ 0 4 ] , and A T representing its transpose, which of the\n−4 4\nfollowing options is the CORRECT representation of A T A ?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1052,
+        "yEnd": 0.5203,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[ 4 0 ] 0 −4"
+        },
+        {
+          "id": "B",
+          "text": "[ 32 0 ] 0 48"
+        },
+        {
+          "id": "C",
+          "text": "32 0 [ 0 0 ] 0 48"
+        },
+        {
+          "id": "D",
+          "text": "4 0 [ 0 0 ] 0 −4"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given two vectors U⃗⃗ and V⃗⃗ , which of the following options is CORRECT for the\nexpansion of divergence,  · ( U⃗⃗ + V⃗⃗ ) ?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1102,
+        "yEnd": 0.4783,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " U⃗⃗ +  V⃗⃗"
+        },
+        {
+          "id": "B",
+          "text": " U⃗⃗   V⃗⃗"
+        },
+        {
+          "id": "C",
+          "text": " · U⃗⃗ +  · V⃗⃗"
+        },
+        {
+          "id": "D",
+          "text": " · U⃗⃗   · V⃗⃗"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following is the basic mechanism of hydrocyclones and centrifuges\nused for solids control in a drilling operation?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5056,
+        "yEnd": 0.7928,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Screening"
+        },
+        {
+          "id": "B",
+          "text": "Forced settling"
+        },
+        {
+          "id": "C",
+          "text": "Chemical flocculation"
+        },
+        {
+          "id": "D",
+          "text": "Dilution"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following is the role of stabilizer subs in the rotary drilling process?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.3979,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "To prevent the drill-string from falling into the wellbore"
+        },
+        {
+          "id": "B",
+          "text": "To keep casing equidistant from the wellbore wall"
+        },
+        {
+          "id": "C",
+          "text": "To assist in keeping the drill collars centralized"
+        },
+        {
+          "id": "D",
+          "text": "To isolate the wellbore fluid from the subsurface formations"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a single-phase dry gas reservoir having a well producing only dry gas, E\nrepresents gas expansion factor and B g represents gas formation volume factor.\nWhich of the following options is CORRECT ?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4245,
+        "yEnd": 0.8159,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 E ∝ B g"
+        },
+        {
+          "id": "B",
+          "text": "E ∝ B g"
+        },
+        {
+          "id": "C",
+          "text": "E ∝ B 2 g"
+        },
+        {
+          "id": "D",
+          "text": "E ∝ B 3 g"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the correct option by matching the entries in\nin Group Y .\nGroup X\n(P) Gas hydrate\n(Q) Oil shale\n(R) Coal bed methane\n(S) Shale oil",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.46,
+        "yStart": 0.1066,
+        "yEnd": 0.6328,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – IV; Q – III; R – I; S – II"
+        },
+        {
+          "id": "B",
+          "text": "P – I; Q – II; R – IV; S – III"
+        },
+        {
+          "id": "C",
+          "text": "P – IV; Q – II; R – I; S – III"
+        },
+        {
+          "id": "D",
+          "text": "P – I; Q – III; R – IV; S – II"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following statements is NOT CORRECT in the context of offshore\noperational environment?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.4167,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The motion of ocean’s surface can be due to energy transfer from wind to water."
+        },
+        {
+          "id": "B",
+          "text": "Lunar tides are caused by the moon."
+        },
+        {
+          "id": "C",
+          "text": "Solar tides are caused by the sun."
+        },
+        {
+          "id": "D",
+          "text": "The motion of ocean’s surface can be due to energy transfer from water to wind."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following has the most proppant carrying capacity during hydraulic\nfracturing process?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4436,
+        "yEnd": 0.7308,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pentane"
+        },
+        {
+          "id": "B",
+          "text": "Cross-linked gel"
+        },
+        {
+          "id": "C",
+          "text": "Slickwater"
+        },
+        {
+          "id": "D",
+          "text": "Untreated formation brine"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A circular shaped reservoir has external radius of r e . A well of radius r w lies in the\ncentre of the reservoir. The part of the reservoir around the wellbore up to a radius\nof r s is damaged, where r w < r s < r e . Formation damage causes additional pressure\ndrop  P(r) that varies with radial distance r.\nWhich of the following is TRUE about the additional pressure drop at the radial\nlocation, r s due to formation damage?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.106,
+        "yEnd": 0.5538,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " P(r s ) =  P(r w )"
+        },
+        {
+          "id": "B",
+          "text": " P(r s ) = 0"
+        },
+        {
+          "id": "C",
+          "text": " P(r s ) = 2  P(r w )"
+        },
+        {
+          "id": "D",
+          "text": " P(r s ) = 4  P(r w )"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a drawdown test, P D , t D , and C D are dimensionless pressure, dimensionless\ntime, and dimensionless wellbore storage coefficient, respectively. In the early time\nof a drawdown test, fluid flow results from wellbore unloading.\nFor this period, which of the following is the CORRECT representation of the\nrelationship among these parameters?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1069,
+        "yEnd": 0.5329,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "t D = P D C D"
+        },
+        {
+          "id": "B",
+          "text": "C D = P D t D"
+        },
+        {
+          "id": "C",
+          "text": "P D = t D C D"
+        },
+        {
+          "id": "D",
+          "text": "t D = P D + C D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pe-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are conventional Enhanced Oil Recovery method(s)?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5599,
+        "yEnd": 0.8255,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Water flooding"
+        },
+        {
+          "id": "B",
+          "text": "In-Situ combustion"
+        },
+        {
+          "id": "C",
+          "text": "Surfactant flooding"
+        },
+        {
+          "id": "D",
+          "text": "Steam flooding"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following improve(s) the productivity index of a vertical well in an\noil reservoir?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.432,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hydraulic fracturing"
+        },
+        {
+          "id": "B",
+          "text": "Increasing the perforation length"
+        },
+        {
+          "id": "C",
+          "text": "Increasing the skin factor"
+        },
+        {
+          "id": "D",
+          "text": "Reducing the oil viscosity by steam injection"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following methods is/are used to separate water from crude oil-water\nemulsion?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4743,
+        "yEnd": 0.7614,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Heating"
+        },
+        {
+          "id": "B",
+          "text": "Centrifugation"
+        },
+        {
+          "id": "C",
+          "text": "Addition of interfacial tension reducing agents"
+        },
+        {
+          "id": "D",
+          "text": "Electrostatic coalescence"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements is/are CORRECT about the water injection\nwell platforms?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.4167,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "These are meant for injection of gas through the injection well."
+        },
+        {
+          "id": "B",
+          "text": "Metering devices are not required to determine injection rate of injection wells."
+        },
+        {
+          "id": "C",
+          "text": "Metering devices are required to determine injection rate of injection wells."
+        },
+        {
+          "id": "D",
+          "text": "Firefighting and life-saving equipment should be present on the platform."
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following options is/are representing the rheological behavior of a\nconventional drilling fluid?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4436,
+        "yEnd": 0.7308,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatant"
+        },
+        {
+          "id": "B",
+          "text": "Pseudoplastic"
+        },
+        {
+          "id": "C",
+          "text": "Thixotropic"
+        },
+        {
+          "id": "D",
+          "text": "Rheopectic"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Pressure (p) as function of radius (r) and time (t) can be found from the analytical\nsolution of radial diffusivity equation for homogenous and isotropic reservoir\nfollowing Darcy law.\n∂p\nFor this solution, if is treated as constant, which of the following correctly\n∂t\ndescribe(s) the state(s) of pressure change?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.5175,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Transient"
+        },
+        {
+          "id": "B",
+          "text": "Pseudo-steady"
+        },
+        {
+          "id": "C",
+          "text": "Steady"
+        },
+        {
+          "id": "D",
+          "text": "Unsteady"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements is/are CORRECT about the floating production,\nstorage, and offloading systems (FPSOs)?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5444,
+        "yEnd": 0.8315,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Existing tankers cannot be converted into FPSOs."
+        },
+        {
+          "id": "B",
+          "text": "FPSOs can be selected in the absence of any pipeline infrastructure."
+        },
+        {
+          "id": "C",
+          "text": "FPSOs cannot process the produced fluids."
+        },
+        {
+          "id": "D",
+          "text": "FPSOs can be used for the storage of produced crude oil."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For a radioactive material, if N is the number of nuclei present at time t, and λ is\ndecay constant, then which of the following is/are CORRECT representation(s)\nof the rate of decay?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1068,
+        "yEnd": 0.5153,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "− dN = λN 2 dt"
+        },
+        {
+          "id": "B",
+          "text": "− dN = λN dt"
+        },
+        {
+          "id": "C",
+          "text": "− dN = λ dt N 2"
+        },
+        {
+          "id": "D",
+          "text": "− dN = λ dt N"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following logging methods is/are NOT used for investigation in\nCement Bond Logging (CBL)?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5405,
+        "yEnd": 0.8277,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gamma ray"
+        },
+        {
+          "id": "B",
+          "text": "Neutron"
+        },
+        {
+          "id": "C",
+          "text": "Electrical"
+        },
+        {
+          "id": "D",
+          "text": "Acoustic wave"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The solution of the given expression is _______. ( Answer in integer )\nsin(cos(x)) − cos(x)\nlim\nx→π/2 ( π\n2 − x)",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2239,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A circular reservoir with a well in the centre is producing oil at constant rate under\npseudo steady state. The rate of pressure change measured at the wellbore is\n1.0 psi/day. Pressure at the external radius of the reservoir at a certain time was\n3500 psi. After 500 days, the pressure (in psi) at the external radius will be\n__________. ( Answer in integer )\n3",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2266,
+        "yEnd": 0.3776,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3000,
+        "max": 3000
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "When 92 ml of distilled water (density = 1.0 g/cm ) is mixed with 23 grams of\nNaCl salt, the density of the resultant brine solution is 1.15 g/cm 3 .\nThe volume of the brine solution (in ml) is _________. ( Rounded off to one decimal\nplace )",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3642,
+        "yEnd": 0.4882,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 95,
+        "max": 105
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An oil has a density of 50 lbm/ft\n3 at Standard Temperature and Pressure (STP)\nconditions.\nThe density of the oil (in o API ) is ________. ( Rounded off to one decimal place )\n[Given: water density is 62.4 lbm/ft 3 at STP]",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4927,
+        "yEnd": 0.6297,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 40,
+        "max": 50
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following is the correct representation of the given expression?\n(1 + i) 8\n(1 − i) 6",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.605,
+        "yStart": 0.1407,
+        "yEnd": 0.5031,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 e −i π 2"
+        },
+        {
+          "id": "B",
+          "text": "-1"
+        },
+        {
+          "id": "C",
+          "text": "2 e i π 2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The values of a function f(x) at three different x are given as:\nf(0.90) = 7.75\nf(1.00) = 9.00\nf(1.10) = 10.35\nUsing the central difference approximation method, which of the following is the\nCORRECT estimate of first differential, f ′ (1.00) and second differential,\nf ′ ′(1.00) , respectively?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.106,
+        "yEnd": 0.5725,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10.00 and 13.00"
+        },
+        {
+          "id": "B",
+          "text": "13.00 and 10.00"
+        },
+        {
+          "id": "C",
+          "text": "10.00 and 10.00"
+        },
+        {
+          "id": "D",
+          "text": "13.00 and 13.00"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a random continuous variable",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.505,
+        "yStart": 0.1116,
+        "yEnd": 0.5232,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "d f(x) dx"
+        },
+        {
+          "id": "B",
+          "text": "d 2 f(x) dx 2"
+        },
+        {
+          "id": "C",
+          "text": "∫ f(x)dx"
+        },
+        {
+          "id": "D",
+          "text": "1 ∫ dx f(x)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the CORRECT match of the sedimentary rocks in GROUP X with their\nprocesses/mechanisms of formation in GROUP Y.\nGROUP X GROUP Y\n(P) Evaporite (I) Physical process mainly consisting of\nlithification or cementation of deposition\n(Q) Sandstone (II) Chemical process and depositions by\nmarine living organisms\n(R) Limestone (III) Anaerobic deposition of organic\nmaterials in mud bed\n(S) Siltstones (IV) Evaporation and precipitations of\nmarine water",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.7253,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - IV; Q - I; R - II; S - III"
+        },
+        {
+          "id": "B",
+          "text": "P - II; Q - IV; R - I; S - III"
+        },
+        {
+          "id": "C",
+          "text": "P - II; Q - III; R - IV; S - I"
+        },
+        {
+          "id": "D",
+          "text": "P - IV; Q - III; R - I; S - II"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following “logging methods” in a borehole will provide the highest\ndepth of investigation for a given marine formation?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.3938,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Neutron"
+        },
+        {
+          "id": "B",
+          "text": "Sonic"
+        },
+        {
+          "id": "C",
+          "text": "Density"
+        },
+        {
+          "id": "D",
+          "text": "Resistivity"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the CORRECT match of the fire detection systems in GROUP X with\ntheir corresponding working mechanisms in GROUP Y .\nGROUP X GROUP Y\n(P) Fusible plug loops (I) Detects rise in temperature caused by fire and\nvisible/invisible particles of combustion.\n(Q) Thermal and smoke (II) Functions based on drop in pressure that\ndetection system activates fire shutdown.\n(R) Gas detection system (III) Detects flammables.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.658,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-I; Q-II; R-III"
+        },
+        {
+          "id": "B",
+          "text": "P-II; Q-I; R-III"
+        },
+        {
+          "id": "C",
+          "text": "P-III; Q-I; R-II"
+        },
+        {
+          "id": "D",
+          "text": "P-II; Q-III; R-I"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The sectional view of three different damaged regions (marked as P, Q and R) near\nthe vicinity of a perforation is shown in the figure.\nChoose the correct option by matching the entries in GROUP X with corresponding\nterms in GROUP Y .\nGROUP X GROUP Y\nP (I) Grain fracturing\nQ (II) Charge and core debris\nR (III) Compacted pulverized zone",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.8428,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – I; Q – II; R – III"
+        },
+        {
+          "id": "B",
+          "text": "P – II; Q – III; R – I"
+        },
+        {
+          "id": "C",
+          "text": "P – I; Q – III; R – II"
+        },
+        {
+          "id": "D",
+          "text": "P – II; Q – I; R – III"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Real gas pseudo pressure is used to derive diffusivity equation for highly\ncompressible fluid for which viscosity (  ) and gas compressibility factor ( z ) are\nfunctions of pressure ( p ). Which of the following represents the partial derivative\nof the real gas pseudo pressure with respect to time ( t )?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.551,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2p ∂p μZ ∂t"
+        },
+        {
+          "id": "B",
+          "text": "p 2 ∂p 2μZ ∂t"
+        },
+        {
+          "id": "C",
+          "text": "μZ ∂p 2p ∂t"
+        },
+        {
+          "id": "D",
+          "text": "2μZ ∂p p 2 ∂t"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Stokes’ law is used to calculate the settling rate in the drilling fluid for two batches\n(P and Q) of barite. The particle (spherical) size of barite from batch P is 75  m and\nthat for batch Q is 25  m. The particle settling rate in the drilling fluid for the batch\nP is ________ times that for the batch Q.",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.4691,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Four"
+        },
+        {
+          "id": "B",
+          "text": "Nine"
+        },
+        {
+          "id": "C",
+          "text": "Two"
+        },
+        {
+          "id": "D",
+          "text": "One"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pe-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following approaches is/are used to get the response of Formation\nMicro Scanner (FMS) log?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4959,
+        "yEnd": 0.7832,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Optical"
+        },
+        {
+          "id": "B",
+          "text": "Electrical"
+        },
+        {
+          "id": "C",
+          "text": "Thermal"
+        },
+        {
+          "id": "D",
+          "text": "Nuclear"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following conditions is/are inferred using cross plots of neutron\nporosity  N and density porosity  D ?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.4319,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gas zone"
+        },
+        {
+          "id": "B",
+          "text": "Shale distribution"
+        },
+        {
+          "id": "C",
+          "text": "Water zone"
+        },
+        {
+          "id": "D",
+          "text": "Oil zone"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are obtained using a core sample?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4623,
+        "yEnd": 0.7241,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Porosity"
+        },
+        {
+          "id": "B",
+          "text": "Pore size distributions"
+        },
+        {
+          "id": "C",
+          "text": "Absolute permeability"
+        },
+        {
+          "id": "D",
+          "text": "Reservoir boundary"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Pressure change and derivative type curves (Bourdet type curves) are used in the\nwell test analysis. Which of the following statements is/are CORRECT about these\ntype curves?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.4526,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "These curves are on Log-Log plot."
+        },
+        {
+          "id": "B",
+          "text": "Horizontal axis is for dimensionless time t D ."
+        },
+        {
+          "id": "C",
+          "text": "All derivative type curves merge in the middle time region."
+        },
+        {
+          "id": "D",
+          "text": "Vertical axis is for dimensionless pressure P D only."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are objective(s) of a safety system in offshore production\nplatforms?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4791,
+        "yEnd": 0.7663,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "To prevent leak or overflow of hydrocarbons."
+        },
+        {
+          "id": "B",
+          "text": "To prevent ignition of hydrocarbons released on the platform."
+        },
+        {
+          "id": "C",
+          "text": "To prevent water coning in the reservoir."
+        },
+        {
+          "id": "D",
+          "text": "To prevent gas coning in the reservoir."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A wellbore has true vertical depth (TVD) of 10000 ft. The pore pressure of the\nformation fluid in the permeable stratum at the bottom of the wellbore is 6500 psig.\nWhich of the following is/are the acceptable average static mud density value(s) (in\nlbm/gal) to prevent the flow of the formation fluid from the permeable stratum to\nthe wellbore?\n[Given: 1 lbm/gal mud is equivalent to 0.052 psi/ft]",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.5308,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13.8"
+        },
+        {
+          "id": "B",
+          "text": "11.3"
+        },
+        {
+          "id": "C",
+          "text": "11.8"
+        },
+        {
+          "id": "D",
+          "text": "13.2"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements is/are CORRECT about the skin factor?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5592,
+        "yEnd": 0.8248,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Successful hydraulic fracturing increases the skin factor."
+        },
+        {
+          "id": "B",
+          "text": "Successful hydraulic fracturing decreases the skin factor."
+        },
+        {
+          "id": "C",
+          "text": "Formation damage near wellbore increases the skin factor."
+        },
+        {
+          "id": "D",
+          "text": "Formation damage near wellbore decreases the skin factor."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a vector function F⃗ = (y − z + 2)î + (yz + 8)ĵ − xzk̂, on\nthe surface (S) in the XY plane at z = 0 (as shown in the figure). Considering\nStokes’ theorem for space, the ABSOLUTE value of surface integral\n∬ S (  F⃗ ). n̂ dS is ________. ( Answer in integer )\n(Consider î, ĵ, k̂ , and n̂ as unit vectors)",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1102,
+        "yEnd": 0.5558,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 16,
+        "max": 16
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a given reservoir of porosity,  = 0.1 , the water saturation is equal to the\nirreducible water saturation. The BVI (Bulk Volume Irreducible) water saturation\nwas estimated as 0.04 using NMR (Nuclear Magnetic Resonance) log. The\npermeability, k in mD is estimated using the relation:\n2\nk = 10 4  4 ( FFI ) , where FFI is the Free Fluid Index. Based on this\n − FFI\ninformation, the permeability (in mD) is _______. ( Rounded off to two decimal\nplaces )",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5852,
+        "yEnd": 0.8107,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.1,
+        "max": 2.4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The Inflow Performance Relationship (IPR) for a vertical well in a single-phase oil\nreservoir was found to be linear. The flowing bottomhole pressures are 4000 psi and\n1000 psi at oil flow rates of 200 STB/day and 600 STB/day, respectively.\nAt the flowing bottomhole pressure of 2875 psi, the value of flow rate (in STB/day)\nis ___________. ( Answer in integer )\n[STB: Stock Tank Barrel]",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.2786,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 340,
+        "max": 360
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A matrix acidizing job is planned on a sandstone pay zone at a depth of 7000 ft\nwithout formation breakdown by keeping a safety margin of 250 psi with the help\nof a coil tubing unit. Consider the fracture gradient of 0.7 psi/ft, average specific\ngravity of the injection fluid as 1.065, and frictional pressure drop of 200 psi.\nThe maximum surface injection pressure (in psi) is ________ . ( Rounded off to one\ndecimal place )\n[Given: Hydrostatic gradient (psi/ft) = 0.433  Specific Gravity]",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2833,
+        "yEnd": 0.4812,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1500,
+        "max": 1700
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A drawdown test data is analyzed to find out the permeability and skin factor of the\nreservoir using a semi-log plot. Flowing bottomhole pressure (in psi) is plotted on\nthe linear scale against time (in hours). Flow rate is 1500 STB/day, oil formation\nvolume factor is 1.2 RB/STB, oil viscosity is 1 cP, and thickness of the bed is 10 ft.\nAfter plotting, it is found that the slope of the straight line fitting the data in the\nmiddle time region is  60 psi/log cycle.\nThe permeability of the reservoir (in mD) is _______________ . ( Rounded off to\none decimal place )\n[RB: Reservoir Barrel; STB: Stock Tank Barrel]",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4861,
+        "yEnd": 0.7339,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 479,
+        "max": 499
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A conventional Sucker Rod Pumping (SRP) unit is being used for lifting 25  API\noil from a depth of 5000 ft. The maximum and minimum values of polished rod\nloads are 14300 lbf and 5200 lbf, respectively.\nThe ideal counter balance load (in lbf) is _________ . ( Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.739,
+        "yEnd": 0.8548,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 9350,
+        "max": 10150
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Matthews-Brons-Hazebroek (MBH) plots are used to calculate the Dietz shape\nfactor ( C A ) for reservoirs of various shapes. The MBH plot for a right-angled\ntriangle reservoir with a well in the centre shows a reading of dimensionless\npressure P D(MBH) = 3.0, at the modified dimensionless time t DA = 1.0.\nThe Dietz shape factor of this right-angled triangle reservoir is ____________ .\n( Rounded off to one decimal place )",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.2879,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 19,
+        "max": 22
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A drilling fluid following power law model is being circulated in a wellbore at the\nrate of 600 gal/min. The internal diameter (D i ) of the drill-pipe is 4.276 inches.\nThe power law parameter (n) for the drilling fluid in the applicable flow regime is\n0.67 . The wall shear-rate (𝛾̇ 𝑤 ) inside the drill-pipe is given by the following\nequation.\n3n + 1 8V\n𝛾̇ 𝑤 = ( ) ×\n4n D i\nwhere V is the average drilling fluid velocity inside the drill-pipe.\nThe value of wall shear-rate inside the drill-pipe ( in s -1 ) is _________. ( Rounded\noff to one decimal place )\n[Given: 1 gallon = 3785.4 cm 3 ; 1 inch = 2.54 cm ]",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2925,
+        "yEnd": 0.6415,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 328,
+        "max": 348
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The upper limit of the scale of the dial reading for a given rotational oilfield\nviscometer is 300 ° . At the rotational rate of 100 RPM, the highest possible effective\n(apparent) viscosity measurable (in cP) is ________ . ( Rounded off to one decimal\nplace )\n[Given: 1 ° dial reading is equivalent to 5.11 dynes/cm 2 or 0.511 Pa;\n1 RPM = 1.703 s -1 ]",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6482,
+        "yEnd": 0.8361,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 880,
+        "max": 920
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Three wells are at the corners of an equilateral triangle inside an infinite acting\nreservoir. The reservoir is horizontal, homogenous and isotropic and has uniform\nthickness. Initial reservoir pressure is 3000 psi. If only one of the wells had been\nproducing in the transient state, the pressure at the centre of equilateral triangle\nwould have dropped by 100 psi after 60 days.\nIf all the three wells started producing simultaneously in transient state at the same\nrate, then after 60 days since the start of production, the pressure at the centre of the\nequilateral triangle (in psi) is _____________. ( Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1066,
+        "yEnd": 0.3207,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2700,
+        "max": 2700
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Oil is being produced from an undersaturated oil reservoir (with no initial gas cap).\nThe reservoir rock compressibility and water saturation are negligible. There is no\nwater influx, and there is no water production from the well. The initial oil\nformation volume factor was 1.24 RB/STB. After production of oil for a short\nperiod of time, the reservoir pressure is still above the bubble-point pressure, and\nthe oil formation volume factor has changed to 1.25 RB/STB.\nThe calculated oil recovery factor (in fraction) is ________ . ( Rounded off to three\ndecimal places )\n[RB: Reservoir Barrel; STB: Stock Tank Barrel]",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3253,
+        "yEnd": 0.5793,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.007,
+        "max": 0.009
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider one-dimensional oil flow in a horizontal porous media having length of\n2000 ft, constant cross-sectional area of 6000 ft 2 and absolute permeability of 50\nmD. Oil of viscosity 2 cP is flowing along the length (perpendicular to the cross\nsection) such that the pressure at the inlet and outlet are 2500 psig and 2200 psig,\nrespectively.\nUsing the Darcy’s equation for single phase flow, the flow rate of the oil through\nthis porous media (in bbl/day) is _______ . ( Rounded off to one decimal place )\n[1 bbl = 5.61 ft 3 ]",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5839,
+        "yEnd": 0.8086,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 22,
+        "max": 29
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A gas reservoir has bulk volume of 10000 ft\n3 , connate water saturation of 0.2 and\nporosity of 0.2. There is no oil present in the reservoir. The gas formation volume\nfactor, B g is 0.005 RCF/SCF. The volume of gas in-place for this reservoir (in SCF)\nis ________ × 10 4 . ( Answer in integer )\n[RCF: Reservoir Cubic Feet; SCF: Standard Cubic Feet]",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1063,
+        "yEnd": 0.2632,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 30,
+        "max": 34
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pe-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A drill-string placed in a wellbore is composed of 6000 ft of drill-pipe having\ninternal diameter of 4.67 inches. The drilling fluid is being pumped at the rate of 80\ncycles/minute and the pump factor is 0.21 bbl/cycle. Assume the amount of drilling\nfluid in the drill-collar and drill-bit to be negligible.\nThe time required to circulate the drilling fluid from the surface to the drill-bit (in\nminutes) is ______. ( Rounded off to two decimal places )\n[Given: 1 bbl = 5.61 ft 3 ]",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2679,
+        "yEnd": 0.466,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 6.5,
+        "max": 8.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::PE",
+    "contentHash": "82cc52e907a99c9451c3419cc8bd7421179b3880f106a070c5c1634d839f1f29",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/PE.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/PE_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:22.882Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 100
+  }
+}

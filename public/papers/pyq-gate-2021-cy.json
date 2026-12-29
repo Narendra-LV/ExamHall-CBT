@@ -1,0 +1,2408 @@
+{
+  "id": "pyq-gate-2021-cy",
+  "title": "GATE 2021 — CY",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565697180,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2021-cy-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Getting to the top is ________________ than staying on top.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2935,
+        "yEnd": 0.4528,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "more easy"
+        },
+        {
+          "id": "B",
+          "text": "much easy"
+        },
+        {
+          "id": "C",
+          "text": "easiest"
+        },
+        {
+          "id": "D",
+          "text": "easier"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a company, 35% of the employees drink coffee, 40% of the employees\ndrink tea and 10% of the employees drink both tea and coffee. What % of\nemployees drink neither tea nor coffee?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.3188,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": " and ٖ are two operators on numbers p and q such that\np 2 \u000e q 2\np  q and ٖࢗ࢖ ൌ ࢖ ࢗ૛ ;\npq\nIf ْ࢟࢞ ൌ ૛ٖ ૛ , then x",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3319,
+        "yEnd": 0.6215,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "y 2"
+        },
+        {
+          "id": "B",
+          "text": "y"
+        },
+        {
+          "id": "C",
+          "text": "3 y 2"
+        },
+        {
+          "id": "D",
+          "text": "2 y"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Four persons P, Q, R and S are to be seated in a row, all facing the same\ndirection, but not necessarily in the same order. P and R cannot sit adjacent\nto each other. S should be seated to the right of Q. The number of distinct\nseating arrangements possible is:",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6376,
+        "yEnd": 0.8461,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Statement: Either P marries Q or X marries Y\nAmong the options below, the logical NEGATION of the above statement is:",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1976,
+        "yEnd": 0.3935,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P does not marry Q and X marries Y."
+        },
+        {
+          "id": "B",
+          "text": "Neither P marries Q nor X marries Y."
+        },
+        {
+          "id": "C",
+          "text": "X does not marry Y and P marries Q."
+        },
+        {
+          "id": "D",
+          "text": "P marries Q and X marries Y."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider two rectangular sheets, Sheet M and Sheet N of dimensions 6 cm x 4\ncm each.\nFolding operation 1: The sheet is folded into half by joining the short edges of\nthe current shape.\nFolding operation 2: The sheet is folded into half by joining the long edges of\nthe current shape.\nFolding operation 1 is carried out on Sheet M three times.\nFolding operation 2 is carried out on Sheet N three times.\nThe ratio of perimeters of the final folded shape of Sheet N to the final folded\nshape of Sheet M is ______.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4107,
+        "yEnd": 0.7531,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13 : 7"
+        },
+        {
+          "id": "B",
+          "text": "3 : 2"
+        },
+        {
+          "id": "C",
+          "text": "7 : 5"
+        },
+        {
+          "id": "D",
+          "text": "5 : 13"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "P\n\u0003Ʌ\nT Q\nS R\nFive line segments of equal lengths, PR, PS, QS, QT and RT are used to\nform a star as shown in the figure above.\nThe value of T T , in degrees, is ______",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.5515,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "108"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A function, O O , is defined by\n2 , if p t q,\nO ° p \u0010 q\np,q ®\n° ¯ p \u000e q , if p \u001f q.\nO \u0010 \u0010 3 \u000e 2 , \u0010 2 \u000e 3\nThe value of the expression is:\n\u0010 \u0010 2 \u000e 1",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5605,
+        "yEnd": 0.8702,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "െͳ"
+        },
+        {
+          "id": "B",
+          "text": "Ͳ"
+        },
+        {
+          "id": "C",
+          "text": "ͳ͸ ͵"
+        },
+        {
+          "id": "D",
+          "text": "ͳ͸"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Humans have the ability to construct worlds entirely in their minds, which\ndon’t exist in the physical world. So far as we know, no other species\npossesses this ability. This skill is so important that we have different words\nto refer to its different flavors, such as imagination, invention and\ninnovation.\nBased on the above passage, which one of the following is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1413,
+        "yEnd": 0.4502,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "No species possess the ability to construct worlds in their minds."
+        },
+        {
+          "id": "B",
+          "text": "The terms imagination, invention and innovation refer to unrelated skills."
+        },
+        {
+          "id": "C",
+          "text": "We do not know of any species other than humans who possess the ability to construct mental worlds."
+        },
+        {
+          "id": "D",
+          "text": "Imagination, invention and innovation are unrelated to the ability to construct mental worlds."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The rates of alkaline hydrolysis of the compounds shown below\nfollow the order:",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.245,
+        "yEnd": 0.5287,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I > II > III"
+        },
+        {
+          "id": "B",
+          "text": "II > I > III"
+        },
+        {
+          "id": "C",
+          "text": "II > III > I"
+        },
+        {
+          "id": "D",
+          "text": "III > I > II"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major product formed in the following reaction\nis:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.546,
+        "yEnd": 0.877,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major product formed in the following reaction\nis:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.5193,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The least acidic among the following compounds\nis:",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5588,
+        "yEnd": 0.8314,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "M"
+        },
+        {
+          "id": "B",
+          "text": "N"
+        },
+        {
+          "id": "C",
+          "text": "O"
+        },
+        {
+          "id": "D",
+          "text": "P"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major product formed in the following reaction\nis:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.5296,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The reagent(s) required for the conversion of hex-3-yne to ( E )-hex-3-ene\nis/are:",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5776,
+        "yEnd": 0.7567,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "H2, Pd/BaSO4"
+        },
+        {
+          "id": "B",
+          "text": "Bu 3 SnH"
+        },
+        {
+          "id": "C",
+          "text": "Li / liquid NH3"
+        },
+        {
+          "id": "D",
+          "text": "LiAlH4"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An organic compound exhibits the [M] + , [M+2] + and [M+4] + peaks in the\nintensity ratio 1:2:1 in the mass spectrum, and shows a singlet at G G 7.49 in\nthe 1 H NMR spectrum in CDCl 3 . The compound is:",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.3572,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1,4-dichlorobenzene"
+        },
+        {
+          "id": "B",
+          "text": "1,4-dibromobenzene"
+        },
+        {
+          "id": "C",
+          "text": "1,2-dibromobenzene"
+        },
+        {
+          "id": "D",
+          "text": "1,2-dichlorobenzene"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Reaction of LiAlH 4 with one equivalent of Me 3 N∙HCl gives a tetrahedral\ncompound, which reacts with another equivalent of Me 3 N∙HCl to give\ncompound N. The compound N and its geometry, respectively, are:",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.404,
+        "yEnd": 0.6412,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "LiAlH 4 NMe 3 and trigonal bipyramidal"
+        },
+        {
+          "id": "B",
+          "text": "Li 2 AlH 4 Cl and square pyramidal"
+        },
+        {
+          "id": "C",
+          "text": "AlH 3 (NMe 3 ) 2 and trigonal bipyramidal"
+        },
+        {
+          "id": "D",
+          "text": "AlH 3 (NMe 3 ) 2 and pentagonal"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is a non-heme protein?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.668,
+        "yEnd": 0.8273,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "hemoglobin"
+        },
+        {
+          "id": "B",
+          "text": "hemocyanin"
+        },
+        {
+          "id": "C",
+          "text": "myoglobin"
+        },
+        {
+          "id": "D",
+          "text": "cytochrome P-450"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A correct example of a nucleotide is:",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1249,
+        "yEnd": 0.2998,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "adenosine monophosphate (AMP)"
+        },
+        {
+          "id": "B",
+          "text": "RNA"
+        },
+        {
+          "id": "C",
+          "text": "uridine"
+        },
+        {
+          "id": "D",
+          "text": "DNA"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The equilibrium constant for the reaction\n3 NO (g) ֖֖ N2O (g) + NO2 (g)\nat 25 °C is closest to:\n[ΔG° = \u0010 104.18 kJ; R = 8.314 J mol \u0010 1 K \u0010 1 ]",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3123,
+        "yEnd": 0.5865,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.043"
+        },
+        {
+          "id": "B",
+          "text": "1.8 × 10 18"
+        },
+        {
+          "id": "C",
+          "text": "1.651"
+        },
+        {
+          "id": "D",
+          "text": "5.7 × 10 \u0010 19"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The reaction of NiBr 2 with two equivalents of PPh 3 in CS 2 at – 78 °C gives a\nred-colored diamagnetic complex, [NiBr 2 (PPh 3 ) 2 ]. This transforms to a\ngreen-colored paramagnetic complex with the same molecular formula at\n25 °C. The geometry and the number of unpaired electrons in the\ngreen-colored complex, respectively, are:",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6038,
+        "yEnd": 0.8357,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tetrahedral and 1"
+        },
+        {
+          "id": "B",
+          "text": "tetrahedral and 2"
+        },
+        {
+          "id": "C",
+          "text": "square planar and 2"
+        },
+        {
+          "id": "D",
+          "text": "square planar and 4"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The rate of the substitution reaction of [Co(CN) 5 Cl] 3 – with OH – to give\n[Co(CN) 5 (OH)] 3 –",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1249,
+        "yEnd": 0.3903,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "depends on the concentrations of both [Co(CN) 5 Cl] 3 – and OH –"
+        },
+        {
+          "id": "B",
+          "text": "depends on the concentration of [Co(CN) 5 Cl] 3 – only"
+        },
+        {
+          "id": "C",
+          "text": "is directly proportional to the concentration of OH – only"
+        },
+        {
+          "id": "D",
+          "text": "is inversely proportional to the concentration of OH –"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The ' ' o of\n[Cr(H 2 O) 6 ] 3+ , [CrF 6 ] 3 – and [Cr(CN) 6 ] 3 –\nfollows the order:",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4218,
+        "yEnd": 0.6481,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[Cr(H 2 O) 6 ] 3+ > [CrF 6 ] 3 – > [Cr(CN) 6 ] 3 –"
+        },
+        {
+          "id": "B",
+          "text": "[CrF 6 ] 3 – > [Cr(H 2 O) 6 ] 3+ > [Cr(CN) 6 ] 3 –"
+        },
+        {
+          "id": "C",
+          "text": "[Cr(CN) 6 ] 3 – > [Cr(H 2 O) 6 ] 3+ > [CrF 6 ] 3 –"
+        },
+        {
+          "id": "D",
+          "text": "[CrF 6 ] 3 – > [Cr(CN) 6 ] 3 – > [Cr(H 2 O) 6 ] 3+"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The phase diagram of CO 2 is shown below:\nThe correct statement(s) about CO2 is/are:",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2403,
+        "yEnd": 0.6107,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Below Tc , it does not exist in liquid state."
+        },
+        {
+          "id": "B",
+          "text": "Above Tc , it does not exist in liquid state."
+        },
+        {
+          "id": "C",
+          "text": "At Tc , it can exist in all three phases."
+        },
+        {
+          "id": "D",
+          "text": "Above T1 , it does not exist in solid state."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Acceptable wavefunctions for a quantum particle must be:",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.2891,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "odd"
+        },
+        {
+          "id": "B",
+          "text": "even"
+        },
+        {
+          "id": "C",
+          "text": "single-valued"
+        },
+        {
+          "id": "D",
+          "text": "continuous"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The characters of E , C 2, V V v , and V ' v symmetry operations, in this order, for\nvalid irreducible representation(s) of the C 2 v point group is/are:",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3052,
+        "yEnd": 0.5009,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 1, 1, 1"
+        },
+        {
+          "id": "B",
+          "text": "\u0010 1, 1, 1, \u0010 1"
+        },
+        {
+          "id": "C",
+          "text": "1, \u0010 1, 1, \u0010 1"
+        },
+        {
+          "id": "D",
+          "text": "1, \u0010 1, \u0010 1, \u0010 1"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The normal mode(s) of vibration of H 2 O is/are:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5204,
+        "yEnd": 0.823,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A reversible heat engine absorbs 20 kJ of heat from a source at 500 K and\ndissipates it to the reservoir at 400 K. The efficiency of the heat engine is\n_______%.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1883,
+        "yEnd": 0.2758,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Among the following eight compounds,\nthe number of compound(s) which can exhibit stereoisomerism is _______.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3004,
+        "yEnd": 0.5401,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Mo \u0010 \u0010 Mo bond order in [( K 5 -C5H5)Mo(CO)2]2 which obeys the 18-\nelectron rule is _______.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5645,
+        "yEnd": 0.639,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The change in enthalpy (ΔH) for the reaction\n2 P (s) + 3 Br 2 (l) → 2 PBr 3 (l)\nis \u0010 243 kJ. In this reaction, if the amount of phosphorus consumed is 3.1 g,\nthe change in enthalpy (rounded off to two decimal places) is ______ kJ.\n[Atomic Wt. of P = 31]",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6659,
+        "yEnd": 0.7916,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The number of signal(s) in the 1 H NMR spectrum of the following\ncompound\nrecorded at 25 °C in CDCl3 is __________.",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.2957,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A 5 V battery delivers a steady current of 1.5 A for a period of 2 h. The total\ncharge that has passed through the circuit is ______ Coulombs.",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3224,
+        "yEnd": 0.3994,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The spin-only magnetic moment of [Co(H2O)6] 2+ (rounded off to one\ndecimal place) is _______ BM.",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4298,
+        "yEnd": 0.4804,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The geometry and the number of unpaired electrons in tetrakis(1-\nnorbornyl)Co\nrespectively, are:",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.179,
+        "yEnd": 0.448,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tetrahedral and one"
+        },
+        {
+          "id": "B",
+          "text": "tetrahedral and five"
+        },
+        {
+          "id": "C",
+          "text": "square planar and one"
+        },
+        {
+          "id": "D",
+          "text": "square planar and three"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The yellow color of an aqueous solution of K2CrO4 changes to red-orange upon\nthe addition of a few drops of HCl. The red-orange complex, the oxidation state\nof its central element(s), and the origin of its color, respectively, are:",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4612,
+        "yEnd": 0.6696,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "chromium chloride, +3, d-d transition"
+        },
+        {
+          "id": "B",
+          "text": "dichromate ion, +6 and +6, charge transfer"
+        },
+        {
+          "id": "C",
+          "text": "perchlorate ion, +7, charge transfer"
+        },
+        {
+          "id": "D",
+          "text": "chromic acid, +6, charge transfer"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The shapes of the compounds\nClF3, XeOF2, N3 \u0010 \u0010 and XeO3F2\nrespectively, are:",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6902,
+        "yEnd": 0.8975,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T-shape, T-shape, linear and trigonal bipyramidal"
+        },
+        {
+          "id": "B",
+          "text": "trigonal planar, T-shape, V-shape and square pyramidal"
+        },
+        {
+          "id": "C",
+          "text": "T-shape, trigonal planar, linear and square pyramidal"
+        },
+        {
+          "id": "D",
+          "text": "trigonal planar, trigonal planar, V-shape and trigonal bipyramidal"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The metal borides that contain isolated boron atoms are:",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1484,
+        "yEnd": 0.3198,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tc7B3 and Re7B3"
+        },
+        {
+          "id": "B",
+          "text": "Cr5B3 and V3B2"
+        },
+        {
+          "id": "C",
+          "text": "Ti4B4 and V3B4"
+        },
+        {
+          "id": "D",
+          "text": "TiB and HfB"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major product formed in the following reaction\nis:",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3358,
+        "yEnd": 0.5995,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "non-6-yn-2-one"
+        },
+        {
+          "id": "B",
+          "text": "non-3-yn-8-one"
+        },
+        {
+          "id": "C",
+          "text": "non-2-yn-6-one"
+        },
+        {
+          "id": "D",
+          "text": "non-3-en-8-one"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major product formed in the following reaction\nis:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.5178,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major product formed in the following reaction\nis:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.5933,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the following reaction sequence\nthe major products P and Q, respectively, are:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.6568,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an electrochemical cell, Ag + ions in AgNO3 are reduced to Ag metal at the\ncathode and Cu is oxidized to Cu 2+ at the anode. A current of 0.7 A is passed\nthrough the cell for 10 min. The mass (in grams) of silver deposited and copper\ndissolved, respectively, are:\n[Faraday Constant = 96,485 C mol \u0010 \u0010 1 , Atomic Weight of Ag = 107.9, Atomic\nWeight of Cu = 63.55]",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.3793,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.469 and 0.138"
+        },
+        {
+          "id": "B",
+          "text": "0.235 and 0.138"
+        },
+        {
+          "id": "C",
+          "text": "0.469 and 0.069"
+        },
+        {
+          "id": "D",
+          "text": "0.235 and 0.069"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Among the following\nthe compounds which can be prepared by nucleophilic substitution reaction\nare:",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3954,
+        "yEnd": 0.769,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "III , IV , and V"
+        },
+        {
+          "id": "B",
+          "text": "I , II , and VI"
+        },
+        {
+          "id": "C",
+          "text": "II , IV , and VI"
+        },
+        {
+          "id": "D",
+          "text": "I , III , and V"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the following reaction\nthe major products X and Y, respectively, are:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.488,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major products P and Q formed in the following reactions\nrespectively, are:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.7001,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major product formed in the reaction of (2 R ,3 R )-2-bromo-3-methylpentane\nwith NaOMe is:",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7366,
+        "yEnd": 0.9121,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( Z )-3-methylpent-2-ene"
+        },
+        {
+          "id": "B",
+          "text": "( E )-3-methylpent-2-ene"
+        },
+        {
+          "id": "C",
+          "text": "(2 R ,3 R )-2-methoxy-3-methylpentane"
+        },
+        {
+          "id": "D",
+          "text": "(2 S ,3 R )-2-methoxy-3-methylpentane"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The major product formed in the following reaction\nis:\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.5963,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Hexane and heptane are completely miscible. At 25 °C, the vapor pressures of\nhexane and heptane are 0.198 atm and 0.06 atm, respectively. The mole\nfractions of hexane and heptane in the vapor phase for a solution containing 4\nM hexane and 6 M heptane, respectively, are:",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6396,
+        "yEnd": 0.8479,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.688 and 0.312"
+        },
+        {
+          "id": "B",
+          "text": "0.400 and 0.600"
+        },
+        {
+          "id": "C",
+          "text": "0.312 and 0.688"
+        },
+        {
+          "id": "D",
+          "text": "0.600 and 0.400"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The correct order of Lewis acid strengths of BF 2\nis:",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.62,
+        "yStart": 0.1177,
+        "yEnd": 0.3352,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "BF 2 Cl > BFClBr > BF 2 Br > BFBr 2"
+        },
+        {
+          "id": "B",
+          "text": "BFBr 2 > BFClBr > BF 2 Br > BF 2 Cl"
+        },
+        {
+          "id": "C",
+          "text": "BF 2 Cl > BF 2 Br > BFClBr > BFBr 2"
+        },
+        {
+          "id": "D",
+          "text": "BFClBr > BFBr 2 > BF 2 Cl > BF 2 Br"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The correct order of increasing intensity (molar absorptivity) of the UV-visible\nabsorption bands for the ions [Ti(H2O)6] 3+ ,\n[NiCl4] 2 – is:",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.62,
+        "yStart": 0.3619,
+        "yEnd": 0.5538,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[Ti(H2O)6] 3+ < [Mn(H2O)6] 2+ < [CrO4] 2 – < [NiCl4] 2 –"
+        },
+        {
+          "id": "B",
+          "text": "[Mn(H2O)6] 2+ < [Ti(H2O)6] 3+ < [NiCl4] 2 – < [CrO4] 2 –"
+        },
+        {
+          "id": "C",
+          "text": "[NiCl4] 2 – < [Ti(H2O)6] 3+ < [Mn(H2O)6] 2+ < [CrO4] 2 –"
+        },
+        {
+          "id": "D",
+          "text": "[Ti(H2O)6] 3+ < [NiCl4] 2 – < [CrO4] 2 – < [Mn(H2O)6] 2+"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The correct statement(s) about the concentration of Na + and K + ions in animal\ncells is/are:",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1812,
+        "yEnd": 0.3761,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[K + ] inside the cell > [K + ] outside the cell"
+        },
+        {
+          "id": "B",
+          "text": "[Na + ] inside the cell > [Na + ] outside the cell"
+        },
+        {
+          "id": "C",
+          "text": "[Na + ] inside the cell < [Na + ] outside the cell"
+        },
+        {
+          "id": "D",
+          "text": "[K + ] inside the cell < [K + ] outside the cell"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The correct statement(s) about actinides is/are:",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3993,
+        "yEnd": 0.5585,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The 5f electrons of actinides are bound less tightly than the 4f electrons."
+        },
+        {
+          "id": "B",
+          "text": "The trans uranium elements are prepared artificially."
+        },
+        {
+          "id": "C",
+          "text": "All the actinides are radioactive."
+        },
+        {
+          "id": "D",
+          "text": "Actinides do not exhibit actinide contraction."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The number of photons emitted per nanosecond by a deuterium lamp (400 nm)\nhaving a power of 1 microwatt (rounded off to the nearest integer) is ______.\n[ h = 6.626 × 10 \u0010 \u0010 34 kg m 2 s \u0010 1 ; c = 3.0 × 10 8 m s \u0010 1 ]",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2139,
+        "yEnd": 0.3143,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given the initial weight of 1 mg of radioactive ૟૙ ૛ૠ ܗ۱ (half-life = 5.27 years), the\namount disintegrated in 1 year (rounded off to two decimal places) is\n_______mg.",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3433,
+        "yEnd": 0.4242,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The de Broglie wavelength of an argon atom (mass = 40 amu) traveling at a\nspeed of 250 m s \u0010 1 (rounded off to one decimal place) is __________ picometers.\n[ N = 6.022 × 10 23 ; h = 6.626 × 10 \u0010 34 kg m 2 s \u0010 1 ]",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4403,
+        "yEnd": 0.5301,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The molar absorption coefficient of a substance dissolved in cyclohexane is\n1710 L mol \u0010 1 cm \u0010 1 at 500 nm. The reduction in intensity of light of the same\nwavelength that passes through a cell of 1 mm path length containing a 2 mmol\nL \u0010 1 solution (rounded off to one decimal place) is ___________%.",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5474,
+        "yEnd": 0.6461,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The fundamental vibrational frequency of 1 H 127 I is 2309 cm \u0010 1 . The force\nconstant for this molecule (rounded off to the nearest integer) is _____N m \u0010 1 .\n[ N = 6.022 × 10 23 , c = 3.0 × 10 8 m s \u0010 1 ]",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6633,
+        "yEnd": 0.7528,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A laser Raman spectrometer operating at 532 nm is used to record the\nvibrational spectrum of Cl2 having its fundamental vibration at 560 cm \u0010 1 . The\nStokes line corresponding to this vibration will be observed at _______ cm \u0010 1 .\n(Rounded off to the nearest integer)",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7689,
+        "yEnd": 0.8545,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The vapor pressure of toluene (Mol. Wt. = 92) is 0.13 atm at 25 °C. If 6 g of a\nhydrocarbon is dissolved in 92 g of toluene, the vapor pressure drops to 0.12\natm. The molar mass of the hydrocarbon (rounded off to the nearest integer) is\n_______.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.172,
+        "yEnd": 0.2637,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The reaction\nCO (g) + Cl2 (g) ֖֖ COCl2 (g)\nat 500 °C, with initial pressures of 0.7 bar of CO and 1.0 bar of Cl2, is allowed\nto reach equilibrium. The partial pressure of COCl2 (g) at equilibrium is 0.15\nbar. The equilibrium constant for this reaction at 500 °C (rounded off to two\ndecimal places) is _____________.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.276,
+        "yEnd": 0.419,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The rate constants for the decomposition of a molecule in the presence of oxygen\nare 0.237 × 10 \u0010 \u0010 4 L mol \u0010 1 s \u0010 1 at 0 °C and 2.64 × 10 \u0010 4 L mol \u0010 1 s \u0010 1 at 25 °C\n( R = 8.314 J mol \u0010 1 K \u0010 1 ).\nThe activation energy for this reaction (rounded off to one decimal place) is\n___________ kJ mol \u0010 1 .",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.435,
+        "yEnd": 0.5645,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "2 L of a gas at 1 atm pressure is reversibly heated to reach a final volume of 3.5\nL. The absolute value of the work done on the gas (rounded off to the nearest\ninteger) is _______ Joules.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5806,
+        "yEnd": 0.6597,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2021-cy-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The quantity of the cobalt ore [Co3(AsO4)2 ∙ H2O] required to obtain 1 kg of\ncobalt (rounded off to two decimal places) is _________ kg.\n[Atomic Wt. of Co = 59, As = 75, O = 16, H = 1]\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6758,
+        "yEnd": 0.8069,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2021::CY",
+    "contentHash": "e5fccf2caea8c68096f95d7f488666faf12a6556699c30ae3a533d12b0a8aebd",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/cy_2021.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:57.180Z"
+  },
+  "metadata": {
+    "year": "2021",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

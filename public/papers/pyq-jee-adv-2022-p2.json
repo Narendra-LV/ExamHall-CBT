@@ -1,0 +1,1823 @@
+{
+  "id": "pyq-jee-adv-2022-p2",
+  "title": "JEE Advanced 2022 — P2",
+  "subtitle": "Official IITs / JAB (JEE Advanced Archive) Paper",
+  "examType": "JEE_ADV",
+  "defaultSkin": "nta",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565992596,
+  "sections": [
+    {
+      "id": "phy",
+      "name": "Physics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-jee-adv-2022-p2-q1",
+      "number": 1,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝛼 and 𝛽 be real numbers such that − 𝜋 < 𝛽 < 0 < 𝛼 < 𝜋 . If sin( 𝛼 + 𝛽 ) = 1 and\n4 4 3\ncos( 𝛼 − 𝛽 ) = 2 , then the greatest integer less than or equal to\n3\nsin 𝛼 cos 𝛽 cos 𝛼 sin 𝛽 2\n( + + + )\ncos 𝛽 sin 𝛼 sin 𝛽 cos 𝛼\nis _____________ .",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.235,
+        "yEnd": 0.4145,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q2",
+      "number": 2,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝑦 ( 𝑥 ) is the solution of the differential equation\n𝑥𝑑𝑦 − ( 𝑦 2 − 4𝑦 ) 𝑑𝑥 = 0 for 𝑥 > 0, 𝑦 ( 1 ) = 2 ,\nand the slope of the curve 𝑦 = 𝑦 ( 𝑥 ) is never zero, then the value of 1 0 𝑦(√2 ) is _____________ .",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4493,
+        "yEnd": 0.5696,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q3",
+      "number": 3,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The greatest integer less than or equal to\n2 log2 9 1\n∫ log2( 𝑥 3 + 1 ) 𝑑𝑥 + ∫ ( 2 𝑥 − 1 ) 3 𝑑𝑥\n1 1\nis _____________ .",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5974,
+        "yEnd": 0.7469,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q4",
+      "number": 4,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The product of all positive real values of 𝑥 satisfying the equation\n𝑥 (16( log 5 𝑥 ) 3 − 68 log 5 𝑥 ) = 5 − 16\nis __________ .",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7774,
+        "yEnd": 0.9111,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q5",
+      "number": 5,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If\n1 1\n𝑒 𝑥 3 − ( 1 − 𝑥 3 ) 3 + (( 1 − 𝑥 2 ) 2 − 1 ) sin 𝑥\n,\n𝛽 = lim\n𝑥→0 𝑥 sin 2\n𝑥\nthen the value of 6𝛽 is ___________ .",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0702,
+        "yEnd": 0.2102,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q6",
+      "number": 6,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝛽 be a real number. Consider the matrix\n𝛽 0 1\n𝐴 = ( 2 1 −2 ) .\n3 1 −2\nIf 𝐴 7 − ( 𝛽 − 1 ) 𝐴 6 − 𝛽𝐴 5 is a singular matrix, then the value of 9𝛽 is ___________ .",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2375,
+        "yEnd": 0.3868,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q7",
+      "number": 7,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider the hyperbola\n𝑥 2 𝑦 2\n− = 1\n1 00 64\nwith foci at 𝑆 and 𝑆 1 , where 𝑆 lies on the positive x -axis. Let 𝑃 be a point on the hyperbola, in the\nfirst quadrant. Let ∠𝑆𝑃𝑆 1 = 𝛼 , with 𝛼 < 𝜋 . The straight line passing through the point 𝑆 and\n2\nhaving the same slope as that of the tangent at 𝑃 to the hyperbola, intersects the straight line 𝑆 1 𝑃 at\n𝑃 1 . Let 𝛿 be the distance of 𝑃 from the straight line 𝑆𝑃 1 , and 𝛽 = 𝑆 1 𝑃 . Then the greatest integer\nless than or equal to βδ sin 𝛼 is _____________ .\n9 2",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4142,
+        "yEnd": 0.618,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q8",
+      "number": 8,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider the functions 𝑓 , 𝑔 ∶ ℝ → ℝ defined by\n4 | 𝑥 | 3\n5 2 (1 − ) , | 𝑥 | ≤ ,\n𝑓 ( 𝑥 ) = 𝑥 2 + and 𝑔 ( 𝑥 ) = 3 4\n12 3\n{ 0 , | 𝑥 | > 4 .\nIf 𝛼 is the area of the region\n3\n{ ( 𝑥 , 𝑦 ) ∈ ℝ × ℝ ∶ | 𝑥 | ≤ , 0 ≤ 𝑦 ≤ min {𝑓 ( 𝑥 ), 𝑔 ( 𝑥 )} } ,\n4\nthen the value of 9𝛼 is _____________ .",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6375,
+        "yEnd": 0.8885,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q9",
+      "number": 9,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let\n∞ 𝜋\n𝛼 = ∑ sin 2 𝑘 ( ) .\n6\n𝑘= 1\nLet 𝑔 ∶ [0, 1 ] → ℝ be the function defined by\n𝑔 ( 𝑥 ) = 2 𝛼𝑥 + 2 𝛼 (1 −𝑥 ) .\nThen, which of the following statements is/are TRUE ?\n7",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.4186,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The minimum value of 𝑔 ( 𝑥 ) is 2 6 1"
+        },
+        {
+          "id": "B",
+          "text": "The maximum value of 𝑔 ( 𝑥 ) is 1 + 2 3"
+        },
+        {
+          "id": "C",
+          "text": "The function 𝑔 ( 𝑥 ) attains its maximum at more than one point"
+        },
+        {
+          "id": "D",
+          "text": "The function 𝑔 ( 𝑥 ) attains its minimum at more than one point"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q10",
+      "number": 10,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑧̅ denote the complex conjugate of a complex number 𝑧 . If 𝑧 is a non-zero complex number for\nwhich both real and imaginary parts of\n1\n( 𝑧̅ ) 2 +\n𝑧 2\nare integers, then which of the following is/are possible value(s) of | 𝑧 | ?\n1 1\n(A) ( 43 + 3 √ 2 05 ) 4 (B) ( 7 +√ 33 ) 4\n2 4\n1 1\n(C) ( 9 +√ 6 5 ) 4 (D) ( 7 +√ 13 ) 4\n4 6",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4443,
+        "yEnd": 0.7119,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q11",
+      "number": 11,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝐺 be a circle of radius 𝑅 > 0 . Let 𝐺 1 , 𝐺 2 , … , 𝐺𝑛 be\neach of the 𝑛 circles 𝐺 1 , 𝐺 2 , … , 𝐺𝑛 touches the circle 𝐺\ncircle 𝐺𝑖 touches 𝐺𝑖+ 1 externally, and 𝐺𝑛 touches 𝐺 1\nstatements is/are TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.0552,
+        "yEnd": 0.314,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "If 𝑛 = 4 , then ( √2 − 1 ) 𝑟 < 𝑅"
+        },
+        {
+          "id": "B",
+          "text": "If 𝑛 = 5 , then 𝑟 < 𝑅"
+        },
+        {
+          "id": "C",
+          "text": "If 𝑛 = 8 , then ( √2 − 1 ) 𝑟 < 𝑅"
+        },
+        {
+          "id": "D",
+          "text": "If 𝑛 = 12 , then √2 (√3 + 1) 𝑟 > 𝑅"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q12",
+      "number": 12,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑖̂ , 𝑗̂ and 𝑘̂ be the unit vectors along the three positive coordinate axes. Let\n𝑎⃗ = 3𝑖̂ + 𝑗̂ − 𝑘̂ ,\n𝑏⃗⃗ = 𝑖̂ + 𝑏 2 𝑗̂ + 𝑏 3 𝑘̂ ,\n𝑐⃗ = 𝑐 1 𝑖̂ + 𝑐 2 𝑗̂ + 𝑐 3 𝑘̂ ,\nbe three vectors such that 𝑏 2 𝑏 3 > 0 , 𝑎⃗⋅ 𝑏⃗⃗ = 0 and\n0 −𝑐 3 𝑐 2 1\n( 𝑐 3 0 −𝑐 1 ) ( 𝑏 2 )\n−𝑐 2 𝑐 1 0 𝑏 3\nThen, which of the following is/are TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.3615,
+        "yEnd": 0.7476,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑎⃗⋅ 𝑐⃗ = 0"
+        },
+        {
+          "id": "B",
+          "text": "𝑏⃗⃗ ⋅ 𝑐⃗ = 0"
+        },
+        {
+          "id": "C",
+          "text": "|𝑏⃗⃗| > √1 0"
+        },
+        {
+          "id": "D",
+          "text": "| 𝑐⃗ | ≤ √11"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q13",
+      "number": 13,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For 𝑥 ∈ ℝ , let the function 𝑦 ( 𝑥 ) be the solution of the differential equation\n𝑑𝑦 𝜋\n+ 12𝑦 = cos ( 𝑥) , 𝑦 (0) = 0 .\n𝑑𝑥 12\nThen, which of the following statements is/are TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.3152,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑦 ( 𝑥 ) is an increasing function"
+        },
+        {
+          "id": "B",
+          "text": "𝑦 ( 𝑥 ) is a decreasing function"
+        },
+        {
+          "id": "C",
+          "text": "There exists a real number 𝛽 such that the line 𝑦 = 𝛽 intersects the curve 𝑦 = 𝑦 ( 𝑥 ) at infinitely many points"
+        },
+        {
+          "id": "D",
+          "text": "𝑦 ( 𝑥 ) is a periodic function"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q14",
+      "number": 14,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider 4 boxes, where each box contains 3 red balls and 2 blue balls. Assume that all 20 balls are\ndistinct. In how many different ways can 10 balls be chosen from these 4 boxes so that from each\nbox at least one red ball and one blue ball are chosen ?\n(A) 21816 (B) 85536 (C) 12096 (D) 156816",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2495,
+        "yEnd": 0.4004,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q15",
+      "number": 15,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "5 3\nIf 𝑀 = ( 2 2 0\n) , then which of the following matrices is equal to 2 22\n𝑀 ?\n− 3\n− 1\n2 2",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4534,
+        "yEnd": 0.7131,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( 3 0 34 3 0 33 ) −3 0 33 −3 0 32"
+        },
+        {
+          "id": "B",
+          "text": "( 3 0 34 −3 0 33 ) 3 0 33 −3 0 32"
+        },
+        {
+          "id": "C",
+          "text": "( 3 0 33 3 0 32 ) −3 0 32 −3 0 31"
+        },
+        {
+          "id": "D",
+          "text": "( 3 0 32 3 0 31 ) −3 0 31 −3 0 3 0"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q16",
+      "number": 16,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Suppose that\nBox-I contains 8 red, 3 blue and 5 green balls,\nBox-II contains 24 red, 9 blue and 15 green balls,\nBox-III contains 1 blue, 12 green and 3 yellow balls,\nBox-IV contains 10 green, 16 orange and 6 white balls.\nA ball is chosen randomly from Box-I; call this ball 𝑏 . If 𝑏 is red then a ball is chosen randomly\nfrom Box-II, if 𝑏 is blue then a ball is chosen randomly from Box-III, and if 𝑏 is green then a ball is\nchosen randomly from Box-IV. The conditional probability of the event ‘ one of the chosen balls is\nwhite ’ given that the event ‘ at least one of the chosen balls is green ’ has happened, is equal to\n(A) 1 5 (B) 3\n2 5 6 16\n(C) 5 (D) 1\n5 2 8",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.4037,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q17",
+      "number": 17,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For positive integer 𝑛 , define\n16 + 5𝑛 − 3𝑛 2 32 + 𝑛 − 3𝑛 2 48 − 3𝑛 − 3𝑛 2 25𝑛 − 7𝑛 2\n𝑓 ( 𝑛 ) = 𝑛 + +\n+ + ⋯ + .\n4𝑛 + 3𝑛 2 8𝑛 + 3𝑛 2\n12𝑛 + 3𝑛 2 7𝑛 2\nThen, the value of lim 𝑓 ( 𝑛 ) is equal to\n𝑛→∞\n(A) 3 + 4 log\n7 (B) 4 − 3 log ( 7 )\n3 𝑒\n4 𝑒 3\n(C) 4 − 4 log ( 7 + 3 log\n) (D) 3 7\n3 4 𝑒\n3 𝑒\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.441,
+        "yEnd": 0.8714,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q18",
+      "number": 18,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In a particular system of units, a physical quantity can be expressed in terms of the electric charge\n𝑒 , electron mass 𝑚 � , Planck’s constant ℎ , and Coulomb’s constant 𝑘 = � , where 𝜖 is the\n� � � � �\npermittivity of vacuum. In terms of these physical constants, the dimension of the magnetic field is\n[ 𝐵 ] = [ 𝑒 ] � [ 𝑚 � ] � [ ℎ ] � [ 𝑘 ] � . The value of 𝛼 + 𝛽 + 𝛾 + 𝛿 is ____ .",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0701,
+        "yEnd": 0.1686,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q19",
+      "number": 19,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider a configuration of n identical units, each consisting of three layers. The first layer is a\ncolumn of air of height ℎ = � 𝑐𝑚 , and the second and third layers are of equal thickness 𝑑 =\n�\n√ � � � 𝑐𝑚 , and refractive indices 𝜇 = � � and 𝜇 = √ 3 , respectively. A light source is placed\nO\n� �\n� �\non the top of the first unit, as shown in the figure. A ray of light from O is incident on the\nsecond layer of the first unit at an angle of 𝜃 = 60° to the normal. For a specific value of n , the\nray of light emerges from the bottom of the configuration at a distance 𝑙 = � 𝑐𝑚 , as shown in\n√ �\nthe figure. The value of n is ____.\nn units",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1795,
+        "yEnd": 0.5311,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q20",
+      "number": 20,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A charge 𝑞 is surrounded by a closed surface consisting of an inverted cone of height ℎ and\nbase radius 𝑅 , and a hemisphere of radius 𝑅 as shown in the figure. The electric flux through\nthe conical surface is � � (in SI units). The value of 𝑛 is ________ .\n� � �",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.599,
+        "yEnd": 0.6737,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q21",
+      "number": 21,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "On a frictionless horizontal plane, a bob of mass 𝑚 = 0.1 𝑘𝑔 is attached to a spring with\nnatural length 𝑙 � = 0.1 𝑚 . The spring constant is 𝑘 � = 0.009 𝑁𝑚 � � when the length of the\nspring 𝑙 > 𝑙 � and is 𝑘 � = 0.016 𝑁𝑚 � � when 𝑙 < 𝑙 � . Initially the bob is released from 𝑙 =\n0.15 𝑚 . Assume that Hooke’s law remains valid throughout the motion. If the time period of\nthe full oscillation is 𝑇 = ( 𝑛 𝜋 ) 𝑠 , then the integer closest to 𝑛 is ____.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1001,
+        "yEnd": 0.2039,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q22",
+      "number": 22,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "An object and a concave mirror of focal length 𝑓 = 10 𝑐𝑚 both move along the principal axis of\nthe mirror with constant speeds. The object moves with speed 𝑉 � = 15 𝑐𝑚 𝑠 � � towards the mirror\nwith respect to a laboratory frame. The distance between the object and the mirror at a given\nmoment is denoted by 𝑢 . When 𝑢 = 30 𝑐𝑚 , the speed of the mirror 𝑉 � is such that the image is\ninstantaneously at rest with respect to the laboratory frame, and the object forms a real image. The\nmagnitude of 𝑉 � is _____ 𝑐𝑚 𝑠 � � .",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.216,
+        "yEnd": 0.3287,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q23",
+      "number": 23,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In Circuit - 1 and Circuit - 2 shown in the figures, 𝑅 � = 1 Ω , 𝑅 � = 2 Ω and 𝑅 � = 3 Ω .\n𝑃 � and 𝑃 � are the power dissipations in Circuit - 1 and Circuit - 2 when the switches S1 and S2\nare in open conditions, respectively.\n𝑄 � and 𝑄 � are the power dissipations in Circuit - 1 and Circuit - 2 when the switches S1 and S2\nare in closed conditions, respectively.\nR 1\nR 1 R 2 R 3\nR 2\nS1 R R 3\n1 /2\nA B\nS2 2 R\nCircuit-1 3\nA B\nCircuit-2\nWhich of the following statement(s) is(are) correct?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0716,
+        "yEnd": 0.5327,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "When a voltage source of 6 𝑉 is connected across A and B in both circuits, 𝑃 � < 𝑃 � ."
+        },
+        {
+          "id": "B",
+          "text": "When a constant current source of 2 𝐴𝑚𝑝 is connected across A and B in both circuits, 𝑃 � > 𝑃 � ."
+        },
+        {
+          "id": "C",
+          "text": "When a voltage source of 6 𝑉 is connected across A and B in Circuit-1, 𝑄 � > 𝑃 � ."
+        },
+        {
+          "id": "D",
+          "text": "When a constant current source of 2 𝐴𝑚𝑝 is connected across A and B in both circuits, 𝑄 � < 𝑄 � ."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q24",
+      "number": 24,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A bubble has surface tension S . The ideal gas inside the bubble has ratio of specific heats 𝛾 =\n� . The bubble is exposed to the atmosphere and it always retains its spherical shape. When\n�\nthe atmospheric pressure is 𝑃 � � , the radius of the bubble is found to be 𝑟 � and the\ntemperature of the enclosed gas is 𝑇 � . When the atmospheric pressure is 𝑃 � � , the radius of the\nbubble and the temperature of the enclosed gas are 𝑟 � and 𝑇 � , respectively.\nWhich of the following statement(s) is(are) correct?\n� � � � �",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5483,
+        "yEnd": 0.8788,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "If the surface of the bubble is a perfect heat insulator, then � � � � = � � � � . � � � � � � � � � �"
+        },
+        {
+          "id": "B",
+          "text": "If the surface of the bubble is a perfect heat insulator, then the total internal energy of the bubble including its surface energy does not change with the external atmospheric pressure."
+        },
+        {
+          "id": "C",
+          "text": "If the surface of the bubble is a perfect heat conductor and the change in atmospheric � � � � � � � = � � � � temperature is negligible, then � � . � � � � � � � � � � � � � � � �"
+        },
+        {
+          "id": "D",
+          "text": "If the surface of the bubble is a perfect heat insulator, then � � � � � = � � . � � � � � � � � � � �"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q25",
+      "number": 25,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A disk of radius R with uniform positive charge density 𝜎 is placed on the xy plane with its center at\nthe origin. The Coulomb potential along the z- axis is\n𝜎\n𝑉 ( 𝑧 ) = � � 𝑅 � + 𝑧 � − 𝑧 � .\n2 𝜖 �\nA particle of positive charge 𝑞 is placed initially at rest at a point on the z axis with 𝑧 = 𝑧 � and\n𝑧 � > 0 . In addition to the Coulomb force, the particle experiences a vertical force 𝐹⃗ = −𝑐 𝑘 � with\n𝑐 > 0 . Let 𝛽 = � � � � . Which of the following statement(s) is(are) correct?\n� �",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.055,
+        "yEnd": 0.3163,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "For 𝛽 = � and 𝑧 = � � , the particle reaches the origin. 𝑅 � � �"
+        },
+        {
+          "id": "B",
+          "text": "For 𝛽 = � and 𝑧 = � , the particle reaches the origin. 𝑅 � � �"
+        },
+        {
+          "id": "C",
+          "text": "For 𝛽 = � and 𝑧 = � 𝑧 𝑧 , the particle returns back to = . � � √ � �"
+        },
+        {
+          "id": "D",
+          "text": "For 𝛽 > 1 and 𝑧 � > 0, the particle always reaches the origin."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q26",
+      "number": 26,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A double slit setup is shown in the figure. One of the slits is in medium 2 of refractive index\n𝑛 � . The other slit is at the interface of this medium with another medium 1 of refractive index\n𝑛 � ( ≠ 𝑛 � ) . The line joining the slits is perpendicular to the interface and the distance between\nthe slits is 𝑑 . The slit widths are much smaller than d . A monochromatic parallel beam of light\nis incident on the slits from medium 1. A detector is placed in medium 2 at a large distance\nfrom the slits, and at an angle 𝜃 from the line joining them, so that 𝜃 equals the angle of\nrefraction of the beam. Consider two approximately parallel rays from the slits received by\nthe detector.\nWhich of the following statement(s) is(are) correct?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3328,
+        "yEnd": 0.8484,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The phase difference between the two rays is independent of 𝑑 ."
+        },
+        {
+          "id": "B",
+          "text": "The two rays interfere constructively at the detector."
+        },
+        {
+          "id": "C",
+          "text": "The phase difference between the two rays depends on 𝑛 � but is independent of 𝑛 � ."
+        },
+        {
+          "id": "D",
+          "text": "The phase difference between the two rays vanishes only for certain values of 𝑑 and the angle of incidence of the beam, with 𝜃 being the corresponding angle of refraction."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q27",
+      "number": 27,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In the given P-V diagram, a monoatomic gas ( γ = � ) is first compressed adiabatically from state A\n�\n� . �\nto state B . Then it expands isothermally from state B to state C . [Given: � � � ≃ 0.5 , ln 2 ≃ 0.7 ].\n�\n𝑃 ( 𝑘𝑃𝑎 )\nWhich of the following statement(s) is(are) correct?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1467,
+        "yEnd": 0.5828,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The magnitude of the total work done in the process 𝐴 → 𝐵 → 𝐶 is 144 kJ ."
+        },
+        {
+          "id": "B",
+          "text": "The magnitude of the work done in the process 𝐵 → 𝐶 is 84 kJ ."
+        },
+        {
+          "id": "C",
+          "text": "The magnitude of the work done in the process 𝐴 → 𝐵 is 60 kJ ."
+        },
+        {
+          "id": "D",
+          "text": "The magnitude of the work done in the process 𝐶 → 𝐴 is zero."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q28",
+      "number": 28,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A flat surface of a thin uniform disk A of radius R is glued to a horizontal table. Another thin\nuniform disk B of mass 𝑀 and with the same radius 𝑅 rolls without slipping on the circumference\nof A , as shown in the figure. A flat surface of B also lies on the plane of the table. The center of\nmass of B has fixed angular speed 𝜔 about the vertical axis passing through the center of A . The\nangular momentum of B is 𝑛𝑀ω𝑅 � with respect to the center of A . Which of the following is the\nvalue of n ?\n(A) 2 (B) 5 (C) ) � (D) ) �\n� �",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0551,
+        "yEnd": 0.4748,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q29",
+      "number": 29,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "When light of a given wavelength is incident on a metallic surface, the minimum potential needed\nto stop the emitted photoelectrons is 6.0 𝑉 . This potential drops to 0.6 𝑉 if another source with\nwavelength four times that of the first one and intensity half of the first one is used. What are the\nwavelength of the first source and the work function of the metal, respectively? [Take � � = 1.24 ×\n�\n10 � � 𝐽 𝑚 𝐶 � � .]",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5205,
+        "yEnd": 0.7061,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.72 x 10 -7 m, 1.20 eV"
+        },
+        {
+          "id": "B",
+          "text": "1.72 x 10 -7 m, 5.60 eV"
+        },
+        {
+          "id": "C",
+          "text": "3.78 x 10 -7 m, 5.60 eV"
+        },
+        {
+          "id": "D",
+          "text": "3.78 x 10 -7 m, 1.20 eV"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q30",
+      "number": 30,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Area of the cross-section of a wire is measured using a screw gauge. The pitch of the main scale is\n0.5 mm. The circular scale has 100 divisions and for one full rotation of the circular scale, the main\nscale shifts by two divisions. The measured readings are listed below.\nMeasurement condition Main scale reading Circular scale reading\nTwo arms of gauge touching 0 division 4 divisions\neach other without wire\nAttempt-1: With wire 4 divisions 20 divisions\nAttempt-2: With wire 4 divisions 16 divisions\nWhat are the diameter and cross-sectional area of the wire measured using the screw gauge?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.055,
+        "yEnd": 0.3406,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.22 ± 0.02 𝑚𝑚 , 𝜋 (1.23 ± 0.02) 𝑚𝑚 �"
+        },
+        {
+          "id": "B",
+          "text": "2.22 ± 0.01 𝑚𝑚 , 𝜋 (1.23 ± 0.01) 𝑚𝑚 �"
+        },
+        {
+          "id": "C",
+          "text": "2.14 ± 0.02 𝑚𝑚 , 𝜋 (1.14 ± 0.02) 𝑚𝑚 �"
+        },
+        {
+          "id": "D",
+          "text": "2.14 ± 0.01 𝑚𝑚 , 𝜋 (1.14 ± 0.01) 𝑚𝑚 �"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q31",
+      "number": 31,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Which one of the following options represents the magnetic field 𝐵 � ⃗ at O due to the current flowing\nin the given wire segments lying on the xy plane?\nL/2 L/2\nO 𝚥̂\nL/4 L/4\nI 𝚤̂\nL\n3L/4 I\n𝑘 �\n(A) 𝐵 � ⃗ = � � � � � � + � � 𝑘 � (B) 𝐵 � ⃗ = − � � � � � + � � 𝑘 �\n� � � √ � � � � � √ � �\n(C) 𝐵 � ⃗ = � � � � � 1 + � � 𝑘 � (D) 𝐵 � ⃗ = � � � � � 1 + � � 𝑘 �\n� � √ � � � � �\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3487,
+        "yEnd": 0.73,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q32",
+      "number": 32,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Concentration of H2SO4 and Na2SO4 in a solution is 1 M and 1.8 × 10 – 2 M, respectively. Molar\nsolubility of PbSO4 in the same solution is X × 10 – Y M ( expressed in scientific notation ) . The value\nof Y is _________.\n[Given: Solubility product of PbSO4 ( Ksp ) = 1.6 × 10 – 8 . For H2SO4 , Ka1 is very large and\nKa2 = 1. 2 × 10 – 2 ]",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3131,
+        "yEnd": 0.4829,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q33",
+      "number": 33,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "An aqueous solution is prepared by dissolving 0.1 mol of an ionic salt in 1.8 kg of water at 35 ºC.\nThe salt remains 90% dissociated in the solution. The vapour pressure of the solution is 59.724 mm\nof Hg. Vapor pressure of water at 35 ºC is 60.000 mm of Hg. The number of ions present per\nformula unit of the ionic salt is _______.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.537,
+        "yEnd": 0.6221,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q34",
+      "number": 34,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider the strong electrolytes Z m X n , U m Y p and V m X n . Limiting molar conductivity (  0 ) of\nU m Y p and V m X n are 250 and 440 S cm 2 mol -1 , respectively. The value of (m + n + p) is _______.\nGiven:\nIon Z n+ U p+ V n+ X m- Y m-\n 0 (S cm 2 mol -1 ) 50.0 25.0 100.0 80.0 100.0\n 0 is the limiting molar conductivity of ions\nThe plot of molar conductivity (  ) of Z m X n vs c 1/2 is given below.",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0848,
+        "yEnd": 0.4157,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q35",
+      "number": 35,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The reaction of Xe and O 2 F 2 gives a Xe compound P . The number of moles of HF produced by the\ncomplete hydrolysis of 1 mol of P is _______.",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5544,
+        "yEnd": 0.6542,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q36",
+      "number": 36,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Thermal decomposition of AgNO 3 produces two paramagnetic gases. The total number of electrons\npresent in the antibonding molecular orbitals of the gas that has the higher number of unpaired\nelectrons is _______.",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7051,
+        "yEnd": 0.7753,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q37",
+      "number": 37,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The number of isomeric tetraenes ( NOT containing sp -hybridized carbon atoms) that can be\nformed from the following reaction sequence is ________.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0853,
+        "yEnd": 0.2194,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q38",
+      "number": 38,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The number of - CH\n2 - (methylene) groups in the product formed from the following reaction\nsequence is ________.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.307,
+        "yEnd": 0.4475,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q39",
+      "number": 39,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The total number of chiral molecules formed from one molecule of P on complete ozonolysis\n(O 3 , Zn/H 2 O) is ________.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5357,
+        "yEnd": 0.5899,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q40",
+      "number": 40,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The correct option(s) about entropy (S) is(are)\n[R = gas constant, F = Faraday constant, T = Temperature]",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0853,
+        "yEnd": 0.3737,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "For the reaction, M( s ) + 2H + ( aq ) → H 2 ( g ) + M 2+ ( aq ), if 𝑑𝐸𝑐𝑒𝑙𝑙 = 𝑅 , then the entropy change of 𝑑𝑇 𝐹 the reaction is R ( assume that entropy and internal energy changes are temperature independent ) ."
+        },
+        {
+          "id": "B",
+          "text": "The cell reaction, Pt( s ) | H 2 ( g , 1bar) | H + ( aq , 0.01M) || H + ( aq , 0.1M) | H 2 ( g , 1bar) | Pt( s ), is an entropy driven process ."
+        },
+        {
+          "id": "C",
+          "text": "For racemization of an optically active compound,  S > 0 ."
+        },
+        {
+          "id": "D",
+          "text": " S > 0, for [Ni(H 2 O) 6 ] 2+ + 3 en → [Ni(en) 3 ] 2+ + 6H 2 O (where en = ethylenediamine) ."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q41",
+      "number": 41,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The compound(s) which react(s) with NH 3 to give boron nitride (BN) is(are)\n(A) B (B) B 2 H 6 (C) B 2 O 3 (D) HBF 4",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4276,
+        "yEnd": 0.5562,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q42",
+      "number": 42,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The correct option ( s ) related to the extraction of iron from its ore in the blast furnace operating in\nthe temperature range 900 – 1500 K is ( are )",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6086,
+        "yEnd": 0.7565,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Limestone is used to remove silicate impurity."
+        },
+        {
+          "id": "B",
+          "text": "Pig iron obtained from blast furnace contains about 4% carbon."
+        },
+        {
+          "id": "C",
+          "text": "Coke (C) converts CO 2 to CO."
+        },
+        {
+          "id": "D",
+          "text": "Exhaust gases consist of NO2 and CO."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q43",
+      "number": 43,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Considering the following reaction sequence, the correct statement(s) is(are)",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1002,
+        "yEnd": 0.4306,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Compounds P and Q are carboxylic acids."
+        },
+        {
+          "id": "B",
+          "text": "Compound S decolorizes bromine water."
+        },
+        {
+          "id": "C",
+          "text": "Compounds P and S react with hydroxylamine to give the corresponding oximes."
+        },
+        {
+          "id": "D",
+          "text": "Compound R reacts with dialkylcadmium to give the corresponding tertiary alcohol."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q44",
+      "number": 44,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Among the following, the correct statement(s) about polymers is(are)",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4697,
+        "yEnd": 0.6326,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The polymerization of chloroprene gives natural rubber."
+        },
+        {
+          "id": "B",
+          "text": "Teflon is prepared from tetrafluoroethene by heating it with persulphate catalyst at high pressures."
+        },
+        {
+          "id": "C",
+          "text": "PVC are thermoplastic polymers."
+        },
+        {
+          "id": "D",
+          "text": "Ethene at 350-570 K temperature and 1000-2000 atm pressure in the presence of a peroxide initiator yields high density polythene."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q45",
+      "number": 45,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Atom X occupies the fcc lattice sites as well as alternate tetrahedral voids of the same lattice. The\npacking efficiency (in %) of the resultant solid is closest to\n(A) 25 (B) 35 (C) 55 (D) 75",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2956,
+        "yEnd": 0.4359,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q46",
+      "number": 46,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The reaction of HClO3 with HCl gives a paramagnetic gas, which upon reaction with O 3 produces\n(A) Cl 2 O (B) ClO 2 (C) Cl 2 O 6 (D) Cl 2 O 7",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4889,
+        "yEnd": 0.61,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q47",
+      "number": 47,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The reaction of Pb(NO 3 ) 2 and NaCl in water produces a precipitate that dissolves upon the addition\nof HCl of appropriate concentration. The dissolution of the precipitate is due to the formation of\n(A) PbCl 2 (B) PbCl 4 (C) [PbCl\n2- (D) [PbCl\n2-\n4 ]\n6 ]",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6549,
+        "yEnd": 0.7546,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2022-p2-q48",
+      "number": 48,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Treatment of D-glucose with aqueous NaOH results in a mixture of monosaccharides, which are\n(A)\n(B)\n(C)\n(D)\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1002,
+        "yEnd": 0.842,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    }
+  ],
+  "officialSource": {
+    "authority": "IITs / JAB (JEE Advanced Archive)",
+    "sourceTier": "official",
+    "canonicalKey": "JEE_ADV::2022::P2",
+    "contentHash": "19fb87de938f6e45c1d6dfb5d482b83d02bec1130ae2ab0b7a834c301d969fe2",
+    "questionPaperUrl": "https://jeeadv.ac.in/past_qps/2022_2_English.pdf",
+    "portalUrl": "https://jeeadv.ac.in/archive.html",
+    "syncedAt": "2026-12-29T17:39:52.596Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "shift": "Paper 2",
+    "language": "English",
+    "totalMarks": 192
+  }
+}

@@ -1,0 +1,2183 @@
+{
+  "id": "pyq-gate-2022-ma",
+  "title": "GATE 2022 — MA",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565683717,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-ma-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "As you grow older, an injury to your _________ may take longer to _________.",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.56,
+        "yStart": 0.1591,
+        "yEnd": 0.4079,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "heel / heel"
+        },
+        {
+          "id": "B",
+          "text": "heal / heel"
+        },
+        {
+          "id": "C",
+          "text": "heal / heal"
+        },
+        {
+          "id": "D",
+          "text": "heel / heal"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a 500 m race, P and Q have speeds in the ratio of 3 ∶ 4 . Q starts the race\nwhen P has already covered 140 m.\nWhat is the distance between P and Q (in m) when P wins the race?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.141,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "140 Page 3 of 66"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three bells P, Q, and R are rung periodically in a school. P is rung every 20\nminutes; Q is rung every 30 minutes and R is rung every 50 minutes.\nIf all the three bells are rung at 12:00 PM, when will the three bells ring\ntogether again the next time?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5:00 PM"
+        },
+        {
+          "id": "B",
+          "text": "5:30 PM"
+        },
+        {
+          "id": "C",
+          "text": "6:00 PM"
+        },
+        {
+          "id": "D",
+          "text": "6:30 PM Page 4 of 66"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are two statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some bottles are cups.\nStatement 2: All cups are knives.\nConclusion I: Some bottles are knives.\nConclusion II: Some knives are cups.\nConclusion III: All cups are bottles.\nConclusion IV: All knives are cups.\nWhich one of the following options can be logically inferred?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.141,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only conclusion I and conclusion II are correct"
+        },
+        {
+          "id": "B",
+          "text": "Only conclusion II and conclusion III are correct"
+        },
+        {
+          "id": "C",
+          "text": "Only conclusion II and conclusion IV are correct"
+        },
+        {
+          "id": "D",
+          "text": "Only conclusion III and conclusion IV are correct Page 5 of 66"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The figure below shows the front and rear view of a disc, which is shaded with\nidentical patterns. The disc is flipped once with respect to any one of the fixed\naxes 1-1, 2-2 or 3-3 chosen uniformly at random.\nWhat is the probability that the disc DOES NOT retain the same front and rear\nviews after the flipping operation?\nFront View Rear View",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9273,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1 3"
+        },
+        {
+          "id": "C",
+          "text": "2 3"
+        },
+        {
+          "id": "D",
+          "text": "1 Page 6 of 66"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Altruism is the human concern for the wellbeing of others. Altruism has been\nshown to be motivated more by social bonding, familiarity and identification of\nbelongingness to a group. The notion that altruism may be attributed to empathy\nor guilt has now been rejected.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1881,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Humans engage in altruism due to guilt but not empathy"
+        },
+        {
+          "id": "B",
+          "text": "Humans engage in altruism due to empathy but not guilt"
+        },
+        {
+          "id": "C",
+          "text": "Humans engage in altruism due to group identification but not empathy"
+        },
+        {
+          "id": "D",
+          "text": "Humans engage in altruism due to empathy but not familiarity Page 7 of 66"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The price of an item is 10% cheaper in an online store S compared to the price\nat another online store M. Store S charges ₹ 150 for delivery. There are no\ndelivery charges for orders from the store M. A person bought the item from the\nstore S and saved ₹ 100.\nWhat is the price of the item at the online store S (in ₹ ) if there are no other\ncharges than what is described above?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1076,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2500"
+        },
+        {
+          "id": "B",
+          "text": "2250"
+        },
+        {
+          "id": "C",
+          "text": "1750"
+        },
+        {
+          "id": "D",
+          "text": "1500 Page 9 of 66"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The letters P, Q, R, S, T and U are to be placed one per vertex on a regular convex\nhexagon, but not necessarily in the same order.\nConsider the following statements:\n The line segment joining R and S is longer than the line segment joining\nP and Q.\n The line segment joining R and S is perpendicular to the line segment\njoining P and Q.\n The line segment joining R and U is parallel to the line segment joining T\nand Q.\nBased on the above statements, which one of the following options is\nCORRECT?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.124,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The line segment joining R and T is parallel to the line segment joining Q and S"
+        },
+        {
+          "id": "B",
+          "text": "The line segment joining T and Q is parallel to the line joining P and U"
+        },
+        {
+          "id": "C",
+          "text": "The line segment joining R and P is perpendicular to the line segment joining U and Q"
+        },
+        {
+          "id": "D",
+          "text": "The line segment joining Q and S is perpendicular to the line segment joining R and P Page 10 of 66"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Suppose that the characteristic equation of M ∈ C 3 × 3 is\nλ 3 + αλ 2 + βλ − 1 = 0 ,\nwhere α, β ∈ C with α + β ̸ = 0.\nWhich of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1986,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "M ( I − βM ) = M − 1 ( M + αI )"
+        },
+        {
+          "id": "B",
+          "text": "M ( I + βM ) = M − 1 ( M − αI )"
+        },
+        {
+          "id": "C",
+          "text": "M − 1 ( M − 1 + βI ) = M − αI"
+        },
+        {
+          "id": "D",
+          "text": "M − 1 ( M − 1 − βI ) = M + αI MA Page 12 of 66"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider\nP : Let M ∈ R m × n with m > n ≥ 2 . If rank( M ) = n , then the system of\nlinear equations M x = 0 has x = 0 as the only solution.\nQ : Let E ∈ R n × n , n ≥ 2 be a non-zero matrix such that E 3 = 0. Then\nI + E 2 is a singular matrix.\nWhich of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both P and Q are TRUE"
+        },
+        {
+          "id": "B",
+          "text": "Both P and Q are FALSE"
+        },
+        {
+          "id": "C",
+          "text": "P is TRUE and Q is FALSE"
+        },
+        {
+          "id": "D",
+          "text": "P is FALSE and Q is TRUE MA Page 13 of 66"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the real function of two real variables given by\nu ( x, y ) = e 2 x [sin 3 x cos 2 y cosh 3 y − cos 3 x sin 2 y sinh 3 y ] .\nLet v ( x, y ) be the harmonic conjugate of u ( x, y ) such that v (0 , 0) = 2 . Let z = x + iy\nand f ( z ) = u ( x, y ) + iv ( x, y ), then the value of 4 + 2 if ( iπ ) is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "e 3 π + e − 3 π"
+        },
+        {
+          "id": "B",
+          "text": "e 3 π − e − 3 π"
+        },
+        {
+          "id": "C",
+          "text": "− e 3 π + e − 3 π"
+        },
+        {
+          "id": "D",
+          "text": "− e 3 π − e − 3 π MA Page 14 of 66"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The value of the integral\nwhere C\ndirection is",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.46,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "− 2 πi"
+        },
+        {
+          "id": "B",
+          "text": "2 π"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "2 πi MA"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let X be a real normed linear space. Let X 0 = { x ∈ X : ∥ x ∥ = 1 } . If X 0 contains\ntwo distinct points x and y and the line segment joining them, then, which of the\nfollowing statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∥ x + y ∥ = ∥ x ∥ + ∥ y ∥ and x , y are linearly independent"
+        },
+        {
+          "id": "B",
+          "text": "∥ x + y ∥ = ∥ x ∥ + ∥ y ∥ and x , y are linearly dependent"
+        },
+        {
+          "id": "C",
+          "text": "∥ x + y ∥ 2 = ∥ x ∥ 2 + ∥ y ∥ 2 and x , y are linearly independent"
+        },
+        {
+          "id": "D",
+          "text": "∥ x + y ∥ = 2 ∥ x ∥∥ y ∥ and x , y are linearly dependent MA Page 16 of 66"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let { e k : k ∈ N }\nDefine f k = e k + e k +1 , k ∈ N\nP ∞\nThen |⟨ g j , f k ⟩| 2 =\nk =1",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.455,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "j 2"
+        },
+        {
+          "id": "C",
+          "text": "4 j 2"
+        },
+        {
+          "id": "D",
+          "text": "1 MA"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider R 2 with the usual metric. Let A = { ( x, y ) ∈ R 2 : x 2 + y 2 ≤ 1 } and B =\n{ ( x, y ) ∈ R 2 : ( x − 2) 2 + y 2 ≤ 1 } . Let M = A ∪ B and N = interior( A ) ∪ interior( B ).\nThen, which of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "M and N are connected"
+        },
+        {
+          "id": "B",
+          "text": "Neither M nor N is connected"
+        },
+        {
+          "id": "C",
+          "text": "M is connected and N is not connected"
+        },
+        {
+          "id": "D",
+          "text": "M is not connected and N is connected MA Page 18 of 66"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The real sequence generated by the iterative scheme\nx\n1\nx n − 1\nn = 2 + x ,\nn − 1\n√",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "converges to 2, for all x 0 ∈ R \\ { 0 } √ q"
+        },
+        {
+          "id": "B",
+          "text": "converges to 2, whenever x 0 > 2 3 √"
+        },
+        {
+          "id": "C",
+          "text": "converges to 2, whenever x 0 ∈ ( − 1 , 1) \\ { 0 }"
+        },
+        {
+          "id": "D",
+          "text": "diverges for any x 0 ̸ = 0 MA"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The initial value problem\ndy\n= cos ( xy ) , x\ndx\nwhere y 0 is a real constant, has",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.55,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a unique solution"
+        },
+        {
+          "id": "B",
+          "text": "exactly two solutions"
+        },
+        {
+          "id": "C",
+          "text": "infinitely many solutions"
+        },
+        {
+          "id": "D",
+          "text": "no solution MA"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If eigenfunctions corresponding to distinct eigenvalues λ of the Sturm-Liouville\nproblem\nd 2 y dy\n− 3 = λy, 0 < x < π,\ndx 2 dx\ny (0) = y ( π ) = 0\nare orthogonal with respect to the weight function w ( x ), then w ( x ) is",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "e − 3 x"
+        },
+        {
+          "id": "B",
+          "text": "e − 2 x"
+        },
+        {
+          "id": "C",
+          "text": "e 2 x"
+        },
+        {
+          "id": "D",
+          "text": "e 3 x MA Page 21 of 66"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The steady state solution for the heat equation\n∂u ∂ 2 u\n− = 0 , 0 < x < 2 , t > 0 ,\n∂t ∂x 2\nwith the initial condition u ( x, 0) = 0 , 0 < x < 2 and the boundary conditions\nu (0 , t ) = 1 and u (2 , t ) = 3 , t > 0, at x = 1 is",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4 MA Page 22 of 66"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider ([0 , 1] , T 1 ), where T 1 is the subspace topology induced by the Euclidean\ntopology on R , and let T 2 be any topology on [0 , 1]. Consider the following state-\nments:\nP : If T 1 is a proper subset of T 2 , then ([0 , 1] , T 2 ) is not compact.\nQ : If T 2 is a proper subset of T 1 , then ([0 , 1] , T 2 ) is not Hausdorff.\nThen",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P is TRUE and Q is FALSE"
+        },
+        {
+          "id": "B",
+          "text": "Both P and Q are TRUE"
+        },
+        {
+          "id": "C",
+          "text": "Both P and Q are FALSE"
+        },
+        {
+          "id": "D",
+          "text": "P is FALSE and Q is TRUE MA Page 23 of 66"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let p : ([0 , 1] , T 1 ) → ( { 0 , 1 } , T 2 ) be the quotient map, arising from the characteristic\nfunction on [ 1 2 , 1], where T 1 is the subspace topology induced by the Euclidean\ntopology on R . Which of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "p is an open map but not a closed map"
+        },
+        {
+          "id": "B",
+          "text": "p is a closed map but not an open map"
+        },
+        {
+          "id": "C",
+          "text": "p is a closed map as well as an open map"
+        },
+        {
+          "id": "D",
+          "text": "p is neither an open map nor a closed map MA Page 24 of 66"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Set X n := R for each n ∈ N . Define Y := X n . Endow Y with the product\nn ∈ N\ntopology, where the topology on each X n is the Euclidean topology. Consider the\nset\n∆ = { ( x, x, x, · · · ) | x ∈ R }\nwith the subspace topology induced from Y . Which of the following statements is\nTRUE?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.117,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∆ is open in Y"
+        },
+        {
+          "id": "B",
+          "text": "∆ is locally compact"
+        },
+        {
+          "id": "C",
+          "text": "∆ is dense in Y"
+        },
+        {
+          "id": "D",
+          "text": "∆ is disconnected MA Page 25 of 66"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ma-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the linear sytem of equations Ax = b with\n   \n3 1 1 2\nA =  1 4 1  and b =  3  .\n2 0 3 4\nWhich of the following statements are TRUE?\n \n0 1 / 4 1 / 3",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Jacobi iterative matrix is  1 / 3 0 1 / 3  2 / 3 0 0"
+        },
+        {
+          "id": "B",
+          "text": "The Jacobi iterative method converges for any initial vector"
+        },
+        {
+          "id": "C",
+          "text": "The Gauss-Seidel iterative method converges for any initial vector"
+        },
+        {
+          "id": "D",
+          "text": "The spectral radius of the Jacobi iterative matrix is less than 1 MA Page 26 of 66"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The number of non-isomorphic abelian groups of order 2\nMA",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.53,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 30,
+        "max": 30
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The number of subgroups of a cyclic group of order 12 is\nMA",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.53,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 6,
+        "max": 6
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The radius of convergence of the series\nX\n3 n +1 z 2 n , z ∈ C\nn ≥ 0\nis (round off to TWO decimal places).\nMA Page 29 of 66",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0.55,
+        "max": 0.59
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The number of zeros of the polynomial\n2 z 7 − 7 z 5\nin the unit disc { z ∈ C : | z | < 1 } is\nMA",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.55,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 5,
+        "max": 5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If P ( x ) is a polynomial of degree 5 and\n!\nX 6 Y 6\nα = P ( x i ) ( x i − x j ) − 1 ,\ni =0 j =0 , j ̸ = i\nwhere x 0 , x 1 , · · · , x 6 are distinct points in the interval [2 , 3], then the value of\nα 2 − α + 1 is .\nMA Page 31 of 66",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The maximum value of f ( x, y ) = 49 − x 2 − y 2\nMA",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.595,
+        "yStart": 0.1135,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 39,
+        "max": 39
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If the function f ( x, y ) = x 2 + xy + y 2\n+ + , x ̸ = 0 , y ̸ = 0 attains its local minimum\nx y\nvalue at the point ( a, b ), then the value of a 3 + b 3 is (round off to\nTWO decimal places).\nMA Page 33 of 66",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1199,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0.65,
+        "max": 0.68
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If the ordinary differential equation\nd 2 ϕ dϕ\n+ x + x 2 ϕ = 0 , x > 0\nx 2\ndx 2 dx\nX ∞\nhas a solution of the form ϕ ( x ) = x r a n x n , where a n ’s are constants and a 0 ̸ = 0,\nn =0\nthen the value of r 2 + 1 is .\nMA Page 34 of 66",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The Bessel functions J α ( x ) , x > 0 , α\nThen, the value of ( πJ 3 ( π )) 2 is\n2\nMA",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.54,
+        "yStart": 0.1211,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The partial differential equation\n∂ 2 u ∂ 2 u\n7 + 16\n∂x 2 ∂x∂y\nis transformed to\n∂ 2 u ∂ 2 u\nA + B\n∂ξ 2 ∂ξ∂η\nusing ξ = y − 2 x and η = 7 y − 2 x .\n1\nThen, the value of ( B 2 − 4 AC ) is\n12 3\nMA",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 12,
+        "max": 12
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let R [ X ] denote the ring of polynomials in X with real coefficients. Then, the\nquotient ring R [ X ] / ( X 4 + 4) is",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1998,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a field"
+        },
+        {
+          "id": "B",
+          "text": "an integral domain, but not a field"
+        },
+        {
+          "id": "C",
+          "text": "not an integral domain, but has 0 as the only nilpotent element"
+        },
+        {
+          "id": "D",
+          "text": "a ring which contains non-zero nilpotent elements MA Page 37 of 66"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following conditions on two proper non-zero ideals J 1 and J 2 of a\nnon-zero commutative ring R.\nP: For any r 1 , r 2 ∈ R, there exists a unique r ∈ R such that r − r 1 ∈ J 1\nand r − r 2 ∈ J 2 .\nQ: J 1 + J 2 = R\nThen, which of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P implies Q but Q does not imply P"
+        },
+        {
+          "id": "B",
+          "text": "Q implies P but P does not imply Q"
+        },
+        {
+          "id": "C",
+          "text": "P implies Q and Q implies P"
+        },
+        {
+          "id": "D",
+          "text": "P does not imply Q and Q does not imply P MA Page 38 of 66"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let f : [ − π, π ] → R\nsome δ satisfying 0 < δ < π . Define P n,δ\nThen, which of the following statements is TRUE?\nZ 2 δ",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.535,
+        "yStart": 0.1159,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "lim f ( x ) P n,δ ( x ) dx = 0 n →∞ 0 Z 0"
+        },
+        {
+          "id": "B",
+          "text": "lim f ( x ) P n,δ ( x ) dx = 0 n →∞ − 2 δ Z δ"
+        },
+        {
+          "id": "C",
+          "text": "lim f ( x ) P n,δ ( x ) dx = 0 n →∞ − δ Z"
+        },
+        {
+          "id": "D",
+          "text": "lim f ( x ) P n,δ ( x ) dx = 0 n →∞ [ − π,π ] \\ [ − δ,δ ] MA"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "P : Suppose that a n x n converges at x = − 3 and diverges at x = 6. Then\nP n =0\n∞\n( − 1) n a n converges.\nn =0\nX ∞ ( − 1) n x n\nQ : The interval of convergence of the series is [ − 4 , 4] .\n4 n log\nn\nn =2 e\nWhich of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1247,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P is true and Q is true"
+        },
+        {
+          "id": "B",
+          "text": "P is false and Q is false"
+        },
+        {
+          "id": "C",
+          "text": "P is true and Q is false"
+        },
+        {
+          "id": "D",
+          "text": "P is false and Q is true MA Page 40 of 66"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let\nx 2\nf n ( x ) = , x ∈ [0 , 1] , n = 1 , 2 , 3 , · · · .\nx 2 + (1 − nx ) 2\nThen, which of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "{ f n } is not equicontinuous on [0 , 1]"
+        },
+        {
+          "id": "B",
+          "text": "{ f n } is uniformly convergent on [0 , 1]"
+        },
+        {
+          "id": "C",
+          "text": "{ f n } is equicontinuous on [0 , 1]"
+        },
+        {
+          "id": "D",
+          "text": "{ f n } is uniformly bounded and has a subsequence converging uniformly on [0 , 1] MA Page 41 of 66"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let ( Q , d ) be the metric space with\nThen, the set E is",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.475,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "closed but not compact"
+        },
+        {
+          "id": "B",
+          "text": "not closed but compact"
+        },
+        {
+          "id": "C",
+          "text": "compact"
+        },
+        {
+          "id": "D",
+          "text": "neither closed nor compact MA"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let T : L 2 [ − 1 , 1] → L 2 [ − 1 , 1] be defined by\neverywhere. If M is the kernel of I −\nϕ ( t ) = e t and M is\np",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.53,
+        "yStart": 0.1147,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 2 ( e 2 − e − 2 + 4) p"
+        },
+        {
+          "id": "B",
+          "text": "1 2 ( e 2 − e − 2 − 2) p"
+        },
+        {
+          "id": "C",
+          "text": "1 2 ( e 2 − 4) p"
+        },
+        {
+          "id": "D",
+          "text": "1 2 ( e 2 − e − 2 − 4) MA"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let X , Y and Z be Banach spaces. Suppose that T : X → Y is linear and\nS : Y → Z is linear, bounded and injective. In addition, if S ◦ T : X → Z is\nbounded, then, which of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T is surjective"
+        },
+        {
+          "id": "B",
+          "text": "T is bounded but not continuous"
+        },
+        {
+          "id": "C",
+          "text": "T is bounded"
+        },
+        {
+          "id": "D",
+          "text": "T is not bounded MA Page 44 of 66"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The first derivative of a function f ∈ C ∞ ( − 3 , 3) is approximated by an interpolating\npolynomial of degree 2, using the data\n( − 1 , f ( − 1)) , (0 , f (0)) and (2 , f (2)) .\nIt is found that\n2\nf ′ (0) ≈ − f ( − 1) + αf (0) + βf (2) .\n3\n1\nThen, the value of is\nαβ",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12 MA Page 45 of 66"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The work done by the force F = ( x + y )ˆ i − ( x 2 + y 2 )ˆ j , where ˆ i and ˆ j are unit\n− − → − − →\nvectors in OX and OY directions, respectively, along the upper half of the circle\nx 2 + y 2 = 1 from (1 , 0) to ( − 1 , 0) in the xy -plane is",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1146,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "− π"
+        },
+        {
+          "id": "B",
+          "text": "− π 2"
+        },
+        {
+          "id": "C",
+          "text": "π 2"
+        },
+        {
+          "id": "D",
+          "text": "π MA Page 46 of 66"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let u ( x, t ) be the solution of the wave equation\n∂ 2 u ∂ 2 u\n− = 0 , 0 < x < π, t > 0 ,\n∂t 2 ∂x 2\nwith the initial conditions\n∂u\nu ( x, 0) = sin x + sin 2 x + sin 3 x, ( x, 0) = 0 , 0 < x < π\n∂t\nand the boundary conditions \u0010 \u0011 u (0 , t ) = u ( π, t ) = 0 , t ≥ 0. Then, the value of\nπ\nu , π is\n2",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "− 1 / 2"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1 / 2"
+        },
+        {
+          "id": "D",
+          "text": "1 MA Page 47 of 66"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let T : R 2 → R 2 be a linear transformation defined by\nT ((1 , 2)) = (1 , 0) and T((2 , 1)) = (1 , 1) .\nFor p, q ∈ R , let T − 1 (( p, q )) = ( x, y ) .\nWhich of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1127,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "x = p − q ; y = 2 p − q"
+        },
+        {
+          "id": "B",
+          "text": "x = p + q ; y = 2 p − q"
+        },
+        {
+          "id": "C",
+          "text": "x = p + q ; y = 2 p + q"
+        },
+        {
+          "id": "D",
+          "text": "x = p − q ; y = 2 p + q MA Page 48 of 66"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let y = ( α, − 1) T , α ∈ R be a feasible solution for the dual problem of the linear\nprogramming problem\nMaximize: 5 x 1 + 12 x 2\nsubject to: x 1 + 2 x 2 + x 3 ≤ 10\n2 x 1 − x 2 + 3 x 3 = 8\nx 1 , x 2 , x 3 ≥ 0 .\nWhich of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "α < 3"
+        },
+        {
+          "id": "B",
+          "text": "3 ≤ α < 5 . 5"
+        },
+        {
+          "id": "C",
+          "text": "5 . 5 ≤ α < 7"
+        },
+        {
+          "id": "D",
+          "text": "α ≥ 7 MA Page 49 of 66"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ma-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let K denote the subset of C consisting of elements algebraic over Q . Then, which\nof the following statements are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "No element of C \\ K is algebraic over Q"
+        },
+        {
+          "id": "B",
+          "text": "K is an algebraically closed field"
+        },
+        {
+          "id": "C",
+          "text": "For any bijective ring homomorphism f : C −→ C , we have f ( K ) = K"
+        },
+        {
+          "id": "D",
+          "text": "There is no bijection between K and Q MA Page 50 of 66"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let T be a M¨ obius transformation such that √ T (0) = α, T ( α ) = 0 and T ( ∞ ) = − α,\nwhere α = ( − 1 + i ) / 2 . Let L denote the straight line passing through the origin\nwith slope − 1, and let C denote the circle of unit radius centred at the origin.\nThen, which of the following statements are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T maps L to a straight line"
+        },
+        {
+          "id": "B",
+          "text": "T maps L to a circle"
+        },
+        {
+          "id": "C",
+          "text": "T − 1 maps C to a straight line"
+        },
+        {
+          "id": "D",
+          "text": "T − 1 maps C to a circle MA Page 51 of 66"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let a > 0 . Define D a : L 2 ( R ) →\nwhere, for f ∈ L 2 ( R",
+      "pdfMeta": {
+        "pageNumber": 52,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.48,
+        "yStart": 0.1206,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "D a is a linear isometry"
+        },
+        {
+          "id": "B",
+          "text": "D a is a bijection"
+        },
+        {
+          "id": "C",
+          "text": "D a ◦ D b = D a + b , b > 0"
+        },
+        {
+          "id": "D",
+          "text": "D a is bounded from below MA"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let { ϕ 0 , ϕ 1 , ϕ 2 , · · · } be an orthonormal set in L 2 [ − 1 , 1] such that ϕ n = C n P n , where\nC n is a constant and P n is the Legendre polynomial of degree n , for each n ∈ N ∪{ 0 } .\nThen, which of the following statements are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ϕ 6 (1) = 1"
+        },
+        {
+          "id": "B",
+          "text": "ϕ 7 ( − 1) = 1 r 15"
+        },
+        {
+          "id": "C",
+          "text": "ϕ 7 (1) = 2 r 13"
+        },
+        {
+          "id": "D",
+          "text": "ϕ 6 ( − 1) = 2 MA Page 53 of 66"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let X = ( R , T ), where T is the smallest topology on R in which all the singleton\nsets are closed. Then, which of the following statements are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[0 , 1) is compact in X"
+        },
+        {
+          "id": "B",
+          "text": "X is not first countable"
+        },
+        {
+          "id": "C",
+          "text": "X is second countable"
+        },
+        {
+          "id": "D",
+          "text": "X is first countable MA Page 54 of 66"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider ( Z , T ), where T is the topology generated by sets of the form\nA m,n = { m + nk | k ∈ Z } ,\nfor m, n ∈ Z and n ̸ = 0. Then, which of the following statements are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( Z , T ) is connected"
+        },
+        {
+          "id": "B",
+          "text": "Each A m,n is a closed subset of ( Z , T )"
+        },
+        {
+          "id": "C",
+          "text": "( Z , T ) is Hausdorff"
+        },
+        {
+          "id": "D",
+          "text": "( Z , T ) is metrizable MA Page 55 of 66"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let A ∈ R m × n , c ∈ R n and b ∈ R m . Consider the linear programming primal\nproblem\nMinimize: c T x\nsubject to: Ax = b\nx ≥ 0 .\nLet x 0 and y 0 be feasible solutions of the primal and its dual, respectively. Which\nof the following statements are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 56,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "c T x 0 ≥ b T y 0"
+        },
+        {
+          "id": "B",
+          "text": "c T x 0 = b T y 0"
+        },
+        {
+          "id": "C",
+          "text": "If c T x 0 = b T y 0 , then x 0 is optimal for the primal"
+        },
+        {
+          "id": "D",
+          "text": "If c T x 0 = b T y 0 , then y 0 is optimal for the dual MA Page 56 of 66"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider R 3 as a vector space with the usual operations of vector addition and\nscalar multiplication. Let x ∈ R 3 be denoted by x = ( x 1 , x 2 , x 3 ) . Define subspaces\nW 1 and W 2 by\nW 1 := { x ∈ R 3 : x 1 + 2 x 2 − x 3 = 0 }\nand\nW 2 := { x ∈ R 3 : 2 x 1 + 3 x 3 = 0 } .\nLet dim(U) denote the dimension of the subspace U .\nWhich of the following statements are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 57,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "dim(W 1 ) = dim(W 2 )"
+        },
+        {
+          "id": "B",
+          "text": "dim(W 1 ) + dim(W 2 ) − dim( R 3 ) = 1"
+        },
+        {
+          "id": "C",
+          "text": "dim(W 1 + W 2 ) = 2"
+        },
+        {
+          "id": "D",
+          "text": "dim(W 1 ∩ W 2 ) = 1 MA Page 57 of 66"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Three companies C 1 , C 2 and C 3 submit bids for three jobs J 1 , J 2 and J 3 . The costs\ninvolved per unit are given in the table below:\nJ 1 J 2 J 3\nC 1 10 12 8\nC 2 9 15 10\nC 3 15 10 9\nThen, the cost of the optimal assignment is .\nMA Page 58 of 66",
+      "pdfMeta": {
+        "pageNumber": 58,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 27,
+        "max": 27
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The initial value problem = f ( x, y ), y ( x\n) = y 0 is solved by using the following\ndx 0\nsecond order Runge-Kutta method:\nK 1 = hf ( x i , y i )\nK 2 = hf ( x i + αh, y i + βK 1 )\n1\ny i +1 = y i + ( K + 3 K 0\n) , i ≥ ,\n4 1 2\nwhere h is the uniform step length between the points x 0 , x 1 , · · · , x n and y i =\ny ( x i ) . The value of the product αβ is (round off to TWO decimal\nplaces).\nMA Page 59 of 66",
+      "pdfMeta": {
+        "pageNumber": 59,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1218,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0.43,
+        "max": 0.45
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The surface area of the paraboloid z = x 2 + y 2 between the planes z = 0 and z = 1\nis (round off to ONE decimal place).\nMA Page 60 of 66",
+      "pdfMeta": {
+        "pageNumber": 60,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1127,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 5.1,
+        "max": 5.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The rate of change of f ( x, y, z ) =\nP 0 (2 , − 1 , 0) to P 1 (0 , 1 , 2) is\nMA",
+      "pdfMeta": {
+        "pageNumber": 61,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.47,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If the Laplace equation\n∂ 2 u ∂ 2 u\n+ = 0 , 1 < x < 2 , 1 < y < 2\n∂x 2 ∂y 2\nwith the boundary conditions\n∂u ∂u\n(1 , y ) = y, (2 , y ) = 5 , 1 < y < 2\n∂x ∂x\nand\n∂u αx 2 ∂u\n( x, 1) = , ( x, 2) = x, 1 < x < 2\n∂y 7 ∂y\nhas a solution, then the constant α is .\nMA Page 62 of 66",
+      "pdfMeta": {
+        "pageNumber": 62,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 15,
+        "max": 15
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let u ( x, y ) be the solution of the first order partial differential equation\n∂u ∂u\nx + ( x 2 + y ) = u, for all x, y ∈ R\n∂x ∂y\nsatisfying u (2 , y ) = y − 4 , y ∈ R . Then, the value of u (1 , 2) is .\nMA Page 63 of 66",
+      "pdfMeta": {
+        "pageNumber": 63,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The optimal value for the linear programming problem\nMaximize: 6 x 1 + 5 x 2\nsubject to: 3 x 1 + 2 x 2 ≤ 12\n− x 1 + x 2 ≤ 1\nx 1 , x 2 ≥ 0\nis .\nMA Page 64 of 66",
+      "pdfMeta": {
+        "pageNumber": 64,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 27,
+        "max": 27
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A certain product is manufactured by plants P 1 , P 2 and P 3 whose capacities are\n15 , 25 and 10 units, respectively. The product is shipped to markets M 1 , M 2 , M 3\nand M 4 , whose requirements are 10 , 10 , 10 and 20, respectively. The transportation\ncosts per unit are given in the table below.\nM 1 M 2 M 3 M 4\nP 1 1 3 1 3 15\nP 2 2 2 4 1 25\nP 3 2 1 1 2 10\n10 10 10 20\nThen the cost corresponding to the starting basic solution by the Northwest-corner\nmethod is .\nMA Page 65 of 66",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 105,
+        "max": 105
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ma-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let M be a 3 × 3 real matrix such that\nis − 9, then the trace of M equals\nMA",
+      "pdfMeta": {
+        "pageNumber": 66,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.515,
+        "yStart": 0.1139,
+        "yEnd": 0.9358,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 5,
+        "max": 5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::MA",
+    "contentHash": "236d2094174ae3b1fb760ff4772d8cc1ff730623164ac17994da9cd861c2f5e8",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ma_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/MA_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:43.717Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 96
+  }
+}

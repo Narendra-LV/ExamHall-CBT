@@ -1,0 +1,2093 @@
+{
+  "id": "pyq-gate-2026-pi",
+  "title": "GATE 2026 — PI",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565662910,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-pi-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘The shopkeeper sells lemons.’\nIn this sentence, the word ‘lemons’ is the ________.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4603,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "object"
+        },
+        {
+          "id": "B",
+          "text": "subject"
+        },
+        {
+          "id": "C",
+          "text": "predicate"
+        },
+        {
+          "id": "D",
+          "text": "verb"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The figure below is supposed to show three non-overlapping shapes – one oval\nand two triangles. Which one of the following figures P, Q, R, or S fits the\nmissing portion indicated by ‘?’ and completes the oval and the two triangles?\nP Q\nR S",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8285,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "At how many points will the curves\nthe real ( 𝑥, 𝑦) plane?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.46,
+        "yStart": 0.1136,
+        "yEnd": 0.3925,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘If Anish had scored hundred runs in today’s match, he would have been made the\ncaptain of his team. He would have then become the youngest captain in his\nteam’s history. Unfortunately, he got out without scoring any runs. Hence, there\nwon’t be any change in the captaincy for now.’\nBased on the paragraph above, which one of the following statements is true?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.455,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Anish made hundred runs but was denied captaincy."
+        },
+        {
+          "id": "B",
+          "text": "Anish was the captain of his team before the game today."
+        },
+        {
+          "id": "C",
+          "text": "The current captain is older than Anish."
+        },
+        {
+          "id": "D",
+          "text": "Anish is the youngest player in his team."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following figures P, Q, R, or S, correctly shows the\nclockwise-rotated version of figure (I)?\n(I)\nP\nR",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.59,
+        "yStart": 0.1136,
+        "yEnd": 0.8241,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the words in Column I with their synonyms in Column II.\nColumn I\n(i) Lonely\n(ii) Literal\n(iii) Lousy\n(iv) Lethal",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.515,
+        "yStart": 0.1679,
+        "yEnd": 0.5908,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)"
+        },
+        {
+          "id": "B",
+          "text": "(i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)"
+        },
+        {
+          "id": "C",
+          "text": "(i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)"
+        },
+        {
+          "id": "D",
+          "text": "(i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, 𝑃𝑄̅̅̅̅ is the diameter of a circle with center 𝑂 . Two points 𝑅\nand 𝑆 are chosen on the circle such that ∠𝑅𝑂𝑆 = 80° . When 𝑃𝑅̅̅̅̅ and 𝑄𝑆̅̅̅̅ are\nextended, they meet at 𝑇 . The value of ∠𝑅𝑇𝑆 is _________________",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7101,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "40°"
+        },
+        {
+          "id": "B",
+          "text": "50°"
+        },
+        {
+          "id": "C",
+          "text": "60°"
+        },
+        {
+          "id": "D",
+          "text": "80°"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Based on the relationship between each polygon and the number inside it, the\nvalue of ‘ X ’ is ______",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.5769,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "720"
+        },
+        {
+          "id": "B",
+          "text": "596"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a linear arrangement of seven bulbs, each of which can be in the ON or\nOFF states. The initial configuration of the bulbs is shown in the figure. In every\nStep, the states of the bulbs are changed based on the following rules:\n Any OFF bulb with exactly one ON neighbor at the end of the\nprevious Step is turned ON.\n Any ON bulb with both neighbors ON at the end of the previous\nStep is turned OFF.\n The state of any bulb not meeting the conditions above is left\nunchanged.\nThe state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.\nThe number of bulbs which are ON at the end of Step 8 is ______",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7903,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑃 and 𝑄 are two positive integers such that 𝑃 2 = 𝑄 2 + 13.\nThe product of the numbers 𝑃 and 𝑄 is _________",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.113,
+        "yEnd": 0.4067,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "39"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which ONE of the following steps is NOT a part of product concept selection?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1709,
+        "yEnd": 0.459,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Preparation of the selection matrix"
+        },
+        {
+          "id": "B",
+          "text": "Ranking of the concepts"
+        },
+        {
+          "id": "C",
+          "text": "Combination and improvisation of the concept"
+        },
+        {
+          "id": "D",
+          "text": "Development of a cost model of the product"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which ONE of the following is FALSE with respect to filler material used in\nbrazing?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4894,
+        "yEnd": 0.7675,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Melting temperature of the filler material must be less than the base metal."
+        },
+        {
+          "id": "B",
+          "text": "Wettability of the base metal by the filler material must be low."
+        },
+        {
+          "id": "C",
+          "text": "Viscosity of the filler material must be low for penetration into the interface."
+        },
+        {
+          "id": "D",
+          "text": "Chemical reactivity between the filler material and the base metal must be low."
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An arc welding process is being carried out with a power source of 6 kW to weld\ntwo similar metals. The total energy loss is 50%, the area of cross-section of the\nweld is 10 mm 2 , and the specific energy needed to melt the metal is 15 J/mm\nThe speed of welding is ______ mm/s.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.575,
+        "yStart": 0.1136,
+        "yEnd": 0.4387,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which ONE of the following options represents correctly ALL the constraints\nresulting in the feasible region for the given linear programming problem as shown\nin the figure?\nNote: Figure not to scale",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6639,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 1 ≥ 0; 𝑥 2 ≥ 0; 𝑥 2 ≥ 3; 𝑥 1 − 𝑥 2 ≤ 1; 𝑥 1 − 0.5𝑥 2 ≥ 1"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 1 ≥ 0; 𝑥 2 ≥ 0; 𝑥 2 ≤ 3; 𝑥 1 − 𝑥 2 ≤ 1; 𝑥 1 + 0.5𝑥 2 ≥ 1"
+        },
+        {
+          "id": "C",
+          "text": "𝑥 1 ≥ 0; 𝑥 2 ≥ 0; 𝑥 2 ≤ 4; 𝑥 1 − 𝑥 2 ≤ 1; 𝑥 1 + 0.5𝑥 2 ≥ 1"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 1 ≥ 0; 𝑥 2 ≥ 0; 𝑥 2 ≤ 3; 𝑥 1 + 𝑥 2 ≤ 1; 𝑥 1 + 0.5𝑥 2 ≥ 1"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which ONE of the following options is the closest approximation to the value of\nthe given definite integral?\n1\n∫ 𝑒 −𝑥 2 𝑑𝑥\n0\nNote: Use numerical integration",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5255,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1 𝑒"
+        },
+        {
+          "id": "C",
+          "text": "𝑒+1 2𝑒"
+        },
+        {
+          "id": "D",
+          "text": "1+𝑒 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which ONE of the following is the value of 1\n?\n𝑖 𝑛\nwhere 𝑖 = √−1 , and 𝑛 is an even positive integer.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5539,
+        "yEnd": 0.8582,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "+1 or −1"
+        },
+        {
+          "id": "B",
+          "text": "+𝑖 or −𝑖"
+        },
+        {
+          "id": "C",
+          "text": "only + 1"
+        },
+        {
+          "id": "D",
+          "text": "only −𝑖"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A plain carbon steel sample of eutectoid composition is heat treated from\naustenizing temperature to achieve a microstructure consisting of ONLY bainite.\nWhich ONE of the following is the corresponding heat treatment method?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4487,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Normalizing"
+        },
+        {
+          "id": "B",
+          "text": "Annealing"
+        },
+        {
+          "id": "C",
+          "text": "Martempering"
+        },
+        {
+          "id": "D",
+          "text": "Austempering"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An Iron-Carbon alloy at room temperature has pro-eutectoid ferrite as a constituent\nin the microstructure, that formed above the eutectoid temperature. The alloy also\nhas pearlite as another constituent that has formed below eutectoid temperature.\nWhich ONE of the following best describes this Iron-Carbon alloy?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4791,
+        "yEnd": 0.8042,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hyper-eutectic steel"
+        },
+        {
+          "id": "B",
+          "text": "Hyper-eutectoid steel"
+        },
+        {
+          "id": "C",
+          "text": "Hypo-eutectoid steel"
+        },
+        {
+          "id": "D",
+          "text": "Eutectoid steel"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An engineering student is fabricating a setup and needs a key for connecting a shaft\nto the hub of a rotating machine element. The student uses a sunk key which is\ntapered and prevents relative axial motion.\nWhich ONE of the following keys did the student most likely use?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4651,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Saddle key"
+        },
+        {
+          "id": "B",
+          "text": "Woodruff key"
+        },
+        {
+          "id": "C",
+          "text": "Feather key"
+        },
+        {
+          "id": "D",
+          "text": "Gib-head key"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The ratio of hydrostatic stress to volumetric strain is known as ______.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4955,
+        "yEnd": 0.7571,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bulk modulus"
+        },
+        {
+          "id": "B",
+          "text": "Compressibility"
+        },
+        {
+          "id": "C",
+          "text": "Poisson’s ratio"
+        },
+        {
+          "id": "D",
+          "text": "Young’s modulus"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the given weighted graph, the weights represent distance between the\ncorresponding vertices. The shortest distance between vertex A and vertex E is d.\nThe number of paths with distance d is p .\nThe value of d/p is ______.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7168,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which ONE of the following is NOT an assumption of the economic order quantity\n(EOQ) model?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4344,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Demand is known and deterministic."
+        },
+        {
+          "id": "B",
+          "text": "Lead time is zero."
+        },
+        {
+          "id": "C",
+          "text": "Stockouts are permissible."
+        },
+        {
+          "id": "D",
+          "text": "Holding cost for the quantity in stock is linearly increasing with the order quantity."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Painting is one of the activities in a construction project. For the painting activity\nthat takes 6 days, both the total float and the free float are zero.\nWhich ONE of the following is TRUE for the painting activity?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4649,
+        "yEnd": 0.8063,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Painting is a dummy activity."
+        },
+        {
+          "id": "B",
+          "text": "Painting is a non-critical activity."
+        },
+        {
+          "id": "C",
+          "text": "The start of painting activity can be delayed without causing delay in completion of the construction project."
+        },
+        {
+          "id": "D",
+          "text": "The start of painting activity cannot be delayed without causing delay in completion of the construction project."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-pi-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which ONE or MORE among the following tube cross-sections shown can be\nproduced by true centrifugal casting method?\nNote: The cross-sections shown are perpendicular to the axis of rotation. Figures\nare not to scale.\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1065,
+        "yEnd": 0.6349,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which ONE or MORE among the options given is/are well established format(s) of\ndata transfer used in geometrical modelling related to computer aided design\n(CAD)?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4344,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "IGES"
+        },
+        {
+          "id": "B",
+          "text": "STEP"
+        },
+        {
+          "id": "C",
+          "text": "NDC"
+        },
+        {
+          "id": "D",
+          "text": "STL"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In statistical analysis of numerical data, which ONE or MORE among the options\nis/are possible value(s) of correlation coefficient?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4649,
+        "yEnd": 0.7752,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "10.3"
+        },
+        {
+          "id": "C",
+          "text": "− 0.9"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which ONE or MORE among the following processes of the Carnot cycle is/are\nisentropic?\nNote: Figure is not to scale",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7045,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1-2"
+        },
+        {
+          "id": "B",
+          "text": "2-3"
+        },
+        {
+          "id": "C",
+          "text": "3-4"
+        },
+        {
+          "id": "D",
+          "text": "4-1"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A square of side length 50 mm is to be blanked from a strip of 2 mm thickness. The\nsheet metal has a shear strength of 200 MPa.\nTo enable a single step blanking operation, the theoretical minimum blanking force\nrequired is ______ × 10 3 N ( in integer ).\nNote: Neglect the effect of clearances and friction.",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7502,
+        "yEnd": 0.879,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 80,
+        "max": 80
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A box in a machine shop consists of 5 coated and 10 uncoated cutting inserts which\nare of otherwise similar characteristics. The inserts got mixed up randomly in the\nbox. An operator has taken 4 of them at once without noticing the differences to\nmount on a 4-tooth face milling cutter that uses inserts.\nThe probability of the milling cutter having all uncoated inserts is ______ ( rounded\noff to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2476,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.14,
+        "max": 0.16
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A customer has made a lumpsum investment of INR 2,00,000 with a bank. The\ndiscount rate is 15% per year. The investment enables the customer to receive a\npayout of INR 1,00,000 yearly for next three consecutive years.\nThe net present value (NPV) of his/her investment is INR ______ ( rounded off to\nthe nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2553,
+        "yEnd": 0.373,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 28319,
+        "max": 28324
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A modified Taylor tool life equation is given as follows:\n𝑉𝑇 𝑛 𝑓 𝑚 = 𝑐𝑜𝑛𝑠𝑡𝑎𝑛𝑡\nwhere 𝑉 is the cutting speed (m/s), 𝑇 is the tool life in minutes and 𝑓 is the feed in\nmm/rev, 𝑛 = 0.25 and 𝑚 = 0.5. Under two different cutting conditions ( 𝑉 1 , 𝑓 1 ) and\n( 𝑉 2 , 𝑓 2 ) the tool life ( 𝑇 1 , 𝑇 2 ) was found to be the same.\nIf the ratio of the cutting speeds ( 𝑉 1 /𝑉 2 ) used is 2/3, then the ratio of corresponding\nfeeds ( 𝑓 1 /𝑓 2 ) must be ______ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3806,
+        "yEnd": 0.5629,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.2,
+        "max": 2.3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the line integral\n∫ (2𝑥 𝑑𝑥 + 2𝑦 𝑑𝑦 + 2𝑧 𝑑𝑧 )\n𝐶\nwhere 𝐶 is a semi-circle in the 𝑧 = 0 plane with start point at (0, 0, 0) and end point\nat (1, 0, 0).\nThe value of the line integral is ______ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5691,
+        "yEnd": 0.7369,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the aggregate planning problem for a toy car manufacturing organization\nwhose demand at a plant is as follows:\nMonth September October November December\nDemand (in units) 8000 6500 10500 9500\nThe organization has ONLY the following options available for aggregate planning\nto meet the demand: (1) in-house production, (2) subcontracting, and (3) inventory\nholding. Assume that the quantity subcontracted in a given month is available in the\nsame month.\nA part of their optimal solution is as follows:\nInventory at the end of October = 1500 units\nUnits produced in-house in November = 8000 units\nUnits subcontracted in November = 1000 units\nThe inventory at the end of November is ______ units ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5221,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a polymer extrusion process, some cross-sectional shapes of the extruded\npolymers are shown. Cross-sections of available dies are also shown.\nWhich ONE of the following CORRECTLY matches the extruded cross section\nwith the die opening that most likely generated it?\nNote: The cross-sections are in a plane orthogonal to the extrusion direction.\nFigures are not to scale.",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1437,
+        "yEnd": 0.8312,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-1; Q-4"
+        },
+        {
+          "id": "B",
+          "text": "P-1; Q-2"
+        },
+        {
+          "id": "C",
+          "text": "P-3; Q-2"
+        },
+        {
+          "id": "D",
+          "text": "P-3; Q-4"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Iron powder produced by gas atomization has a tap density and an apparent density\nof 3.26 g/cm 3 and 2.66 g/cm 3\nWhich ONE of the following options is the closest approximation to the degree of\ndensification (in percentage) of this iron powder?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.62,
+        "yStart": 0.1136,
+        "yEnd": 0.4387,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "41.52"
+        },
+        {
+          "id": "B",
+          "text": "81.59"
+        },
+        {
+          "id": "C",
+          "text": "33.89"
+        },
+        {
+          "id": "D",
+          "text": "75.41"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A sheet metal drawing is considered feasible if the following conditions are met:\n Reduction ratio < 0.5\n Thickness to diameter ratio > 1%\nA sheet metal drawing process is being planned on a sheet metal with a thickness\nof 2 mm with a punch of diameter 100 mm with various blanks of diameter 𝐷 𝑏 .\nWhich ONE of the following blank diameters 𝐷 𝑏 (in mm) will result in feasible\ndrawing?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5208,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "150"
+        },
+        {
+          "id": "B",
+          "text": "250"
+        },
+        {
+          "id": "C",
+          "text": "350"
+        },
+        {
+          "id": "D",
+          "text": "450"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A student is trying to determine the flatness and parallelism of the top surface of a\npart whose cross-section, assumed uniform in the Z direction, is shown in the figure.\nWhich ONE of the following options is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5922,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑎 is flatness while 𝑏 is parallelism."
+        },
+        {
+          "id": "B",
+          "text": "𝑎 is parallelism while 𝑏 is flatness."
+        },
+        {
+          "id": "C",
+          "text": "𝑎 + 𝑏 is parallelism while 𝑏 − 𝑎 is flatness."
+        },
+        {
+          "id": "D",
+          "text": "𝑎 + 𝑏 is flatness while 𝑏 − 𝑎 is parallelism."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The function, 𝑟(𝑡) , signifies the likelihood that a component has survived up to time\n𝑡 and fails in the next instant of time.\n𝑟(𝑡) = 𝑓(𝑡)/(1 − 𝐹(𝑡))\nwhere 𝑓(𝑡) denotes the probability density function for time to failure with\ncorresponding cumulative distribution function given by,\n𝐹(𝑡) = 1 − 𝑒 −𝑎𝑡 𝑏 , 𝑎 > 0, 𝑏 > 0\nWhich ONE of the following represents 𝑟(𝑡) ?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.545,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑎 × 𝑏 × 𝑡 𝑏−1 × 𝑒 −𝑎𝑡 𝑏"
+        },
+        {
+          "id": "B",
+          "text": "𝑎 × 𝑏 × 𝑡 𝑏−1"
+        },
+        {
+          "id": "C",
+          "text": "1 − (𝑎 × 𝑏 × 𝑡 𝑏−1 )"
+        },
+        {
+          "id": "D",
+          "text": "1 − (𝑎 × 𝑏 × 𝑡 𝑏−1 × 𝑒 −𝑎𝑡 𝑏 )"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A glass tube of 2.5 mm diameter is immersed vertically in a fluid.\nAssume contact angle is zero. The surface tension of the fluid is 0.1 N/m, density\nof the fluid is 1000 kg/m 3 and acceleration due to gravity is 10 m/s 2 .\nThe approximate capillary rise is ______ mm.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4793,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In an M/M/1 queuing system, the customers arrive at a rate of 3 per minute, and the\naverage number of customers in the system is 𝑛 at steady state. Assume that the\nserver utilization is less than 1.\nWhich ONE of the following is the average time a customer spends in the system\n(in minutes) at steady state?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5098,
+        "yEnd": 0.865,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3𝑛"
+        },
+        {
+          "id": "B",
+          "text": "𝑛 ⁄ 3"
+        },
+        {
+          "id": "C",
+          "text": "𝑛 ⁄ 6"
+        },
+        {
+          "id": "D",
+          "text": "3 ⁄ 𝑛"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-pi-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A steel cube of side 10 cm is made by the sand-casting process. A cylindrical side-\nriser with diameter, 𝑑 , and height, ℎ , needs to be used .\nAssume:\n No surface sharing between the riser and casting.\n 𝑑 = ℎ .\n The connecting link between the riser and casting does not freeze before the\ncasting.\n All the surfaces of the riser and casting are subjected to identical cooling\nconditions.\nIn this situation, which ONE or MORE among the following values of d (in cm)\ncan theoretically fully compensate for shrinkage during casting?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5865,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In a rolling operation, a 200 mm wide strip of 23 mm thickness needs to be reduced\nto 20 mm in a single pass. The roll diameter is 200 mm. Four lubricants P, Q, R,\nand S with coefficient of friction 0.05, 0.1, 0.2, and 0.25, respectively, are available\nfor use at the roll-strip interface. Assume that the strip width remains constant\nthroughout the process.\nWhich ONE or MORE among the following lubricants will enable the rolling\nprocess to achieve the desired final thickness of the strip in a single pass?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4878,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In the theory of orthogonal machining, assuming that the shear plane will take up\nan angle that minimizes energy, the shear angle can be shown to be\n𝛼 𝛽\n𝜙 = 𝐶 − +\n2 2\nwhere 𝜙 is the shear angle, 𝛼 the rake angle, and 𝛽 the friction angle.\nWhich ONE or MORE among the following is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5668,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐶 is constant if the shear stress on the shear plane is independent of the normal stress."
+        },
+        {
+          "id": "B",
+          "text": "𝐶 is constant if the shear stress on the shear plane is dependent on the normal stress."
+        },
+        {
+          "id": "C",
+          "text": "𝐶 depends on material properties if the shear stress on the shear plane is independent of the normal stress."
+        },
+        {
+          "id": "D",
+          "text": "𝐶 depends on material properties if the shear stress on the shear plane is linearly dependent on the normal stress."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which ONE or MORE among the following homogeneous representations in\nrobotics involve(s) rotation about Y-axis by an angle 𝜃?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5886,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "cos 𝜃 − sin 𝜃 0 0 ( sin 𝜃 cos 𝜃 0 0 ) 0 0 1 0 0 0 0 1"
+        },
+        {
+          "id": "B",
+          "text": "1 0 0 0 ( 0 cos 𝜃 − sin 𝜃 0 ) 0 sin 𝜃 cos 𝜃 0 0 0 0 1"
+        },
+        {
+          "id": "C",
+          "text": "cos 𝜃 0 sin 𝜃 0 ( 0 1 0 0 ) − sin 𝜃 0 cos 𝜃 0 0 0 0 1"
+        },
+        {
+          "id": "D",
+          "text": "cos 𝜃 0 sin 𝜃 3 ( 0 1 0 4 ) − sin 𝜃 0 cos 𝜃 2 0 0 0 1"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which ONE or MORE among the following options is/are TRUE for the ideal\noperating characteristics (OC) curve given in the figure?\nNote: 𝑝 0 represents the acceptable quality level (AQL) and 𝑝 1 represents the lot\ntolerance percent defective (LTPD).",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7313,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Producer’s risk is 100%."
+        },
+        {
+          "id": "B",
+          "text": "Consumer’s risk is 100%."
+        },
+        {
+          "id": "C",
+          "text": "Producer’s risk is zero."
+        },
+        {
+          "id": "D",
+          "text": "Consumer’s risk is zero."
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The operation chart of a method of assembling nuts and bolts for a left-handed\noperator has been illustrated in the figure.\nWhich ONE or MORE among the following options is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8357,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The work distribution between the two hands is not balanced."
+        },
+        {
+          "id": "B",
+          "text": "The two hands do not follow opposite motions."
+        },
+        {
+          "id": "C",
+          "text": "The work is well distributed between the two hands."
+        },
+        {
+          "id": "D",
+          "text": "The dominant hand of the operator performs majority of the tasks."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which ONE or MORE among the following work materials is/are\nNOT commonly machined using diamond cutting tools?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3916,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mild steel"
+        },
+        {
+          "id": "B",
+          "text": "Stainless steel"
+        },
+        {
+          "id": "C",
+          "text": "Silicon"
+        },
+        {
+          "id": "D",
+          "text": "Aluminium alloy"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A linear slot is to be milled in a single pass from the point (0, 0) to\n(180, 180) on XY plane by a CNC machine. The actual velocity along the Y-axis is\n5% less than the intended value. The programmed feed rate along the intended slot\nis 150 mm/min.\nThe magnitude of the positional error along the Y-axis when the X-coordinate\nreaches 180 mm, is ______ mm ( in integer ).\nNote: All coordinates are in mm .",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1065,
+        "yEnd": 0.2735,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 9,
+        "max": 9
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In laser beam machining, the time ( 𝑡 𝑚 ) required for the material to attain the melting\ntemperature from a room temperature ( 𝜃 𝑜 ) of 32 ℃ is expressed by the following\nexpression,\n𝜋 (𝜃 − 𝜃 ) 𝑘 2\n𝑡 𝑚 = ( 𝑚 𝑜 )\n𝛼 2𝐻\nwhere 𝛼 is thermal diffusivity, 𝜃 𝑚 is melting temperature, 𝑘 is thermal conductivity,\n𝐻 is heat flux.\nIf a uniformly distributed 1 kW power laser beam with a beam diameter of 0.1 mm\nis used for machining tungsten carbide, and 10% of beam absorption is assumed,\nthe time 𝑡 𝑚 is ______ μs ( rounded off to one decimal place ).\nNote: Thermal properties of tungsten carbide: melting temperature = 3400 ℃ ;\nthermal conductivity = 2.15 W/cm- ℃ ; diffusivity = 0.79 cm 2 𝑠 −1 ; assume\n𝜋 = 3.14.",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2788,
+        "yEnd": 0.5837,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 31,
+        "max": 33
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the measurement of surface roughness using a 2D stylus profilometer, a surface\nprofile measured over a length of 0.8 mm was recorded on a graph paper. During\nrecording, vertical magnification of 10,000 and horizontal magnification of 100\nwere used. The areas in the as-recorded graph above and below the datum line are\nas follows:\nAbove (mm 2 ): 140, 60, 150, 50\nBelow (mm 2 ): 70, 50, 120, 160\nThe average surface roughness ( 𝑅 𝑎 ) of the surface is ______ μm ( rounded off to\ntwo decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6064,
+        "yEnd": 0.807,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cylindrical metal component of 10 mm diameter is subjected to uniform uniaxial\ntension during operation. It was observed that a force of 14 kN produces a uniform\nreduction of 3 × 10 −3 mm in diameter. Assume that material behaviour is\nhomogeneous, isotropic, and linear elastic.\nIf its Young’s modulus is 150 GPa, the Poisson’s ratio of the material is ______\n( rounded off to two decimal places ) .\nNote: Assume 𝜋 = 3.14 .",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2802,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.22,
+        "max": 0.28
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A custom pinion, with a width equal to 10 times the module, has 20 full depth teeth\nand a pressure angle of 20⁰ is being designed. It should transmit a torque of\n95 N-m to a corresponding spur gear.\nConsidering the safe bending stress to be 180 MPa and form factor to be 0.342, the\nmodule of the pinion is ______ mm ( rounded off to one decimal place ).\nNote: The Lewis equation gives the tangential force as 𝐹 𝑡 = 𝜎𝑏𝑌𝑚 , where 𝜎 is the\nsafe bending stress, 𝑏 the width, 𝑌 the form factor, and 𝑚 the module.",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2888,
+        "yEnd": 0.4696,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.4,
+        "max": 2.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A company has a fixed cost of INR 3,00,000 and a variable cost of\nINR 150 per unit for manufacturing of a product. The company sells 5,000 units of\nthat product making a profit equivalent to 20 % of the total sales revenue.\nThe break-even quantity for that product is _____ units ( rounded off to the nearest\ninteger ) .",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4925,
+        "yEnd": 0.6066,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2665,
+        "max": 2679
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A company must allocate oil produced from their two plants to meet all the demands\nof two markets. The cost per litre of allocation from plant 𝑖 ∈ {1,2} to market\n𝑗 ∈ {1,2} is denoted by 𝐶 𝑖𝑗 . The market demand 𝐷 𝑗 , plant production capacity\n𝐾 𝑖 and 𝐶 𝑖𝑗 values are given in the table.\nMarket 1 ( 𝑗 = 1 ) Market 2 ( 𝑗 = 2 ) Capacity 𝐾 𝑖\nin litres\nPlant 1 ( 𝑖 = 1 ) 𝐶 11 = 250 𝐶 12 = 280 𝐾 1 = 500\nPlant 2 ( 𝑖 = 2) 𝐶 21 = 150 𝐶 22 = 180 𝐾 2 = 600\nDemand 𝐷 𝑗 in litres 𝐷 1 = 300 𝐷 2 = 400\nThe company hired an intern to formulate an optimization model to decide on the\nquantity ( 𝑋 𝑖𝑗 ) to be allocated from plant 𝑖 to market 𝑗 and the formulation is given\nbelow:\nMinimize 𝑍 = ∑ 2 𝑖=1 ∑ 2 𝑗=1 𝐶 𝑖𝑗 𝑋 𝑖𝑗\nSubject to\n∑ 2 𝑗=1 𝑋 𝑖𝑗 ≤ 𝐾 𝑖 ∀ 𝑖 ∈ {1,2}\n∑ 2 𝑖=1 𝑋 𝑖𝑗 ≤ 𝐷 𝑗 ∀ 𝑗 ∈ {1,2}\n𝑋 𝑖𝑗 ≥ 0\nThe optimal value of the objective function of the linear programming problem\nformulated by the intern is ______ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6945,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The computer centre (CC) in an institute manages the central server for which\nresearchers queue to run their computer programs. CC processes programs only one\nat a time. Four computer programs are available at 10:00 am on a given day. The\ntime required to run each program on the central server and their respective\npromised time of completion (i.e., due date) on that same day are given in the table.\nIf the CC follows shortest processing time (SPT) rule to sequence the computer\nprograms, then number of tardy jobs is ______.\nNote: Ignore program change-over times.\nProgram 1 2 3 4\nProcessing time (in minutes) 60 40 90 100\nPromised time (i.e., due date) 12 noon 11:30 am 1:00 pm 1:30 pm",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4755,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If 𝑑𝑦 = 2𝑦 , and the value of 𝑦 at 𝑡 = 0 is 2, then the value of 𝑦 at 𝑡 = 1 is ______\n𝑑𝑡\n( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5306,
+        "yEnd": 0.6083,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 14.5,
+        "max": 14.9
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The number of soldering defects that occur in a semiconductor device follows a\ndiscrete Poisson distribution with a probability mass function\n−𝜆 𝜆 𝑥\n𝑝(𝑥) = 𝑒\n.\n𝑥!\nThe average number of soldering defects per semiconductor device is 3.\nThe probability that a randomly selected semiconductor device will have at least\ntwo soldering defects is ______ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6312,
+        "yEnd": 0.7869,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.78,
+        "max": 0.82
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A time study was carried out for a job broken into two elements. For each element,\nthree iterations of task were observed, and observed time was recorded. The\nobserved times (in seconds) and the rating factor for each element are given in the\ntable.\nWork element Observed time Rating factor\n(seconds)\nA 20; 25; 21 105%\nB 19; 17; 18 90%\nIf a further 20% needs to be added for allowances, then the standard output of the\nworker is ______ units per hour ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3989,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 75,
+        "max": 78
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a hole-shaft assembly, the following are the dimensions and tolerances (all in\nmm) provided for the hole and shaft:\nHole: 22 +0.018 +0.010\nShaft: 22 +0.075 +0.004\nThe magnitude of the clearance when the shaft is at the minimum material condition\nand hole is at the maximum material condition is ______ mm ( to three decimal\nplaces ).",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4065,
+        "yEnd": 0.5838,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.006,
+        "max": 0.006
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider an assembly line producing an item through a process involving three\nactivities in the following order: cutting, welding, and polishing. There are three\nworkers available: one is assigned only for cutting, one is assigned only for welding,\nand one is assigned only for polishing.\nThe activity time per item is given in the table.\nAssuming that the process is running in steady state, the total number of items\ncoming out of the assembly line in six hours is ______ ( in integer ).\nNote: Assume that workers, items, and machines/tools are available as and when\nneeded.\nActivity name Cutting Welding Polishing\nActivity time/item (in minutes) 30 40 25",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4436,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 9,
+        "max": 9
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-pi-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the composite filament winding process as shown in the figure, the mandrel\ndiameter is 700 mm and is rotating at a speed, 𝑁 = 6 rev/min.\nIf a 45° helical winding angle is needed, the axial velocity, 𝑣 𝑐 , of the slider should\nbe ______ m/s ( rounded off to two decimal places ).\nAssume 𝜋 = 22/7. Ignore the thickness of the composite layers already wound on\nthe mandrel.\nNote: Figure is not to scale",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.56,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.21,
+        "max": 0.23
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::PI",
+    "contentHash": "783f2804388da6e1826fd8fe33578a0a4b90064bae522e469c717d2747d6d443",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/PI.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/PI_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:22.910Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 94
+  }
+}

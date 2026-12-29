@@ -1,0 +1,2190 @@
+{
+  "id": "pyq-gate-2023-ae",
+  "title": "GATE 2023 — AE",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565675375,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2023-ae-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "“You are delaying the completion of the task. Send _______ contributions at the\nearliest.”",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4802,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "you are"
+        },
+        {
+          "id": "B",
+          "text": "your"
+        },
+        {
+          "id": "C",
+          "text": "you’re"
+        },
+        {
+          "id": "D",
+          "text": "yore"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "References : ______ : : Guidelines : Implement\n(By word meaning)",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5376,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sight"
+        },
+        {
+          "id": "B",
+          "text": "Site"
+        },
+        {
+          "id": "C",
+          "text": "Cite"
+        },
+        {
+          "id": "D",
+          "text": "Plagiarise Page 1 of 35"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, PQRS is a parallelogram with PS = 7 cm, PT = 4 cm and\nPV = 5 cm. What is the length of RS in cm? (The diagram is representative.)\nP 7\n5 90 °\n4\n90 ° V\nQ T R",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20 7"
+        },
+        {
+          "id": "B",
+          "text": "28 5"
+        },
+        {
+          "id": "C",
+          "text": "9 2"
+        },
+        {
+          "id": "D",
+          "text": "35 4 Page 2 of 35"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In 2022, June Huh was awarded the Fields medal, which is the highest prize in\nMathematics.\nWhen he was younger, he was also a poet. He did not win any medals in the\nInternational Mathematics Olympiads. He dropped out of college.\nBased only on the above information, which one of the following statements can be\nlogically inferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Every Fields medalist has won a medal in an International Mathematics Olympiad."
+        },
+        {
+          "id": "B",
+          "text": "Everyone who has dropped out of college has won the Fields medal."
+        },
+        {
+          "id": "C",
+          "text": "All Fields medalists are part-time poets."
+        },
+        {
+          "id": "D",
+          "text": "Some Fields medalists have dropped out of college. Page 3 of 35"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)\nP N\nM\nQ",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 4 of 35"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Human beings are one among many creatures that inhabit an imagined world. In\nthis imagined world, some creatures are cruel. If in this imagined world, it is given\nthat the statement “Some human beings are not cruel creatures” is FALSE, then\nwhich of the following set of statement(s) can be logically inferred with certainty ?\n(i) All human beings are cruel creatures.\n(ii) Some human beings are cruel creatures.\n(iii) Some creatures that are cruel are human beings.\n(iv) No human beings are cruel creatures.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5351,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only (i)"
+        },
+        {
+          "id": "B",
+          "text": "only (iii) and (iv)"
+        },
+        {
+          "id": "C",
+          "text": "only (i) and (ii)"
+        },
+        {
+          "id": "D",
+          "text": "(i), (ii) and (iii)"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To construct a wall, sand and cement are mixed in the ratio of 3:1. The cost of sand\nand that of cement are in the ratio of 1:2.\nIf the total cost of sand and cement to construct the wall is 1000 rupees, then what\nis the cost (in rupees) of cement used?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5792,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "400"
+        },
+        {
+          "id": "B",
+          "text": "600"
+        },
+        {
+          "id": "C",
+          "text": "800"
+        },
+        {
+          "id": "D",
+          "text": "200 Page 5 of 35"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Lanka, which is battling its worst economic crisis in decades, until the country has\nan adequate macroeconomic policy framework in place. In a statement, the World\nBank said Sri Lanka needed to adopt structural reforms that focus on economic\nstabilisation and tackle the root causes of its crisis. The latter has starved it of\nforeign exchange and led to shortages of food, fuel, and medicines. The bank is\nrepurposing resources under existing loans to help alleviate shortages of essential\nitems such as medicine, cooking gas, fertiliser, meals for children, and cash for\nvulnerable households.\nBased only on the above passage, which one of the following statements can be\ninferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.6096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "According to the World Bank, the root cause of Sri Lanka’s economic crisis is that it does not have enough foreign exchange."
+        },
+        {
+          "id": "B",
+          "text": "The World Bank has stated that it will advise the Sri Lankan government about how to tackle the root causes of its economic crisis."
+        },
+        {
+          "id": "C",
+          "text": "According to the World Bank, Sri Lanka does not yet have an adequate macroeconomic policy framework."
+        },
+        {
+          "id": "D",
+          "text": "The World Bank has stated that it will provide Sri Lanka with additional funds for essentials such as food, fuel, and medicines."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The coefficient of 𝑥 4 in the polynomial (𝑥 − 1) 3 (𝑥 − 2) 3 is equal to _______.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6305,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "̶ 3"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "21 Page 6 of 35"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following shapes can be used to tile (completely cover by\nrepeating) a flat plane, extending to infinity in all directions, without leaving any\nempty spaces in between them? The copies of the shape used to tile are identical\nand are not allowed to overlap.",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "circle"
+        },
+        {
+          "id": "B",
+          "text": "regular octagon"
+        },
+        {
+          "id": "C",
+          "text": "regular pentagon"
+        },
+        {
+          "id": "D",
+          "text": "rhombus Page 7 of 35"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The direction in which a scalar field  ( , x y z , ) has the largest rate of change at\nany point with position vector r = xi ˆ + yj ˆ + zk ˆ is the same as that of the vector",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4627,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " "
+        },
+        {
+          "id": "B",
+          "text": " (  r )"
+        },
+        {
+          "id": "C",
+          "text": " r"
+        },
+        {
+          "id": "D",
+          "text": "(𝛻𝜙 • 𝑑𝑟⃗)𝑟⃗"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If a monotonic and continuous function y = f x ( ) has only one root in the\ninterval x 1  x  x 2 , then",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4932,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "f ( x 1 ) f ( x 2 )  0"
+        },
+        {
+          "id": "B",
+          "text": "f ( x 1 ) f ( x 2 ) = 0"
+        },
+        {
+          "id": "C",
+          "text": "f ( x 1 ) f ( x 2 )  0"
+        },
+        {
+          "id": "D",
+          "text": "f ( x 1 ) − f ( x 2 ) = 0 Page 8 of 35"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the one-dimensional wave equation  u +  u = 0 for −  x   , t  0 .\n t  x\nFor an initial condition u x ( ,0) = e − x 2 , the solution at t = 1 is",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4928,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "u x ( ,1) = e − ( x − 1) 2"
+        },
+        {
+          "id": "B",
+          "text": "u x ( ,1) = e − 1"
+        },
+        {
+          "id": "C",
+          "text": "u x ( ,1) = e − x 2"
+        },
+        {
+          "id": "D",
+          "text": "u x ( ,1) = e − ( x + 1) 2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A two-dimensional potential flow solution for flow past an airfoil has a streamline\npattern as shown in the figure. Which of the following conditions is additionally\nrequired to satisfy the Kutta condition?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5257,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Addition of a source of strength Q  0"
+        },
+        {
+          "id": "B",
+          "text": "Addition of a source of strength Q  0"
+        },
+        {
+          "id": "C",
+          "text": "Addition of a circulation of strength   0 (counter-clockwise)"
+        },
+        {
+          "id": "D",
+          "text": "Addition of a circulation of strength   0 (clockwise) Page 9 of 35"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the Blasius solution for the incompressible laminar flat plate boundary\nlayer. Among the following options, select the correct relation for the\ndevelopment of the momentum thickness  with distance x from the leading\nedge along the length of the plate.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4655,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "  x 2 3"
+        },
+        {
+          "id": "B",
+          "text": "  x 1 2"
+        },
+        {
+          "id": "C",
+          "text": "  x 1 7"
+        },
+        {
+          "id": "D",
+          "text": "  x − 2 3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a two-dimensional potential flow, the doublet is a limit of the superposition of",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4965,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a uniform stream and a source"
+        },
+        {
+          "id": "B",
+          "text": "a source and a sink of equal strength"
+        },
+        {
+          "id": "C",
+          "text": "a uniform stream and a sink"
+        },
+        {
+          "id": "D",
+          "text": "a source and a vortex Page 10 of 35"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An ideal glider has drag characteristics given by C D = C D + C , where\n0 D i\nC D = KC 2\nis the induced drag coefficient, C L is the lift coefficient, and K is a\ni L\nconstant. For maximum range of the glider, the ratio C D C is\n0 D i",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1 3"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "3 2 Page 11 of 35"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figures shown in the options are schematics of airfoil shapes (not to scale).\nFor a civilian transport aircraft designed for a cruise Mach number of 0.8, which\namong them is aerodynamically best suited as a wing section?\n(A)\n(B)\n(C)\n(D)\nPage 12 of 35",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a longitudinally statically stable aircraft, which one of the following\nrepresents the relationship between the coefficient of pitching moment about the\ncenter of gravity C mcg and absolute angle of attack  a ?\n(Note: nose-up moment is positive.)\n(A)\n(B)\n(C)\n(D)\nPage 13 of 35",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a single-spool aviation turbojet engine, which of the following is the correct\nrelationship between the total work output W T of a 2-stage axial turbine and the\ntotal work required W C by a 6-stage axial compressor, neglecting losses?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4482,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W T = 2 W C"
+        },
+        {
+          "id": "B",
+          "text": "W T = 6 W C"
+        },
+        {
+          "id": "C",
+          "text": "W T = W C"
+        },
+        {
+          "id": "D",
+          "text": "W T = 3 W C"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a stage of a 50% reaction ideal axial flow compressor (symmetrical blading),\nselect the correct statement from the options given.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4792,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The stagnation enthalpy rise across the rotor is 50% of the rise across the stage."
+        },
+        {
+          "id": "B",
+          "text": "The static enthalpy rise across the rotor is 50% of the rise across the stage."
+        },
+        {
+          "id": "C",
+          "text": "Axial velocity component of the flow at the rotor exit is 50% of that at the rotor entry."
+        },
+        {
+          "id": "D",
+          "text": "The static pressure rise across the rotor is 50% of the rise across the stator. Page 14 of 35"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An aircraft is cruising with a forward speed V a and the jet exhaust speed relative\nto the engine at the exit is V j . If V j V a = 2, what is the propulsive efficiency?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4142,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.50"
+        },
+        {
+          "id": "B",
+          "text": "1.00"
+        },
+        {
+          "id": "C",
+          "text": "0.33"
+        },
+        {
+          "id": "D",
+          "text": "0.67"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the four basic symmetrical flight loading conditions corresponding to the\ncorners of a typical V-n diagram. For one of these flight loading conditions, it is\nobserved that (i) the compressive bending stresses have a maximum value in the\nbottom aft region (see figure) of the wing cross-section; and (ii) the tensile\nbending stresses are maximum in the upper forward region (see figure) of the\nwing cross-section. For the preceding observations, select the corresponding flight\nloading condition from the options given.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4446,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Positive high angle of attack"
+        },
+        {
+          "id": "B",
+          "text": "Positive low angle of attack"
+        },
+        {
+          "id": "C",
+          "text": "Negative high angle of attack"
+        },
+        {
+          "id": "D",
+          "text": "Negative low angle of attack Page 15 of 35"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following figures represents the qualitative variation of absolute\ndV\ndeceleration with altitude h (measured from the mean sea level) for a space\ndt\nvehicle undergoing a ballistic entry into the Earth’s atmosphere?\n(A)\n(B)\n(C)\n(D)\nPage 16 of 35",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ae-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) is/are true about harmonically excited forced\nvibration of a single degree-of-freedom linear spring-mass-damper system?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4614,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The total response of the mass is a combination of free vibration transient and steady-state response."
+        },
+        {
+          "id": "B",
+          "text": "The free vibration transient dies out with time for each of the three possible conditions of damping (under-damped, critically damped, and over-damped)."
+        },
+        {
+          "id": "C",
+          "text": "The steady-state periodic response is dependent on the initial conditions at the time of application of external forcing."
+        },
+        {
+          "id": "D",
+          "text": "The rate of decay of free vibration transient response depends on the mass, spring stiffness and damping constant."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) is/are true about the state of stress in a plane?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Maximum or major principal stress is algebraically the largest direct stress at a point."
+        },
+        {
+          "id": "B",
+          "text": "The magnitude of minor principal stress cannot be greater than the magnitude of major principal stress."
+        },
+        {
+          "id": "C",
+          "text": "The planes of maximum shear stress are inclined at 90 degrees to the principal axes."
+        },
+        {
+          "id": "D",
+          "text": "The normal stresses along the planes of maximum shear stress are equal. Page 17 of 35"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) is/are true about the ribs of an airplane wing\nwith semi-monocoque construction?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4287,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "For a rectangular planform wing, the dimensions of the ribs DO NOT depend on their spanwise position in the wing."
+        },
+        {
+          "id": "B",
+          "text": "Ribs increase the column buckling stress of longitudinal stiffeners connected to them."
+        },
+        {
+          "id": "C",
+          "text": "Ribs increase plate buckling stress of the skin panels."
+        },
+        {
+          "id": "D",
+          "text": "Ribs help in maintaining aerodynamic shape of the wing."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "From the options given, select all that are true for turbofan engines with\nafterburners.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.459,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Turning afterburner ON increases specific fuel consumption."
+        },
+        {
+          "id": "B",
+          "text": "Turbofan engines with afterburners have variable area nozzles."
+        },
+        {
+          "id": "C",
+          "text": "Turning afterburner ON decreases specific fuel consumption."
+        },
+        {
+          "id": "D",
+          "text": "Turning afterburner ON increases stagnation pressure across the engine. Page 18 of 35"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) is/are true with respect to eigenvalues and\neigenvectors of a matrix?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4977,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The sum of the eigenvalues of a matrix equals the sum of the elements of the principal diagonal."
+        },
+        {
+          "id": "B",
+          "text": "If  is an eigenvalue of a matrix A, then 1 is always an eigenvalue of its  transpose (A T )."
+        },
+        {
+          "id": "C",
+          "text": "If  is an eigenvalue of an orthogonal matrix A, then 1 is also an eigenvalue of  A."
+        },
+        {
+          "id": "D",
+          "text": "If a matrix has n distinct eigenvalues, it also has n independent eigenvectors."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For studying wing vibrations, a wing of mass M and finite dimensions has been\nidealized by assuming it to be supported using a linear spring of equivalent\nstiffness k and a torsional spring of equivalent stiffness k  as shown in the figure.\nThe centre of gravity (CG) of the wing idealized as an airfoil is marked\nin the figure. The number of degree(s) of freedom for this idealized wing vibration\nmodel is _________. (Answer in integer)\nPage 19 of 35",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.542,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The system of equations\nx − 2 y +  z = 0\n2 x + y − 4 z = 0\nx − y + z = 0\nhas a non-trivial solution for  = ______. (Answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2575,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An airplane weighing 40 kN is landing on a horizontal runway during which it is\nretarded by an arresting cable mechanism. The tension in the arresting cable at a\ngiven instant, as shown in the figure, is 100 kN. Assuming that the thrust from the\nengine continues to balance airplane drag, the magnitude of horizontal load factor\nis ________. (round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2881,
+        "yEnd": 0.4751,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.4,
+        "max": 2.6
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The ratio of the speed of sound in H 2 (molecular weight 2 kg/kmol) to that\nin N 2 (molecular weight 28 kg/kmol) at temperature 300 K and pressure 2 bar\nis ____. (round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5663,
+        "yEnd": 0.6598,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3.5,
+        "max": 4
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Airplane A and Airplane B are cruising at altitudes of 2 km and 4 km,\nrespectively. The free stream density and static pressure at altitude 2 km are\n1.01 kg/m 3 and 79.50 kPa, respectively, and at altitude 4 km, they are 0.82 kg/m 3\nand 61.70 kPa, respectively. The differential pressure reading from the pitot-static\ntubes is 3 kPa for both the airplanes. Assuming incompressible flow, the ratio of\ncruise speeds of Airplane A to Airplane B is ______.\n( round off to two decimal places )\nPage 20 of 35",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6902,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.89,
+        "max": 0.91
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A supersonic vehicle powered by a ramjet engine is cruising at a speed of\n1000 m/s. The ramjet engine burns hydrogen in a subsonic combustor to produce\nthrust. The heat of combustion for hydrogen is 120 MJ/kg. The overall efficiency\nof the engine  o , defined as the ratio of propulsive power to the total heat release\nin the combustor, is 40%. Taking acceleration due to gravity g 0 = 10 m/s 2 , the\nspecific impulse of the engine is _____________ seconds.\n( round off to the nearest integer ).\nPage 21 of 35",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4800,
+        "max": 4900
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given the function y x ( ) = ( x + 3)( x − 2)\nwhich the function has a minimum?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.535,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "− 3 2"
+        },
+        {
+          "id": "B",
+          "text": "− 1 2"
+        },
+        {
+          "id": "C",
+          "text": "1 2"
+        },
+        {
+          "id": "D",
+          "text": "3 2 Page 22 of"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A supersonic aircraft has an air intake ramp that can be rotated about the leading\nedge O such that the shock from the leading edge meets the cowl lip as shown in\nthe figure. Select all the correct statement(s) as per oblique shock theory when the\nflight Mach number M is increased.",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It is always possible to find a ramp setting  RAMP such that the shock still meets the cowl lip (  SHOCK remains the same)."
+        },
+        {
+          "id": "B",
+          "text": "If  RAMP is held fixed, the shock angle  SHOCK will increase."
+        },
+        {
+          "id": "C",
+          "text": "If M exceeds a critical value, it would NOT be possible to find a ramp setting  RAMP such that the shock still meets the cowl lip (  SHOCK remains the same)."
+        },
+        {
+          "id": "D",
+          "text": "   1 Shock angle 1 −  SHOCK  sin   M  Page 23 of 35"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two missiles A and B powered by solid rocket motors have identical specific\nimpulse, liftoff mass of 5600 kg each, and burn durations of t A = 30 s\nand t B = 70 s, respectively. The propellant mass flow rates, m A and m B , for\nmissiles A and B , respectively, are given by\nm A = 120 kg/s, 0  t  30\nm B = 70 kg/s, 0  t  70\nNeglecting gravity and aerodynamic forces, the relationship between the final\nvelocities V A and V B of missiles A and B , respectively, is given by",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "V A = 4.1 V B"
+        },
+        {
+          "id": "B",
+          "text": "V A = V B"
+        },
+        {
+          "id": "C",
+          "text": "V A = 0.5 V B"
+        },
+        {
+          "id": "D",
+          "text": "V A = 0.7 V B Page 24 of 35"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A perfect gas stored in a large reservoir exhausts into the atmosphere through a\nconvergent duct. The reservoir pressure is P 0 and temperature is T 0 . The jet emerges\nfrom the nozzle at choked conditions with average velocity u , Mach number M ,\npressure p , temperature T , and density  . If the reservoir pressure is increased,\nthen",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4579,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "u , M , p , T , and  increase"
+        },
+        {
+          "id": "B",
+          "text": "u , p , T , and  increase, but M remains the same"
+        },
+        {
+          "id": "C",
+          "text": "u , M , and T remain the same, but p and  increase"
+        },
+        {
+          "id": "D",
+          "text": "u , M , T and  remain the same, but p increases"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a general aviation airplane with weight 10 kN and a wing planform area\nof 15 m 2 . The drag coefficient of the airplane is given as C D = C D + KC 2 with\n0 L\nC D = 0.025 and K = 0.05 . For level flight at an altitude where the density is\n0\n0.60 kg/m 3 and thrust 1 kN, the maximum cruise speed is\n(rounded off to the nearest integer)",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4896,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "87 m/s"
+        },
+        {
+          "id": "B",
+          "text": "30 m/s"
+        },
+        {
+          "id": "C",
+          "text": "36 m/s"
+        },
+        {
+          "id": "D",
+          "text": "101 m/s Page 25 of 35"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A scramjet engine features an intake, isolator, combustor, and a nozzle, as shown\nin the schematic. Station 3 indicates the combustor entry point. Assume stagnation\nenthalpy to be constant between Stations 1 and 3, and air to be a calorically perfect\ngas with specific heat ratio γ . Select the correct expression for Mach number M 3 at\nthe inlet to the combustor from the options given.",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " 2   T  M =     3 M    − 1  T − 1   3 "
+        },
+        {
+          "id": "B",
+          "text": " 2   M =  T     − 1  2    3    − 1      T  1 +   M  − 1     3   2  "
+        },
+        {
+          "id": "C",
+          "text": "T M 3 = M   T 3"
+        },
+        {
+          "id": "D",
+          "text": "M =   + 1   T  −  2 3   2    T 1   M  − 1 3  Page 26 of 35"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ae-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the equation dy + ay = sin  x , where a and ω are constants. Given\ndx\ny = 1 at x = 0 , select all correct statement(s) from the following as x →  .",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4348,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "y → 0 if a  0"
+        },
+        {
+          "id": "B",
+          "text": "y → 1 if a = 0"
+        },
+        {
+          "id": "C",
+          "text": "y → A exp ( a x ) if a  0 ; A is a constant"
+        },
+        {
+          "id": "D",
+          "text": "y → B sin (  x + C ) if a  0 ; B and C are constants"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Given the vectors\nA = 9 i ˆ − 5 ˆ j + 2 k ˆ\nB = 11 i ˆ + 4 ˆ j + k ˆ\nC = − 7 i ˆ + 14 ˆ j − 3 k ˆ\nwhich of the following statement(s) is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4674,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Vectors A , B and C are coplanar"
+        },
+        {
+          "id": "B",
+          "text": "The scalar triple product of the vectors A , B and C is zero"
+        },
+        {
+          "id": "C",
+          "text": "A and B are perpendicular"
+        },
+        {
+          "id": "D",
+          "text": "C is parallel to A  B Page 27 of 35"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider a one-dimensional inviscid supersonic flow in a diverging duct with heat\naddition ( Q in ) as shown. Which of the following statement(s) is/are always TRUE?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mach number, M 2  M 1"
+        },
+        {
+          "id": "B",
+          "text": "Stagnation pressure, P o o 1  P 2"
+        },
+        {
+          "id": "C",
+          "text": "Static pressure, P 2  P 1"
+        },
+        {
+          "id": "D",
+          "text": "Stagnation temperature, T o o 1  T 2 Page 28 of 35"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the International Standard Atmosphere (ISA) with h being the\ngeopotential altitude (in km) and dT being the temperature gradient (in K/m).\ndh\n dT \nWhich of the following combination(s) of  h , is/are as per ISA?\n dh  ",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4912,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( 7, − 6.5  10 − 3 )"
+        },
+        {
+          "id": "B",
+          "text": "( 9, 4  10 − 3 )"
+        },
+        {
+          "id": "C",
+          "text": "( 15, 0 )"
+        },
+        {
+          "id": "D",
+          "text": "( 35, 3 10  − 3 )"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For an airfoil, which of the relations given about the critical Mach number M cr\nand drag divergence Mach number M dd is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5237,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "M cr  M dd"
+        },
+        {
+          "id": "B",
+          "text": "M cr  1.0"
+        },
+        {
+          "id": "C",
+          "text": "M dd  1.0"
+        },
+        {
+          "id": "D",
+          "text": "M cr  1.0 Page 29 of 35"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) about the elastic flexural buckling load of\ncolumns is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4398,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The buckling load increases with increase in flexural rigidity of the column."
+        },
+        {
+          "id": "B",
+          "text": "The buckling load increases with increase in the length of the column."
+        },
+        {
+          "id": "C",
+          "text": "The boundary conditions of the column affect the buckling load."
+        },
+        {
+          "id": "D",
+          "text": "The buckling load is NOT directly dependent on the density of the material used for the column."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The thickness of a uniform hollow circular shaft is equal to the difference between\nthe outer radius and the inner radius. The ratio of the inner diameter to outer\ndiameter of the shaft is 0.5. For the shaft reacting to an applied torque, the ratio of\nthe maximum shear stress  to the maximum shear stress  thin − wall obtained using\nthe thin-wall approximation is . ( round off to one decimal place)\nPage 30 of 35",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4976,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.1,
+        "max": 1.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A rigid bar AB is subjected to a uniformly distributed load of 100 N/m as shown in\nthe figure. The bar is supported by rod CD , with A , C , and D as pin joints. The rod\nCD has axial stiffness of 40 N/mm. The vertical deflection at point D\nis __________ mm. ( round off to nearest integer)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2821,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cantilever beam of length 2a is loaded at the tip with force F as shown in the\nfigure. The beam is supported in the middle by a roller with a pin. The magnitude\nof moment reaction at the built-in end of the beam is  Fa , where  is ______ .\n(round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3934,
+        "yEnd": 0.5596,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A single degree-of-freedom spring-mass-damper system has viscous damping ratio\nof 0.1. The mass is given an initial displacement of 10 cm without imparting any\nvelocity. After exactly two complete cycles of oscillation ( i.e., after time 2 T d , where\nT d is the period of the damped vibration), the amplitude of the displacement is\n______ cm. ( round off to two decimal place )\nPage 31 of 35",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6454,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.8,
+        "max": 2.86
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The shear flow distribution in a single cell, thin-walled beam under the action of\nan arbitrary shear load s y applied at the shear centre S is shown in the figure. The\ncell has horizontal symmetry with booms marked by 1 to 4 that carry direct\nstresses. The shear modulus G is the same for all the walls, and the area of the cell\nis 135000 mm 2 . With respect to the point O marked in the figure, the distance to\nthe shear centre S is ______ mm. (round off to the nearest integer )",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3355,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 196,
+        "max": 198
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a thin-walled cylindrical pressure vessel made of an alloy with yield\nstrength of 300 MPa. The vessel has end caps to contain the pressure. The ratio\nof radius of the vessel to its wall thickness is 100. As per the von Mises yield\ncriterion, the internal pressure that would cause the failure of the vessel\nis _____ MPa. ( round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4583,
+        "yEnd": 0.5844,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3.4,
+        "max": 3.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the differential equation\n2\nx 2 d y dy\ndx 2 + 4 x dx + 2 y = 0 for x  1\nwith initial conditions y = 0 , dy = 1 at x = 1 . The value of y at x = 2 is ____ .\ndx\n(round off to two decimal places)\nPage 32 of 35",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6148,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.24,
+        "max": 0.26
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The operating characteristics of a pump were measured to be C 2\nP = a  , where\nP\n,  is the flow coefficient, a is a constant, D\npower coefficient C P =  3 is a\nD 5\nlength scale,  is the rotation rate,  is fluid density, and P is the power\nrequired. The flow coefficient is a dimensionless volume flow rate scaled with \nand D . Assuming that the flow rate remains the same, if the rotation rate is\nincreased to 1.25  , the power changes to  P . The value of  is ________ .\n(round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.24,
+        "max": 1.26
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A thin cambered airfoil has lift coefficient c\nl = 0 at an angle of attack  = − 1.1\no .\nAssuming that stall occurs at much larger  , the c l at  = 4 o is _______.\n(round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3263,
+        "yEnd": 0.4378,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.55,
+        "max": 0.57
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a potential flow, a uniform stream of strength U directed along the x -axis and\nfour line sources (2-dimensional) of strengths  , −  ,  , −  are placed along\n2 3 4 5\nthe x -axis at x = 0, 1, 2 and 3, respectively. The strength of an additional line\nsource to be placed at x = 4 such that a closed streamline encircles all five sources\nis _____. (round off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.468,
+        "yEnd": 0.615,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": -0.69,
+        "max": -0.67
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Enstrophy is defined as the square of the magnitude of vorticity.\nFor the three-dimensional velocity field\nV = (4 x − 1.5 y + 2.5 ) z i ˆ + (1.5 x − 1.5 ) y j ˆ + ( 0.7 xy k ) ˆ ,\nthe enstrophy at location (1, 1, 1) is ________ .\n(round off to two decimal places)\nPage 33 of 35",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6453,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 12.61,
+        "max": 12.81
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An airplane with wing planform area of 20 m 2 and weight 8 kN is flying straight\nand level with a speed of 100 m/s. The total drag coefficient is 0.026 and the air\ndensity is 0.7 kg/m 3 . The total thrust required to introduce a steady climb angle of\n0.1 radians is ____ N. ( round off to the nearest integer )",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.2011,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2615,
+        "max": 2625
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The maximum permissible load factor and the maximum lift force coefficient for\nan airplane is 7 and 2, respectively. For a wing loading of 6500 N/m 2 and air\ndensity 1.23 kg/m 3 , the speed yielding the highest possible turn rate in the vertical\nplane is ___________ m/s. (round off to the nearest integer)",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2315,
+        "yEnd": 0.3413,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 190,
+        "max": 195
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A gas turbine combustor is burning methane and air at an equivalence ratio\nF A\n = 0.5 , where  =  [ F A ]\nand stoich is the ratio of mass flow rate of fuel\nF A \nstoich\nto the mass flow rate of air at stoichiometry. If the air flow rate is m air = 20 kg/s\nthen the mass flow rate of methane is ______ kg/s.\n(round off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3718,
+        "yEnd": 0.5333,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.57,
+        "max": 0.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The universal gravitational constant is 6.67  10 − 11 Nm 2 /kg 2 . For a planet of mass\n6.4169 10  23 kg and radius 3390 km, the escape velocity is _____ km/s.\n(round off to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5635,
+        "yEnd": 0.6589,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4.9,
+        "max": 5.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A satellite is in a circular orbit around Earth with a time period of 90 minutes. The\nradius of Earth is 6370 km, mass of Earth is 5.98 10  24 kg and the universal\ngravitational constant is 6.67  10 − 11 Nm 2 /kg 2 . The altitude of the satellite above\nmean sea level is ____ km. (round off to the nearest integer )\nPage 34 of 35",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6892,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 260,
+        "max": 300
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A centrifugal air compressor has inlet root diameter of 0.25 m and the outlet\ndiameter of the impeller is 0.6 m. The pressure ratio is 5.0. The air at the inlet of\nthe rotor is at 1 atm and 25 o C. The polytropic efficiency is 0.8 and slip factor is\n0.92. Use C p = 1.004 kJ/kg-K and  = 1.4 . The impeller speed in revolutions per\nminute (RPM) is _________. (round off to the nearest integer )",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2295,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 15948,
+        "max": 16048
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ae-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a cryogenic liquid rocket engine using an expander cycle with liquid\nhydrogen and liquid oxygen as the two propellants. The mass flow rate of\nhydrogen m H into the combustion chamber is 32 kg/s , and the mass flow rate of\n2\noxygen m O into the chamber is such that m m 8\n=\n. The combustion of\n2 H\n2 O\n2\nhydrogen and oxygen is at stoichiometry. Assuming that the rate of the forward\nreaction is much larger than that of the reverse reaction, the rate of formation of\nH 2 O is ________ kmol/s. ( round off to the nearest integer )\nEND OF QUESTION PAPER\nPage 35 of 35",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2598,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 16,
+        "max": 16
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2023::AE",
+    "contentHash": "57f8ee7eceb147195f67c780e3b1e0b30e07cf7a081e4133afb1536866f1c6fe",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ae_2023.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/AE_ANS_GATE2023.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:35.375Z"
+  },
+  "metadata": {
+    "year": "2023",
+    "language": "English",
+    "totalMarks": 100
+  }
+}

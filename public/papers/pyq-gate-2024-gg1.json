@@ -1,0 +1,2409 @@
+{
+  "id": "pyq-gate-2024-gg1",
+  "title": "GATE 2024 — GG1",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565673002,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-gg1-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[simmer → seethe → smolder] is analogous to [break → raze → ________ ].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1481,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "obfuscate"
+        },
+        {
+          "id": "B",
+          "text": "obliterate"
+        },
+        {
+          "id": "C",
+          "text": "fracture"
+        },
+        {
+          "id": "D",
+          "text": "fissure Page 1 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a locality, the houses are numbered in the following way:\nThe house-numbers on one side of a road are consecutive odd integers starting from\n301, while the house-numbers on the other side of the road are consecutive even\nnumbers starting from 302. The total number of houses is the same on both sides of\nthe road.\nIf the difference of the sum of the house-numbers between the two sides of the road\nis 27, then the number of houses on each side of the road is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5014,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑝 𝑝 𝑝 𝑝\n( 𝑞 −1)\nFor positive integers 𝑝 and 𝑞 , with ≠ 1 , ( ) 𝑞 = 𝑝\n. Then,\n𝑞 𝑞",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5303,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑞 𝑝 = 𝑝 𝑞"
+        },
+        {
+          "id": "B",
+          "text": "𝑞 𝑝 = 𝑝 2𝑞"
+        },
+        {
+          "id": "C",
+          "text": "√𝑞 = √𝑝"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 √𝑞 = √𝑝 𝑞 Page 2 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the given options is a possible value of x in the following sequence?\n3, 7, 15, x , 63, 127, 255",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4294,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "On a given day, how many times will the second-hand and the minute-hand of a\nclock cross each other during the clock time 12:05:00 hours to 12:55:00 hours?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4745,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "55 Page 3 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given text, the blanks are numbered (i) − (iv). Select the best match for\nall the blanks.\nFrom the ancient Athenian arena to the modern Olympic stadiums,\nathletics (i) the potential for a spectacle. The crowd (ii) with bated\nbreath as the Olympian artist twists his body, stretching the javelin behind him.\nTwelve strides in, he begins to cross-step. Six cross-steps (iii) in an abrupt\nstop on his left foot. As his body (iv) like a door turning on a hinge, the\njavelin is launched skyward at a precise angle.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.118,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) hold (ii) waits (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "B",
+          "text": "(i) holds (ii) wait (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "C",
+          "text": "(i) hold (ii) wait (iii) culminate (iv) pivots"
+        },
+        {
+          "id": "D",
+          "text": "(i) holds (ii) waits (iii) culminate (iv) pivots Page 4 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three distinct sets of indistinguishable twins are to be seated at a circular table that\nhas 8 identical chairs. Unique seating arrangements are defined by the relative\npositions of the people.\nHow many unique seating arrangements are possible such that each person is sitting\nnext to their twin?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "28 Page 5 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The chart given below compares the Installed Capacity (MW) of four power\ngeneration technologies, T1 , T2 , T3 , and T4 , and their Electricity Generation\n(MWh) in a time of 1000 hours (h).\nInstalled Capacity Electricity Generation\n14000 70\n13000 65\n12000 60\n11000 55\n10000 50\n9000 45\n8000 40\n7000 35\n6000 30\n5000 25\n4000 20\n3000 15 Installed Capacity (MW)\nElectricity Generation (MWh) 2000 10\n1000 5\n0 0\nT1 T2 T3 T4\nPower Generation Technology\nThe Capacity Factor of a power generation technology is:\nElectricity Generation (MWh)\nCapacity Factor =\nInstalled Capacity (MW) × 1000 (h)\nWhich one of the given technologies has the highest Capacity Factor?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1"
+        },
+        {
+          "id": "B",
+          "text": "T2"
+        },
+        {
+          "id": "C",
+          "text": "T3"
+        },
+        {
+          "id": "D",
+          "text": "T4 Page 6 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the 4 × 4 array shown below, each cell of the first three columns has either a\ncross ( X ) or a number, as per the given rule.\nRule: The number in a cell represents the count of crosses around its immediate\nneighboring cells (left, right, top, bottom, diagonals).\nAs per this rule, the maximum number of crosses possible in the empty column is",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3 Page 7 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "During a half-moon phase, the Earth-Moon-Sun form a right triangle. If the\nMoon-Earth-Sun angle at this half-moon phase is measured to be 89.85°, the ratio\nof the Earth-Sun and Earth-Moon distances is closest to",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "328"
+        },
+        {
+          "id": "B",
+          "text": "382"
+        },
+        {
+          "id": "C",
+          "text": "238"
+        },
+        {
+          "id": "D",
+          "text": "283 Page 8 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Q .17 Carry ONE mark Each",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1038,
+        "yEnd": 0.1396,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Earth’s magnetic field originates from convection in which one of the following\nlayers?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1452,
+        "yEnd": 0.446,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Inner core"
+        },
+        {
+          "id": "B",
+          "text": "Outer core"
+        },
+        {
+          "id": "C",
+          "text": "Lithosphere"
+        },
+        {
+          "id": "D",
+          "text": "Asthenosphere"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following logging tools is used to measure the diameter of a\nborehole?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4758,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sonic"
+        },
+        {
+          "id": "B",
+          "text": "Density"
+        },
+        {
+          "id": "C",
+          "text": "Neutron"
+        },
+        {
+          "id": "D",
+          "text": "Caliper Page 9 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The given figure depicts an array used in DC resistivity surveys, where the current\nelectrodes are denoted by C1 and C2, and potential electrodes by P1 and P2. If all\nthe electrodes are equally spaced, then the given array corresponds to which one of\nthe following configurations?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4676,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Wenner"
+        },
+        {
+          "id": "B",
+          "text": "Schlumberger"
+        },
+        {
+          "id": "C",
+          "text": "Dipole – Dipole"
+        },
+        {
+          "id": "D",
+          "text": "Pole – Pole"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is an ultramafic rock?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4973,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Granite"
+        },
+        {
+          "id": "B",
+          "text": "Gabbro"
+        },
+        {
+          "id": "C",
+          "text": "Dunite"
+        },
+        {
+          "id": "D",
+          "text": "Basalt Page 10 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Gold is being produced from which one of the following mines in India?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.406,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Baula"
+        },
+        {
+          "id": "B",
+          "text": "Hutti"
+        },
+        {
+          "id": "C",
+          "text": "Dariba"
+        },
+        {
+          "id": "D",
+          "text": "Jaduguda"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following hydrocarbon fields is/are located in the western offshore of\nIndia?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4358,
+        "yEnd": 0.7367,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tapti"
+        },
+        {
+          "id": "B",
+          "text": "Lakwa"
+        },
+        {
+          "id": "C",
+          "text": "Ravva"
+        },
+        {
+          "id": "D",
+          "text": "Panna"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A cylindrical sample of granite (diameter = 54.7 mm; length = 137 mm) shows a\nlinear relationship between axial stress and axial strain under uniaxial compression\nup to the peak stress level at which the specimen fails. If the uniaxial compressive\nstrength of this sample is 200 MPa and the axial strain corresponding to this peak\nstress is 0.005 , the Young’s modulus of the sample in GPa is _______ ( in integer ).\nPage 11 of 35",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7665,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The given figure shows the ray path of a P – wave propagating through the Earth.\nChoose the CORRECT P – phase corresponding to the ray path.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.118,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "PcP"
+        },
+        {
+          "id": "B",
+          "text": "PKP"
+        },
+        {
+          "id": "C",
+          "text": "PPP"
+        },
+        {
+          "id": "D",
+          "text": "PmP Page 12 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the geophysical methods in Group – I with their associated physical properties\nin Group – II.\nGroup – I Group – II\nP. Magnetic 1. Chargeability\nQ. Gravity 2. Electrical conductivity\nR. Magnetotelluric 3. Susceptibility\nS. Induced Polarization 4. Density",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5756,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-3, Q-4, R-2, S-1"
+        },
+        {
+          "id": "B",
+          "text": "P-3, Q-4, R-1, S-2"
+        },
+        {
+          "id": "C",
+          "text": "P-4, Q-3, R-2, S-1"
+        },
+        {
+          "id": "D",
+          "text": "P-2, Q-1, R-4, S-3"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The number of planes of symmetry in a tetrahedron is",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6054,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3 Page 13 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following Epochs belong(s) to the Quaternary Period?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3753,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Holocene"
+        },
+        {
+          "id": "B",
+          "text": "Pleistocene"
+        },
+        {
+          "id": "C",
+          "text": "Pliocene"
+        },
+        {
+          "id": "D",
+          "text": "Miocene"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one or more of the following minerals shows O:Si ratio of 4:1 in its silicate\nstructure?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4051,
+        "yEnd": 0.6836,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Olivine"
+        },
+        {
+          "id": "B",
+          "text": "Quartz"
+        },
+        {
+          "id": "C",
+          "text": "Diopside"
+        },
+        {
+          "id": "D",
+          "text": "Albite"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following rock structures is/are fold(s)?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6909,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Antiform"
+        },
+        {
+          "id": "B",
+          "text": "Horst"
+        },
+        {
+          "id": "C",
+          "text": "Syncline"
+        },
+        {
+          "id": "D",
+          "text": "Synform Page 14 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Assume heat producing elements are uniformly distributed within a 16 km thick\nlayer in the crust in a heat flow province. Given that the surface heat flow and\nreduced heat flow are 54 mW/m 2 and 22 mW/m 2 , respectively, the radiogenic heat\nproduction in the given crustal layer in  W/m 3 is ___________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1357,
+        "yEnd": 0.2466,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A confined aquifer with a uniform saturated thickness of 10 m has hydraulic\nconductivity of 10 −2 cm/s. Considering a steady flow, the transmissivity of the\naquifer in m 2 /day is _________________ ( rounded off to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2764,
+        "yEnd": 0.3699,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A current of 2 A passes through a cylindrical rod with uniform cross-sectional area\nof 4 m 2 and resistivity of 100 Ω-m. The magnitude of the electric field ( E ) measured\nalong the length of the rod in V/m is _______________ ( in integer ).\nPage 15 of 35",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3997,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following lineations can be observed on a foliation with an attitude\n210  , 40  NW?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1452,
+        "yEnd": 0.4438,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "40  → 300 "
+        },
+        {
+          "id": "B",
+          "text": "40  → 040 "
+        },
+        {
+          "id": "C",
+          "text": "40  → 220 "
+        },
+        {
+          "id": "D",
+          "text": "40  → 350 "
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the minerals in Group – I with the corresponding cleavage types in Group – II.\nGroup – I Group – II\nP. Diopside 1. Cubic\nQ. Galena 2. Octahedral\nR. Calcite 3. Prismatic\nS. Fluorite 4. Rhombohedral",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4664,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-3, Q-2, R-4, S-1"
+        },
+        {
+          "id": "B",
+          "text": "P-4, Q-3, R-1, S-2"
+        },
+        {
+          "id": "C",
+          "text": "P-3, Q-1, R-4, S-2"
+        },
+        {
+          "id": "D",
+          "text": "P-4, Q-1, R-2, S-3 Page 16 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the microstructures in Group\nGroup – I\nP. Core – mantle\nQ. Decussate\nR. Spherulite\nS. Millipede",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.395,
+        "yStart": 0.4073,
+        "yEnd": 0.9034,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-2, Q-3, R-4, S-1"
+        },
+        {
+          "id": "B",
+          "text": "P-3, Q-4, R-1, S-2"
+        },
+        {
+          "id": "C",
+          "text": "P-2, Q-4, R-1, S-3"
+        },
+        {
+          "id": "D",
+          "text": "P-4, Q-2, R-3, S-1"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one among the following is the least abundant sedimentary rock in the\nstratigraphic record?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3917,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sandstone"
+        },
+        {
+          "id": "B",
+          "text": "Limestone"
+        },
+        {
+          "id": "C",
+          "text": "Conglomerate"
+        },
+        {
+          "id": "D",
+          "text": "Shale"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following sequences of index minerals correctly represents the\norder of increasing metamorphic grade during regional metamorphism of siliceous\ndolomitic limestones?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4215,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tremolite → Diopside → Talc"
+        },
+        {
+          "id": "B",
+          "text": "Diopside → Tremolite → Forsterite"
+        },
+        {
+          "id": "C",
+          "text": "Talc → Tremolite → Diopside"
+        },
+        {
+          "id": "D",
+          "text": "Talc → Forsterite → Tremolite Page 18 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one among the following is the oldest horse genus?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3753,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Orohippus"
+        },
+        {
+          "id": "B",
+          "text": "Mesohippus"
+        },
+        {
+          "id": "C",
+          "text": "Merychippus"
+        },
+        {
+          "id": "D",
+          "text": "Pliohippus"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The measured plate velocity is maximum (in International Terrestrial Reference\nFrame) at which one of the following locations on the Indian Plate?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4051,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Leh"
+        },
+        {
+          "id": "B",
+          "text": "Delhi"
+        },
+        {
+          "id": "C",
+          "text": "Bengaluru"
+        },
+        {
+          "id": "D",
+          "text": "Maldives Page 19 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following textures is called the chalcopyrite disease?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3753,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Chalcopyrite blebs in sphalerite"
+        },
+        {
+          "id": "B",
+          "text": "Sphalerite stars in chalcopyrite"
+        },
+        {
+          "id": "C",
+          "text": "Chalcopyrite lamellae in bornite"
+        },
+        {
+          "id": "D",
+          "text": "Bornite lamellae in chalcopyrite"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is the correct arrangement of volcanics from the oldest\nto the youngest?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4051,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bijli → Rajmahal → Malani → Deccan"
+        },
+        {
+          "id": "B",
+          "text": "Malani → Bijli → Deccan → Rajmahal"
+        },
+        {
+          "id": "C",
+          "text": "Bijli → Malani → Rajmahal → Deccan"
+        },
+        {
+          "id": "D",
+          "text": "Malani → Rajmahal → Bijli → Deccan Page 20 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following types of deposits is/are formed by fractional crystallization\nof magma?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3917,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Komatiite hosted Ni – Cu"
+        },
+        {
+          "id": "B",
+          "text": "Peridotite hosted Cr"
+        },
+        {
+          "id": "C",
+          "text": "Leucogranite hosted U"
+        },
+        {
+          "id": "D",
+          "text": "Anorthosite hosted Ti – Fe"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following sedimentary basins is/are producing hydrocarbon\ncommercially?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4215,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ganga"
+        },
+        {
+          "id": "B",
+          "text": "Krishna – Godavari"
+        },
+        {
+          "id": "C",
+          "text": "Kerala – Konkan"
+        },
+        {
+          "id": "D",
+          "text": "Cauvery Page 21 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following bivalves is/are swimmers?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3753,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Aspergillum"
+        },
+        {
+          "id": "B",
+          "text": "Lima"
+        },
+        {
+          "id": "C",
+          "text": "Tellina"
+        },
+        {
+          "id": "D",
+          "text": "Pecten"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following structures is/are associated with duplexes in fold – thrust\nbelts?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4051,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Roof thrust"
+        },
+        {
+          "id": "B",
+          "text": "Floor thrust"
+        },
+        {
+          "id": "C",
+          "text": "Imbricate fan"
+        },
+        {
+          "id": "D",
+          "text": "Horses Page 22 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are CORRECT ?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.375,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karst topography is formed in limestone terrains"
+        },
+        {
+          "id": "B",
+          "text": "Fjords are formed by aeolian activities"
+        },
+        {
+          "id": "C",
+          "text": "Oxbow lakes are formed in fluvial environments"
+        },
+        {
+          "id": "D",
+          "text": "Ventifacts are formed by glaciers"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the solubility product of barite ( BaSO 4 ) at 25  C and 1 bar to be 10 −10 .\nIf the activities of Ba 2+ and SO 2− 4 ions are 0.5 × 10 − 5 and 10 −𝑋 , respectively, then\nthe absolute value of ‘ 𝑋 ’ is ________ ( rounded off to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4044,
+        "yEnd": 0.5025,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The support pressure of 20 kPa is required to stabilize the loose blocks of the\nExcavation Disturbed Zone (EDZ) at the crown of a circular tunnel with horizontal\naxis. The EDZ is to be stabilized by inserting rock bolts vertically into the roof. If\nthe working capacity of a bolt is 160 kN, the area of the roof supported by a single\nbolt in m 2 is ____________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5323,
+        "yEnd": 0.6582,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The areas of drainage basins A and B are 25 km 2 and 50 km 2 , respectively. The\ntotal length of drainages of all orders in basin A is 20 km. If both the basins have\nthe same drainage density, the total length of drainages of all orders in basin B in\nkm is _____________ ( in integer ).\nPage 23 of 35",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6878,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Q .65 Carry TWO marks Each",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0765,
+        "yEnd": 0.1124,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the stratigraphic units in Group – I with the sedimentary basins in Group – II.\nGroup – I Group – II\nP. Ramgundam Sandstone 1. Chhattisgarh\nQ. Raipur Formation 2. Kaladgi\nR. Bagalkot Group 3. Marwar\nS. Sonia Sandstone 4. Godavari",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.118,
+        "yEnd": 0.5865,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-2, Q-1, R-4, S-3"
+        },
+        {
+          "id": "B",
+          "text": "P-4, Q-1, R-2, S-3"
+        },
+        {
+          "id": "C",
+          "text": "P-4, Q-3, R-2, S-1"
+        },
+        {
+          "id": "D",
+          "text": "P-1, Q-4, R-3, S-2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following openings is a type of decline in underground mines?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6162,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Crosscut"
+        },
+        {
+          "id": "B",
+          "text": "Winze"
+        },
+        {
+          "id": "C",
+          "text": "Spiral tunnel"
+        },
+        {
+          "id": "D",
+          "text": "Drift Page 24 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following optic signs is CORRECT for a mineral with the given\ncentered optic axis figure?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Uniaxial positive"
+        },
+        {
+          "id": "B",
+          "text": "Biaxial positive"
+        },
+        {
+          "id": "C",
+          "text": "Uniaxial negative"
+        },
+        {
+          "id": "D",
+          "text": "Biaxial negative Page 25 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the following invertebrates in Group – I with their morphological features in\nGroup – II.\nGroup – I Group – II\nP. Trilobite 1. Periproct\nQ. Brachiopod 2. Hypostome\nR. Bivalve 3. Deltidial plate\nS. Echinoid 4. Lunule",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5756,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-2, Q-4, R-1, S-3"
+        },
+        {
+          "id": "B",
+          "text": "P-2, Q-3, R-4, S-1"
+        },
+        {
+          "id": "C",
+          "text": "P-4, Q-3, R-1, S-2"
+        },
+        {
+          "id": "D",
+          "text": "P-3, Q-2, R-4, S-1"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "During high-temperature metamorphism of pelites, which one of the following\nmineral reactions represents the second sillimanite isograd?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6054,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Muscovite + Quartz = Sillimanite + K-feldspar + H 2 O"
+        },
+        {
+          "id": "B",
+          "text": "Staurolite + Quartz = Garnet + Sillimanite + H 2 O"
+        },
+        {
+          "id": "C",
+          "text": "Staurolite + Muscovite + Quartz = Garnet + Biotite + Sillimanite + H 2 O"
+        },
+        {
+          "id": "D",
+          "text": "Kyanite = Sillimanite Page 26 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘ X ’ represents the initial composition of a melt, which one of the trends indicated\nby arrows in the schematic diagram corresponds to the evolution of the residual melt\ncomposition during crystallization of diopside?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I"
+        },
+        {
+          "id": "B",
+          "text": "II"
+        },
+        {
+          "id": "C",
+          "text": "III"
+        },
+        {
+          "id": "D",
+          "text": "IV Page 28 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the following copper deposits in Group – I with their host rocks in Group – II.\nGroup – I Group – II\nP. Khetri 1. Chlorite – biotite schist and soda – granite\nQ. Mosabani 2. Garnetiferous chlorite schist\nR. Malanjkhand 3. Metachert\nS. Kalyadi 4. Tonalite – granodiorite – granite",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5592,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-2, Q-3, R-4, S-1"
+        },
+        {
+          "id": "B",
+          "text": "P-4, Q-1, R-2, S-3"
+        },
+        {
+          "id": "C",
+          "text": "P-2, Q-1, R-4, S-3"
+        },
+        {
+          "id": "D",
+          "text": "P-3, Q-4, R-1, S-2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following events represents the termination of the Wilson Cycle\nin Plate Tectonics?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.589,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ocean – continent subduction"
+        },
+        {
+          "id": "B",
+          "text": "Continent – continent collision"
+        },
+        {
+          "id": "C",
+          "text": "Continental rifting"
+        },
+        {
+          "id": "D",
+          "text": "Seafloor spreading Page 29 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The fraction of the incident electromagnetic energy reflected from a material is\nknown as",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3917,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "acuity"
+        },
+        {
+          "id": "B",
+          "text": "albedo"
+        },
+        {
+          "id": "C",
+          "text": "spectral hue"
+        },
+        {
+          "id": "D",
+          "text": "artifact"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements regarding ore deposits is/are CORRECT ?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4215,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both replacement and exhalative ores are possible in SEDEX type deposits"
+        },
+        {
+          "id": "B",
+          "text": "Rampura – Agucha Pb – Zn deposit is a Mississippi Valley Type deposit"
+        },
+        {
+          "id": "C",
+          "text": "Orogenic gold deposit is an epigenetic type deposit"
+        },
+        {
+          "id": "D",
+          "text": "Fluid boiling in the early stage of magmatic crystallization is responsible for Cu – (Mo) deposits Page 30 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following sedimentary structures is/are found in intertidal deposits?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3753,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ladder - back ripple"
+        },
+        {
+          "id": "B",
+          "text": "Rain print"
+        },
+        {
+          "id": "C",
+          "text": "Double mud drape"
+        },
+        {
+          "id": "D",
+          "text": "Mud - crack"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following materials is/are used for estimation of hydrocarbon source\nrock maturation based on color?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4051,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Conodont"
+        },
+        {
+          "id": "B",
+          "text": "Illite"
+        },
+        {
+          "id": "C",
+          "text": "Spore"
+        },
+        {
+          "id": "D",
+          "text": "Zircon Page 31 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following schist belts occur(s) to the east of the Closepet Granite in\nsouthern India?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Shimoga"
+        },
+        {
+          "id": "B",
+          "text": "Kolar"
+        },
+        {
+          "id": "C",
+          "text": "Bababudan"
+        },
+        {
+          "id": "D",
+          "text": "Hutti Page 32 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The diagram given below shows phase relations between components P and Q at 1\nbar pressure. If ‘ X ’ represents the initial liquid composition, which of the following\nstatements is/are CORRECT during equilibrium crystallization?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Initial liquid composition is 60 wt.% of P and 40 wt.% of Q"
+        },
+        {
+          "id": "B",
+          "text": "The composition of the solid in equilibrium with the liquid at ‘ Y ’ is 10 wt.% of P and 90 wt.% of Q"
+        },
+        {
+          "id": "C",
+          "text": "The bulk composition of the final solid product is 40 wt.% of P and 60 wt.% of Q"
+        },
+        {
+          "id": "D",
+          "text": "The proportion (on the basis of wt.%) of two phases, M SS : N SS is 1 : 2 at 750  C Page 33 of 35"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are CORRECT for the M-plane of any fault?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3753,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "M-plane pole of a fault is located on the fault plane"
+        },
+        {
+          "id": "B",
+          "text": "M-plane pole of a fault is perpendicular to the slickenline on the fault plane"
+        },
+        {
+          "id": "C",
+          "text": "M-plane pole of a fault is parallel to the slickenline on the fault plane"
+        },
+        {
+          "id": "D",
+          "text": "M-plane pole of a fault is perpendicular to the pole to the fault plane"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following microfossils is/are foraminifera?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4051,
+        "yEnd": 0.6897,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Miliammina"
+        },
+        {
+          "id": "B",
+          "text": "Triceratium"
+        },
+        {
+          "id": "C",
+          "text": "Cibicides"
+        },
+        {
+          "id": "D",
+          "text": "Guembelitria"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The in situ stress at a point in a dry sandstone terrain is as follows:  1 = 12 MPa\nand  3 = 4 MPa . The pore water pressure ( 𝑝 𝑤 ) increases by the construction of a\nreservoir. The failure criterion of the sandstone is given by  1 ′ = 3.48 MPa + 3  3 ′ ,\nwhere  1 ′ and  3 ′ are the effective maximum and minimum principal stresses,\nrespectively. Assuming that the failure occurs at peak stress, the minimum value of\n𝑝 𝑤 (in MPa ) that will cause the sandstone to fail in situ is __________ ( rounded off\nto two decimal places ).\nPage 34 of 35",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7195,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If the Rb-Sr isochron formed by a suite of gabbro samples has a slope of 0.0265 ,\nthen the calculated age of the gabbro in million years is _________ ( in integer ).\n[Use λ( 87 Rb ) = 1.42 × 10 −11 year −1 ]",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.2028,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-gg1-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A soil mass comprises two horizontal layers (of equal thickness and equal width)\nstacked one above the other. The hydraulic conductivities of the two layers are\n5 × 10 −2 cm/s and 3 × 10 −2 cm/s. Considering Darcian flow of water and same\nhydraulic gradient for both the layers, the effective hydraulic conductivity of the\nsoil mass in cm/s is ___________ ( rounded off to two decimal places ).\nPage 35 of 35",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2333,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::GG1",
+    "contentHash": "3bad3b8334662a0bebb934fedcb0786dacd4a233c9b4ce1022bb11f4ef10a83a",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/GG124S3.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:33.002Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "shift": "Shift 1",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

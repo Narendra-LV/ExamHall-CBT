@@ -1,0 +1,5602 @@
+{
+  "id": "pyq-gate-2023-xe",
+  "title": "GATE 2023 — XE",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565678546,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2023-xe-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The village was nestled in a green spot, _______ the ocean and the hills.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4638,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "through"
+        },
+        {
+          "id": "B",
+          "text": "in"
+        },
+        {
+          "id": "C",
+          "text": "at"
+        },
+        {
+          "id": "D",
+          "text": "between"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Disagree : Protest : : Agree : _______\n(By word meaning)",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5211,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Refuse"
+        },
+        {
+          "id": "B",
+          "text": "Pretext"
+        },
+        {
+          "id": "C",
+          "text": "Recommend"
+        },
+        {
+          "id": "D",
+          "text": "Refute Page 1 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A ‘frabjous’ number is defined as a 3 digit number with all digits odd, and no two\nadjacent digits being the same. For example, 137 is a frabjous number, while 133\nis not. How many such frabjous numbers exist?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4393,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "125"
+        },
+        {
+          "id": "B",
+          "text": "720"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "80"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one among the following statements must be TRUE about the mean and\nthe median of the scores of all candidates appearing for GATE 2023?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4966,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The median is at least as large as the mean."
+        },
+        {
+          "id": "B",
+          "text": "The mean is at least as large as the median."
+        },
+        {
+          "id": "C",
+          "text": "At most half the candidates have a score that is larger than the median."
+        },
+        {
+          "id": "D",
+          "text": "At most half the candidates have a score that is larger than the mean. Page 2 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given diagram, ovals are marked at different heights ( h ) of a hill. Which one\nof the following options P , Q , R , and S depicts the top view of the hill?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S Page 3 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Residency is a famous housing complex with many well-established individuals\namong its residents. A recent survey conducted among the residents of the\ncomplex revealed that all of those residents who are well established in their\nrespective fields happen to be academicians. The survey also revealed that most of\nthese academicians are authors of some best-selling books.\nBased only on the information provided above, which one of the following\nstatements can be logically inferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Some residents of the complex who are well established in their fields are also authors of some best-selling books."
+        },
+        {
+          "id": "B",
+          "text": "All academicians residing in the complex are well established in their fields."
+        },
+        {
+          "id": "C",
+          "text": "Some authors of best-selling books are residents of the complex who are well established in their fields."
+        },
+        {
+          "id": "D",
+          "text": "Some academicians residing in the complex are well established in their fields. Page 4 of 100"
+        }
+      ],
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Ankita has to climb 5 stairs starting at the ground, while respecting the following\nrules:\n1. At any stage, Ankita can move either one or two stairs up.\n2. At any stage, Ankita cannot move to a lower step.\nLet 𝐹(𝑁) denote the number of possible ways in which Ankita can reach the 𝑁 𝑡ℎ\nstair. For example, 𝐹(1) = 1, 𝐹(2) = 2, 𝐹(3) = 3.\nThe value of 𝐹(5) is _______.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "5 Page 5 of 100"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The information contained in DNA is used to synthesize proteins that are\nnecessary for the functioning of life. DNA is composed of four nucleotides:\nAdenine (A), Thymine (T), Cytosine (C), and Guanine (G). The information\ncontained in DNA can then be thought of as a sequence of these four nucleotides:\nA, T, C, and G. DNA has coding and non-coding regions. Coding regions—where\nthe sequence of these nucleotides are read in groups of three to produce individual\namino\nacids—constitute only about 2% of human DNA. For example, the triplet of\nnucleotides CCG codes for the amino acid glycine, while the triplet GGA codes\nfor the amino acid proline. Multiple amino acids are then assembled to form a\nprotein.\nBased only on the information provided above, which of the following statements\ncan be logically inferred with certainty ?\n(i) The majority of human DNA has no role in the synthesis of proteins.\n(ii) The function of about 98% of human DNA is not understood.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only (i)"
+        },
+        {
+          "id": "B",
+          "text": "only (ii)"
+        },
+        {
+          "id": "C",
+          "text": "both (i) and (ii)"
+        },
+        {
+          "id": "D",
+          "text": "neither (i) nor (ii) Page 6 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the given figures\nfunction?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.395,
+        "yStart": 0.0914,
+        "yEnd": 0.7303,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝐴 be a 3 × 3 real matrix having eigenvalues 1, 2, and 3. If 𝐵 = 𝐴 2 + 2𝐴 + 𝐼,\nwhere 𝐼 is the 3 × 3 identity matrix, then the eigenvalues of 𝐵 are",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.148,
+        "yEnd": 0.4094,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4, 9, 16"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, 3"
+        },
+        {
+          "id": "C",
+          "text": "1, 4, 9"
+        },
+        {
+          "id": "D",
+          "text": "4, 16, 25"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let 𝑓: ℝ 2 → ℝ be a function defined by\n𝑥𝑦\n, 𝑦 ≠ −|𝑥|\n𝑓(𝑥, 𝑦) = { |𝑥| + 𝑦\n0 , otherwise.\nThen which one of the following statement is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4395,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑓 is NOT continuous at (0,0)."
+        },
+        {
+          "id": "B",
+          "text": "𝜕𝑓 (0,0) = 0, and 𝜕𝑓 (0,0) = 1. 𝜕𝑥 𝜕𝑦"
+        },
+        {
+          "id": "C",
+          "text": "𝜕𝑓 (0,0) = 1, and 𝜕𝑓 (0,0) = 0. 𝜕𝑥 𝜕𝑦"
+        },
+        {
+          "id": "D",
+          "text": "𝜕𝑓 (0,0) = 1, and 𝜕𝑓 (0,0) = 1. 𝜕𝑥 𝜕𝑦 Page 9 of 100"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If the quadrature formula\n1\n1 1\n∫ 𝑓(𝑥)𝑑𝑥 ≈ (𝑐 𝑓(−1) + 𝑐 𝑓 ( 𝑓(1))\n) + 𝑐\n9 1 2\n2 3\n−1\nis exact for all polynomials of degree less than or equal to 2 , then",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4807,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑐 1 + 𝑐 2 + 𝑐 = 6 4 3"
+        },
+        {
+          "id": "B",
+          "text": "𝑐 1 + 𝑐 2 + 𝑐 = 4 3 3"
+        },
+        {
+          "id": "C",
+          "text": "𝑐 1 + 𝑐 2 + 𝑐 = 2 2 3"
+        },
+        {
+          "id": "D",
+          "text": "𝑐 1 + 𝑐 2 + 𝑐 3 = 5"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The second smallest eigenvalue of the eigenvalue problem\n𝑑 2 𝑦\n+ (𝜆 − 3)𝑦 = 0, 𝑦(0) = 𝑦(𝜋) = 0,\n𝑑𝑥 2\nis",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5096,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "9 Page 10 of 100"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following functions is differentiable at 𝑧 = 0 but NOT\ndifferentiable at any other point in the complex plane ℂ ?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3812,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑓(𝑧) = 𝑧|𝑧|, 𝑧 ∈ ℂ"
+        },
+        {
+          "id": "B",
+          "text": "𝑓(𝑧) = sin(𝑧), 𝑧 ∈ ℂ"
+        },
+        {
+          "id": "C",
+          "text": "1 𝑓(𝑧) = { 𝑒 𝑧 , 𝑧 ≠ 0 for 𝑧 ∈ ℂ 0, 𝑧 = 0"
+        },
+        {
+          "id": "D",
+          "text": "𝑓(𝑧) = 𝑒 −𝑧 2 , 𝑧 ∈ ℂ"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If the polynomial\n𝑃(𝑥) = 𝑎 0 + 𝑎 1 𝑥 + 𝑎 2 𝑥(𝑥 − 1) + 𝑎 3 𝑥(𝑥 − 1)(𝑥 − 2)\ninterpolates the points (0, 2), (1, 3), (2, 2), and (3, 5) , then the value of 𝑃 ( 5 ) is\n2\n_________ ( round off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4162,
+        "yEnd": 0.5939,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The value of 𝑚 for which the vector field\n𝐹⃗(𝑥, 𝑦) = (4𝑥 𝑚 𝑦 2 − 2 𝑥 𝑦 𝑚 )𝑖̂ + (2𝑥 4 𝑦 − 3𝑥 2 𝑦 2 )𝑗̂\nis a conservative vector field, is _________________ (in integer ).\nPage 11 of 100",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6242,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.6,
+        "max": 2.65
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let\n4 −2 2 3 −2 2\n𝑃 = [ 6 −3 4 ], and 𝑄 = [ 4 −4 6 ] .\n3 −2 3 2 −3 5\nThe eigenvalues of both 𝑃 and 𝑄 are 1, 1, and 2\nstatements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.1186,
+        "yEnd": 0.4987,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The surface area of the portion of the paraboloid\n𝑧 = 𝑥 2 + 𝑦 2\nthat lies between the planes 𝑧 = 0 and 𝑧 = 1 is\n4",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.5291,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜋 (2√2 − 1) 6"
+        },
+        {
+          "id": "B",
+          "text": "𝜋 (2√2 − 1) 2"
+        },
+        {
+          "id": "C",
+          "text": "𝜋(2√2 − 1)"
+        },
+        {
+          "id": "D",
+          "text": "𝜋 (2√2 − 1) 3 Page 12 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The probability of a person telling the truth is 4 . An unbiased die is thrown by\n6\nthe same person twice and the person reports that the numbers appeared in both\nthe throws are same. Then the probability that actually the numbers appeared in\nboth the throws are same is __________ ( round off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.2088,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let 𝑢(𝑥, 𝑡) be the solution of the initial boundary value problem\n𝜕𝑢 − 𝜕 2 𝑢 = 0 , 𝑥 ∈ (0, 2), 𝑡 > 0\n𝜕𝑡 𝜕𝑥 2\n𝑢(𝑥, 0) = sin(𝜋𝑥), 𝑥 ∈ (0, 2)\n𝑢(0, 𝑡) = 𝑢(2, 𝑡) = 0.\nThen the value of 𝑒 𝜋 2 (𝑢 ( 1 , 1) − 𝑢 ( 3 , 1)) is __________ ( in integer ).\n2 2\nPage 13 of 100",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2392,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.26,
+        "max": 0.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Match the following measuring instruments with the appropriate figures.\nI – Pitot probe\nII – Pitot-static probe\nIII – Piezometer",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among the following non-dimensional numbers, which one characterizes periodicity\npresent in a transient flow?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3504,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Froude number"
+        },
+        {
+          "id": "B",
+          "text": "Strouhal number"
+        },
+        {
+          "id": "C",
+          "text": "Peclet number"
+        },
+        {
+          "id": "D",
+          "text": "Lewis number"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For an incompressible boundary layer flow over a flat plate shown in the figure, the\nmomentum thickness is expressed as",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∞ 𝑢 ∫ 𝑑𝑦 0 𝑈 ∞"
+        },
+        {
+          "id": "B",
+          "text": "∞ 𝑢 ∫ (1 − ) 𝑑𝑦 0 𝑈 ∞"
+        },
+        {
+          "id": "C",
+          "text": "∞ 𝑢 𝑢 ∫ (1 − ) 𝑑𝑦 0 𝑈 ∞ 𝑈 ∞"
+        },
+        {
+          "id": "D",
+          "text": "∞ 𝑢 2 ∫ (1 − ) 𝑑𝑦 𝑈 2 0 ∞ Page 15 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among the shear stress versus shear strain rate curves shown in the figure, which one\ncorresponds to a shear thinning fluid?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S Page 16 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider steady incompressible flow over a flat plate, where the dashed line\nrepresents the edge of the boundary layer, as shown in the figure. Which one among\nthe following statements is true?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bernoulli’s equation can be applied in Region I between any two arbitrary points."
+        },
+        {
+          "id": "B",
+          "text": "Bernoulli’s equation can be applied in Region I only along a streamline."
+        },
+        {
+          "id": "C",
+          "text": "Bernoulli’s equation cannot be applied in Region II."
+        },
+        {
+          "id": "D",
+          "text": "Bernoulli’s equation cannot be applied in Region I. Page 17 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An inviscid steady incompressible flow is formed by combining a uniform flow with\nvelocity 𝑈 ∞ and a clockwise vortex of strength 𝐾 at the origin, as shown in the\nfigure. Velocity potential ( 𝜙 ) for the combined flow in polar coordinate ( 𝑟, 𝜃 ) is",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐾𝜃 𝜙 = − 𝑈 𝑟 cos 𝜃 2 𝜋 ∞"
+        },
+        {
+          "id": "B",
+          "text": "𝐾𝜃 𝜙 = − 𝑈 𝜃 𝑟 sin 2 𝜋 ∞"
+        },
+        {
+          "id": "C",
+          "text": "𝜙 = 𝐾 ln 𝑟 + 𝑈 ∞ 𝑟 cos 𝜃"
+        },
+        {
+          "id": "D",
+          "text": "𝜙 = −𝐾 ln 𝑟 + 𝑈 ∞ 𝑟 sin 𝜃 Page 18 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following statements are true?\n(i) Conservation of mass for an unsteady incompressible flow can be represented as\n∇ ⋅ 𝑉⃗⃗ = 0 , where 𝑉⃗⃗ denotes velocity vector.\n(ii) Circulation is defined as the line integral of vorticity about a closed curve.\n(iii) For some fluids, shear stress can be a nonlinear function of the shear strain rate.\n(iv) Integration of the Bernoulli’s equation along a streamline under steady-state\nleads to the Euler’s equation.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4921,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i), (ii) and (iv) only"
+        },
+        {
+          "id": "B",
+          "text": "(i), (ii) and (iii) only"
+        },
+        {
+          "id": "C",
+          "text": "(i) and (iii) only"
+        },
+        {
+          "id": "D",
+          "text": "(ii) and (iv) only"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a two-dimensional flow field given as 𝑉⃗⃗ = −𝑥𝑖̂ + 𝑦𝑗̂ , a streamline passes through\npoints (2, 1) and (5, p ). The value of p is",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5226,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "5/2"
+        },
+        {
+          "id": "C",
+          "text": "2/5"
+        },
+        {
+          "id": "D",
+          "text": "2 Page 19 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A stationary object is fully submerged in a static fluid, as shown in the figure. Here,\nCG and CB stand for center of gravity and center of buoyancy, respectively. Which\none(s) among the following statements is/are true?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The object is in stable equilibrium if 𝑦 𝐶𝐺 > 𝑦 𝐶𝐵 ."
+        },
+        {
+          "id": "B",
+          "text": "The object is in stable equilibrium if 𝑦 𝐶𝐺 < 𝑦 𝐶𝐵 ."
+        },
+        {
+          "id": "C",
+          "text": "The object is in neutral equilibrium if 𝑦 𝐶𝐺 = 𝑦 𝐶𝐵 ."
+        },
+        {
+          "id": "D",
+          "text": "The object is in unstable equilibrium if 𝑦 𝐶𝐺 = 𝑦 𝐶𝐵 . Page 20 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider steady fully-developed incompressible flow of a Newtonian fluid\nbetween two infinite parallel flat plates. The plates move in the opposite\ndirections, as shown in the figure. In the absence of body force and pressure\ngradient, the ratio of shear stress at the top surface ( 𝑦 = 𝐻 ) to that at the bottom\nsurface ( 𝑦 = 0 ) is",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "𝑈 1 𝑈 2"
+        },
+        {
+          "id": "C",
+          "text": "𝑈 1 − 𝑈 2 𝑈 2"
+        },
+        {
+          "id": "D",
+          "text": "𝑈 1 + 𝑈 2 𝑈 2 Page 21 of 100"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A two-dimensional incompressible flow field is defined as,\n𝑉⃗⃗(𝑥, 𝑦) = (𝐴𝑥𝑦) 𝑖̂ + (𝐵𝑦 2 ) 𝑗̂\nwhere, 𝐴 and 𝐵 are constants. The dynamic viscosity of the Newtonian fluid is 𝜇 .\nIn the absence of body force, which among the following expressions represents\nthe pressure gradient at the location (5, 0) in the concerned flow field?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4686,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜇𝐴(5 𝑖̂ + 𝑗̂)"
+        },
+        {
+          "id": "B",
+          "text": "𝜇(−5𝐵 𝑖̂ + 𝐴 𝑗̂)"
+        },
+        {
+          "id": "C",
+          "text": "𝜇𝐴(−𝑗̂)"
+        },
+        {
+          "id": "D",
+          "text": "𝜇𝐴(5 𝑖̂)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a potential flow, the fluid velocity is given by 𝑉⃗⃗(𝑥, 𝑦) = 𝑢𝑖̂ + 𝑣𝑗̂ . The slope\nof the potential line at (𝑥, 𝑦) is",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.499,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑢 𝑣"
+        },
+        {
+          "id": "B",
+          "text": "𝑣 𝑢"
+        },
+        {
+          "id": "C",
+          "text": "− 𝑢 𝑣"
+        },
+        {
+          "id": "D",
+          "text": "− 𝑣 𝑢 Page 22 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider steady incompressible flow of a Newtonian fluid over a horizontal flat\nplate, as shown in the figure. The boundary layer thickness is proportional to",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5081,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 1/4"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 1/2"
+        },
+        {
+          "id": "C",
+          "text": "𝑥 −1/2"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a steady two-dimensional compressible flow, 𝑢 and 𝑣 are the 𝑥 - and 𝑦 -\ncomponents of flow velocity, respectively and 𝜌 is the fluid density. Among the\nfollowing pairs of relations, which one(s) perfectly satisfies/satisfy the definition\nof stream function, 𝜓 , for this flow?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5385,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜕𝜓 𝜕𝜓 𝑢 = and 𝑣 = − 𝜕𝑦 𝜕𝑥"
+        },
+        {
+          "id": "B",
+          "text": "𝜕𝜓 𝜕𝜓 𝑢 = − and 𝑣 = − 𝜕𝑥 𝜕𝑦"
+        },
+        {
+          "id": "C",
+          "text": "𝜕𝜓 𝜕𝜓 𝜌𝑢 = and 𝜌𝑣 = − 𝜕𝑦 𝜕𝑥"
+        },
+        {
+          "id": "D",
+          "text": "𝜕𝜓 𝜕𝜓 𝜌𝑢 = − and 𝜌𝑣 = 𝜕𝑦 𝜕𝑥 Page 23 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A water jet (density = 1000 kg/m 3 ) is approaching a vertical plate, having an\norifice at the center, as shown in the figure. While a part of the jet passes through\nthe orifice, remainder flows along the plate. Neglect friction and assume both the\ninlet and exit jets to have circular cross-sections. If V = 5 m/s, 𝐷 = 100 mm and\n𝑑 = 25 mm, magnitude of the horizontal force (in N, rounded off to one decimal\nplace ) required to hold the plate in its position is ___________.",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.3579,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Water (density = 1000 kg/m 3 ) and alcohol (specific gravity = 0.7) enter a\nY-shaped channel at flow rates of 0.2 m 3 /s and 0.3 m 3 /s , respectively. Their\nmixture leaves through the other end of the channel, as shown in the figure. The\naverage density (in kg/m 3 ) of the mixture is _______.\nPage 24 of 100",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5114,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 183,
+        "max": 185
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The velocity and acceleration of a fluid particle are given as 𝑉⃗⃗ = (−𝑖̂ + 2𝑗̂) m/s\nand 𝑎⃗ = (−2𝑖̂ − 4𝑗̂) m/s 2 , respectively. The magnitude of the component of\nacceleration (in m/s 2 , rounded off to two decimal places ) of the fluid particle\nalong the streamline is _______.",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2049,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 820,
+        "max": 820
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A hydraulic turbine with rotor diameter of 100 mm produces 200 W of power\nwhile rotating at 300 rpm. Another dynamically-similar turbine rotates at a speed\nof\n1500 rpm. Consider both turbines to operate with the same fluid (identical density\nand viscosity), and neglect any gravitational effect. Then the power (in W,\nrounded off to nearest integer ) produced by the second turbine is\n_______________.",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2353,
+        "yEnd": 0.3939,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.6,
+        "max": 2.75
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Water (density = 1000 kg/m 3 ) flows steadily with a flow rate of 0.05 m 3 /s through\na venturimeter having throat diameter of 100 mm. If the pipe diameter is 200 mm\nand losses are negligible, the pressure drop (in kPa, rounded off to one decimal\nplace ) between an upstream location in the pipe and the throat (both at the same\nelevation) is _______.",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4239,
+        "yEnd": 0.5508,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 430,
+        "max": 460
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Water flows around a thin flat plate (0.25 m long, 2 m wide) with a free stream\nvelocity ( 𝑈 ∞ ) of 1 m/s, as shown in the figure. Consider linear velocity profile\n( 𝑢 = 𝑦 ) for which the laminar boundary layer thickness is expressed as\n𝑈 ∞ 𝛿\n𝛿 = 3.5𝑥 . For water, density = 1000 kg/m 3 and dynamic viscosity = 0.001\n√𝑅𝑒 𝑥\nkg/m.s. Net drag force (in N, rounded off to two decimal places ) acting on the\nplate, neglecting the end effects, is ________.\nPage 25 of 100",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5812,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 18.5,
+        "max": 19.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Axial velocity profile 𝑢(𝑟) for an axisymmetric flow through a circular tube of\nradius 𝑅 is given as,\n𝑢(𝑟) 𝑟 1 ⁄ 𝑛\n= (1 − )\n𝑈 𝑅\nwhere 𝑈 is the centerline velocity. If 𝑉 refers to the area-averaged velocity\n(volume flow rate per unit area), then the ratio 𝑉/𝑈 for 𝑛 = 1 ( rounded off to two\ndecimal places ) is ______________.",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.283,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.1,
+        "max": 1.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A stationary circular pipe of radius 𝑅 = 0.5 m is half filled with water (density =\n1000 kg/m 3 ), whereas the upper half is filled with air at atmospheric pressure, as\nshown in the figure. Acceleration due to gravity is 𝑔 = 9.81 m/s 2 . The magnitude\nof the force per unit length (in kN/m, rounded off to one decimal place ) applied by\nwater on the pipe section AB is _______.\nPage 26 of 100",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3135,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.32,
+        "max": 0.34
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In age-hardening of an aluminium alloy, the purpose of solution treatment\nfollowed by quenching is to",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.2,
+        "max": 2.4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The magnetization (M) – magnetic field (H) curves for four different materials are\ngiven below. Which one of these materials is most suitable for use as a permanent\nmagnet?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "M 3 1 0 1 3 H"
+        },
+        {
+          "id": "B",
+          "text": "M 3 1 0 1 3 H"
+        },
+        {
+          "id": "C",
+          "text": "M 3 1 0 1 3 H"
+        },
+        {
+          "id": "D",
+          "text": "M 3 1 0 1 3 H Page 28 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The band gap of a semiconducting material is ~ 2 eV. Which one of the following\nabsorption (A) vs. energy (in eV) curves is correct?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "90 % A 1 2 3 Energy (eV)"
+        },
+        {
+          "id": "B",
+          "text": "90 % A 1 2 3 Energy (eV)"
+        },
+        {
+          "id": "C",
+          "text": "A 10 % 1 2 3 Energy (eV)"
+        },
+        {
+          "id": "D",
+          "text": "90 % A 1 2 3 Energy (eV) Page 29 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Figures (i) and (ii) show a binary phase diagram and the corresponding Gibbs free\nenergy ( 𝐺 ) vs. composition ( 𝑋 𝐵\nwhich one of the temperatures shown in Figure (i)?\n(i)\nT1\nT2 G\nT T3\nT4\nA X B A\nB",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.62,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1"
+        },
+        {
+          "id": "B",
+          "text": "T2"
+        },
+        {
+          "id": "C",
+          "text": "T3"
+        },
+        {
+          "id": "D",
+          "text": "T4 Page 30 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Aliovalent doping of 𝑀𝑔𝐶𝑙 2 in 𝑁𝑎𝐶𝑙 leads to the formation of defects. Which one\nof the following is the correct defect reaction?\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3865,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A screw dislocation in a FCC crystal has Burgers vector of 𝑎 [110] , where 𝑎 is the\n2\nlattice constant. The possible slip plane(s) is/are:",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4211,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(111̅)"
+        },
+        {
+          "id": "B",
+          "text": "(111)"
+        },
+        {
+          "id": "C",
+          "text": "(1̅11)"
+        },
+        {
+          "id": "D",
+          "text": "(11̅1) Page 31 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A metal has a certain vacancy fraction at a temperature of 600 K. On increasing\nthe temperature to 900 K, the vacancy fraction increases by a factor of\n______________ (rounded off to one decimal place)\nGiven: Gas constant, R = 8.31 J mol −1 K −1 and activation energy for vacancy\nformation, Q = 68 kJ mol −1",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.259,
+        "yEnd": 0.4003,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a semiconductor, the ratio of electronic mobility to hole mobility is 10. The\ndensity of electrons and holes are 10 15 𝑚 −3 and 10 16 𝑚 −3 , respectively. If the\nconductivity of the material is 1.6 Ω −1 𝑚 −1 , then the mobility of holes is\n(in 𝑚 2 𝑉 −1 𝑠 −1 ) : ____________ (rounded off to nearest integer)\nGiven: Charge of an electron: 1.6 × 10 −19 𝐶\nPage 32 of 100",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4306,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 350,
+        "max": 400
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A student performed X-ray diffraction experiment on a FCC polycrystalline pure\nmetal. The following 𝑠𝑖𝑛 2 𝜃 values were calculated from the diffraction peaks.\n𝑠𝑖𝑛 2 𝜃 = 0.136, 0.185, 0.504, 0.544\nHowever, the student was negligent and missed noting one of the peaks. Which\none of the following Miller indices corresponds to the missing peak?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 90,
+        "max": 105
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "TTT diagram of a eutectoid steel is shown below. Match the heat treatment cycle (in\nColumn I) with its microstructure (in Column II).\nAustenite\n727\nP\no C)\nTemperature (\nR\nQ\nTime (s)\nColumn I Column II\nP 1. Bainite only",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5496,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 490,
+        "max": 510
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Pearlite only\nR 3. Pearlite + Bainite + Martensite\n4. Pearlite + Martensite",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5569,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-1, Q-2, R-4"
+        },
+        {
+          "id": "B",
+          "text": "P-2, Q-3, R-2"
+        },
+        {
+          "id": "C",
+          "text": "P-2, Q-4, R-1"
+        },
+        {
+          "id": "D",
+          "text": "P-2, Q-3, R-1 Page 36 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following statement(s) is/are true for an optical microscope?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Increasing the aperture of the objective lens deteriorates the resolution"
+        },
+        {
+          "id": "B",
+          "text": "Reducing the wavelength of illuminating light improves the resolution"
+        },
+        {
+          "id": "C",
+          "text": "Increasing the refractive index of the medium in between the sample and the objective lens improves the resolution"
+        },
+        {
+          "id": "D",
+          "text": "Reducing the wavelength of illuminating light decreases the depth of field"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among the 14 Bravais lattices, there is no base centred cubic unit cell. Which of\nthe following statement(s) is/are true?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The base-centred cubic unit cell is same as the simple tetragonal unit cell"
+        },
+        {
+          "id": "B",
+          "text": "The base-centred cubic unit cell is same as the body centred tetragonal unit cell"
+        },
+        {
+          "id": "C",
+          "text": "The base-centred cubic unit cell is same as the simple orthorhombic unit cell"
+        },
+        {
+          "id": "D",
+          "text": "The base-centred cubic unit cell does not have any 3-fold rotation axis Page 37 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Specific heat (𝐶 𝑣 ) of a material was found to depend on temperature as shown\nbelow. Which of the following statement(s) is/are true?\n(J kg -1 K -2 )",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5937,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The material is metallic"
+        },
+        {
+          "id": "B",
+          "text": "The material is insulating"
+        },
+        {
+          "id": "C",
+          "text": "The material is three dimensional"
+        },
+        {
+          "id": "D",
+          "text": "The material is one dimensional"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A pure Silicon wafer is doped with Boron by exposing it to B 2 O 3 vapour at an\nelevated temperature. It takes 1000 seconds to reach a Boron concentration of\n10 20 𝑎𝑡𝑜𝑚𝑠 𝑚 −3 at a depth of 1 μm. The time taken to reach the same\nconcentration of Boron at a depth of 2 μm is (in seconds): _________ (rounded\noff to nearest integer)\nGiven: Boron concentration on the wafer surface remains constant.",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6241,
+        "yEnd": 0.7813,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The Young’s modulus of a quartz piezoelectric crystal is 100 GPa. The uniaxial\nstress required to change its polarization by 1% is (give absolute value in GPa)\n_________ (rounded off to nearest integer)\nPage 38 of 100",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8117,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A one-dimensional nanowire has a linear electron density of 10 8 𝑒𝑙𝑒𝑐𝑡𝑟𝑜𝑛𝑠 𝑐𝑚 −1 .\nThe Fermi energy of the system is (in eV) ______ (rounded off to two decimal\nplaces)\nℏ 2\nGiven: = 0.24 (eV) 2 s 2 kg -1 where ‘ m ’ is the mass of an electron\n2𝑚",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.2408,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two moles of a monoatomic ideal gas at 10 atm and 300 K is expanded\nisothermally and reversibly to a pressure of 2 atm. The absolute value of work\ndone by the system is (in kJ) ____________ (rounded off to two decimal places)\nGiven: R = 8.31 J mol −1 K −1 , 1 atm = 101 kPa",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2697,
+        "yEnd": 0.3942,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3840,
+        "max": 4100
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An electrochemical cell consists of pure Zn electrode (anode) and a hydrogen\nelectrode (cathode) in a dilute Zn +2 solution. The overall reaction is:\nZn (s) + 2H + = H 2 + Zn +2\n[𝑍𝑛 +2 ]\nIf the overall cell potential is +0.690 V, then the value of 𝑙𝑛\nis\n[𝐻 + ] 2\n________ (rounded off to two decimal places)\nGiven: Pressure of hydrogen gas = 1 atm; Temperature = 298 K;\n𝑅𝑇 = 0.0256 V, where R is gas constant and F is Faraday constant\n𝐹\nThe standard reduction potential of:\nZn +2 + 2e = Zn (E o =̶ 0.762 V) versus Standard Hydrogen Electrode\n2H + + 2e = H 2 (E o = 0 V)\nPage 39 of 100",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4245,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a Raman spectroscopy experiment done at 300 K, a Raman line is observed at\n200 𝑐𝑚 −1 (~25 𝑚𝑒𝑉) . The ratio of the intensity of the Stokes line to that of the\nAnti-Stokes line is ____________ (rounded off to two decimal places)\nGiven: Boltzmann constant, k = 8.62 × 10 −5 𝑒𝑉 𝐾 −1\nPage 40 of 100",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 9.2,
+        "max": 9.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A plane truss is simply supported at P and R as shown. A downward force F is\napplied at hinge Q . The axial force developed in member PS is",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 7.9,
+        "max": 8.05
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A massless rigid rod OP of length L is hinged frictionlessly at O . A concentrated\nmass m is attached to end P of the rod. Initially, the rod OP is horizontal. Then, it\nis released from rest. There is gravity as shown. The rod acquires an angular\nvelocity as it swings. The clockwise angular velocity of the rod, when it first\nreaches the vertical position as shown, is",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 5.25,
+        "max": 7
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two equivalent descriptions of the state of stress at a point are shown in the\nfigure. The normal stresses 𝜎 1 and 𝜎 2 as shown on the right must be, respectively,",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5105,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.45,
+        "max": 2.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q66",
+      "number": 66,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The state of strain at a point in a machine component is given as\n𝜀 𝑥𝑥 = 2.5 × 10 −4 , 𝜀 𝑦𝑦 = 2.0 × 10 −4 , 𝜀 𝑧𝑧 = −1.5 × 10 −4 , 𝜀 𝑥𝑦 = 2.5 × 10 −4 ,\n𝜀 𝑦𝑧 = −0.5 × 10 −4 , 𝜀 𝑧𝑥 = −1.0 × 10 −4 . The volumetric strain at this point is",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5395,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 × 10 −4"
+        },
+        {
+          "id": "B",
+          "text": "3 × 10 −4"
+        },
+        {
+          "id": "C",
+          "text": "−5 × 10 −4"
+        },
+        {
+          "id": "D",
+          "text": "−3 × 10 −4 Page 43 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q67",
+      "number": 67,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A thin walled, closed cylindrical vessel of inside diameter 𝑑 and wall thickness 𝑡\ncontains a fluid under pressure 𝑝 . The figure below shows a part of the cylindrical\nvessel; end caps are not shown. Consider the small element shown with sides\nparallel and perpendicular to the axis of the cylinder. The stresses 𝜎 1 and 𝜎 2 are",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑝𝑑 𝑝𝑑 𝜎 1 = ; 𝜎 = 2𝑡 2 4𝑡"
+        },
+        {
+          "id": "B",
+          "text": "𝑝𝑑 𝑝𝑑 𝜎 1 = ; 𝜎 = 𝑡 2 2𝑡"
+        },
+        {
+          "id": "C",
+          "text": "𝑝𝑑 𝑝𝑑 𝜎 1 = ; 𝜎 = 4𝑡 2 2𝑡"
+        },
+        {
+          "id": "D",
+          "text": "𝑝𝑑 𝜎 1 = ; 𝜎 = 0 2𝑡 2 Page 44 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q68",
+      "number": 68,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A spring mass system is shown in the figure below. Take the acceleration due to\ngravity as 𝑔 = 9.81 m/s 2 . The static deflection due to weight and the time period of\noscillations, respectively, are",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.392 m and 1.26 s"
+        },
+        {
+          "id": "B",
+          "text": "0.392 m and 3.52 s"
+        },
+        {
+          "id": "C",
+          "text": "0.626 m and 1.26 s"
+        },
+        {
+          "id": "D",
+          "text": "0.626 m and 3.52 s Page 45 of 100"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q69",
+      "number": 69,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A rod is subjected to three forces as shown in the figure on the left. An equivalent\nforce system with forces F 1 , F 2 and moment M is shown in the figure on the right.\nThe value of M (in N-m) is______(rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3089,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q70",
+      "number": 70,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A simply supported beam of length 3 m is loaded as shown in the figure. The\nmagnitude of the shear force (in kN) at the mid-point of the beam\nis______(rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4634,
+        "yEnd": 0.6249,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q71",
+      "number": 71,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For a plane stress problem, the principal stresses are 100 MPa and 50 MPa. The\nmagnitude of maximum shear stress (in MPa) in the material is______(rounded\noff to one decimal place).\nPage 46 of 100",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7233,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q72",
+      "number": 72,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A solid uniform rigid disk of mass 𝑚 and radius 𝑅 rolls without slipping along a\nhorizontal surface PQ. The speed of the center of the disk is 𝑣 . The disk then\nstrikes a hurdle of height 3𝑅 at point S. During the impact, there is no rebound or\n20\nslip at S and no impulse from the surface PQ. The magnitude of the velocity of the\ncenter of the disk immediately after the impact is",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 117,
+        "max": 118
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q73",
+      "number": 73,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cylinder made of rubber (length = L and diameter = d ) is inserted in a rigid\ncontainer as shown in the figure. The rubber cylinder fits snugly in the rigid\ncontainer. There is no wall friction. The modulus of elasticity of the rubber is E\nand its Poisson’s ratio is ν. The cylinder is subjected to a small uniform pressure 𝑝\nas shown in the figure. The resulting axial strain ( 𝜀 𝑧𝑧 ) is",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4.9,
+        "max": 5.1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q74",
+      "number": 74,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The state of stress at the critical location in a structure is 𝜎 𝑥𝑥 = 420 MPa,\n𝜎 𝑦𝑦 = 100 MPa, 𝜎 𝑧𝑧 = 𝜎 𝑥𝑦 = 𝜎 𝑦𝑧 = 𝜎 𝑧𝑥 = 0. The yield stress of the material in\nuniaxial tension is 400 MPa. Select the correct statement among the following.",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 49.5,
+        "max": 50.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q75",
+      "number": 75,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure shows a column of rectangular cross section 100 mm × 80 mm . It\ncarries a load of 60 kN at a point 30 mm from the edge 𝑃𝑄 . The values of stress\ncomponent 𝜎 𝑧𝑧 on surfaces 𝑃𝑄𝑄 ′ 𝑃 ′ and 𝑆𝑅𝑅 ′ 𝑆 ′ , at points far away from both\nends of the column, are respectively",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18.75 N/mm 2 (Compressive) and 3.75 N/mm 2 (Tensile)"
+        },
+        {
+          "id": "B",
+          "text": "18.75 N/mm 2 (Compressive) and 3.75 N/mm 2 (Compressive)"
+        },
+        {
+          "id": "C",
+          "text": "13.13 N/mm 2 (Compressive) and 1.88 N/mm 2 (Tensile)"
+        },
+        {
+          "id": "D",
+          "text": "13.13 N/mm 2 (Compressive) and 1.88 N/mm 2 (Compressive) Page 50 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q76",
+      "number": 76,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider an electric pole with dimensions as shown in the figure. Let the end R be\nsubjected to a vertical force F . The flexural rigidity of both vertical and horizontal\nbars is EI . Neglect the axial deflection of the vertical bar, and all effects of\nself-weight. The vertical deflection at end R is",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7𝐹𝐿 3 3𝐸𝐼"
+        },
+        {
+          "id": "B",
+          "text": "10𝐹𝐿 3 3𝐸𝐼"
+        },
+        {
+          "id": "C",
+          "text": "5𝐹𝐿 3 3𝐸𝐼"
+        },
+        {
+          "id": "D",
+          "text": "8𝐹𝐿 3 3𝐸𝐼 Page 51 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q77",
+      "number": 77,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A uniform cantilever beam has flexural rigidity 𝐸𝐼 and length 𝐿 . It is subjected to\na concentrated force 𝐹 and moment 𝑀 = 2𝐹𝐿 at the free end as shown. The\ndeflection (𝛿) at the free end is",
+      "pdfMeta": {
+        "pageNumber": 52,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11𝐹𝐿 3 12𝐸𝐼"
+        },
+        {
+          "id": "B",
+          "text": "8𝐹𝐿 3 9𝐸𝐼"
+        },
+        {
+          "id": "C",
+          "text": "4𝐹𝐿 3 3𝐸𝐼"
+        },
+        {
+          "id": "D",
+          "text": "7𝐹𝐿 3 6𝐸𝐼 Page 52 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q78",
+      "number": 78,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A steel ball of mass 𝑚 = 10 kg is suspended from the ceiling of a moving carriage\nby two inextensible strings making 60 ° with the horizontal as shown. The carriage\nhas an acceleration 𝑎 such that the tension in the string on the right is double the\ntension in the string on the left. Take the acceleration due to gravity ( g ) as 10 m/s 2 .\nThe acceleration 𝑎 (in m/s 2 ) is______(rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3445,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q79",
+      "number": 79,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A block of mass 𝑚 = 10 kg is lying on an inclined plane PQ. The mass is\nrestrained from sliding down the inclined plane by a force 𝐹 . The coefficient of\nfriction between the block and the inclined plane is 0.3. Take the acceleration due\nto gravity as 10 m/s 2 . The smallest force 𝐹 (in N) required to prevent the block\nfrom sliding down is______(rounded off to one decimal place).\nPage 53 of 100",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q80",
+      "number": 80,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A spherical rigid ball of mass 10 kg is moving with a speed of 2 m/s in the\ndirection shown. The ball collides with a rigid frictionless wall and rebounds at an\nangle 𝛼 with a speed of 𝑣 , as shown. The coefficient of restitution is 0.9. The\nangle 𝛼 (in degrees) is______(rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3111,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q81",
+      "number": 81,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A thin steel plate is loaded in the x-y plane as shown in the figure. Take the\nPoisson’s ratio of steel to be 0.3 and the modulus of elasticity of steel to be 200\nGPa. The strain along the 𝑧 -direction is 𝜀 𝑧𝑧 = −3 × 10 −4 . The value of 𝜎 𝑦𝑦 (in\nMPa) is______(rounded off to one decimal place).\nPage 54 of 100",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4509,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.8,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q82",
+      "number": 82,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A composite rod made of steel and copper is fixed immovably at its ends as shown\nin the figure. The length of each portion of the rod is 1 m as shown. The\ncross-sections of both portions are the same. The moduli of elasticity of steel and\ncopper are 200 GPa and 100 GPa, respectively. The coefficients of thermal\nexpansion of steel and copper are 12 × 10 −6 / ℃ and 18 × 10 −6 / ℃ , respectively.\nThe composite rod is initially stress free. Then, the temperature of the composite\nrod is increased by 100 ℃ . The magnitude of axial stress (in MPa) developed in\nthe steel rod is______(rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.317,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 23,
+        "max": 25
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q83",
+      "number": 83,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A slender uniform elastic rod of length 1 m and of solid circular cross-section of\ndiameter 50 mm is originally straight. It is then loaded by equal and opposite end\nmoments as indicated in the figure. The resulting lateral displacement of the\nmid-point of the rod is 10 mm (displacements are exaggerated in the figure). The\nmaximum longitudinal strain in the rod is 𝑝 × 10 −3 , where 𝑝 is______(rounded\noff to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3967,
+        "yEnd": 0.607,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 57,
+        "max": 58
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q84",
+      "number": 84,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a solid cylindrical shaft and a hollow cylindrical shaft. Both shafts are\naxisymmetric and elastic, and have the same cross-sectional area. The hollow\nshaft has an outside diameter of 150 mm and an inside diameter of 120 mm. When\nboth the shafts are twisted by the same twisting moment, the ratio of maximum\nshear stress developed in the hollow shaft (𝜏 ℎ ) to maximum shear stress\ndeveloped in the solid shaft (𝜏 𝑠 ) will be______(rounded off to three decimal\nplaces).\nPage 55 of 100",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7036,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 79.5,
+        "max": 80.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q85",
+      "number": 85,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A The number of properties required to fix the state of a system is given by\n‘state postulate’.\nR The state of a simple compressible system is completely specified by two\nindependent, intensive properties.\nAbout the statements A and R applied to a single-phase system,",
+      "pdfMeta": {
+        "pageNumber": 56,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.5594,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 199,
+        "max": 201
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q86",
+      "number": 86,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Which of the following is an extensive property of a system?",
+      "pdfMeta": {
+        "pageNumber": 56,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5897,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.9,
+        "max": 2.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q87",
+      "number": 87,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A tank of volume V contains homogeneous mixture of two ideal gases, A and B at\na temperature T and a pressure P . The mixture contains n A moles of gas A and n B\nmoles of gas B. If P A and P B are the partial pressures of gas A and gas B,\nrespectively, then",
+      "pdfMeta": {
+        "pageNumber": 57,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.493,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.35,
+        "max": 0.38
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q88",
+      "number": 88,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If an ideal air-standard Otto cycle and an ideal air-standard Diesel cycle operate\non the same compression ratio, then the relation between the thermal efficiencies\n( η th ) of the cycles is",
+      "pdfMeta": {
+        "pageNumber": 57,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5218,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜂 𝑡ℎ,𝑂𝑡𝑡𝑜 = 𝜂 𝑡ℎ,𝐷𝑖𝑒𝑠𝑒𝑙 and 𝜂 𝑡ℎ,𝑂𝑡𝑡𝑜 < 1"
+        },
+        {
+          "id": "B",
+          "text": "𝜂 𝑡ℎ,𝑂𝑡𝑡𝑜 > 𝜂 𝑡ℎ,𝐷𝑖𝑒𝑠𝑒𝑙"
+        },
+        {
+          "id": "C",
+          "text": "𝜂 𝑡ℎ,𝑂𝑡𝑡𝑜 < 𝜂 𝑡ℎ,𝐷𝑖𝑒𝑠𝑒𝑙"
+        },
+        {
+          "id": "D",
+          "text": "𝜂 𝑡ℎ,𝑂𝑡𝑡𝑜 = 𝜂 𝑡ℎ,𝐷𝑖𝑒𝑠𝑒𝑙 = 1 Page 57 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q89",
+      "number": 89,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The following statements are given:\n(i) The third law of thermodynamics deals with the entropy of a substance\nat the absolute zero temperature.\n(ii) Entropy of any non-crystalline structure is zero at absolute zero\ntemperature.\n(iii) At the absolute zero temperature, the crystal structure has maximum\ndegree of order.\n(iv) The thermal energy of the substance at absolute zero temperature is\nmaximum.\nThe correct option describing these statements is",
+      "pdfMeta": {
+        "pageNumber": 58,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only (i) is correct"
+        },
+        {
+          "id": "B",
+          "text": "Only (ii) is correct"
+        },
+        {
+          "id": "C",
+          "text": "Both (i) and (iii) are correct"
+        },
+        {
+          "id": "D",
+          "text": "Both (i) and (iv) are correct Page 58 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q90",
+      "number": 90,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Adiabatic bulk modulus of a substance is defined as",
+      "pdfMeta": {
+        "pageNumber": 59,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4558,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 𝜕𝑣 − ( ) 𝑣 𝜕𝑃 𝑇"
+        },
+        {
+          "id": "B",
+          "text": "𝜕𝑃 −𝑣 ( ) 𝜕𝑣 𝑇"
+        },
+        {
+          "id": "C",
+          "text": "1 𝜕𝑣 − ( ) 𝑣 𝜕𝑃 𝑠"
+        },
+        {
+          "id": "D",
+          "text": "𝜕𝑃 −𝑣 ( ) 𝜕𝑣 𝑠"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q91",
+      "number": 91,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An insulated rigid closed tank of 2 m 3 internal volume contains saturated liquid-\nvapor mixture of water at 200 ℃. The quality of the mixture is 0.75. The mass of\nthe mixture in the tank is ____________ kg ( rounded off to one decimal place ).\nUse the following data for water:\nAt 200 ℃: v f = 0.001156 m 3 /kg, v fg = 0.12620 m 3 /kg, v g = 0.12736 m 3 /kg",
+      "pdfMeta": {
+        "pageNumber": 59,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4842,
+        "yEnd": 0.6629,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q92",
+      "number": 92,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A rigid closed tank contains 2 kg of an ideal gas at 500 kPa and 350 K. A valve is\nopened, and half of the mass of the gas is allowed to escape. Then the valve is\nclosed. If the final pressure in the tank is 300 kPa, the final temperature in the tank\nis ____________ K ( in integer ).\nPage 59 of 100",
+      "pdfMeta": {
+        "pageNumber": 59,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7154,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q93",
+      "number": 93,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Air at 400 K and 200 kPa is heated at constant pressure to 600 K. Assuming that\nthe internal energy is a function of temperature only, the magnitude of change in\ninternal energy during this process is ____________ kJ/kmol ( rounded off to one\ndecimal place ).\nUse the following data:\nMolar specific heat of air at constant volume: 𝑐̅ 𝑣 (kJ/kmol-K) = 𝑎 + 𝑏𝑇 + 𝑐𝑇 2\nwhere 𝑇 is temperature in K, 𝑎 = 19.686 kJ/kmol-K , 𝑏 = 0.002 kJ/kmol-K 2\nand 𝑐 = 0.5 × 10 −5 kJ/kmol-K 3 .\nPage 60 of 100",
+      "pdfMeta": {
+        "pageNumber": 60,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q94",
+      "number": 94,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A rigid closed tank having a volume of 2 m 3 contains 0.1 m 3 of saturated liquid\nwater and 1.9 m 3 of saturated water vapor at 100 kPa. Heat is transferred to the\ntank until the final tank pressure reaches 2 MPa.\nFollowing data for water is given:\nAt 100 kPa: v f = 0.001043 m 3 /kg, v g = 1.694 m 3 /kg,\nu f = 417.33 kJ/kg, u g = 2506.06 kJ/kg\nAt 2 MPa: v f = 0.001177 m 3 /kg, v g = 0.09963 m 3 /kg,\nu f = 906.42 kJ/kg, u g = 2600.26 kJ/kg\nThe magnitude of heat transfer in this process is",
+      "pdfMeta": {
+        "pageNumber": 61,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1179,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 20.5,
+        "max": 21.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q95",
+      "number": 95,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An ideal Diesel cycle has a compression ratio of 20 and cut-off ratio of 1.5. At the\nbeginning of the compression stroke, air is at 100 kPa, 300 K. Use the\ncold-air-standard assumptions with property value c p = 1.005 kJ/kg-K. Assume\nc p / c v = 1.4. For this cycle, the net work output per unit mass is",
+      "pdfMeta": {
+        "pageNumber": 62,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4287,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 420,
+        "max": 420
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q96",
+      "number": 96,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 5 kg metal block ( c p = 0.5 kJ/kg-K) at 373 K is submerged into 10 kg of water\n( c p = 4.2 kJ/kg-K) at 293 K in an insulated rigid container without spilling.\nAssuming thermal equilibrium is reached, the approximate entropy change of the\nuniverse is",
+      "pdfMeta": {
+        "pageNumber": 62,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.459,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4389,
+        "max": 4392
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q97",
+      "number": 97,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following:\nThermodynamic function/equation Expression\nA1 Helmholtz function ( a ) B1 d ℎ − ℎ\n( (ln 𝑃)) = 𝑔 𝑓\nd𝑇 𝑅𝑇 2\n𝑠𝑎𝑡\nA2 Gibbs function ( g ) B2 𝑢 − 𝑇𝑠\nA3 T- d s equation B3 d𝑢 = 𝑇d𝑠 − 𝑃d𝑣\nA4 Clapeyron-Clausius equation B4 ℎ − 𝑇𝑠\n.",
+      "pdfMeta": {
+        "pageNumber": 63,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5741,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A1→B2, A2→B4, A3→B1, A4→B3"
+        },
+        {
+          "id": "B",
+          "text": "A1→B4, A2→B2, A3→B1, A4→B3"
+        },
+        {
+          "id": "C",
+          "text": "A1→B2, A2→B4, A3→B3, A4→B1"
+        },
+        {
+          "id": "D",
+          "text": "A1→B4, A2→B2, A3→B3, A4→B1"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q98",
+      "number": 98,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A piston-cylinder device initially contains 1 m 3 of air at 200 kPa and 25 ℃. Air\nexpands at constant pressure while a heater of 250 W is switched on for 10\nminutes. There is a heat loss of 4 kJ during this process. Assuming air as an ideal\ngas, the final temperature of air is ____________ ℃ ( rounded off to one decimal\nplace ).\nUse the following data for air: R = 0.287 kJ/kg-K, c p = 1.005 kJ/kg-K\nPage 63 of 100",
+      "pdfMeta": {
+        "pageNumber": 63,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6041,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q99",
+      "number": 99,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Steam at 2 MPa and 300 ℃ steadily enters a nozzle of inlet diameter of 20 cm.\nSteam leaves the nozzle with a velocity of 300 m/s. The mass flow rate of steam\nthrough the nozzle is 10 kg/s. Assume no work interaction and no change in\npotential energy. If the heat loss from the nozzle per kg of steam is 3 kJ,\nthe exit enthalpy per kg of steam is ____________ kJ ( rounded off to nearest\ninteger ).\nUse the following data for steam:\nAt 2 MPa and 300 ℃: v = 0.12551 m 3 /kg, h = 3024.2 kJ/kg",
+      "pdfMeta": {
+        "pageNumber": 64,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2858,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q100",
+      "number": 100,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A rigid tank of 2 m 3 internal volume contains 5 kg of water as a saturated\nliquid-vapor mixture at 400 kPa. Half of the mass of the saturated liquid in the\ntank is drained-off while maintaining constant pressure of 400 kPa in the tank.\nThe final quality of the mixture remaining in the tank is ____________ ( rounded\noff to two decimal places ).\nUse the following data for water:\nAt 400 kPa: v f = 0.001084 m 3 /kg, v fg = 0.46138 m 3 /kg, v g = 0.46246 m 3 /kg",
+      "pdfMeta": {
+        "pageNumber": 64,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3128,
+        "yEnd": 0.4925,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q101",
+      "number": 101,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a spark ignition engine which operates on an ideal air-standard Otto\ncycle. It uses a fuel which produces 44 MJ/kg of heat in the engine. If the engine\nrequires 40 mg of fuel to produce 1 kJ of work output, then the compression ratio\nof the Otto cycle is ____________ ( rounded off to two decimal places ).\nFor the entire cycle, use c p / c v = 1.4",
+      "pdfMeta": {
+        "pageNumber": 64,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5193,
+        "yEnd": 0.6603,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 85,
+        "max": 88
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q102",
+      "number": 102,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A refrigerator operates on an ideal vapor compression cycle between the pressure\nlimits of 140 kPa and 800 kPa. The working fluid is the refrigerant R-134a. The\nrefrigerant enters the compressor as saturated vapor at 140 kPa and exits at 800\nkPa and 60 ℃. It leaves the condenser as a saturated liquid at 800 kPa. The\ncoefficient of performance (COP) of the refrigerator is ____________ ( rounded\noff to two decimal places ).\nUse the following property data for R-134a:\nAt 140 kPa: h f = 27.06 kJ/kg, h g = 239.19 kJ/kg\nAt 800 kPa: h f = 95.48 kJ/kg, h g = 267.34 kJ/kg\nAt 800 kPa and 60 ℃: h = 296.82 kJ/kg\nPage 64 of 100",
+      "pdfMeta": {
+        "pageNumber": 64,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6901,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2975,
+        "max": 2980
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q103",
+      "number": 103,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A steam power plant operates on a simple ideal Rankine cycle. The condenser\npressure is 10 kPa and the boiler pressure is 5 MPa. The steam enters the turbine\nat 600 ℃. Mass flow rate of the steam is 50 kg/s. Neglecting the pump work, the\nnet power output of the plant is ____________ MW ( rounded off to one decimal\nplace ).\nUse the following property data for water:\nAt 10 kPa:\nh f = 191.81 kJ/kg, h fg = 2392.82 kJ/kg, h g = 2584.63 kJ/kg\ns f = 0.6492 kJ/kg-K, s fg = 7.5010 kJ/kg-K, s g = 8.1502 kJ/kg-K\nAt 5 MPa and 600 ℃:\nh = 3666.47 kJ/kg, s = 7.2588 kJ/kg-K",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3669,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.9,
+        "max": 0.95
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q104",
+      "number": 104,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In an air-conditioning system, air enters at 20 ℃ and 30% relative humidity at a\nsteady rate of 30 m 3 /min in a humidifier and it is conditioned to 25 ℃ and\n60% relative humidity. Assuming entire process takes place at pressure of 100\nkPa, the mass flow rate of the steam added to air in the humidifier\nis ____________ kg/min ( rounded off to three decimal places ).\nUse the following property data:\nAt 20 ℃ and 25 ℃, saturation pressures of water are 2.3392 kPa and\n3.1698 kPa, respectively.\nFor air, R = 0.287 kJ/kg-K",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3973,
+        "yEnd": 0.6318,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 8.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q105",
+      "number": 105,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An office uses a heat pump to receive 500 kJ/day heat in winter to maintain its\ntemperature at 300 K. The ambient temperature is 280 K. If the COP of the heat\npump is 60% of its theoretical maximum value, the ratio of actual work input to\nthe minimum theoretical work input to the heat pump is ____________ ( rounded\noff to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6621,
+        "yEnd": 0.7883,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.45,
+        "max": 2.55
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q106",
+      "number": 106,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a liquid-vapour phase change process, ( d𝑃 ) at 100  C for saturated water is\nd𝑇 𝑠𝑎𝑡\n3750 Pa/K. If the resulting change in specific volume (𝑣 𝑔 − 𝑣 𝑓 ) is 1.672 m 3 /kg,\nthe enthalpy of vaporization (ℎ 𝑓𝑔 ) will be ____________ kJ/kg ( in integer ).\nPage 65 of 100",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8187,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 67.3,
+        "max": 69.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q107",
+      "number": 107,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Which one of the monomers given is used in the synthesis of cellulose?",
+      "pdfMeta": {
+        "pageNumber": 66,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4368,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.262,
+        "max": 0.29
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q108",
+      "number": 108,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A copper wire upon loading instantaneously increases in length to l , and then\ncontinues to elongate gradually. Upon unloading, the wire retracts to length l.\nAccording to the Maxwell model, which one of the options given correctly relates\nthe total strain E , the applied stress S , the modulus G, the material’s resistance to\nflow ƞ , and the elapsed time t between loading and unloading?",
+      "pdfMeta": {
+        "pageNumber": 66,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4671,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.6,
+        "max": 1.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q109",
+      "number": 109,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the structure of a crosslinked polymer shown in the figure. From the\noptions given, identify the monomers that are used in the synthesis of the polymer.\nNH\nN N\nN N N\nH H n",
+      "pdfMeta": {
+        "pageNumber": 67,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.509,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2337,
+        "max": 2341
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q110",
+      "number": 110,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among the options given, choose the most suitable compatibilizer for blending\nPolyvinylidene fluoride (PVDF) and Acrylonitrile butadiene styrene (ABS).",
+      "pdfMeta": {
+        "pageNumber": 67,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5532,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Styrene-acrylonitrile (SAN)"
+        },
+        {
+          "id": "B",
+          "text": "Polybutadiene (PB)"
+        },
+        {
+          "id": "C",
+          "text": "Polymethyl methacrylate (PMMA)"
+        },
+        {
+          "id": "D",
+          "text": "Nylon 6 Page 67 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q111",
+      "number": 111,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A high molecular weight polymer passes through different zones from the hopper\nto the die in an extruder. Among the options given, identify the correct match\nbetween the zones and their key functions.\nZones Key functions\nP Metering zone 1 High shear forces for effective\nmixing\nQ Compression zone 2 Receives the charge or feed\nR Feed zone 3 Melts the charge or feed through\nheat conducted by the heating\nelement\nS Working zone 4 The charge or feed acquires a\nconstant flow rate imparted by the\nhelical flight of the screw\n.",
+      "pdfMeta": {
+        "pageNumber": 68,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-4; Q-3; R-2; S-1"
+        },
+        {
+          "id": "B",
+          "text": "P-3; Q-4; R-1; S-2"
+        },
+        {
+          "id": "C",
+          "text": "P-4; Q-1; R-2; S-3"
+        },
+        {
+          "id": "D",
+          "text": "P-3; Q-1; R-2; S-4 Page 68 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q112",
+      "number": 112,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Polymer wetting is improved by the addition of fillers with functional groups. In a\ntypical case-study, natural-clay was modified with hydroxyl groups and\ncompounded with Nylon 6 along with an antioxidant. The resulting composite\nexhibited poor mechanical properties. Which one among the options given\nexplains this observation?",
+      "pdfMeta": {
+        "pageNumber": 69,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The surface functional groups of the filler reacted with Nylon 6"
+        },
+        {
+          "id": "B",
+          "text": "The antioxidant degraded during the processing"
+        },
+        {
+          "id": "C",
+          "text": "The surface functional groups of the filler formed hydrogen bonds with the antioxidant"
+        },
+        {
+          "id": "D",
+          "text": "The antioxidant reacted with Nylon 6 Page 69 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q113",
+      "number": 113,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among the options given, identify the correct match between the polymers and\ntheir glass transition temperatures (T g ).\nPolymer Glass transition temperature (°C)\nP High density polyethylene 1 >200\nQ Poly(vinyl carbazole) 2 145 to 155\nR Polymethyl methacrylate 3 -100 to -80\nS Polycarbonate 4 90 to 100",
+      "pdfMeta": {
+        "pageNumber": 70,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-2; Q-4; R-3; S-1"
+        },
+        {
+          "id": "B",
+          "text": "P-3; Q-1; R-4; S-2"
+        },
+        {
+          "id": "C",
+          "text": "P-3; Q-4; R-1; S-2"
+        },
+        {
+          "id": "D",
+          "text": "P-4, Q-2; R-1; S-3 Page 70 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q114",
+      "number": 114,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "What is the correct order of decreasing crystallinity of the given polymers?\nP atactic-Polypropylene\nQ syndiotactic-Polystyrene\nR Nylon 6\nS Polyethylene terephthalate",
+      "pdfMeta": {
+        "pageNumber": 71,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P > R > S > Q"
+        },
+        {
+          "id": "B",
+          "text": "S > Q > P > R"
+        },
+        {
+          "id": "C",
+          "text": "Q > S > R > P"
+        },
+        {
+          "id": "D",
+          "text": "S > R > Q > P Page 71 of 100"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q115",
+      "number": 115,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the correct option that best correlates the graphs with the polymerization\nmethods.",
+      "pdfMeta": {
+        "pageNumber": 72,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – living polymerization; Q – chain growth; R – step growth"
+        },
+        {
+          "id": "B",
+          "text": "P – chain growth; Q – living polymerization; R – step growth"
+        },
+        {
+          "id": "C",
+          "text": "P – step growth; Q – living polymerization; R – chain growth"
+        },
+        {
+          "id": "D",
+          "text": "P – living polymerization; Q – step growth; R – chain growth Page 72 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q116",
+      "number": 116,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "From the options given, identify the correct match(es) between the polymer\nproducts with the most appropriate processing technique.\nPolymer product Processing technique\nP Fishing rods 1 Compression moulding\nQ Soft drink bottles 2 Thermoforming\nR Plastic sheets 3 Pultrusion\nS Plastic trays 4 Blow moulding",
+      "pdfMeta": {
+        "pageNumber": 73,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.6063,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-3; Q-4; R-1; S-2"
+        },
+        {
+          "id": "B",
+          "text": "P-3; Q-2; R-1; S-4"
+        },
+        {
+          "id": "C",
+          "text": "P-1; Q-2; R-3; S-4"
+        },
+        {
+          "id": "D",
+          "text": "P-3; Q-4; R-1; S-1"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q117",
+      "number": 117,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among the options given, which agents are used to vulcanize or cure rubbers?",
+      "pdfMeta": {
+        "pageNumber": 73,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6366,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dicumyl peroxide"
+        },
+        {
+          "id": "B",
+          "text": "Zinc stearate"
+        },
+        {
+          "id": "C",
+          "text": "Carbon black"
+        },
+        {
+          "id": "D",
+          "text": "Dinitrobenzene Page 73 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q118",
+      "number": 118,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Lipase is a natural enzyme, which cleaves carboxylic ester bonds. Among the\noptions given, identify the polymer(s) degraded by lipase.",
+      "pdfMeta": {
+        "pageNumber": 74,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4186,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Polypropylene (PP)"
+        },
+        {
+          "id": "B",
+          "text": "Polycaprolactone (PCL)"
+        },
+        {
+          "id": "C",
+          "text": "Polyvinylidene fluoride (PVDF)"
+        },
+        {
+          "id": "D",
+          "text": "Polyethylene terephthalate (PET)"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q119",
+      "number": 119,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Among the options given, identify the correct pair(s) of catalyst and co-catalyst\nthat form a Ziegler-Natta catalyst.",
+      "pdfMeta": {
+        "pageNumber": 74,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4717,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "TiCl 3 and Al(CH 3 CH 2 ) 2 Cl"
+        },
+        {
+          "id": "B",
+          "text": "ZnCl 2 and Al(CH 3 ) 3"
+        },
+        {
+          "id": "C",
+          "text": "TiO 2 and Al(CH 3 ) 3"
+        },
+        {
+          "id": "D",
+          "text": "VCl 4 and Al(CH 3 CH 2 ) 2 Cl Page 74 of 100"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q120",
+      "number": 120,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Mechanical stress is applied on a polymer. Identify the correct match(es)\nbetween the statements (1, 2, 3, 4, 5) that describe the deformations and\nthe regimes (P, Q, R).\nP Rubbery regime 1 Stress-relaxation takes place and the excess\nfree energy is dissipated\nQ Region around 2 The motions of the molecules are long-\nglass transition range\ntemperature (T g )\nR Sample under 3 Segmental motion of the molecules is\ndeformed state important\n4 The maximum relaxation time is strongly\ndependent on the molecular weight\n5 The deformations are independent of the\nmolecular weight and primarily depend on\nthe local structure",
+      "pdfMeta": {
+        "pageNumber": 75,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-2; Q-5; R-1"
+        },
+        {
+          "id": "B",
+          "text": "P-1; Q-5; R-1"
+        },
+        {
+          "id": "C",
+          "text": "P-2; Q-3; R-4"
+        },
+        {
+          "id": "D",
+          "text": "P-4; Q-3; R-1 Page 75 of 100"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q121",
+      "number": 121,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Stress versus elongation profiles for different polymeric materials are shown in the\nfigure. Choose the combination that best describes these profiles.",
+      "pdfMeta": {
+        "pageNumber": 76,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5421,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1-Nylon fibers; 2-Polyethylene; 3-Vulcanized rubber; 4-Polystyrene"
+        },
+        {
+          "id": "B",
+          "text": "1-Polyethylene; 2-Vulcanized rubber; 3-Polystyrene; 4-Nylon fibers"
+        },
+        {
+          "id": "C",
+          "text": "1-Polystyrene; 2-Nylon fibers; 3-Polyethylene; 4-Vulcanized rubber"
+        },
+        {
+          "id": "D",
+          "text": "1-Vulcanized rubber; 2-Polyethylene; 3-Nylon fibers; 4-Polystyrene"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q122",
+      "number": 122,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Among the options given, which method(s) is/are used for the synthesis of atactic\npolystyrene?",
+      "pdfMeta": {
+        "pageNumber": 76,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5725,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Free radical polymerization"
+        },
+        {
+          "id": "B",
+          "text": "Ring opening polymerization"
+        },
+        {
+          "id": "C",
+          "text": "Polycondensation"
+        },
+        {
+          "id": "D",
+          "text": "Ionic polymerization Page 76 of 100"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q123",
+      "number": 123,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A nylon sample of 0.03 m 2 cross-sectional area is subjected to a creep load of\n10 kN. The load is removed after a duration of 60 s. Young’s modulus and the\nviscosity for nylon are 1 GPa and 300 Giga Poise. The compliance of the\nspecimen is ________×10 -9 m 2 /N. (Answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 77,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.2011,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q124",
+      "number": 124,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Polyvinylidine fluoride (PVDF) was quenched from the melt in one case and in\nthe other case, it was slowly cooled from the melt at 10 ° C/min. The percentage\ncrystallinity of the slowly cooled PVDF is 60%. The heat of fusion for the\nquenched PVDF is 0.5 ΔH m ( ΔH m is the heat of fusion for the slowly cooled\nPVDF), and the heat of fusion for 100% crystalline PVDF is 100 J/g. The\npercentage crystallinity of the quenched PVDF is ______%. (Answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 77,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2315,
+        "yEnd": 0.3741,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q125",
+      "number": 125,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A polymeric material of density 0.9 g/cc and melt volume of 10 cc in an extruder\nhas a residence time of 100 s. The output of the extruder is _____ kg/h.\n(Rounded off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 77,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4045,
+        "yEnd": 0.4979,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q126",
+      "number": 126,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A polymer weighing 0.2 g is dissolved in 100 ml of benzene and has a relative\nviscosity of 1.5. The polymer obeys Mark-Houwink equation with constants\na = 0.5 and K = 0.001. The molecular weight of the polymer is _____ ×10 10 g/mol.\n( Rounded off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 77,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5283,
+        "yEnd": 0.6381,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.8,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q127",
+      "number": 127,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A continuous and aligned glass-fiber reinforced composite consists of 40 vol% of\nglass-fiber having a modulus of elasticity of 69 GPa and 60 vol% of a polyester\nresin, which when hardened, displays a modulus of 3.4 GPa. The modulus of\nelasticity of this composite in the longitudinal direction is___________GPa.\n(Rounded off to two decimal places)\nPage 77 of 100",
+      "pdfMeta": {
+        "pageNumber": 77,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6684,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 30,
+        "max": 30
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q128",
+      "number": 128,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The molar mass distribution of a polymer is\nNumber of molecules Molar mass (g/mol)\n100 7500\n50 5000\nThe resulting weight average molecular weight of the polymer is _______ g/mol.\n(Answer in integer)\nPage 78 of 100",
+      "pdfMeta": {
+        "pageNumber": 78,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.31,
+        "max": 0.33
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q129",
+      "number": 129,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Choose the correct group of fat soluble vitamins",
+      "pdfMeta": {
+        "pageNumber": 79,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4368,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 6.24,
+        "max": 6.26
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q130",
+      "number": 130,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The synthesis of thyroxine T4 in human body requires",
+      "pdfMeta": {
+        "pageNumber": 79,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4671,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 29.6,
+        "max": 30.01
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q131",
+      "number": 131,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Which among the followings is NOT an essential amino acid?",
+      "pdfMeta": {
+        "pageNumber": 80,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 6875,
+        "max": 6875
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q132",
+      "number": 132,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The time required for stipulated destruction of a microbial population at a given\ntemperature is",
+      "pdfMeta": {
+        "pageNumber": 80,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "D-value"
+        },
+        {
+          "id": "B",
+          "text": "F-value"
+        },
+        {
+          "id": "C",
+          "text": "z-value"
+        },
+        {
+          "id": "D",
+          "text": "Q 10 value Page 80 of 100"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q133",
+      "number": 133,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which among the following statements is NOT correct?",
+      "pdfMeta": {
+        "pageNumber": 81,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3795,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cod fish is a major source of ω-3 fatty acids."
+        },
+        {
+          "id": "B",
+          "text": "Beetroot is a good source of β-carotene."
+        },
+        {
+          "id": "C",
+          "text": "Apple is a good source of vitamin B 12 ."
+        },
+        {
+          "id": "D",
+          "text": "Fresh sugarcane juice is a good source of polyphenol oxidase."
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q134",
+      "number": 134,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following statements is NOT correct?",
+      "pdfMeta": {
+        "pageNumber": 81,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "As the shear rate increases, the apparent viscosity decreases for a pseudoplastic fluid."
+        },
+        {
+          "id": "B",
+          "text": "As the shear rate increases, the apparent viscosity increases for a dilatant fluid."
+        },
+        {
+          "id": "C",
+          "text": "A Bingham fluid requires application of yield stress prior to any response."
+        },
+        {
+          "id": "D",
+          "text": "Rheopectic and thixotropic are two time independent fluids. Page 81 of 100"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q135",
+      "number": 135,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Calculate the efficiency in percent ( rounded off to 1 decimal place ) of an oil\nexpeller which yields 37 kg oil containing 5% solid impurities from 100 kg\nmustard seeds. The oil content of the mustard seed is 38%.",
+      "pdfMeta": {
+        "pageNumber": 82,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.1847,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q136",
+      "number": 136,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Orange juice is packaged aseptically and stored under ambient conditions. The\ndegradation of vitamin C in the juice occurs during storage and it follows first\norder reaction kinetics. The degradation rate constant is 5.2×10 -3 day -1 . The half-\nlife of vitamin C in days is ____________ ( in integer) .",
+      "pdfMeta": {
+        "pageNumber": 82,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2151,
+        "yEnd": 0.3249,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q137",
+      "number": 137,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The weight of 10 kg dried cauliflower containing 5% moisture (wet basis) after\nrehydration is 60 kg. If the fresh cauliflower contained 87% moisture (wet basis),\ncalculate the coefficient of rehydration ( rounded off to 2 decimal places ).\nPage 82 of 100",
+      "pdfMeta": {
+        "pageNumber": 82,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3554,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q138",
+      "number": 138,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Identify the Gram +ve bacteria responsible for causing food borne diseases among\nthe followings",
+      "pdfMeta": {
+        "pageNumber": 85,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 92,
+        "max": 93
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q139",
+      "number": 139,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Extrusion cooking is accomplished in four different stages, which are indicated as\nI, II, III and IV in the figure given below. Choose the correct option representing\nthe name of each stage.\nTe\nm\npe\nrat III\nur\ne/\nPr II IV\nI\ness\nur\ne Extrusion cooking stages",
+      "pdfMeta": {
+        "pageNumber": 85,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 132,
+        "max": 134
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q140",
+      "number": 140,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Identify the correct statement(s) related to grain polysaccharides among the\nfollowings.",
+      "pdfMeta": {
+        "pageNumber": 89,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4163,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.75,
+        "max": 0.9
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q141",
+      "number": 141,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Identify the correct pair(s) of governing law with respective process operation.",
+      "pdfMeta": {
+        "pageNumber": 89,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4426,
+        "yEnd": 0.7159,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Stoke’s law - Mass transfer"
+        },
+        {
+          "id": "B",
+          "text": "Kirchhoff’s law - Radiation heat transfer"
+        },
+        {
+          "id": "C",
+          "text": "Fourier’s law –Conduction heat transfer"
+        },
+        {
+          "id": "D",
+          "text": "Fick’s law - Molecular diffusion"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q142",
+      "number": 142,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A hammer mill is used to grind blackgram. The size distribution of the blackgram\nis such that 80% passes through a 6-mesh (particle size = 3.36 mm) screen. The\npower requirement to produce a powder, 80% of which passes through a 45-mesh\n(particle size = 0.354 mm) screen is 4.5 kW. The power in kW required to produce\na finer powder 80% of which passes through a 60-mesh (particle size = 0.25 mm)\nwill be ____________ ( rounded off to 2 decimal places ). Assume the feed rate to\nthe mill is constant in both the cases. Use Bond’s law of size reduction.\nPage 89 of 100",
+      "pdfMeta": {
+        "pageNumber": 89,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7463,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q143",
+      "number": 143,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If D 10 for Salmonella in egg yolk is 0.75 kGy, calculate the radiation dose in kGy\n( rounded off to 2 decimal places ) required for reducing the Salmonella count in\negg yolk by 8 log cycles.",
+      "pdfMeta": {
+        "pageNumber": 90,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.1847,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q144",
+      "number": 144,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The average moisture binding energy of a plant protein based snack at 8%\nmoisture content (dry basis) is 3200 cal.mol -1 . If the water activity of the snack at\nthe above moisture content is 0.30 at 30 ℃, the water activity of the sample at 45\n℃ is _____________ ( rounded off to 2 decimal places ). The value of Gas\nconstant R = 1.987 cal.mol -1 .K -1 .",
+      "pdfMeta": {
+        "pageNumber": 90,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2151,
+        "yEnd": 0.3563,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q145",
+      "number": 145,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Cow milk is pasteurized at a flow rate of 1 kg.s -1 in a counter-current heat\nexchanger using hot water as the heating medium. The milk enters the heat\nexchanger at 15 ℃ and exits at 50 ℃. The specific heat of cow milk is 3.5 kJ.kg -\n1 .℃ -1 and remains constant at the inlet and exit of the heat exchanger. The inlet\nand exit temperatures of the hot water are 75 ℃ and 60 ℃ respectively. If the\noverall heat transfer coefficient is 1800 W.m -2 .℃ -1 , the heat transfer surface area\nin m 2 is ______ ( rounded off to 2 decimal places ). Assume steady state conditions.\nPage 90 of 100",
+      "pdfMeta": {
+        "pageNumber": 90,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4017,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q146",
+      "number": 146,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The net water level elevation near the coast arising due to a tropical-cyclone-\ninduced storm is a combination of the following factors _________.",
+      "pdfMeta": {
+        "pageNumber": 91,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4077,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "astronomical tides, and distant cyclonic storm"
+        },
+        {
+          "id": "B",
+          "text": "wind-induced waves, astronomical tides, and distant cyclonic storm"
+        },
+        {
+          "id": "C",
+          "text": "astronomical tides, coastal currents, and distant cyclonic storm"
+        },
+        {
+          "id": "D",
+          "text": "riverine flow, astronomical tides, and distant cyclonic storm"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q147",
+      "number": 147,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The typical speeds of a tsunami wave in water depths of 10 m, 100 m, and 1000\nm, respectively, are ________.",
+      "pdfMeta": {
+        "pageNumber": 91,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.438,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "approximately 100 m s -1 , 31 m s -1 and 10 m s -1"
+        },
+        {
+          "id": "B",
+          "text": "approximately 50 m s -1 , 75 m s -1 and 100 m s -1"
+        },
+        {
+          "id": "C",
+          "text": "approximately 10 m s -1 , 31 m s -1 and 100 m s -1"
+        },
+        {
+          "id": "D",
+          "text": "approximately 100 m s -1 , 10 m s -1 and 31 m s -1 Page 91 of 100"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q148",
+      "number": 148,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which classification of tides best represents the west coast of India?",
+      "pdfMeta": {
+        "pageNumber": 92,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Diurnal and Mixed"
+        },
+        {
+          "id": "B",
+          "text": "Semidiurnal and Mixed"
+        },
+        {
+          "id": "C",
+          "text": "only Diurnal"
+        },
+        {
+          "id": "D",
+          "text": "only Mixed"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q149",
+      "number": 149,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The variation in geostrophic winds with height, in particular, at the atmospheric\nboundary layer, considering the variation in pressure gradient as a function of\nheight, is referred to as __________.",
+      "pdfMeta": {
+        "pageNumber": 92,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.6398,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Isallobaric winds"
+        },
+        {
+          "id": "B",
+          "text": "Gradient winds"
+        },
+        {
+          "id": "C",
+          "text": "Thermal winds"
+        },
+        {
+          "id": "D",
+          "text": "Cyclostrophic winds"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q150",
+      "number": 150,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the following options and pick out the right choice. The solubility of a\ngas in sea water increases with ________.",
+      "pdfMeta": {
+        "pageNumber": 92,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6701,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 5.2,
+        "max": 6.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q151",
+      "number": 151,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "From the list given below, identify the organism type in the biological pump that\ntakes up carbon dioxide from the atmosphere into the ocean.",
+      "pdfMeta": {
+        "pageNumber": 93,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3504,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 13,
+        "max": 14.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q152",
+      "number": 152,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The amount of CO 2 that can be absorbed _______ when the temperature of\nseawater decreases.",
+      "pdfMeta": {
+        "pageNumber": 93,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.6398,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.32,
+        "max": 0.41
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q153",
+      "number": 153,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Which among the following gases has the highest global warming potential?",
+      "pdfMeta": {
+        "pageNumber": 93,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6701,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.8,
+        "max": 2.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q154",
+      "number": 154,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "What will happen to the speed of a balanced flow as one moves across the isobar\nalong a particular latitude?",
+      "pdfMeta": {
+        "pageNumber": 94,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The speed changes for a geostrophic flow and remains constant for a cyclostrophic flow"
+        },
+        {
+          "id": "B",
+          "text": "The speed remains constant for a geostrophic flow and changes for a cyclostrophic flow"
+        },
+        {
+          "id": "C",
+          "text": "The speed remains constant for both (geostrophic and cyclostrophic) types of flow"
+        },
+        {
+          "id": "D",
+          "text": "The speed changes for both (geostrophic and cyclostrophic) types of flow Page 94 of 100"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q155",
+      "number": 155,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The following illustration depicts the circulation pattern in the North Indian Ocean\nduring the southwest (June-August) monsoon. Identify the markers numbered\nfrom 1-5 in the illustration and pick out the right choice.",
+      "pdfMeta": {
+        "pageNumber": 95,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1. Great Whirl, 2. East India Coastal Current, 3. East African Coastal Current, 4. Summer (Southwest) Monsoon Current, and 5. West India Coastal Current."
+        },
+        {
+          "id": "B",
+          "text": "1. East African Coastal Current, 2. Summer (Southwest) Monsoon Current, 3. Great Whirl, 4. South Equatorial Counter Current, and 5. East India Coastal Current."
+        },
+        {
+          "id": "C",
+          "text": "1. Great Whirl, 2. Summer (Southwest) Monsoon Current, 3. West India Coastal Current, 4. Somali Current, and 5. East India Coastal Current."
+        },
+        {
+          "id": "D",
+          "text": "1. East African Coastal Current, 2. West India Coastal Current, 3. Somali Current, 4. East India Coastal Current, and 5. South Equatorial Counter Current. Page 95 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q156",
+      "number": 156,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "From the following list identify the region that has low chlorophyll and low\nnutrients.",
+      "pdfMeta": {
+        "pageNumber": 96,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3504,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Upwelling, anticyclonic eddy"
+        },
+        {
+          "id": "B",
+          "text": "Upwelling, cyclonic eddy"
+        },
+        {
+          "id": "C",
+          "text": "Downwelling, anticyclonic eddy"
+        },
+        {
+          "id": "D",
+          "text": "Downwelling, cyclonic eddy"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q157",
+      "number": 157,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following physical phenomena from the perspective of monsoonal\ncirculation:\nColumn-1 Column-2\na) Reversal of East-West temperature i) Over the tropics\ngradient with seasons\nb) Reversal of North-South ii) Indian Ocean\ntemperature gradient with seasons\nc) Surface cooling and deepening of iii) Over mid-latitudes\nmixed layer\nd) Northward movement of south iv) Arabian Sea\nequatorial current",
+      "pdfMeta": {
+        "pageNumber": 96,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a-i, b-iii, c-ii, d-iv"
+        },
+        {
+          "id": "B",
+          "text": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "C",
+          "text": "a-iii, b-ii, c-iv, d-i"
+        },
+        {
+          "id": "D",
+          "text": "a-ii, b-i, c-ii, d-iv Page 96 of 100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q158",
+      "number": 158,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the correct statement(s) in context to Ekman spiral from the following:",
+      "pdfMeta": {
+        "pageNumber": 97,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.381,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The balance of Coriolis force and pressure"
+        },
+        {
+          "id": "B",
+          "text": "The balance of Coriolis force, wind shear, and frictional force"
+        },
+        {
+          "id": "C",
+          "text": "Deflection of surface current to the right of the wind direction in the Northern hemisphere"
+        },
+        {
+          "id": "D",
+          "text": "The increase of current velocity with depth"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q159",
+      "number": 159,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following is/are associated with winter rainfall over India?",
+      "pdfMeta": {
+        "pageNumber": 97,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.442,
+        "yEnd": 0.6847,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Northeast monsoon"
+        },
+        {
+          "id": "B",
+          "text": "Southwest monsoon"
+        },
+        {
+          "id": "C",
+          "text": "Western disturbances"
+        },
+        {
+          "id": "D",
+          "text": "Agulhas Current"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q160",
+      "number": 160,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If the global albedo is increased from 0.3 to 0.4, the global radiative equilibrium\ntemperature (in K) would decrease by ________.\n(consider no greenhouse effect, solar constant = 1360 W m -2 and Stefan-\nBoltzmann constant = 5.67 × 10 -8 W m -2 K -4 , rounded off to one decimal place ).\nPage 97 of 100",
+      "pdfMeta": {
+        "pageNumber": 97,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.715,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q161",
+      "number": 161,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "When a parcel of dry air rises at a rate of 2 cm s -1 vertically, what should be the\nrate of heating per unit mass in J s -1 kg -1 (due to the radiation, conduction, etc.) in\norder to maintain the air parcel at a constant temperature?\n(consider the acceleration due to gravity as 9.8 m s -2 , rounded off to three decimal\nplaces ).",
+      "pdfMeta": {
+        "pageNumber": 98,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.2318,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q162",
+      "number": 162,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two balls each of 5 cm in diameter are placed 200 m apart on a horizontal\nfrictionless plane at 45º N. The balls are impulsively propelled directly at each\nother with equal speeds. What must be the speed in m s -1 so that the two balls just\nmiss each other?\n(consider the value of Ω as 7.29 × 10 -5 rad s -1 , rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 98,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2621,
+        "yEnd": 0.4026,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-xe-q163",
+      "number": 163,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A parcel of dry air having an initial temperature of 30 ºC at 1000 hPa level is\nlifted adiabatically. At what pressure (in hPa) its density reduces by half?\n(consider the ratio of the specific heat of dry air at a constant pressure to the\nspecific heat of dry air at a constant volume, C p /C v = 0.71, rounded off to two\ndecimal places ).\nPage 98 of 100",
+      "pdfMeta": {
+        "pageNumber": 98,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4331,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q164",
+      "number": 164,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A cylindrical tank containing water is rotating about the z-axis at a constant\nangular velocity of 10 rad s -1 . The schematic of the isobaric surface is shown in\nthe following illustration, where ‘A’ and ‘B’ are two points on the isobaric surface\nat heights ‘ z 1 ’ and ‘ z 2 ’, respectively. Assuming the atmospheric pressure to be\nnegligible and no transient flow, estimate the elevation difference in m between\n‘ z 1 ’ and ‘ z 2 ’.\n(consider r 1 = 0.5 m, r 2 = 1.0 m and gravitational acceleration g = 9.8 m s -2 ,\nrounded off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 99,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4444,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q165",
+      "number": 165,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider that there are 295 million vehicles across India and they drive about\n12000 km yr -1 . Each vehicle consumes about 25 km lit -1 of petrol and the amount\nof carbon released per litre is 5.5 gm. What is the amount of carbon emitted into\nthe atmosphere in mega ton per year ( rounded off to two decimal places )?",
+      "pdfMeta": {
+        "pageNumber": 99,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6372,
+        "yEnd": 0.747,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-xe-q166",
+      "number": 166,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the two parallel isobars separated by a spacing of 250 km at 30º N\n(air density = 0.70 kg m -3 , 2Ω = 14.6 × 10 -5 rad s -1 ) with a pressure gradient of 5\nhPa. Calculate the geostrophic velocity in m s -1 ( rounded off to two decimal\nplaces ).\nPage 99 of 100",
+      "pdfMeta": {
+        "pageNumber": 99,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7775,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-xe-q167",
+      "number": 167,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Considering a gyre system in the following illustration (where ‘L’ and ‘H’\nrepresent low- and high-pressure regions along 45º N), the average slope between\nthe points ‘A’ and ‘B’ is 2.1 cm km -1 under no wind condition. For a steady\nsoutherly wind of 10 m s -1 over these regions, find out the magnitude of the\ncurrent velocity in m s -1 ( rounded off to two decimal places ).\nEND OF QUESTION PAPER\nPage 100 of 100",
+      "pdfMeta": {
+        "pageNumber": 100,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2023::XE",
+    "contentHash": "9a4111ba66f876160d33f885c57dc5702b7f94941306f77f0539c886162b3a7a",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/xe_2023.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/XE_ANS_GATE2023.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:38.546Z"
+  },
+  "metadata": {
+    "year": "2023",
+    "language": "English",
+    "totalMarks": 259
+  }
+}

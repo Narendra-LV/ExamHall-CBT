@@ -1,0 +1,2408 @@
+{
+  "id": "pyq-gate-2024-bm",
+  "title": "GATE 2024 — BM",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565671060,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-bm-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[simmer → seethe → smolder] is analogous to [break → raze → ________ ].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1481,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "obfuscate"
+        },
+        {
+          "id": "B",
+          "text": "obliterate"
+        },
+        {
+          "id": "C",
+          "text": "fracture"
+        },
+        {
+          "id": "D",
+          "text": "fissure Page 1 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a locality, the houses are numbered in the following way:\nThe house-numbers on one side of a road are consecutive odd integers starting from\n301, while the house-numbers on the other side of the road are consecutive even\nnumbers starting from 302. The total number of houses is the same on both sides of\nthe road.\nIf the difference of the sum of the house-numbers between the two sides of the road\nis 27, then the number of houses on each side of the road is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5014,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑝 𝑝 𝑝 𝑝\n( 𝑞 −1)\nFor positive integers 𝑝 and 𝑞 , with ≠ 1 , ( ) 𝑞 = 𝑝\n. Then,\n𝑞 𝑞",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5303,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑞 𝑝 = 𝑝 𝑞"
+        },
+        {
+          "id": "B",
+          "text": "𝑞 𝑝 = 𝑝 2𝑞"
+        },
+        {
+          "id": "C",
+          "text": "√𝑞 = √𝑝"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 √𝑞 = √𝑝 𝑞 Page 2 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the given options is a possible value of x in the following sequence?\n3, 7, 15, x , 63, 127, 255",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4294,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "On a given day, how many times will the second-hand and the minute-hand of a\nclock cross each other during the clock time 12:05:00 hours to 12:55:00 hours?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4746,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "55 Page 3 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given text, the blanks are numbered (i) − (iv). Select the best match for\nall the blanks.\nFrom the ancient Athenian arena to the modern Olympic stadiums,\nathletics (i) the potential for a spectacle. The crowd (ii) with bated\nbreath as the Olympian artist twists his body, stretching the javelin behind him.\nTwelve strides in, he begins to cross-step. Six cross-steps (iii) in an abrupt\nstop on his left foot. As his body (iv) like a door turning on a hinge, the\njavelin is launched skyward at a precise angle.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.118,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) hold (ii) waits (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "B",
+          "text": "(i) holds (ii) wait (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "C",
+          "text": "(i) hold (ii) wait (iii) culminate (iv) pivots"
+        },
+        {
+          "id": "D",
+          "text": "(i) holds (ii) waits (iii) culminate (iv) pivots Page 4 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three distinct sets of indistinguishable twins are to be seated at a circular table that\nhas 8 identical chairs. Unique seating arrangements are defined by the relative\npositions of the people.\nHow many unique seating arrangements are possible such that each person is sitting\nnext to their twin?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "28 Page 5 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The chart given below compares the Installed Capacity (MW) of four power\ngeneration technologies, T1 , T2 , T3 , and T4 , and their Electricity Generation\n(MWh) in a time of 1000 hours (h).\nInstalled Capacity Electricity Generation\n14000 70\n13000 65\n12000 60\n11000 55\n10000 50\n9000 45\n8000 40\n7000 35\n6000 30\n5000 25\n4000 20\n3000 15 Installed Capacity (MW)\nElectricity Generation (MWh) 2000 10\n1000 5\n0 0\nT1 T2 T3 T4\nPower Generation Technology\nThe Capacity Factor of a power generation technology is:\nElectricity Generation (MWh)\nCapacity Factor =\nInstalled Capacity (MW) × 1000 (h)\nWhich one of the given technologies has the highest Capacity Factor?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1"
+        },
+        {
+          "id": "B",
+          "text": "T2"
+        },
+        {
+          "id": "C",
+          "text": "T3"
+        },
+        {
+          "id": "D",
+          "text": "T4 Page 6 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the 4 × 4 array shown below, each cell of the first three columns has either a\ncross ( X ) or a number, as per the given rule.\nRule: The number in a cell represents the count of crosses around its immediate\nneighboring cells (left, right, top, bottom, diagonals).\nAs per this rule, the maximum number of crosses possible in the empty column is",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3 Page 7 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "During a half-moon phase, the Earth-Moon-Sun form a right triangle. If the\nMoon-Earth-Sun angle at this half-moon phase is measured to be 89.85°, the ratio\nof the Earth-Sun and Earth-Moon distances is closest to",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "328"
+        },
+        {
+          "id": "B",
+          "text": "382"
+        },
+        {
+          "id": "C",
+          "text": "238"
+        },
+        {
+          "id": "D",
+          "text": "283 Page 8 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "What is the value of the following complex line integral counter-clockwise?\n8\n∮ 𝑑𝑧\n|𝑧|=3 𝑧(𝑧 − 2)(𝑧 − 4)",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.118,
+        "yEnd": 0.4594,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "+𝑗2𝜋"
+        },
+        {
+          "id": "B",
+          "text": "−𝑗2𝜋"
+        },
+        {
+          "id": "C",
+          "text": "−𝑗10𝜋"
+        },
+        {
+          "id": "D",
+          "text": "+𝑗10𝜋"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To solve the equation 𝑥 = 2 cos 𝑥 using Newton-Raphson’s method, which one of\nthe following iterations should be used?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4892,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 − 2𝑐𝑜𝑠𝑥 𝑥 𝑛+1 = 𝑥 𝑛 − 𝑛 𝑛 1 + 2𝑠𝑖𝑛𝑥 𝑛"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 − 2𝑐𝑜𝑠𝑥 𝑥 𝑛 𝑛 𝑛+1 = 𝑥 𝑛 + 1 + 2𝑠𝑖𝑛𝑥 𝑛"
+        },
+        {
+          "id": "C",
+          "text": "1 + 2𝑠𝑖𝑛𝑥 𝑥 𝑛+1 = 𝑥 𝑛 + 𝑛 𝑥 𝑛 − 2𝑐𝑜𝑠𝑥 𝑛"
+        },
+        {
+          "id": "D",
+          "text": "1 + 2𝑠𝑖𝑛𝑥 𝑥 𝑛+1 = 𝑥 𝑛 − 𝑛 𝑥 𝑛 − 2𝑐𝑜𝑠𝑥 𝑛 Page 9 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "During the repolarization phase of a neuron, the cell is brought back to the resting\npotential by the action of a Sodium-Potassium pump. Which one of the following\nstatements is TRUE for the active transport of Na + and K + ions through the cell\nmembrane?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4245,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "For every 3 Na + transported out of the cell 2 K + is transported into the cell."
+        },
+        {
+          "id": "B",
+          "text": "For every 3 Na + transported into the cell 2 K + is transported out of the cell."
+        },
+        {
+          "id": "C",
+          "text": "For every 2 Na + transported out of the cell 3 K + is transported into the cell."
+        },
+        {
+          "id": "D",
+          "text": "The ratio of Na + and K + transport is always equal to one."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The cardiac rhythm in a healthy human heart originates from _____.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4543,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sinu-atrial node (SA)"
+        },
+        {
+          "id": "B",
+          "text": "Atrio-ventricular node (AV)"
+        },
+        {
+          "id": "C",
+          "text": "Aorta"
+        },
+        {
+          "id": "D",
+          "text": "Right atria Page 10 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following events is NOT typically encountered in diagnostic\nX-ray projection radiography?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3917,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pair production"
+        },
+        {
+          "id": "B",
+          "text": "Photoelectric absorption"
+        },
+        {
+          "id": "C",
+          "text": "Compton scattering"
+        },
+        {
+          "id": "D",
+          "text": "Characteristic radiation"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is TRUE for a PET imaging system?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4215,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Two coincident photons of 511 keV energy are detected 180 o apart."
+        },
+        {
+          "id": "B",
+          "text": "Photons of 51.1 keV energy are detected 360 o around the body."
+        },
+        {
+          "id": "C",
+          "text": "Photons of energy 511 keV are detected 360 o around the body."
+        },
+        {
+          "id": "D",
+          "text": "Coincident photons with 51.1 keV energy are detected 180 o apart. Page 11 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following layers: subcutaneous fat, viable epidermis, stratum\ncorneum, and dermis. Which one of the following represents the correct sequence\nof the layers from skin surface to within?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4081,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dermis, subcutaneous fat, viable epidermis, stratum corneum"
+        },
+        {
+          "id": "B",
+          "text": "Dermis, viable epidermis, subcutaneous fat, stratum corneum"
+        },
+        {
+          "id": "C",
+          "text": "Stratum corneum, viable epidermis, dermis, subcutaneous fat"
+        },
+        {
+          "id": "D",
+          "text": "Viable epidermis, stratum corneum, dermis, subcutaneous fat"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Bioglass 45S5 has a composition of ________.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4379,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "45 wt% SiO 2 and 5:1 molar ratio of Calcium to Phosphorus."
+        },
+        {
+          "id": "B",
+          "text": "45 wt% Hydroxyapatite and 5 wt% SiO 2 ."
+        },
+        {
+          "id": "C",
+          "text": "45 wt% Hydroxyapatite and 5:1 molar ratio of CaO and Ca 3 (PO 4 ) 2 ."
+        },
+        {
+          "id": "D",
+          "text": "45 wt% SiO 2 and 5 wt% Hydroxyapatite. Page 12 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Macrophages that are resident in the liver are _________________.",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Histiocyte cells"
+        },
+        {
+          "id": "B",
+          "text": "Langerhans cells"
+        },
+        {
+          "id": "C",
+          "text": "Kupffer cells"
+        },
+        {
+          "id": "D",
+          "text": "Fibroblast cells Page 13 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following drug release kinetic curves will be ideal for developing\nan implantable slow-release drug delivery device?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "release % cumulative time"
+        },
+        {
+          "id": "B",
+          "text": "release % cumulative time"
+        },
+        {
+          "id": "C",
+          "text": "release % cumulative time"
+        },
+        {
+          "id": "D",
+          "text": "release % cumulative time Page 14 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The circuit shown in the figure functions as which one of the following digital\ncircuit blocks?\n1 Q\nD 0\nclk",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5324,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Negative level triggered D-latch"
+        },
+        {
+          "id": "B",
+          "text": "Positive level triggered D-latch"
+        },
+        {
+          "id": "C",
+          "text": "Negative edge triggered D-flip-flop"
+        },
+        {
+          "id": "D",
+          "text": "Positive edge triggered D-flip-flop"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Fourier transform of 𝑒 −|2𝑡| is _________.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5621,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 4 − 𝜔 2"
+        },
+        {
+          "id": "B",
+          "text": "4 4 + 𝜔 2"
+        },
+        {
+          "id": "C",
+          "text": "2 2 + 𝜔"
+        },
+        {
+          "id": "D",
+          "text": "2 2 − 𝜔 Page 15 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Bode plot of a 2 nd order low pass filter is shown in the figure below. What is\nthe frequency at which the attenuation is 80 dB?\n0 dB\n1 kHz",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0901,
+        "yEnd": 0.482,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10 kHz"
+        },
+        {
+          "id": "B",
+          "text": "10 MHz"
+        },
+        {
+          "id": "C",
+          "text": "100 kHz"
+        },
+        {
+          "id": "D",
+          "text": "100 MHz"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The input 𝑥(𝑡) and the output 𝑦(𝑡) of a linear time invariant system are related as\nfollows:\n𝑑𝑦(𝑡) 𝑑 2 𝑦(𝑡) 𝑑𝑥(𝑡)\n𝑦(𝑡) + + 0.5\n= 𝑥(𝑡) + 0.1\n𝑑𝑡 𝑑𝑡 2\n𝑑𝑡\nWhat is the Laplace transform of the impulse response of the system?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5118,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5𝑠 2 + 𝑠 + 1 0.1𝑠 + 1"
+        },
+        {
+          "id": "B",
+          "text": "0.1𝑠 + 1 0.5𝑠 2 + 𝑠 + 1"
+        },
+        {
+          "id": "C",
+          "text": "0.1𝑠 + 𝑠 2 𝑠 2 + 𝑠 + 0.5"
+        },
+        {
+          "id": "D",
+          "text": "𝑠 2 + 𝑠 + 0.5 0.1𝑠 2 + 𝑠 Page 16 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the different chambers/locations of a healthy human heart in Column-1 to\nthe ranges of diastolic pressures in Column-2.\nColumn-1 Column-2\n(P) Arterial (I) 2-6 mm Hg\n(Q) Pulmonary artery (II) 8-12 mm Hg\n(R) Right ventricle (III) 60-80 mm Hg",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1357,
+        "yEnd": 0.5622,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(P) – (II), (Q) – (III), (R) – (I)"
+        },
+        {
+          "id": "B",
+          "text": "(P) – (II), (Q) – (I), (R) – (III)"
+        },
+        {
+          "id": "C",
+          "text": "(P) – (III), (Q) – (II), (R) – (I)"
+        },
+        {
+          "id": "D",
+          "text": "(P) – (III), (Q) – (I), (R) – (II)"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following is/are NOT TRUE about photoreceptor cells in a healthy\nhuman retina?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.592,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The distribution of rod and cone cells is uniform all over the retina."
+        },
+        {
+          "id": "B",
+          "text": "The number of rods are higher than the number of cones in the retina."
+        },
+        {
+          "id": "C",
+          "text": "Rods contain photopsin pigment."
+        },
+        {
+          "id": "D",
+          "text": "Cones are responsible for colour vision in bright light. Page 17 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A monochromatic beam of γ-ray photons is incident on a homogenous tissue. Which\nof the following relationships hold(s) TRUE for the half-value layer thickness?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1639,
+        "yEnd": 0.4813,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The first half-value layer is thicker than the second half-value layer."
+        },
+        {
+          "id": "B",
+          "text": "The second half-value layer is thicker than the first half-value layer."
+        },
+        {
+          "id": "C",
+          "text": "All the half-value layers have equal thickness."
+        },
+        {
+          "id": "D",
+          "text": "The ratio of thickness of the first and second half-value layers change based on the intensity of the incident beam."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A group of four people were residing together when a new virus was detected. If\nthe probability of each person being infected is 0.1, then the probability that at least\ntwo of them are infected is ____. Give your answer rounded off to 3 decimal places.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.511,
+        "yEnd": 0.6038,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A random noise signal with Gaussian distribution has a mean of zero and a standard\ndeviation of 1 mV. The probability that an instantaneous measurement of this signal\nis greater than 2 mV or lesser than -2 mV is ______. Give your answer as a\npercentage rounded off to the nearest integer.\nPage 18 of 37",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6336,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The trigonometric Fourier series expansion of the periodic function in the figure has\ncoefficients {𝑎 𝑛 } and {𝑏 𝑛 } for cosine and sine terms, respectively. The value of\n𝑎 1 /𝑎 3 is __________. Give your answer rounded off to 1 decimal place.\n+1\n2 seconds\n0 1 3 5\n-1",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.4176,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A cylindrical engineered tissue was developed with a diameter of 2 cm, height of 3\ncm and Young’s modulus of 20 MPa. If an axial tensile force of 10 N is applied, the\npercentage change in the height of the tissue is ______ %. Give your answer\nrounded off to 2 decimal places.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4777,
+        "yEnd": 0.5868,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The measured current through a device is 5 A, the voltage measured across the\ndevice is 20 V. The ammeter and the voltmeter used for these measurements have\na measurement uncertainty of 1% each. The maximum error in estimation of\nimpedance of the device is _______ mΩ. Give your answer rounded to the nearest\ninteger.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6165,
+        "yEnd": 0.7421,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Larmor frequency of a Na nucleus when placed in a magnetic field strength of\n3 T is ___________. (The gyromagnetic ratio of Na is given as γ = 11.26 MHz/T.)\nGive your answer in MHz rounded off to the nearest integer.\nPage 19 of 37",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7719,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A Doppler ultrasound transducer operating at 5 MHz gave maximum output\nfrequency shift of 3 kHz. The velocity of sound in blood is 1500 m/s. If the probe\nwas held at an angle of 45 o to the direction of blood flow, the maximum velocity of\nblood flow through the artery is _____ m/s. (Give your answer rounded off to two\ndecimal places.)",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3425,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The wavelength of the peak emission from a human body at a temperature of 37 o C\ndue to black-body radiation is ______ μm. The value of Wien’s displacement\nconstant is 2.898 × 10 −3 m K. (Give your answer rounded off to 2 decimal places.)\nPage 20 of 37",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4984,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If 𝐴 = ( 1 −1 ) , the eigenvalues of 𝐴 are _____________.\n2 −2",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1615,
+        "yEnd": 0.4607,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−1 and 0."
+        },
+        {
+          "id": "B",
+          "text": "−1 and +1 ."
+        },
+        {
+          "id": "C",
+          "text": "−1 and −1 ."
+        },
+        {
+          "id": "D",
+          "text": "+1 and 0."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a system of the following two partial differential equations:\n𝜕𝛼 𝜕𝛽\n= −2\n𝜕𝑥 𝜕𝑡\n𝜕𝛽 𝜕𝛼\n= −2\n𝜕𝑥 𝜕𝑡\nWhich one of the following choices is a possible solution for the system?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4905,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝛼(𝑡, 𝑥) = (𝑥 − 𝑡) 2 + (𝑥 + 𝑡) 2 and 𝛽(𝑡, 𝑥) = (𝑥 − 𝑡) 2 − (𝑥 + 𝑡) 2 ."
+        },
+        {
+          "id": "B",
+          "text": "𝛼(𝑡, 𝑥) = (𝑥 − 2𝑡) 2 + (𝑥 + 2𝑡) 2 and 𝛽(𝑡, 𝑥) = (𝑥 − 2𝑡) 2 − (𝑥 + 2𝑡) 2 ."
+        },
+        {
+          "id": "C",
+          "text": "𝛼(𝑡, 𝑥) = (𝑥 − 𝑡 ) 2 + (𝑥 + 𝑡 ) 2 and 𝛽(𝑡, 𝑥) = (𝑥 − 𝑡 ) 2 − (𝑥 + 𝑡 ) 2 . 2 2 2 2"
+        },
+        {
+          "id": "D",
+          "text": "𝛼(𝑡, 𝑥) = (𝑥 − 𝑡 ) 2 + 2 (𝑥 + 𝑡 ) 2 and 𝛽(𝑡, 𝑥) = 2 (𝑥 − 𝑡 ) 2 − (𝑥 + 𝑡 ) 2 . 2 2 2 2 Page 21 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The end-diastolic ventricular volume is found to be 125 mL and the end-systolic\nventricular volume is found to be 50 mL. If the heart rate is 65 beats/minute, what is\nthe cardiac output in liters per minute? (Rounded off to 2 decimal places.)",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3.25"
+        },
+        {
+          "id": "B",
+          "text": "4.88"
+        },
+        {
+          "id": "C",
+          "text": "5.20"
+        },
+        {
+          "id": "D",
+          "text": "3.00 Page 22 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following waveforms represents the output V o of the circuit given\nbelow? The Zener diode used has a Zener breakdown voltage of 1 V and can be\nassumed ideal while in forward bias.\n1 Ω\nv +\nV s =2sin(2 π t) V - o\n1V",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 1 2 v 0 o -1 t -2"
+        },
+        {
+          "id": "B",
+          "text": "1 v o 0 1 2 t -2"
+        },
+        {
+          "id": "C",
+          "text": "1 v o 0 t -1 1 2"
+        },
+        {
+          "id": "D",
+          "text": "1 v o 0 1 2 t -1 Page 23 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In magnetic resonance imaging (MRI), pulse repetition time ( 𝑇𝑅 ), time to echo ( 𝑇𝐸 ),\n𝑇 1 relaxation time, 𝑇 2 relaxation time are some of the important pulse sequence design\nparameters. Which one of the following specifications is used for proton density\nweighted imaging?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1357,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑇𝑅 ≫ 𝑇 1 , 𝑇𝐸 ≪ 𝑇 2"
+        },
+        {
+          "id": "B",
+          "text": "𝑇𝑅 ≫ 𝑇 1 , 𝑇𝐸 ≫ 𝑇 2"
+        },
+        {
+          "id": "C",
+          "text": "𝑇𝑅 ≪ 𝑇 1 , 𝑇𝐸 ≪ 𝑇 2"
+        },
+        {
+          "id": "D",
+          "text": "𝑇𝑅 ≪ 𝑇 1 , 𝑇𝐸 ≫ 𝑇 2 Page 24 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An orthopaedic implant when monitored over 6 months showed the following\nnormalized curves for polymer molecular weight (MW), mass of implant and\nmechanical strength. Among the choices, what is the most probable reason for the\nobserved changes?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bulk erosion"
+        },
+        {
+          "id": "B",
+          "text": "Surface erosion"
+        },
+        {
+          "id": "C",
+          "text": "Bulk initially followed by surface erosion"
+        },
+        {
+          "id": "D",
+          "text": "No erosion but mechanical breakage due to injury Page 25 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an attempt to integrate engineered tissue with native tissue, three samples of\nengineered tissue, X, Y, Z, with identical material properties, were co-cultured\nadjacent to three different native tissues (bone, cartilage and liver). The adhesive\nstrengths of X, Y, Z were observed after 8 weeks as follows.\nAdhesive strength for X = 150 kPa, Y= 250 kPa, Z= 350 kPa\nMatch the native tissue that were used to co-culture X, Y and Z from the following.\nI: Liver Tissue\nII: Articular Cartilage\nIII: Devitalized Bone",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "X with I, Y with II and Z with III"
+        },
+        {
+          "id": "B",
+          "text": "X with II, Y with III and Z with I"
+        },
+        {
+          "id": "C",
+          "text": "X with I, Y with III and Z with II"
+        },
+        {
+          "id": "D",
+          "text": "X with III, Y with II and Z with I Page 26 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a catheter-sensor system to measure blood pressure (P) as shown in the below figure,\nthe liquid resistance (R L ) of the catheter is due to friction between shearing molecules\nflowing through the catheter. Which of the following is TRUE for R L if only the radius\nof the catheter is doubled. Assume that the pressure difference across the catheter\nsegment is fixed.\nP Liquid Diaphragm\nCatheter",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5256,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "R L will decrease by 16 times"
+        },
+        {
+          "id": "B",
+          "text": "R L will decrease by 8 times"
+        },
+        {
+          "id": "C",
+          "text": "R L will decrease by 4 times"
+        },
+        {
+          "id": "D",
+          "text": "R L will decrease by 2 times"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "What is the value of the following integral using the residue integration method?\n∞\n𝑑𝑥\n∫\n1 + 𝑥 4\n−∞",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5548,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜋 √2"
+        },
+        {
+          "id": "B",
+          "text": "𝜋 2√2"
+        },
+        {
+          "id": "C",
+          "text": "𝜋 4"
+        },
+        {
+          "id": "D",
+          "text": "𝜋 2 Page 27 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the circuit below, what is the value of 𝐼 𝐿\n1 Ω\n1A\n5V",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.605,
+        "yStart": 0.0908,
+        "yEnd": 0.55,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3 A"
+        },
+        {
+          "id": "B",
+          "text": "6 A"
+        },
+        {
+          "id": "C",
+          "text": "4 A"
+        },
+        {
+          "id": "D",
+          "text": "2 A"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A mechanical ventilator operating in volume controlled mode is set to deliver 600mL\nof tidal volume (TV) with a flow rate of 40 L/min. The frequency of breathing is set\nto 10 breaths per minute. If the flow rate is doubled which one of the following\nhappens?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.605,
+        "yStart": 0.5797,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The inspiratory time will increase."
+        },
+        {
+          "id": "B",
+          "text": "The expiratory time will increase."
+        },
+        {
+          "id": "C",
+          "text": "The tidal volume will increase."
+        },
+        {
+          "id": "D",
+          "text": "The frequency of breathing will decrease. Page 29 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The X-ray attenuation coefficients as a function of photon energy for three materials\nare shown in the figure below. A tissue phantom containing these three materials is\nimaged at two different X-ray photon energies of 50 keV and 150 keV. When the\ndeveloped X-ray film is viewed, which of the following statements is/are TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bone will appear relatively brighter than DCA in 50 keV."
+        },
+        {
+          "id": "B",
+          "text": "DCA will appear relatively brighter than bone in 50 keV."
+        },
+        {
+          "id": "C",
+          "text": "Bone will appear relatively brighter than DCA in 150 keV."
+        },
+        {
+          "id": "D",
+          "text": "DCA will appear relatively brighter than bone in 150 keV. Page 30 of 37"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following is/are TRUE for a surface electromyography (sEMG) signal\nof a muscle experiencing fatigue?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.3272,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The median frequency of power spectral density of sEMG will decrease."
+        },
+        {
+          "id": "B",
+          "text": "The median frequency of power spectral density of sEMG will increase."
+        },
+        {
+          "id": "C",
+          "text": "The root mean square (RMS) value of sEMG will increase."
+        },
+        {
+          "id": "D",
+          "text": "The root mean square (RMS) value of sEMG will decrease."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For 𝐹⃗ = (𝑥 + 𝑦)𝑖̂ + (𝑥 + 𝑦)𝑗̂ the value of ∮ 𝐹⃗ ∙ 𝑑𝑟⃗ along the path shown in the\nfigure is ______. Give your answer as an integer.\ny\n(0,1) (1,1)\n(1,0)\nx\nPage 31 of 37",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3572,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The approximate total cross sectional areas of various types of blood vessels are given\nbelow. It was estimated that the velocity of blood in the aorta is 30 cms -1 . The time it\nwill take for the blood to travel through a capillary of length 0.5 mm is _____ seconds.\nGive your answer rounded off to two decimal places.\nVessel Type Approximate total cross\nsectional area (cm 2 )\nAorta 4.5\nArtery 20\nArteriole 400\nCapillary 4500\nVenule 40\nVein 15",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.121,
+        "yEnd": 0.5283,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A DNA extract solution with a concentration of 15 ng/μL placed in a micro-cuvette of\nsample thickness 0.5 mm gave an absorbance of 0.24 at a wavelength of 260 nm in a\nspectrophotometer. After further concentration, the sample was found to give an\nabsorbance of 0.38 at the same wavelength under identical conditions. The final\nconcentration of the sample is ______ ng/μL. (Give your answer rounded off to 2\ndecimal places.)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5548,
+        "yEnd": 0.6968,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An X-ray beam of initial intensity I 0 of 70 keV imaging the chest is assumed to undergo\nattenuation through the muscle tissue for a thickness of 16 cm and further through the\nbone tissue for a thickness of 4 cm. The half value layer (HVL) thicknesses for the\nmuscle and bone are 3.5 cm and 1.8 cm, respectively. The percentage of X-ray\nintensity transmitted through the body is ______. Give your answer rounded off to 2\ndecimal places.\nPage 32 of 37",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7266,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A person standing one meter away from a 4000 curie radioactive source receives a\nlethal dose of radiation in about 5 minutes. At 3 meters away from the same source,\nthe time in which he will receive the same lethal dose is ______ minutes. Give your\nanswer rounded off to the nearest integer.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.2306,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If a circular ultrasound transducer of radius 𝑎 = 8 mm operating at a central frequency\nof 1 MHz has a pressure beam pattern in a medium as given below:\n𝑘𝑎 2\n𝑃(𝑟, 0) ∝ sin\n4𝑟\nHere, 𝑘 is the wave number, 𝑟 is the axial distance from the center of aperture. The\nspeed of sound in the medium is 1600 ms -1 .\nThe reduction in intensity between 𝑟 = 8 cm and 𝑟 = 16 cm is ______ dB. Give your\nanswer as a positive quantity rounded off to two decimal places.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2604,
+        "yEnd": 0.4801,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The source in the figure is a current source and the circuit is in steady state. At 𝑡 =\n0.5𝜋 seconds, the value of v in the circuit given below is _____ volts. Give your\nanswer rounded off to 2 decimal digits.\nv\nI=sin(t) A\n1H 1F 2Ω\nPage 33 of 37",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5099,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The equivalent impedance, Z AB , in the circuit given below is _____ Ω. Give your\nanswer rounded off to one decimal place.\n1 Ω 1 Ω\n+ Z\n+ AB\nV - 1 Ω V\n-",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.121,
+        "yEnd": 0.3934,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The bandwidth of ECG signal ranges from 0.5 Hz to 100 Hz. If a single ADC is used\nto digitize data from 8 ECG channels then the minimum ADC sampling rate is ______\nHz. Give your answer rounded off to the nearest integer.",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4544,
+        "yEnd": 0.5473,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If 𝑥[𝑛] = 𝑢[𝑛] − 𝑢[𝑛 − 5] , and ℎ[𝑛] = 𝛿[𝑛] − 𝛿[𝑛 − 1] and 𝑦[𝑛] = 𝑥[𝑛] ∗ ℎ[𝑛] ,\nthen the value of ∑ ∞ 𝑛=−∞ 𝑦[𝑛] is ______. Give your answer rounded off to the nearest\ninteger.\nPage 34 of 37",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.577,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the figure below, the diode is ideal. The current reading shown in the ammeter is\n_____ A. Give your answer rounded off to the nearest integer.\n1H 1 Ω\nsin(t) V\nAmmeter\n1F\n1 Ω",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.4087,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the figure below, the Fourier series of 𝑣(𝑡) , in volts, is given as:\n𝑣(𝑡) = 𝑣 0 + 2 cos(𝜔 0 𝑡) + 5 cos(3𝜔 0 𝑡) + cos (5𝜔 0 𝑡)\nThe capacitor is a short circuit for all AC signals. The power absorbed by the 1Ω\nresistor is _____ W. Give your answer rounded off to the nearest integer.\nC= ∞\nv(t) 1 Ω\nPage 35 of 37",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.455,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An artificial fore-arm has a moment-of-inertia around the center of mass as 0.3kg.m 2 .\nThe mass of the artificial fore-arm is 3 kg. If the distance from the elbow joint to the\ncenter of mass of the fore-arm is 20 cm, the moment-of-inertia of the fore-arm about\nthe elbow joint is ______ kg.m 2 . Give your answer rounded off to two decimal places.",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.2586,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A bio-potential signal of 4 mV on the skin surface was fed to an amplifier with a\ndifferential gain of 2000. The noise in the signal is 1000 mV. If the amplifier output\nproduces a noise output of 200 mV, the common mode rejection ratio of the amplifier\nis ______ dB. Give your answer rounded to the nearest integer.",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2884,
+        "yEnd": 0.3976,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a motor nerve conduction velocity experiment, the distance between the distal and\nthe recording sites is 4 cm and the distance between the proximal and the recording\nsites is 24 cm. The distal and proximal latencies were recorded as 6 ms and 10 ms,\nrespectively. The nerve conduction velocity is _____ meters per second. Give your\nanswer rounded off to the nearest integer.\nPage 36 of 37",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4274,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-bm-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A person creates an apparatus as shown in the figure to exercise the extensor muscle\nof the hand. It is given that OP = 0.15 m, OQ = 0.35 m, 𝜃 = 30 ∘ , the weight of the\nlower arm = 20 N, the center of mass of the lower arm is at point P, the magnitude\nof the applied tensile force F = 50 N. If the extensor muscle is acting with a moment\narm of 0.25 m, the muscle force required to hold the hand at the position shown in\nthe figure is _____ N. Give your answer rounded off to the nearest integer.\nPage 37 of 37",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::BM",
+    "contentHash": "7a797e539c89737afb5cdb11f101c417b485187d311def11972e405e08da0d54",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/BM24S3.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:31.060Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

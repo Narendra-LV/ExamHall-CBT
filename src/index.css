@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Noto Sans Devanagari", sans-serif;
+  }
+}
+
+/* Authentic NTA / TCS-iON / GATE palette shapes */
+.palette-shape {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+  position: relative;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.palette-shape:hover {
+  transform: scale(1.06);
+}
+
+.palette-not-visited {
+  background: linear-gradient(180deg, #f3f4f6 0%, #e5e7eb 100%);
+  color: #1f2937;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+}
+
+.palette-not-answered {
+  background: linear-gradient(180deg, #f97316 0%, #dc2626 100%);
+  color: #ffffff;
+  clip-path: polygon(0 0, 100% 0, 100% 72%, 50% 100%, 0 72%);
+  border: none;
+  padding-bottom: 3px;
+}
+
+.palette-answered {
+  background: linear-gradient(180deg, #4ade80 0%, #16a34a 100%);
+  color: #ffffff;
+  clip-path: polygon(0 28%, 50% 0, 100% 28%, 100% 100%, 0 100%);
+  border: none;
+  padding-top: 3px;
+}
+
+.palette-marked-review {
+  background: linear-gradient(180deg, #8b5cf6 0%, #5b21b6 100%);
+  color: #ffffff;
+  border-radius: 9999px;
+}
+
+.palette-answered-marked {
+  background: linear-gradient(180deg, #8b5cf6 0%, #5b21b6 100%);
+  color: #ffffff;
+  border-radius: 9999px;
+}
+
+.palette-answered-marked::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 11px;
+  height: 11px;
+  border-radius: 9999px;
+  background: #22c55e;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #166534;
+}
+
+.palette-current {
+  box-shadow: 0 0 0 2.5px #1d4ed8, 0 0 0 4.5px rgba(29, 78, 216, 0.28);
+}
+
+/* TCS-iON classic button chrome */
+.tcs-header {
+  background: linear-gradient(180deg, #2d6fa5 0%, #1f5380 100%);
+}
+
+.gate-header {
+  background: linear-gradient(180deg, #1d5a8a 0%, #164468 100%);
+}
+
+.nta-header {
+  background: linear-gradient(180deg, #1e3a5f 0%, #142842 100%);
+}
+
+/* Custom thin scrollbars inside exam panes */
+.exam-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.exam-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.exam-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.exam-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Print optimization for Mistake Book */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .print-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

@@ -1,0 +1,2408 @@
+{
+  "id": "pyq-gate-2024-ch",
+  "title": "GATE 2024 — CH",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565671597,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-ch-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[simmer → seethe → smolder] is analogous to [break → raze → ________ ].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "obfuscate"
+        },
+        {
+          "id": "B",
+          "text": "obliterate"
+        },
+        {
+          "id": "C",
+          "text": "fracture"
+        },
+        {
+          "id": "D",
+          "text": "fissure Page 1 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a locality, the houses are numbered in the following way:\nThe house-numbers on one side of a road are consecutive odd integers starting from\n301, while the house-numbers on the other side of the road are consecutive even\nnumbers starting from 302. The total number of houses is the same on both sides of\nthe road.\nIf the difference of the sum of the house-numbers between the two sides of the road\nis 27, then the number of houses on each side of the road is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5055,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑝 𝑝 𝑝 𝑝\n( 𝑞 −1)\nFor positive integers 𝑝 and 𝑞 , with ≠ 1 , ( ) 𝑞 = 𝑝\n. Then,\n𝑞 𝑞",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.535,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑞 𝑝 = 𝑝 𝑞"
+        },
+        {
+          "id": "B",
+          "text": "𝑞 𝑝 = 𝑝 2𝑞"
+        },
+        {
+          "id": "C",
+          "text": "√𝑞 = √𝑝"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 √𝑞 = √𝑝 𝑞 Page 2 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the given options is a possible value of x in the following sequence?\n3, 7, 15, x , 63, 127, 255",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0912,
+        "yEnd": 0.4336,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "On a given day, how many times will the second-hand and the minute-hand of a\nclock cross each other during the clock time 12:05:00 hours to 12:55:00 hours?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4794,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "55 Page 3 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given text, the blanks are numbered (i) − (iv). Select the best match for\nall the blanks.\nFrom the ancient Athenian arena to the modern Olympic stadiums,\nathletics (i) the potential for a spectacle. The crowd (ii) with bated\nbreath as the Olympian artist twists his body, stretching the javelin behind him.\nTwelve strides in, he begins to cross-step. Six cross-steps (iii) in an abrupt\nstop on his left foot. As his body (iv) like a door turning on a hinge, the\njavelin is launched skyward at a precise angle.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) hold (ii) waits (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "B",
+          "text": "(i) holds (ii) wait (iii) culminates (iv) pivot"
+        },
+        {
+          "id": "C",
+          "text": "(i) hold (ii) wait (iii) culminate (iv) pivots"
+        },
+        {
+          "id": "D",
+          "text": "(i) holds (ii) waits (iii) culminate (iv) pivots Page 4 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three distinct sets of indistinguishable twins are to be seated at a circular table that\nhas 8 identical chairs. Unique seating arrangements are defined by the relative\npositions of the people.\nHow many unique seating arrangements are possible such that each person is sitting\nnext to their twin?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "28 Page 5 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The chart given below compares the Installed Capacity (MW) of four power\ngeneration technologies, T1 , T2 , T3 , and T4 , and their Electricity Generation\n(MWh) in a time of 1000 hours (h).\nInstalled Capacity Electricity Generation\n14000 70\n13000 65\n12000 60\n11000 55\n10000 50\n9000 45\n8000 40\n7000 35\n6000 30\n5000 25\n4000 20\n3000 15 Installed Capacity (MW)\nElectricity Generation (MWh) 2000 10\n1000 5\n0 0\nT1 T2 T3 T4\nPower Generation Technology\nThe Capacity Factor of a power generation technology is:\nElectricity Generation (MWh)\nCapacity Factor =\nInstalled Capacity (MW) × 1000 (h)\nWhich one of the given technologies has the highest Capacity Factor?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1"
+        },
+        {
+          "id": "B",
+          "text": "T2"
+        },
+        {
+          "id": "C",
+          "text": "T3"
+        },
+        {
+          "id": "D",
+          "text": "T4 Page 6 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the 4 × 4 array shown below, each cell of the first three columns has either a\ncross ( X ) or a number, as per the given rule.\nRule: The number in a cell represents the count of crosses around its immediate\nneighboring cells (left, right, top, bottom, diagonals).\nAs per this rule, the maximum number of crosses possible in the empty column is",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3 Page 7 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "During a half-moon phase, the Earth-Moon-Sun form a right triangle. If the\nMoon-Earth-Sun angle at this half-moon phase is measured to be 89.85°, the ratio\nof the Earth-Sun and Earth-Moon distances is closest to",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "328"
+        },
+        {
+          "id": "B",
+          "text": "382"
+        },
+        {
+          "id": "C",
+          "text": "238"
+        },
+        {
+          "id": "D",
+          "text": "283 Page 8 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The first non-zero term in the Taylor series expansion of (1 − 𝑥) − 𝑒 −𝑥\nabout 𝑥 = 0 is",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.4609,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "−1"
+        },
+        {
+          "id": "C",
+          "text": "𝑥 2 2"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 2 − 2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the normal probability distribution function\n4\n𝑓(𝑥) = 𝑒 −8(𝑥+3) 2\n√2𝜋\nIf 𝜇 and 𝜎 are the mean and standard deviation of 𝑓(𝑥) respectively, then the\nordered pair (𝜇, 𝜎) is",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4896,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(3, 1 ) 4"
+        },
+        {
+          "id": "B",
+          "text": "(−3, 1 ) 4"
+        },
+        {
+          "id": "C",
+          "text": "(3, 4)"
+        },
+        {
+          "id": "D",
+          "text": "(−3, 4) Page 9 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If 𝑧 1 = −1 + 𝑖 and 𝑧 2 = 2𝑖 , where",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.495,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3𝜋 4"
+        },
+        {
+          "id": "B",
+          "text": "𝜋 4"
+        },
+        {
+          "id": "C",
+          "text": "𝜋 2"
+        },
+        {
+          "id": "D",
+          "text": "𝜋 3 Page"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A homogeneous azeotropic distillation process separates an azeotropic AB binary\nfeed using a heavy entrainer, E , as shown in the figure. The loss of E in the two\nproduct streams is negligible so that E circulates around the process in a closed-\ncircuit. For a distillation column with fully specified feed(s), given operating\npressure, a single distillate stream and a single bottoms stream, the steady-state\ndegrees of freedom equals 2. For the process in the figure with a fully specified AB\nfeed stream and given column operating pressures, the steady-state degrees of\nfreedom equals",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 11 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An infinitely long cylindrical water filament of radius 𝑅 is surrounded by air.\nAssume water and air to be static. The pressure outside the filament is 𝑃 out and the\npressure inside is 𝑃 in . If γ is the surface tension of the water-air interface, then\n𝑃 in − 𝑃 out is\n2𝛾",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4766,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑅"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "𝛾 𝑅"
+        },
+        {
+          "id": "D",
+          "text": "4𝛾 𝑅"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The velocity field in an incompressible flow is 𝒗 = 𝛼𝑥𝑦𝒊̂ + 𝑣 𝑦 𝒋̂ + 𝛽𝒌̂, where 𝒊̂ , 𝒋̂ and\n𝒌̂ are unit-vectors in the (𝑥, 𝑦, 𝑧) Cartesian coordinate system. Given that 𝛼 and 𝛽\nare constants, and 𝑣 𝑦 = 0 at 𝑦 = 0 , the correct expression for 𝑣 𝑦 is",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5053,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−𝛼𝑥𝑦 2"
+        },
+        {
+          "id": "B",
+          "text": "−𝛼𝑦 2 2"
+        },
+        {
+          "id": "C",
+          "text": "𝛼𝑦 2 2"
+        },
+        {
+          "id": "D",
+          "text": "𝛼𝑥𝑦 2 Page 12 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the steady, uni-directional diffusion of a binary mixture of 𝐴 and 𝐵 across\na vertical slab of dimensions 0.2 m × 0.1 m × 0.02 m as shown in the figure. The\ntotal molar concentration of 𝐴 and 𝐵 is constant at 100 mol m −3 . The mole fraction\nof 𝐴 on the left and right faces of the slab are maintained at 0.8 and 0.2, respectively.\nIf the binary diffusion coefficient 𝐷 𝐴𝐵 = 1 × 10 −5 m 2 s −1 , the molar flow rate of 𝐴\nin mol s −1 , along the horizontal 𝑥 direction is",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6 × 10 −4"
+        },
+        {
+          "id": "B",
+          "text": "6 × 10 −6"
+        },
+        {
+          "id": "C",
+          "text": "3 × 10 −6"
+        },
+        {
+          "id": "D",
+          "text": "3 × 10 −4 Page 13 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a vapour-liquid mixture of components 𝐴 and 𝐵 that obeys Raoult’s law.\nThe vapour pressure of 𝐴 is half that of 𝐵 . The vapour phase concentrations of 𝐴\nand 𝐵 are 3 mol m −3 and 6 mol m −3 , respectively. At equilibrium, the ratio of the\nliquid phase concentration of 𝐴 to that of 𝐵 is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4301,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.0"
+        },
+        {
+          "id": "B",
+          "text": "0.5"
+        },
+        {
+          "id": "C",
+          "text": "2.0"
+        },
+        {
+          "id": "D",
+          "text": "1.5"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The ratio of the activation energy of a chemical reaction to the universal gas constant\nis 1000 K. The temperature-dependence of the reaction rate constant follows the\ncollision theory. The ratio of the rate constant at 600 K to that at 400 K is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4604,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.818"
+        },
+        {
+          "id": "B",
+          "text": "4.323"
+        },
+        {
+          "id": "C",
+          "text": "1.502"
+        },
+        {
+          "id": "D",
+          "text": "1.000 Page 14 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The rate of a reaction 𝐴 → 𝐵 is 0.2 mol m −3 s −1 at a particular concentration 𝐶 𝐴1 .\nThe rate constant of the reaction at a given temperature is 0.1 m 3 mol −1 s −1 . If the\nreactant concentration is increased to 10 𝐶 𝐴1 at the same temperature, the reaction\nrate, in mol m −3 s −1 , is",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1361,
+        "yEnd": 0.4757,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "100"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two parallel first-order liquid phase reactions 𝐴 → 𝐵 𝑘 1 and 𝐴 → 𝐶 𝑘 2 are carried out in a\nwell-mixed isothermal batch reactor. The initial concentration of 𝐴 in the reactor is\n1 kmol m −3 , while that of 𝐵 and 𝐶 is zero. After 2 hours, the concentration of 𝐴\nreduces to half its initial value, and the concentration of 𝐵 is twice that of 𝐶. The\nrate constants 𝑘 1 and 𝑘 2 , in h −1 , are, respectively",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5059,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.40, 0.20"
+        },
+        {
+          "id": "B",
+          "text": "0.23, 0.12"
+        },
+        {
+          "id": "C",
+          "text": "0.50, 0.25"
+        },
+        {
+          "id": "D",
+          "text": "0.36, 0.18 Page 15 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the block diagram in the figure with control input 𝑢 , disturbance 𝑑 and\noutput 𝑦 . For the feedforward controller, the ordered pair (𝐾, 𝛼 𝛽 ⁄ ) is",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(0.5, 2)"
+        },
+        {
+          "id": "B",
+          "text": "(−0.5, 0.5)"
+        },
+        {
+          "id": "C",
+          "text": "(−2, 2)"
+        },
+        {
+          "id": "D",
+          "text": "(2, 0.5) Page 16 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the control structure for the overhead section of a distillation column\nshown in the figure. The composition controller (CC) controls the heavy key\nimpurity in the distillate by adjusting the setpoint of the reflux flow controller in a\ncascade arrangement. The sign of the controller gain for the pressure controller (PC)\nand that for the composition controller (CC) are, respectively,",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "negative, negative"
+        },
+        {
+          "id": "B",
+          "text": "negative, positive"
+        },
+        {
+          "id": "C",
+          "text": "positive, positive"
+        },
+        {
+          "id": "D",
+          "text": "positive, negative Page 17 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the given statements is correct with reference to gas-liquid contactors\nfor mass transfer applications?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4287,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A tray tower is more suitable for foaming systems than a packed tower."
+        },
+        {
+          "id": "B",
+          "text": "Tray towers are preferred over packed towers for systems requiring frequent cleaning."
+        },
+        {
+          "id": "C",
+          "text": "For a given liquid flow rate, the gas flow rate in the loading region is greater than that in the flooding region."
+        },
+        {
+          "id": "D",
+          "text": "Flooding can never occur for counter-current contact."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an ammonia manufacturing facility, the necessary hydrogen is generated from\nmethane. The facility consists of the following process units -\nP: Methanator, Q: CO shift convertor, R: CO 2 stripper, S: Reformer, T: Ammonia\nconvertor\nThe correct order of these units, starting from methane feed is",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.459,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "S, Q, R, P, T"
+        },
+        {
+          "id": "B",
+          "text": "P, Q, R, S, T"
+        },
+        {
+          "id": "C",
+          "text": "S, P, Q, R, T"
+        },
+        {
+          "id": "D",
+          "text": "P, S, T, Q, R Page 18 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a linear homogeneous system of equations Ax = 0 , where A is an 𝑛 × 𝑛\nmatrix, x is an 𝑛 × 1 vector and 0 is an 𝑛 × 1 null vector. Let 𝑟 be the rank of A . For\na non-trivial solution to exist, which of the following conditions is/are satisfied?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4135,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Determinant of A = 0"
+        },
+        {
+          "id": "B",
+          "text": "𝑟 = 𝑛"
+        },
+        {
+          "id": "C",
+          "text": "𝑟 < 𝑛"
+        },
+        {
+          "id": "D",
+          "text": "Determinant of A ≠ 0"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If the Prandtl number Pr = 0.01 , which of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4439,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The momentum diffusivity is much larger than the thermal diffusivity."
+        },
+        {
+          "id": "B",
+          "text": "The thickness of the momentum boundary layer is much smaller than that of the thermal boundary layer."
+        },
+        {
+          "id": "C",
+          "text": "The thickness of the momentum boundary layer is much larger than that of the thermal boundary layer."
+        },
+        {
+          "id": "D",
+          "text": "The momentum diffusivity is much smaller than the thermal diffusivity. Page 19 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For the electrolytic cell in a chlor-alkali plant, which of the following statements\nis/are correct?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A membrane cell operates at a higher brine concentration than a diaphragm cell."
+        },
+        {
+          "id": "B",
+          "text": "Chlorine gas is produced at the cathode."
+        },
+        {
+          "id": "C",
+          "text": "Hydrogen gas is produced at the cathode."
+        },
+        {
+          "id": "D",
+          "text": "The caustic product stream exits the cathode compartment."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements with reference to the petroleum/petrochemical\nindustry is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Catalytic hydrocracking converts heavier hydrocarbons to lighter hydrocarbons."
+        },
+        {
+          "id": "B",
+          "text": "Catalytic reforming converts straight-chain hydrocarbons to aromatics."
+        },
+        {
+          "id": "C",
+          "text": "Cumene is manufactured by the catalytic alkylation of benzene with propylene."
+        },
+        {
+          "id": "D",
+          "text": "Vinyl acetate is manufactured by reacting methane with acetic acid over a palladium catalyst. Page 20 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a matrix A = [ −5 𝑎 ] , where 𝑎 is a constant. If the eigenvalues of A are\n−2 −2\n−1 and −6 , then the value of 𝑎 , rounded off to the nearest integer, is ____________",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0902,
+        "yEnd": 0.1809,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the reaction 𝑁 2 (𝑔) + 3𝐻 2 (𝑔) ⇌ 2𝑁𝐻 3 (𝑔) in a continuous flow reactor\nunder steady-state conditions. The component flow rates at the reactor inlet are\n𝐹 𝑁 0 2 = 100 mol s −1 , 𝐹 𝐻 0 2 = 300 mol s −1 , 𝐹 inert 0 = 1 mol s −1 . If the fractional\nconversion of 𝐻 2 is 0.60 , the outlet flow rate of 𝑁 2 , in mol s −1 , rounded off to the\nnearest integer, is _________",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2111,
+        "yEnd": 0.3414,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a binary mixture of components 𝐴 and 𝐵 at temperature 𝑇 and pressure 𝑃 .\nLet 𝑉̅ 𝐴 and 𝑉̅ 𝐵 be the partial molar volumes of 𝐴 and 𝐵 , respectively. At a certain\nmole fraction of 𝐴 , 𝑥 𝐴\n𝜕𝑉̅\n𝜕𝑉̅\n( 𝐴\n) = 22 cm 3 mol −1 and ( 𝐵 ) = −18 cm 3 mol −1\n𝜕𝑥 𝐴 𝜕𝑥\n𝑇,𝑃 𝐴 𝑇,𝑃\nThe value of 𝑥 𝐴 , rounded off to 2 decimal places, is ________",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3718,
+        "yEnd": 0.5718,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the steady, uni-directional, fully-developed, pressure-driven laminar flow\nof an incompressible Newtonian fluid through a circular pipe of inner radius 5.0 cm.\nThe magnitude of shear stress at the inner wall of the pipe is 0.1 N m −2 . At a radial\ndistance of 1.0 cm from the pipe axis, the magnitude of the shear stress, in N m −2 ,\nrounded off to 3 decimal places, is ______",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6008,
+        "yEnd": 0.7279,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The opposite faces of a metal slab of thickness 5 cm and thermal conductivity\n400 W m −1 ℃ −1 are maintained at 500 ℃ and 200 ℃ . The area of each face is\n0.02 m 2 . Assume that the heat transfer is steady and occurs only in the direction\nperpendicular to the faces. The magnitude of the heat transfer rate, in kW, rounded\noff to the nearest integer, is _______\nPage 21 of 38",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7584,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The capital cost of a distillation column is Rs. 90 lakhs. The cost is to be fully\ndepreciated (salvage value is zero) using the double-declining balance method over\n10 years. At the end of two years of continuous operation, the book-value of the\ncolumn, in lakhs of rupees, rounded off to 1 decimal place, is _______\nPage 22 of 38",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a steady, fully-developed, uni-directional laminar flow of an\nincompressible Newtonian fluid (viscosity 𝜇 ) between two infinitely long\nhorizontal plates separated by a distance 2𝐻 as shown in the figure. The flow is\ndriven by the combined action of a pressure gradient and the motion of the bottom\nplate at 𝑦 = −𝐻 in the negative 𝑥 direction. Given that ∆𝑃 = (𝑃 1 −𝑃 2 ) > 0 , where 𝑃\n𝐿 𝐿 1\nand 𝑃 2 are the pressures at two 𝑥 locations separated by a distance 𝐿 . The bottom\nplate has a velocity of magnitude 𝑉 with respect to the stationary top plate at\n𝑦 = 𝐻 . Which one of the following represents the 𝑥 -component of the fluid velocity\nvector?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∆𝑃 𝐻 2 𝑦 2 𝑉 𝑦 (1 − ) + − 1) ( 𝐿 2𝜇 𝐻 2 2 𝐻"
+        },
+        {
+          "id": "B",
+          "text": "∆𝑃 𝐻 2 𝑦 2 𝑉 𝑦 ( − 1) + ( − 1) 𝐿 2𝜇 𝐻 2 2 𝐻"
+        },
+        {
+          "id": "C",
+          "text": "∆𝑃 𝐻 2 𝑦 2 𝑉 𝑦 ( − 1) − ( − 1) 𝐿 2𝜇 𝐻 2 2 𝐻"
+        },
+        {
+          "id": "D",
+          "text": "∆𝑃 𝐻 2 𝑦 2 𝑉 𝑦 (1 − ) − ( − 1) 𝐿 2𝜇 𝐻 2 2 𝐻 Page 23 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The temperatures of two large parallel plates of equal emissivity are 900 K and\n300 K. A reflection radiation shield of low emissivity and negligible conductive\nresistance is placed parallelly between them. The steady-state temperature of the\nshield, in K, is",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4287,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "759"
+        },
+        {
+          "id": "B",
+          "text": "559"
+        },
+        {
+          "id": "C",
+          "text": "659"
+        },
+        {
+          "id": "D",
+          "text": "859"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Hot oil at 110 ℃ heats water from 30 ℃ to 70 ℃ in a counter-current double-pipe\nheat exchanger. The flow rates of water and oil are 50 kg min −1 and 100 kg min −1 ,\nrespectively and their specific heat capacities are 4.2 kJ kg −1 ℃ −1 and\n2.0 kJ kg −1 ℃ −1 , respectively. Assume the heat exchanger is at steady state. If the\noverall heat transfer coefficient is 200 W m −2 ℃ −1 , the heat transfer area in m 2 is",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.459,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "17.9"
+        },
+        {
+          "id": "B",
+          "text": "1.1"
+        },
+        {
+          "id": "C",
+          "text": "5.2"
+        },
+        {
+          "id": "D",
+          "text": "35.2 Page 24 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A solid slab of thickness 𝐻 1 is initially at a uniform temperature 𝑇 0 . At time 𝑡 = 0 ,\nthe temperature of the top surface at 𝑦 = 𝐻 1 is increased to 𝑇 1 , while the bottom\nsurface at 𝑦 = 0 is maintained at 𝑇 0 for 𝑡 ≥ 0 . Assume heat transfer occurs only in\nthe 𝑦 -direction, and all thermal properties of the slab are constant. The time required\nfor the temperature at 𝑦 = 𝐻 1 /2 to reach 99% of its final steady value is 𝜏 1 . If the\nthickness of the slab is doubled to 𝐻 2 = 2 𝐻 1 , and the time required for the\ntemperature at 𝑦 = 𝐻 2 /2 to reach 99% of its final steady value is 𝜏 2 , then 𝜏 2 ⁄ 𝜏 1 is",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "1 4"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1 2 Page 25 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A gas stream containing 95 mol% CO 2 and 5 mol% ethanol is to be scrubbed with\npure water in a counter-current, isothermal absorption column to remove ethanol.\nThe desired composition of ethanol in the exit gas stream is 0.5 mol%. The\nequilibrium mole fraction of ethanol in the gas phase, 𝑦 ∗ , is related to that in the\nliquid phase, 𝑥 , as 𝑦 ∗ = 2𝑥. Assume CO 2 is insoluble in water and neglect\nevaporation of water. If the water flow rate is twice the minimum, the mole fraction\nof ethanol in the spent water is",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4785,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.0225"
+        },
+        {
+          "id": "B",
+          "text": "0.0126"
+        },
+        {
+          "id": "C",
+          "text": "0.0428"
+        },
+        {
+          "id": "D",
+          "text": "0.0316"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Sulfur dioxide (SO 2 ) gas diffuses through a stagnant air-film of thickness 2 mm at\n1 bar and 30 ℃ . The diffusion coefficient of SO 2 in air is 1 × 10 −5 m 2 s −1 . The SO 2\npartial pressures at the opposite sides of the film are 0.15 bar and 0.05 bar. The\nuniversal gas constant is 8.314 J mol −1 K −1 . Assuming ideal gas behavior, the\nsteady-state flux of SO 2 in mol m −2 s −1 through the air-film is",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5089,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.077"
+        },
+        {
+          "id": "B",
+          "text": "0.022"
+        },
+        {
+          "id": "C",
+          "text": "0.085"
+        },
+        {
+          "id": "D",
+          "text": "0.057 Page 26 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A simple distillation column separates a binary mixture of 𝐴 and 𝐵 . The relative\nvolatility of 𝐴 with respect to 𝐵 is 2. The steady-state composition of 𝐴 in the vapour\nleaving the 1 st , 2 nd and 3 rd trays in the rectifying section are 94, 90 and 85 mol%,\nrespectively. For ideal trays and constant molal overflow, the reflux-to-distillate\nratio is",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4457,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.9"
+        },
+        {
+          "id": "B",
+          "text": "2.7"
+        },
+        {
+          "id": "C",
+          "text": "1.2"
+        },
+        {
+          "id": "D",
+          "text": "1.1"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Alumina particles with an initial moisture content of 5 kg per kg dry solid are dried\nin a batch dryer. For the first two hours, the measured drying rate is constant at\n2 kg m −2 h −1 . Thereafter, in the falling-rate period, the rate decreases linearly with\nthe moisture content. The equilibrium moisture content is 0.05 kg per kg dry solid\nand the drying area of the particles is 0.5 m 2 per kg dry solid . The total drying\ntime, in h, to reduce the moisture content to half its initial value is",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4761,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4.13"
+        },
+        {
+          "id": "B",
+          "text": "2.55"
+        },
+        {
+          "id": "C",
+          "text": "3.22"
+        },
+        {
+          "id": "D",
+          "text": "5.13 Page 27 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A first-order heterogenous reaction 𝐴 → 𝐵 is carried out using a porous spherical\ncatalyst. Assume isothermal conditions, and that intraphase diffusion controls the\nreaction rate. At a bulk 𝐴 concentration of 0.3 mol L −1 , t he observed reaction rate\nin a 3 mm diameter catalyst particle is 0.2 mol s −1 L −1 catalyst volume. At a bulk\n𝐴 concentration of 0.1 mol L −1 , the observed reaction rate, in mol s −1 L −1 catalyst\nvolume, in a 6 mm diameter catalyst particle, is",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4631,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.011"
+        },
+        {
+          "id": "B",
+          "text": "0.033"
+        },
+        {
+          "id": "C",
+          "text": "0.022"
+        },
+        {
+          "id": "D",
+          "text": "0.005"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A first-order liquid phase reaction 𝐴 → 𝐵 is carried out in two isothermal plug\nflow reactors (PFRs) of volume 1 m 3 each, connected in series. The feed flow rate\nand concentration of 𝐴 to the first reactor are 10 m 3 h −1 and 1 kmol m −3 ,\nrespectively. At steady-state, the concentration of 𝐴 at the exit of the second reactor\nis 0.2 kmol m −3 . If the two PFRs are replaced by two equal-volume continuously\nstirred tank reactors (CSTRs) to achieve the same overall steady-state conversion,\nthe volume of each CSTR, in m 3 , is",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4935,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.54"
+        },
+        {
+          "id": "B",
+          "text": "3.84"
+        },
+        {
+          "id": "C",
+          "text": "7.28"
+        },
+        {
+          "id": "D",
+          "text": "1.98 Page 28 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The residence time distribution, 𝐸 , for a non-ideal flow reactor is given in the figure.\nA first-order liquid phase reaction with a rate constant 0.2 min −1 is carried out in\nthe reactor. For an inlet reactant concentration of 2 mol L −1 , the reactant\nconcentration (in mol L −1 ) in the exit stream is",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.905"
+        },
+        {
+          "id": "B",
+          "text": "0.452"
+        },
+        {
+          "id": "C",
+          "text": "1.902"
+        },
+        {
+          "id": "D",
+          "text": "0.502 Page 29 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑟 and 𝜃 be the polar coordinates defined by 𝑥 = 𝑟 𝑐𝑜𝑠 𝜃 and 𝑦 = 𝑟 𝑠𝑖𝑛 𝜃 .\nThe area of the cardioid 𝑟 = 𝑎 (1 − 𝑐𝑜𝑠 𝜃), 0 ≤ 𝜃 ≤ 2𝜋, is",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3𝜋𝑎 2 2"
+        },
+        {
+          "id": "B",
+          "text": "2𝜋𝑎 2 3"
+        },
+        {
+          "id": "C",
+          "text": "3𝜋𝑎 2"
+        },
+        {
+          "id": "D",
+          "text": "2𝜋𝑎 2 Page 30 of 38"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For purchasing a batch reactor, three alternatives P, Q and R have emerged, as\nsummarized in the table. For a compound interest rate of 10% per annum, choose\nthe correct option that arranges the alternatives, in order, from the least expensive\nto the most expensive.\nP Q R\nInstalled Cost 15 25 35\n(lakh rupees)\nEquipment Life 3 5 7\n(years)\nMaintenance Cost 4 3 2\n(lakh rupees per year)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.6218,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P, Q, R"
+        },
+        {
+          "id": "B",
+          "text": "R, P, Q"
+        },
+        {
+          "id": "C",
+          "text": "R, Q, P"
+        },
+        {
+          "id": "D",
+          "text": "Q, R, P"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Newton-Raphson method is used to solve 𝑓(𝑥) = 0 , where 𝑓(𝑥) = 𝑒 𝑥 − 5𝑥.\nIf the initial guess 𝑥 (0) = 1.0 , the value of the next iterate, 𝑥 (1) , rounded off to 2\ndecimal places, is ______",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6517,
+        "yEnd": 0.7618,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the line integral ∫ 𝑭(𝒓) ⋅ 𝑑𝒓 , with 𝑭(𝒓) = 𝑥 𝒊̂ + 𝑦 𝒋̂ + 𝑧 𝒌̂ , where 𝒊̂ , 𝒋̂ and\n𝐶\n𝒌̂ are unit vectors in the (𝑥, 𝑦, 𝑧) Cartesian coordinate system. The path C is given\nby 𝒓(𝑡) = cos(𝑡) 𝒊̂ + sin(𝑡) 𝒋̂ + 𝑡 𝒌̂ , where 0 ≤ 𝑡 ≤ 𝜋 . The value of the integral,\nrounded off to 2 decimal places, is _________\nPage 32 of 38",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7921,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the ordinary differential equation 𝑥 2 𝑑 2 𝑦 𝑑𝑦 − 3𝑦 = 0\n− 𝑥 , with the\n𝑑𝑥 2\n𝑑𝑥\nboundary conditions 𝑦(𝑥 = 1) = 2 and 𝑦(𝑥 = 2) = 17 2 ⁄ . The solution 𝑦(𝑥) at\n𝑥 = 3 2 ⁄ , rounded off to 2 decimal places, is ___________",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0911,
+        "yEnd": 0.1951,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the function 𝑓(𝑥, 𝑦, 𝑧) = 𝑥 4 + 2 𝑦 3 + 𝑧 2 . The directional derivative of the\nfunction at the point 𝑃 (−1, 1, −1) along (𝒊̂ + 𝒋̂) , where 𝒊̂ and 𝒋̂ are unit vectors in\nthe x and y directions, respectively, rounded off to 2 decimal places, is _______",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2251,
+        "yEnd": 0.2973,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the process in the figure for manufacturing B . The feed to the process is\n90 mol% 𝐴 and a close-boiling inert component I. At a particular steady-state:\n• 𝐵 product rate is 100 kmol h −1\n• Single-pass conversion of A in the reactor is 50%\n• Recycle-to-purge stream flow ratio is 10\nThe flow rate of A in the purge stream in kmol h −1 , rounded off to 1 decimal place,\nis _____\nPage 33 of 38",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3049,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Methane combusts with air in a furnace as 𝐶𝐻 4 + 2𝑂 2 → 𝐶𝑂 2 + 2𝐻 2 𝑂 . The heat\nof reaction 𝛥𝐻 𝑟𝑥𝑛 = −880 kJ per mol 𝐶𝐻 4 and is assumed to be constant. The\nfurnace is well-insulated and no other side reactions occur. All components behave\nas ideal gases with a constant molar heat capacity of 44 J mol −1 ℃ −1 . Air may be\nconsidered as 20 mol% 𝑂 2 and 80 mol% 𝑁 2 . The air-fuel mixture enters the furnace\nat 50 °C. The methane conversion 𝑋 varies with the air-to-methane mole ratio, 𝑟 , as\n𝑋 = 1 − 0.1 𝑒 −2(𝑟−𝑟 𝑠 ) with 0.9 𝑟 𝑠 ≤ 𝑟 ≤ 1.1 𝑟 𝑠\nwhere 𝑟 𝑠 is the stoichiometric air-to-methane mole ratio. For 𝑟 = 1.05 𝑟 𝑠 , the exit\nflue gas temperature in ℃ , rounded off to 1 decimal place, is ______",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3156,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An isolated system consists of two perfectly sealed cuboidal compartments 𝐴 and\n𝐵 separated by a movable rigid wall of cross-sectional area 0.1 m 2 as shown in the\nfigure. Initially, the movable wall is held in place by latches 𝐿 1 and 𝐿 2 such that the\nvolume of compartment 𝐴 is 0.1 m 3 . Compartment 𝐴 contains a monoatomic ideal\ngas at 5 bar and 400 K. Compartment 𝐵 is perfectly evacuated and contains a\nmassless Hookean spring of force constant 0.3 N m −1 at its equilibrium length\n(stored elastic energy is zero). The latches 𝐿 1 and 𝐿 2 are released, the wall moves\nto the right by 0.2 m, where it is held at the new position by latches 𝐿 3 and 𝐿 4 .\nAssume all the walls and latches are massless. The final equilibrium temperature, in\nK , of the gas in compartment 𝐴 , rounded off to 1 decimal place, is _________\nPage 34 of 38",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.346,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Ethylene obeys the truncated virial equation-of-state\n𝑃𝑉 𝐵𝑃\n= 1 +\n𝑅𝑇 𝑅𝑇\nwhere P is the pressure, V is the molar volume, T is the absolute temperature and B\nis the second virial coefficient. The universal gas constant\n𝑅 = 83.14 bar cm 3 mol −1 K −1 . At 340 K, the slope of the compressibility factor\nvs. pressure curve is −3.538 × 10 −3 bar −1 . Let 𝐺 𝑅 denote the molar residual Gibbs\n𝑅\nfree energy. At these conditions, the value of ( 𝜕𝐺\n) , in cm 3 mol −1 , rounded off\n𝜕𝑃 𝑇\nto 1 decimal place, is ___________",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3563,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A metallic spherical particle of density 7001 kg m −3 and diameter 1 mm is settling\nsteadily due to gravity in a stagnant gas of density 1 kg m −3 and viscosity\n10 −5 kg m −1 s −1 . Take 𝑔 = 9.8 m s −2 . Assume that the settling occurs in the\nregime where the drag coefficient 𝐶 𝐷 is independent of the Reynolds number, and\nequals 0.44 . The terminal settling velocity of the particle, in m s −1 , rounded off to\n2 decimal places, is ____\nPage 35 of 38",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4017,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Water of density 1000 kg m −3 is pumped at a volumetric flow rate of\n3.14 × 10 −2 m 3 s −1 , through a pipe of inner diameter 10 cm and length 100 m, from\na large Reservoir 1 to another large Reservoir 2 at a height 50 m above Reservoir 1,\nas shown in the figure. The flow in the pipe is in the turbulent regime with a Darcy\nfriction factor 𝑓 = 0.06 , and a kinetic energy correction factor 𝛼 = 1 . Take 𝑔 =\n9.8 m s −2 . If all minor losses are negligible, and the pump efficiency is 100%, the\npump power, in kW, rounded off to 2 decimal places, is ______",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.3634,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A Venturi meter with a throat diameter 𝑑 = 2 cm measures the flow rate in a pipe of\ndiameter 𝐷 = 6 cm, as shown in the figure. A U-tube manometer is connected to\nmeasure the pressure drop. Assume the discharge coefficient is independent of the\nReynolds number and geometric ratios. If the volumetric flow rate through the pipe\nis doubled 𝑄 2 = 2𝑄 1 , the corresponding ratio of the manometer readings ∆ℎ 2 ⁄ ∆ℎ 1 ,\nrounded off to the nearest integer, is _______\nPage 36 of 38",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5051,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Heat is available at a rate of 2 kW from a thermal reservoir at 400 K . A two-stage\nprocess harnesses this heat to produce power. Stages 1 and 2 reject heat at 360 K\nand 300 K , respectively. Stage 2 is driven by the heat rejected by Stage 1. If the\noverall process efficiency is 50% of the corresponding Carnot efficiency, the power\ndelivered by the process, in kW , rounded off to 2 decimal places, is ______",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3261,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A chemostat with cell recycle is shown in the figure. The feed flow rate and culture\nvolume are 𝐹 = 75 L h −1 and 𝑉 = 200 L , respectively. The glucose concentration in\nthe feed C S0 = 15 g L −1 . Assume Monod kinetics with specific cell growth rate\n𝜇 𝑔 = 1 𝑑C C = 𝜇 𝑚 C S , where 𝜇 = 0.25 h −1 and 𝐾 = 1 g L −1 . Assume\nC C 𝑑𝑡 𝐾 𝑆 +C S 𝑚 𝑠\nmaintenance and death rates to be zero, input feed to be sterile ( C C0 = 0 ) and steady-\nstate operation. The glucose concentration in the recycle stream, C S1 , in g L −1 ,\nrounded off to 1 decimal place, is _________\nPage 37 of 38",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4637,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the surge drum in the figure. Initially the system is at steady-state with a\nhold-up 𝑉̅ = 5 m 3 , which is 50% of full tank capacity, 𝑉 𝑓𝑢𝑙𝑙 , and volumetric flow\nrates 𝐹̅ 𝑖𝑛 = 𝐹̅ 𝑜𝑢𝑡 = 1 m 3 h −1 . The high hold-up alarm limit 𝑉 ℎ𝑖𝑔ℎ = 0.8 𝑉 𝑓𝑢𝑙𝑙 while\nthe low hold-up alarm limit 𝑉 𝑙𝑜𝑤 = 0.2 𝑉 𝑓𝑢𝑙𝑙 . A proportional (P-only) controller\nmanipulates the outflow to regulate the hold-up 𝑉 as 𝐹 𝑜𝑢𝑡 = 𝐾 𝑐 (𝑉 − 𝑉̅) + 𝐹̅ 𝑜𝑢𝑡 . At\n𝑡 = 0 , 𝐹 𝑖𝑛 increases as a step from 1 m 3 h −1 to 2 m 3 h −1 . Assume linear control\nvalves and instantaneous valve dynamics. Let 𝐾 𝑐 𝑚𝑖𝑛 be the minimum controller gain\nthat ensures 𝑉 never exceeds 𝑉 ℎ𝑖𝑔ℎ . The value of 𝐾 𝑐 𝑚𝑖𝑛 , in ℎ −1 , rounded off to 2\ndecimal places, is _________",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4414,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A PD controller with transfer function 𝐺 𝑐 is used to stabilize an open-loop unstable\nprocess with transfer function 𝐺 𝑝 , where\n𝜏 𝑠 + 1 1\n𝐺 𝑐 = 𝐾 𝑐 𝜏 𝐷 , 𝐺 𝑝 =\n( 20 𝐷 ) 𝑠 + 1 (𝑠 − 1)(10𝑠 + 1)\nand time is in minutes. From the necessary conditions for closed-loop stability, the\nmaximum feasible value of 𝜏 𝐷 , in minutes, rounded off to 1 decimal place, is\n____________",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6184,
+        "yEnd": 0.79,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ch-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a tray-column of diameter 120 cm. Each downcomer has a cross-sectional\narea of 575 cm 2 . For a tray, the percentage column cross-sectional area not available\nfor vapour flow due to the downcomers, rounded off to 1 decimal place, is\n_____________\nPage 38 of 38",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8047,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::CH",
+    "contentHash": "0901fbc07586274ac8d2d2fc60d386923f183b2c4392aab16db778120795565a",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CH24S3.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:31.597Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

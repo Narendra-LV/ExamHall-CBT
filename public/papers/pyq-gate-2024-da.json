@@ -1,0 +1,2408 @@
+{
+  "id": "pyq-gate-2024-da",
+  "title": "GATE 2024 — DA",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565672128,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-da-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[sick → infirm → moribund] is analogous to [silly → _______ → daft].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1489,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "frown"
+        },
+        {
+          "id": "B",
+          "text": "fawn"
+        },
+        {
+          "id": "C",
+          "text": "vein"
+        },
+        {
+          "id": "D",
+          "text": "vain Page 1 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The 15 parts of the given figure are to be painted such that no two adjacent parts\nwith shared boundaries (excluding corners) have the same color. The minimum\nnumber of colors required is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 2 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "How many 4-digit positive integers divisible by 3 can be formed using only the\ndigits {1, 3, 4, 6, 7} , such that no digit appears more than once in a number?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.3966,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The sum of the following infinite series is\n1 1 1 1 1 1 1\n2 + + + + + + + + ⋯\n2 3 4 8 9 16 27",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4269,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11/3"
+        },
+        {
+          "id": "B",
+          "text": "7/2"
+        },
+        {
+          "id": "C",
+          "text": "13/4"
+        },
+        {
+          "id": "D",
+          "text": "9/2 Page 3 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an election, the share of valid votes received by the four candidates A, B, C, and\nD is represented by the pie chart shown. The total number of votes cast in the\nelection were 1,15,000, out of which 5,000 were invalid.\nShare of valid votes\nD\n15%\nA\nC 40%\n20%\nB\n25%\nBased on the data provided, the total number of valid votes received by the\ncandidates B and C is",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "45,000"
+        },
+        {
+          "id": "B",
+          "text": "49,500"
+        },
+        {
+          "id": "C",
+          "text": "51,750"
+        },
+        {
+          "id": "D",
+          "text": "54,000 Page 4 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Thousands of years ago, some people began dairy farming. This coincided with a\nnumber of mutations in a particular gene that resulted in these people developing\nthe ability to digest dairy milk.\nBased on the given passage, which of the following can be inferred?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4706,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All human beings can digest dairy milk."
+        },
+        {
+          "id": "B",
+          "text": "No human being can digest dairy milk."
+        },
+        {
+          "id": "C",
+          "text": "Digestion of dairy milk is essential for human beings."
+        },
+        {
+          "id": "D",
+          "text": "In human beings, digestion of dairy milk resulted from a mutated gene."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The probability of a boy or a girl being born is 1/2. For a family having only\nthree children, what is the probability of having two girls and one boy?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5009,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3/8"
+        },
+        {
+          "id": "B",
+          "text": "1/8"
+        },
+        {
+          "id": "C",
+          "text": "1/4"
+        },
+        {
+          "id": "D",
+          "text": "1/2 Page 5 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Person 1 and Person 2 invest in three mutual funds A, B, and C. The amounts they\ninvest in each of these mutual funds are given in the table.\nMutual fund A Mutual fund B Mutual fund C\nPerson 1 ₹10,000 ₹20,000 ₹20,000\nPerson 2 ₹20,000 ₹15,000 ₹15,000\nAt the end of one year, the total amount that Person 1 gets is ₹500 more than\nPerson 2. The annual rate of return for the mutual funds B and C is 15% each. What\nis the annual rate of return for the mutual fund A?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7.5%"
+        },
+        {
+          "id": "B",
+          "text": "10%"
+        },
+        {
+          "id": "C",
+          "text": "15%"
+        },
+        {
+          "id": "D",
+          "text": "20% Page 6 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three different views of a dice are shown in the figure below.\nThe piece of paper that can be folded to make this dice is\n(A)\n(B)\n(C)\n(D)\nPage 7 of 41",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Visualize two identical right circular cones such that one is inverted over the other\nand they share a common circular base. If a cutting plane passes through the vertices\nof the assembled cones, what shape does the outer boundary of the\nresulting cross-section make?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A rhombus"
+        },
+        {
+          "id": "B",
+          "text": "A triangle"
+        },
+        {
+          "id": "C",
+          "text": "An ellipse"
+        },
+        {
+          "id": "D",
+          "text": "A hexagon Page 8 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following statements:\n(i) The mean and variance of a Poisson random variable are equal.\n(ii) For a standard normal random variable, the mean is zero and the\nvariance is one.\nWhich ONE of the following options is correct ?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1471,
+        "yEnd": 0.475,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (i) and (ii) are true"
+        },
+        {
+          "id": "B",
+          "text": "(i) is true and (ii) is false"
+        },
+        {
+          "id": "C",
+          "text": "(ii) is true and (i) is false"
+        },
+        {
+          "id": "D",
+          "text": "Both (i) and (ii) are false"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three fair coins are tossed independently. T is the event that two or more tosses\nresult in heads. S is the event that two or more tosses result in tails.\nWhat is the probability of the event 𝑇 ∩ 𝑆 ?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4964,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "0.5"
+        },
+        {
+          "id": "C",
+          "text": "0.25"
+        },
+        {
+          "id": "D",
+          "text": "1 Page 9 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the matrix 𝑴 = [ 2 −1 ] .\n3 1\nWhich ONE of the following statements is TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.09,
+        "yEnd": 0.3966,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The eigenvalues of 𝑴 are non-negative and real."
+        },
+        {
+          "id": "B",
+          "text": "The eigenvalues of 𝑴 are complex conjugate pairs."
+        },
+        {
+          "id": "C",
+          "text": "One eigenvalue of 𝑴 is positive and real, and another eigenvalue of 𝑴 is zero."
+        },
+        {
+          "id": "D",
+          "text": "One eigenvalue of 𝑴 is non-negative and real, and another eigenvalue of 𝑴 is negative and real."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider performing depth-first search (DFS) on an undirected and unweighted\ngraph G starting at vertex 𝑠 . For any vertex 𝑢 in G, 𝑑[𝑢] is the length of the shortest\npath from 𝑠 to 𝑢 . Let (𝑢, 𝑣) be an edge in G such that 𝑑[𝑢] < 𝑑[𝑣] . If the edge\n(𝑢, 𝑣) is explored first in the direction from 𝑢 to 𝑣 during the above DFS, then (𝑢, 𝑣)\nbecomes a ______ edge.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.418,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tree"
+        },
+        {
+          "id": "B",
+          "text": "cross"
+        },
+        {
+          "id": "C",
+          "text": "back"
+        },
+        {
+          "id": "D",
+          "text": "gray Page 10 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For any twice differentiable function 𝑓: ℝ → ℝ , if at some 𝑥 ∗ ∈ ℝ, 𝑓 ′ (𝑥 ∗ ) = 0\nand 𝑓 ′′ (𝑥 ∗ ) > 0 , then the function 𝑓 necessarily has a ______ at 𝑥 = 𝑥 ∗ .\nNote : ℝ denotes the set of real numbers.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.09,
+        "yEnd": 0.3975,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "local minimum"
+        },
+        {
+          "id": "B",
+          "text": "global minimum"
+        },
+        {
+          "id": "C",
+          "text": "local maximum"
+        },
+        {
+          "id": "D",
+          "text": "global maximum"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the items in Column 1 with the items in Column 2 in the following table:\nColumn 1 Column 2\n(p) First In First Out (i) Stacks\n(q) Lookup Operation (ii) Queues\n(r) Last In First Out (iii) Hash Tables",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4189,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(p) − (ii), (q) − (iii), (r) − (i)"
+        },
+        {
+          "id": "B",
+          "text": "(p) − (ii), (q) − (i), (r) − (iii)"
+        },
+        {
+          "id": "C",
+          "text": "(p) − (i), (q) − (ii), (r) − (iii)"
+        },
+        {
+          "id": "D",
+          "text": "(p) − (i), (q) − (iii), (r) − (ii) Page 11 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the dataset with six datapoints: {(𝒙 𝟏 , 𝒚 𝟏 ), (𝒙 𝟐 , 𝒚 𝟐 ), … , (𝒙 𝟔 , 𝒚 𝟔 )},\nwhere 𝒙 1 0 0 −1 2 −2\n𝟏 = [ 0 ] , 𝒙 𝟐 = [ 1 ] , 𝒙 𝟑 = [ −1 ] , 𝒙 𝟒 = [ 0 ] , 𝒙 𝟓 = [ 2 ] , 𝒙 𝟔 = [ −2 ]\nand the labels are given by 𝒚 𝟏 = 𝒚 𝟐 = 𝒚 𝟓 = 1, and 𝒚 𝟑 = 𝒚 𝟒 = 𝒚 𝟔 = −1. A hard\nmargin linear support vector machine is trained on the above dataset.\nWhich ONE of the following sets is a possible set of support vectors?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.09,
+        "yEnd": 0.443,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "{𝒙 𝟏 , 𝒙 𝟐 , 𝒙 𝟓 }"
+        },
+        {
+          "id": "B",
+          "text": "{𝒙 𝟑 , 𝒙 𝟒 , 𝒙 𝟓 }"
+        },
+        {
+          "id": "C",
+          "text": "{𝒙 𝟒 , 𝒙 𝟓 }"
+        },
+        {
+          "id": "D",
+          "text": "{𝒙 𝟏 , 𝒙 𝟐 , 𝒙 𝟑 , 𝒙 𝟒 }"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the items in Column 1 with the items in Column 2 in the following table:\nColumn 1 Column 2\n(p) Principal Component Analysis (i) Discriminative Model\n(q) Naïve Bayes Classification (ii) Dimensionality Reduction\n(r) Logistic Regression (iii) Generative Model",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4626,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(p) − (iii), (q) − (i), (r) − (ii)"
+        },
+        {
+          "id": "B",
+          "text": "(p) − (ii), (q) − (i), (r) − (iii)"
+        },
+        {
+          "id": "C",
+          "text": "(p) − (ii), (q) − (iii), (r) − (i)"
+        },
+        {
+          "id": "D",
+          "text": "(p) − (iii), (q) − (ii), (r) − (i) Page 12 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Euclidean distance based 𝑘 -means clustering algorithm was run on a dataset of 100\npoints with 𝑘 = 3 . If the points [ 1 ] and [ −1 ] are both part of cluster 3, then which\n1 1\nONE of the following points is necessarily also part of cluster 3?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4746,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[ 0 ] 0"
+        },
+        {
+          "id": "B",
+          "text": "[ 0 ] 2"
+        },
+        {
+          "id": "C",
+          "text": "[ 2 ] 0"
+        },
+        {
+          "id": "D",
+          "text": "[ 0 ] 1"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given a dataset with 𝐾 binary-valued attributes (where 𝐾 > 2 ) for a two-class\nclassification task, the number of parameters to be estimated for learning a naïve\nBayes classifier is",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4947,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 𝐾 + 1"
+        },
+        {
+          "id": "B",
+          "text": "2𝐾 + 1"
+        },
+        {
+          "id": "C",
+          "text": "2 𝐾+1 + 1"
+        },
+        {
+          "id": "D",
+          "text": "𝐾 2 + 1 Page 13 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider performing uniform hashing on an open address hash table with load\nfactor 𝛼 = 𝑛 < 1 , where 𝑛 elements are stored in the table with 𝑚 slots. The\n𝑚\nexpected number of probes in an unsuccessful search is at most 1 .\n1−𝛼\nInserting an element in this hash table requires at most ______ probes, on average.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.4782,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 ln ( ) 1 − 𝛼"
+        },
+        {
+          "id": "B",
+          "text": "1 1 − 𝛼"
+        },
+        {
+          "id": "C",
+          "text": "1 + 𝛼 2"
+        },
+        {
+          "id": "D",
+          "text": "1 1 + 𝛼"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For any binary classification dataset, let 𝑆 𝐵 ∈ ℝ 𝑑×𝑑 and 𝑆 𝑊 ∈ ℝ 𝑑×𝑑 be the\nbetween-class and within-class scatter (covariance) matrices, respectively. The\nFisher linear discriminant is defined by 𝑢 ∗ ∈ ℝ 𝑑 , that maximizes\n𝑢 𝑇 𝑆 𝑢\n𝐽(𝑢) = 𝐵\n𝑢 𝑇 𝑆 𝑊 𝑢\nIf 𝜆 = 𝐽(𝑢 ∗ ), 𝑆 𝑊 is non-singular and 𝑆 𝐵 ≠ 0 , then (𝑢 ∗ , 𝜆) must satisfy which ONE\nof the following equations?\nNote : ℝ denotes the set of real numbers.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4982,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑆 𝑊 −1 𝑆 𝐵 𝑢 ∗ = 𝜆𝑢 ∗"
+        },
+        {
+          "id": "B",
+          "text": "𝑆 𝑊 𝑢 ∗ = 𝜆𝑆 𝐵 𝑢 ∗"
+        },
+        {
+          "id": "C",
+          "text": "𝑆 𝐵 𝑆 𝑊 𝑢 ∗ = 𝜆𝑢 ∗"
+        },
+        {
+          "id": "D",
+          "text": "𝑢 ∗𝑇 𝑢 ∗ = 𝜆 2 Page 14 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let ℎ 1 and ℎ 2 be two admissible heuristics used in 𝐴 ∗ search.\nWhich ONE of the following expressions is always an admissible heuristic?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.3984,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ℎ 1 + ℎ 2"
+        },
+        {
+          "id": "B",
+          "text": "ℎ 1 × ℎ 2"
+        },
+        {
+          "id": "C",
+          "text": "ℎ 1 /ℎ 2 , ( ℎ 2 ≠ 0 )"
+        },
+        {
+          "id": "D",
+          "text": "|ℎ 1 − ℎ 2 |"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider five random variables 𝑈, 𝑉, 𝑊, 𝑋, and 𝑌 whose joint distribution\nsatisfies:\n𝑃(𝑈, 𝑉, 𝑊, 𝑋, 𝑌) = 𝑃(𝑈)𝑃(𝑉)𝑃(𝑊|𝑈, 𝑉)𝑃(𝑋|𝑊)𝑃(𝑌|𝑊)\nWhich ONE of the following statements is FALSE ?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.418,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑌 is conditionally independent of 𝑉 given 𝑊"
+        },
+        {
+          "id": "B",
+          "text": "𝑋 is conditionally independent of 𝑈 given 𝑊"
+        },
+        {
+          "id": "C",
+          "text": "𝑈 and 𝑉 are conditionally independent given 𝑊"
+        },
+        {
+          "id": "D",
+          "text": "𝑌 and 𝑋 are conditionally independent given 𝑊 Page 15 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following statement:\nIn adversarial search, 𝛼– 𝛽 pruning can be applied to game trees of any depth where\n𝛼 is the (m) value choice we have formed so far at any choice point along the\npath for the MAX player and 𝛽 is the (n) value choice we have formed so far\nat any choice point along the path for the MIN player.\nWhich ONE of the following choices of (m) and (n) makes the above statement\nvalid?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.467,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(m) = highest, (n) = highest"
+        },
+        {
+          "id": "B",
+          "text": "(m) = lowest, (n) = highest"
+        },
+        {
+          "id": "C",
+          "text": "(m) = highest, (n) = lowest"
+        },
+        {
+          "id": "D",
+          "text": "(m) = lowest, (n) = lowest"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a database that includes the following relations:\nDefender( name , rating , side , goals )\nForward( name , rating , assists , goals )\nTeam( name , club , price )\nWhich ONE of the following relational algebra expressions checks that every name\noccurring in Team appears in either Defender or Forward, where 𝜙 denotes the\nempty set?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4884,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Π 𝑛𝑎𝑚𝑒 (Team) ∖ (Π 𝑛𝑎𝑚𝑒 (Defender) ∩ Π 𝑛𝑎𝑚𝑒 (Forward)) = 𝜙"
+        },
+        {
+          "id": "B",
+          "text": "(Π 𝑛𝑎𝑚𝑒 (Defender) ∩ Π 𝑛𝑎𝑚𝑒 (Forward)) ∖ Π 𝑛𝑎𝑚𝑒 (Team) = 𝜙"
+        },
+        {
+          "id": "C",
+          "text": "Π 𝑛𝑎𝑚𝑒 (Team) ∖ (Π 𝑛𝑎𝑚𝑒 (Defender) ∪ Π 𝑛𝑎𝑚𝑒 (Forward)) = 𝜙"
+        },
+        {
+          "id": "D",
+          "text": "(Π 𝑛𝑎𝑚𝑒 (Defender) ∪ Π 𝑛𝑎𝑚𝑒 (Forward)) ∖ Π 𝑛𝑎𝑚𝑒 (Team) = 𝜙 Page 16 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let the minimum, maximum, mean and standard deviation values for the attribute\nincome of data scientists be ₹46000, ₹170000, ₹96000, and ₹21000, respective ly.\nThe z -score normalized income value of ₹106000 is closest to which ONE of the\nfollowing options?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4603,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.217"
+        },
+        {
+          "id": "B",
+          "text": "0.476"
+        },
+        {
+          "id": "C",
+          "text": "0.623"
+        },
+        {
+          "id": "D",
+          "text": "2.304"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following tree traversals on a full binary tree:\n(i) Preorder\n(ii) Inorder\n(iii) Postorder\nWhich of the following traversal options is/are sufficient to uniquely reconstruct\nthe full binary tree?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5089,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) and (ii)"
+        },
+        {
+          "id": "B",
+          "text": "(ii) and (iii)"
+        },
+        {
+          "id": "C",
+          "text": "(i) and (iii)"
+        },
+        {
+          "id": "D",
+          "text": "(ii) only Page 17 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑥 and 𝑦 be two propositions. Which of the following statements is a tautology\n/ are tautologies ?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4073,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(¬𝑥 ∧ 𝑦 ) ⟹ (𝑦 ⟹ 𝑥)"
+        },
+        {
+          "id": "B",
+          "text": "(𝑥 ∧ ¬𝑦 ) ⟹ (¬𝑥 ⟹ 𝑦)"
+        },
+        {
+          "id": "C",
+          "text": "(¬𝑥 ∧ 𝑦 ) ⟹ (¬𝑥 ⟹ 𝑦)"
+        },
+        {
+          "id": "D",
+          "text": "(𝑥 ∧ ¬𝑦 ) ⟹ (𝑦 ⟹ 𝑥)"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider sorting the following array of integers in ascending order using an in-place\nQuicksort algorithm that uses the last element as the pivot.\n60 70 80 90 100\nThe minimum number of swaps performed during this Quicksort is ______.\nPage 18 of 41",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4287,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following two tables named Raider and Team in a relational database\nmaintained by a Kabaddi league. The attribute ID in table Team references the\nprimary key of the Raider table, ID .\nRaider\nID Name Raids RaidPoints\n1 Arjun 200 250\n2 Ankush 190 219\n3 Sunil 150 200\n4 Reza 150 190\n5 Pratham 175 220\n6 Gopal 193 215\nTeam\nCity ID BidPoints\nJaipur 2 200\nPatna 3 195\nHyderabad 5 175\nJaipur 1 250\nPatna 4 200\nJaipur 6 200\nThe SQL query described below is executed on this database:\nSELECT *\nFROM Raider, Team\nWHERE Raider.ID=Team.ID AND City=“Jaipur” AND\nRaidPoints > 200;\nThe number of rows returned by this query is ______.\nPage 19 of 41",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The fundamental operations in a double-ended queue D are:\ninsertFirst(e) – Insert a new element e at the beginning of D.\ninsertLast(e) – Insert a new element e at the end of D.\nremoveFirst() – Remove and return the first element of D.\nremoveLast() – Remove and return the last element of D.\nIn an empty double-ended queue, the following operations are performed:\ninsertFirst(10)\ninsertLast(32)\na ← removeFirst()\ninsertLast(28)\ninsertLast(17)\na ← removeFirst()\na ← removeLast()\nThe value of a is ______.",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5954,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑓: ℝ → ℝ be the function 𝑓(𝑥) = 1\n.\n1+𝑒 −𝑥\nThe value of the derivative of 𝑓 at 𝑥 where 𝑓(𝑥) = 0.4 is ______\n(rounded off to two decimal places).\nNote : ℝ denotes the set of real numbers.\nPage 20 of 41",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6569,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The sample average of 50 data points is 40. The updated sample average after\nincluding a new data point taking the value of 142 is ______.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.1742,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "1 2 3\nConsider the 3 × 3 matrix 𝑴 = [ 3 1 3 ] .\n4 3 6\nThe determinant of ( 𝑴 𝟐 + 12𝑴 ) is ______.\nQ.36\nA fair six-sided die (with faces numbered 1, 2, 3, 4, 5, 6) is repeatedly thrown\nindependently.\nWhat is the expected number of times the die is thrown until two consecutive throws\nof even numbers are seen?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2104,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8 Page 21 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑓: ℝ → ℝ be a function. Note : ℝ denotes the set of real numbers.\n−𝑥, if 𝑥 < −2\n𝑓(𝑥) = { 𝑎𝑥 2 + 𝑏𝑥 + 𝑐, if 𝑥 ∈ [−2, 2]\n𝑥, if 𝑥 > 2\nWhich ONE of the following choices gives the values of 𝑎, 𝑏, 𝑐 that make the\nfunction 𝑓 continuous and differentiable?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 𝑎 = , 𝑏 = 0, 𝑐 = 1 4"
+        },
+        {
+          "id": "B",
+          "text": "1 𝑎 = , 𝑏 = 0, 𝑐 = 0 2"
+        },
+        {
+          "id": "C",
+          "text": "𝑎 = 0, 𝑏 = 0, 𝑐 = 0"
+        },
+        {
+          "id": "D",
+          "text": "𝑎 = 1, 𝑏 = 1, 𝑐 = −4 Page 22 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following Python code:\ndef count(child_dict, i):\nif i not in child_dict.keys():\nreturn 1\nans = 1\nfor j in child_dict[i]:\nans += count(child_dict, j)\nreturn ans\nchild_dict = dict()\nchild_dict[0] = [1,2]\nchild_dict[1] = [3,4,5]\nchild_dict[2] = [6,7,8]\nprint(count(child_dict,0))\nWhich ONE of the following is the output of this code?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9 Page 23 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the function computeS ( X) whose pseudocode is given below:\ncomputeS ( X )\n𝑆[1] ← 1\nfor 𝑖 ← 2 to 𝑙𝑒𝑛𝑔𝑡ℎ(𝑋)\n𝑆[𝑖] ← 1\nif 𝑋[𝑖 − 1] ≤ 𝑋[𝑖]\n𝑆[𝑖] ← 𝑆[𝑖] + 𝑆[𝑖 − 1]\nend if\nend for\nreturn S\nWhich ONE of the following values is returned by the function computeS ( X )\nfor X = [6, 3, 5, 4, 10]?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[1, 1, 2, 3, 4]"
+        },
+        {
+          "id": "B",
+          "text": "[1, 1, 2, 3, 3]"
+        },
+        {
+          "id": "C",
+          "text": "[1, 1, 2, 1, 2]"
+        },
+        {
+          "id": "D",
+          "text": "[1, 1, 2, 1, 5] Page 24 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝐹(𝑛) denote the maximum number of comparisons made while searching for\nan entry in a sorted array of size 𝑛 using binary search.\nWhich ONE of the following options is TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.4122,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐹(𝑛) = 𝐹(⌊𝑛/2⌋) + 1"
+        },
+        {
+          "id": "B",
+          "text": "𝐹(𝑛) = 𝐹(⌊𝑛/2⌋) + 𝐹(⌈𝑛/2⌉)"
+        },
+        {
+          "id": "C",
+          "text": "𝐹(𝑛) = 𝐹(⌊𝑛/2⌋)"
+        },
+        {
+          "id": "D",
+          "text": "𝐹(𝑛) = 𝐹(𝑛 − 1) + 1"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following Python function:\ndef fun(D, s1, s2):\nif s1 < s2:\nD[s1], D[s2] = D[s2], D[s1]\nfun(D, s1+1, s2-1)\nWhat does this Python function fun() do? Select the ONE appropriate option\nbelow.",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4474,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It finds the smallest element in D from index s1 to s2, both inclusive."
+        },
+        {
+          "id": "B",
+          "text": "It performs a merge sort in-place on this list D between indices s1 and s2, both inclusive."
+        },
+        {
+          "id": "C",
+          "text": "It reverses the list D between indices s1 and s2, both inclusive."
+        },
+        {
+          "id": "D",
+          "text": "It swaps the elements in D at indices s1 and s2, and leaves the remaining elements unchanged. Page 25 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the table below, where the (𝑖, 𝑗) 𝑡ℎ element of the table is the distance\nbetween points 𝑥 𝑖 and 𝑥 𝑗 . Single linkage clustering is performed on data points,\n𝑥 1 , 𝑥 2 , 𝑥 3 , 𝑥 4 , 𝑥 5 .\n𝑥 1 𝑥 2 𝑥 3 𝑥 4 𝑥 5\n𝑥 1 0 1 4 3 6\n𝑥 2 1 0 3 5 3\n𝑥 3 4 3 0 2 5\n𝑥 4 3 5 2 0 1\n𝑥 5 6 3 5 1 0\nWhich ONE of the following is the correct representation of the clusters produced?\n(A)\n(B)\n(C)\n(D)\nPage 26 of 41",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the two neural networks (NNs) shown in Figures 1 and 2, with 𝑅𝑒𝐿𝑈\nactivation ( 𝑅𝑒𝐿𝑈(𝑧) = max{0, 𝑧} , ∀𝑧 ∈ ℝ ). ℝ denotes the set of real numbers. The\nconnections and their corresponding weights are shown in the Figures. The biases\nat every neuron are set to 0. For what values of 𝑝, 𝑞, 𝑟 in Figure 2 are the two NNs\nequivalent, when 𝑥 1 , 𝑥 2 , 𝑥 3 are positive?\nFigure 1\nFigure 2",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑝 = 36, 𝑞 = 24, 𝑟 = 24"
+        },
+        {
+          "id": "B",
+          "text": "𝑝 = 24, 𝑞 = 24, 𝑟 = 36"
+        },
+        {
+          "id": "C",
+          "text": "𝑝 = 18, 𝑞 = 36, 𝑟 = 24"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 = 36, 𝑞 = 36, 𝑟 = 36 Page 27 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a state space where the start state is number 1. The successor function for\nthe state numbered n returns two states numbered n+1 and n+2 . Assume that the\nstates in the unexpanded state list are expanded in the ascending order of numbers\nand the previously expanded states are not added to the unexpanded state list.\nWhich ONE of the following statements about breadth-first search (BFS) and\ndepth-first search (DFS) is true, when reaching the goal state number 6?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.4635,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "BFS expands more states than DFS."
+        },
+        {
+          "id": "B",
+          "text": "DFS expands more states than BFS."
+        },
+        {
+          "id": "C",
+          "text": "Both BFS and DFS expand equal number of states."
+        },
+        {
+          "id": "D",
+          "text": "Both BFS and DFS do not reach the goal state number 6."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following sorting algorithms:\n(i) Bubble sort\n(ii) Insertion sort\n(iii) Selection sort\nWhich ONE among the following choices of sorting algorithms sorts the numbers\nin the array [4, 3, 2, 1, 5] in increasing order after exactly two passes over the array?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4849,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) only"
+        },
+        {
+          "id": "B",
+          "text": "(iii) only"
+        },
+        {
+          "id": "C",
+          "text": "(i) and (iii) only"
+        },
+        {
+          "id": "D",
+          "text": "(ii) and (iii) only Page 28 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given the relational schema 𝑅 = (𝑈, 𝑉, 𝑊, 𝑋, 𝑌, 𝑍) and the set of functional\ndependencies:\n{𝑈 → 𝑉, 𝑈 → 𝑊, 𝑊𝑋 → 𝑌, 𝑊𝑋 → 𝑍, 𝑉 → 𝑋}\nWhich of the following functional dependencies can be derived from the above\nset?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑉𝑊 → 𝑌𝑍"
+        },
+        {
+          "id": "B",
+          "text": "𝑊𝑋 → 𝑌𝑍"
+        },
+        {
+          "id": "C",
+          "text": "𝑉𝑊 → 𝑈"
+        },
+        {
+          "id": "D",
+          "text": "𝑉𝑊 → 𝑌 Page 29 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Select all choices that are subspaces of ℝ 3 .\nNote : ℝ denotes the set of real numbers.",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1177,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 1 1 1 {𝐱 = [ 𝑥 2 ] ∈ ℝ 3 : 𝐱 = 𝛼 [ 1 ] + 𝛽 [ 0 ] , 𝛼, 𝛽 ∈ ℝ} 𝑥 3 0 0"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 1 1 1 {𝐱 = [ 𝑥 2 ] ∈ ℝ 3 : 𝐱 = 𝛼 2 [ 2 ] + 𝛽 2 [ 0 ] , 𝛼, 𝛽 ∈ ℝ} 𝑥 3 0 1"
+        },
+        {
+          "id": "C",
+          "text": "𝑥 1 {𝐱 = [ 𝑥 2 ] ∈ ℝ 3 : 5𝑥 1 + 2𝑥 3 = 0, 4𝑥 1 − 2𝑥 2 + 3𝑥 3 = 0} 𝑥 3"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 1 {𝐱 = [ 𝑥 2 ] ∈ ℝ 3 : 5𝑥 1 + 2𝑥 3 + 4 = 0} 𝑥 3 Page 30 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are TRUE ?\nNote : ℝ denotes the set of real numbers.",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1462,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "There exist 𝑴 ∈ ℝ 3× 3 , 𝒑 ∈ ℝ 3 , and 𝒒 ∈ ℝ 3 such that 𝑴𝐱 = 𝒑 has a unique solution and M 𝐱 = 𝒒 has infinite solutions."
+        },
+        {
+          "id": "B",
+          "text": "There exist 𝑴 ∈ ℝ 3× 3 , 𝒑 ∈ ℝ 3 , and 𝒒 ∈ ℝ 3 such that 𝑴𝐱 = 𝒑 has no solutions and M 𝐱 = 𝒒 has infinite solutions."
+        },
+        {
+          "id": "C",
+          "text": "There exist 𝑴 ∈ ℝ 2× 3 , 𝒑 ∈ ℝ 2 , and 𝒒 ∈ ℝ 2 such that 𝑴𝐱 = 𝒑 has a unique solution and M 𝐱 = 𝒒 has infinite solutions."
+        },
+        {
+          "id": "D",
+          "text": "There exist 𝑴 ∈ ℝ 3× 2 , 𝒑 ∈ ℝ 3 , and 𝒒 ∈ ℝ 3 such that 𝑴𝐱 = 𝒑 has a unique solution and M 𝐱 = 𝒒 has no solutions. Page 31 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let ℝ be the set of real numbers, 𝑈 be a subspace of ℝ 3 and 𝑴 ∈ ℝ 3×3 be the\nmatrix corresponding to the projection on to the subspace 𝑈.\nWhich of the following statements is/are TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.4955,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "If 𝑈 is a 1-dimensional subspace of ℝ 3 , then the null space of 𝑴 is a 1-dimensional subspace."
+        },
+        {
+          "id": "B",
+          "text": "If 𝑈 is a 2-dimensional subspace of ℝ 3 , then the null space of 𝑴 is a 1-dimensional subspace."
+        },
+        {
+          "id": "C",
+          "text": "𝑴 2 = 𝑴"
+        },
+        {
+          "id": "D",
+          "text": "𝑴 3 = 𝑴"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the function 𝑓: ℝ → ℝ where ℝ is the set of all real numbers.\n𝑥 4 2𝑥 3 3𝑥 2\n𝑓(𝑥) = − − + 1\n4 3 2\nWhich of the following statements is/are TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5446,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 = 0 is a local maximum of f"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 = 3 is a local minimum of f"
+        },
+        {
+          "id": "C",
+          "text": "𝑥 = −1 is a local maximum of f"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 = 0 is a local minimum of f Page 32 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the directed acyclic graph (DAG) below:\nWhich of the following is/are valid vertex orderings that can be obtained from a\ntopological sort of the DAG?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1462,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P Q R S T U V"
+        },
+        {
+          "id": "B",
+          "text": "P R Q V S U T"
+        },
+        {
+          "id": "C",
+          "text": "P Q R S V U T"
+        },
+        {
+          "id": "D",
+          "text": "P R Q S V T U Page 33 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let H , 𝐼, 𝐿, and 𝑁 represent height, number of internal nodes, number of leaf nodes,\nand the total number of nodes respectively in a rooted binary tree.\nWhich of the following statements is/are always TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐿 ≤ 𝐼 + 1"
+        },
+        {
+          "id": "B",
+          "text": "𝐻 + 1 ≤ 𝑁 ≤ 2 𝐻+1 − 1"
+        },
+        {
+          "id": "C",
+          "text": "𝐻 ≤ 𝐼 ≤ 2 𝐻 − 1"
+        },
+        {
+          "id": "D",
+          "text": "𝐻 ≤ 𝐿 ≤ 2 𝐻−1 Page 34 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following figures representing datasets consisting of\ntwo-dimensional features with two classes denoted by circles and squares.\n(i) (ii)\n(iii) (iv)\nWhich of the following is/are TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) is linearly separable."
+        },
+        {
+          "id": "B",
+          "text": "(ii) is linearly separable."
+        },
+        {
+          "id": "C",
+          "text": "(iii) is linearly separable."
+        },
+        {
+          "id": "D",
+          "text": "(iv) is linearly separable. Page 35 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let game(ball, rugby) be true if the ball is used in rugby and false otherwise.\nLet shape(ball, round) be true if the ball is round and false otherwise.\nConsider the following logical sentences:\ns1: ∀ ball ¬ game(ball, rugby) ⟹ shape(ball, round)\ns2: ∀ ball ¬ shape(ball, round) ⟹ game(ball, rugby)\ns3: ∀ ball game(ball, rugby) ⟹ ¬ shape(ball, round)\ns4: ∀ ball shape(ball, round) ⟹ ¬ game(ball, rugby)\nWhich of the following choices is/are logical representations of the assertion,\n“All balls are round except balls used in rugby”?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑠1 ∧ 𝑠3"
+        },
+        {
+          "id": "B",
+          "text": "𝑠1 ∧ 𝑠2"
+        },
+        {
+          "id": "C",
+          "text": "𝑠2 ∧ 𝑠3"
+        },
+        {
+          "id": "D",
+          "text": "𝑠3 ∧ 𝑠4 Page 36 of 41"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An OTT company is maintaining a large disk-based relational database of differe nt\nmovies with the following schema:\nMovie( ID , CustomerRating )\nGenre( ID, Name )\nMovie_Genre( MovieID, GenreID )\nConsider the following SQL query on the relation database above:\nSELECT *\nFROM Movie, Genre, Movie_Genre\nWHERE\nMovie. CustomerRating > 3.4 AND\nGenre. Name = “Comedy” AND\nMovie_Genre. MovieID = Movie. ID AND\nMovie_Genre. GenreID = Genre. ID;\nThis SQL query can be sped up using which of the following indexing options?\nA B + tree on all the attributes.\nB Hash index on Genre . Name and B + tree on the remaining attributes.\nC Hash index on Movie . CustomerRating and B + tree on the remaining\nattributes.\nD Hash index on all the attributes.",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.6203,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑋 be a random variable uniformly distributed in the interval [1, 3] and 𝑌 be a\nrandom variable uniformly distributed in the interval [2, 4]. If X and Y are\nindependent of each other, the probability P (𝑋 ≥ 𝑌) is ______ (rounded off to\nthree decimal places).\nPage 37 of 41",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6417,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑋 be a random variable exponentially distributed with parameter 𝜆 > 0. The\nprobability density function of X is given by:\n−𝜆𝑥\n𝑓 𝑋 (𝑥) = { 𝜆 𝑒 , 𝑥 ≥ 0\n0, 𝑜𝑡ℎ𝑒𝑟𝑤𝑖𝑠𝑒\nIf 5𝐸(𝑋) = 𝑉𝑎𝑟(𝑋), where 𝐸(𝑋) and 𝑉𝑎𝑟(𝑋) indicate the expectation and variance\nof 𝑋 , respectively, the value of 𝜆 is ______ (rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.3088,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider two events T and S . Let 𝑇 ̅ denote the complement of the event T . The\nprobability associated with different events are given as follows:\n𝑃(𝑇 ̅ ) = 0.6, 𝑃(𝑆|𝑇) = 0.3, 𝑃(𝑆|𝑇 ̅ ) = 0.6\nThen, 𝑃(𝑇|𝑆) is ______ (rounded off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3574,
+        "yEnd": 0.5036,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a joint probability density function of two random variables X and Y\n2𝑥𝑦, 0 < 𝑥 < 2, 0 < 𝑦 < 𝑥\n𝑓 𝑋,𝑌 (𝑥, 𝑦) = {\n0, otherwise\nThen, 𝐸[𝑌|𝑋 = 1.5] is ______.",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.541,
+        "yEnd": 0.693,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Evaluate the following limit:\n2 +1) cos 𝑥)\nlim ln((𝑥\n= ______.\n𝑥→0 𝑥 2\nPage 38 of 41",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7389,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "1\n2\nLet 𝒖 = 3 , and let 𝜎 1 , 𝜎 2 , 𝜎 3 , 𝜎 4 , 𝜎 5 be the singular values of the matrix\n4\n[ 5 ]\n𝑴 = 𝒖𝒖 𝑻 (where 𝒖 𝑻 is the transpose of 𝒖 ) . The value of ∑ 5 𝑖 =1 𝜎 𝑖 is ______.",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1168,
+        "yEnd": 0.3039,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Details of ten international cricket games between two teams “Green” and “Blue ”\nare given in Table C. This table consists of matches played on different pitches,\nacross formats along with their winners. The attribute Pitch can take one of two\nvalues: spin-friendly (represented as 𝑆 ) or pace-friendly (represented as 𝐹 ). The\nattribute Format can take one of two values: one-day match (represented as 𝑂) or\ntest match (represented as 𝑇 ).\nA cricket organization would like to use the information given in Table C to develop\na decision-tree model to predict outcomes of future games between these two teams.\nTo develop such a model, the computed InformationGain(C , Pitch ) with respect to\nthe Target is ______ (rounded off to two decimal places).\nTable C\nMatch Pitch Format Winner (Target)\nNumber\n1 𝑆 𝑇 Green\n2 𝑆 𝑇 Blue\n3 𝐹 𝑂 Blue\n4 𝑆 𝑂 Blue\n5 𝐹 𝑇 Green\n6 𝐹 𝑂 Blue\n7 𝑆 𝑂 Green\n8 𝐹 𝑇 Blue\n9 𝐹 𝑂 Blue\n10 𝑆 𝑂 Green\nPage 39 of 41",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.345,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given the two-dimensional dataset consisting of 5 data points from two classes\n(circles and squares) and assume that the Euclidean distance is used to measure the\ndistance between two points. The minimum odd value of 𝑘 in 𝑘 -nearest neighbor\nalgorithm for which the diamond ( ⋄ ) shaped data point is assigned the label square\nis ______.\nPage 40 of 41",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given the following Bayesian Network consisting of four Bernoulli random\nvariables and the associated conditional probability tables:\n𝑃(⋅)\n𝑈 = 0 0.5\n𝑈 = 1 0.5\n𝑃(𝑉 = 0| ⋅) 𝑃(𝑉 = 1| ⋅)\n𝑈 = 0 0.5 0.5\n𝑈 = 1 0.5 0.5\n𝑃(𝑊 = 0| ⋅) 𝑃(𝑊 = 1| ⋅)\n𝑈 = 0 1 0\n𝑈 = 1 0 1\n𝑃(𝑍 = 0| ⋅) 𝑃(𝑍 = 1| ⋅)\n𝑉 = 0 𝑊 = 0 0.5 0.5\n𝑉 = 0 𝑊 = 1 1 0\n𝑉 = 1 𝑊 = 0 1 0\n𝑉 = 1 𝑊 = 1 0.5 0.5\nThe value of 𝑃(𝑈 = 1, 𝑉 = 1, 𝑊 = 1, 𝑍 = 1) = ______ (rounded off to three\ndecimal places).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0918,
+        "yEnd": 0.6867,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-da-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two fair coins are tossed independently. X is a random variable that takes a value\nof 1 if both tosses are heads and 0 otherwise. Y is a random variable that takes a\nvalue of 1 if at least one of the tosses is heads and 0 otherwise.\nThe value of the covariance of X and Y is ______ (rounded off to three decimal\nplaces).\nPage 41 of 41",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7362,
+        "yEnd": 0.9505,
+        "pageWidth": 595.5,
+        "pageHeight": 842.25
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::DA",
+    "contentHash": "8ba7f11014fc63413961cde0592da1ac67babf0bb0b488db33b5b86ade1db27b",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/DA24S1.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:32.128Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

@@ -1,0 +1,2408 @@
+{
+  "id": "pyq-gate-2024-ee",
+  "title": "GATE 2024 — EE",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565672689,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-ee-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[talk → shout → scream] is analogous to [please → ________ → pander].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1696,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "flatter"
+        },
+        {
+          "id": "B",
+          "text": "flutter"
+        },
+        {
+          "id": "C",
+          "text": "fritter"
+        },
+        {
+          "id": "D",
+          "text": "frizzle Page 1 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "P and Q have been allotted a hostel room with two beds, a study table, and an\nalmirah. P is an avid bird-watcher and wants to sit at the table and watch birds\noutside the window. Q does not mind that as long as his bed is close to the ceiling\nfan.\nWhich one of the following arrangements suits them the most?\n(A)\n(B)\n(C)\n(D)\nPage 2 of 46",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The decimal number system uses the characters 0, 1, 2, …, 8, 9, and the octal\nnumber system uses the characters 0, 1, 2, …, 6, 7.\nFor example, the decimal number 12 ( = 1 × 10 1 + 2 × 10 0 ) is expressed as\n14 ( = 1 × 8 1 + 4 × 8 0 ) in the octal number system.\nThe decimal number 108 in the octal number system is",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4745,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "168"
+        },
+        {
+          "id": "B",
+          "text": "108"
+        },
+        {
+          "id": "C",
+          "text": "150"
+        },
+        {
+          "id": "D",
+          "text": "154"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A shopkeeper buys shirts from a producer and sells them at 20% profit. A customer\nhas to pay ₹3,186.00 including 18% taxes, per shirt. At what price did the\nshopkeeper buy each shirt from the producer?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5049,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "₹2,500.00"
+        },
+        {
+          "id": "B",
+          "text": "₹1,975.40"
+        },
+        {
+          "id": "C",
+          "text": "₹2,250.00"
+        },
+        {
+          "id": "D",
+          "text": "₹2,548.80 Page 3 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If, for non-zero real variables 𝑥, 𝑦 , and real parameter 𝑎 > 1,\n𝑥: 𝑦 = (𝑎 + 1) ∶ (𝑎 − 1),\nthen, the ratio (𝑥 2 − 𝑦 2 ) ∶ (𝑥 2 + 𝑦 2 ) is",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2𝑎 ∶ (𝑎 2 + 1)"
+        },
+        {
+          "id": "B",
+          "text": "𝑎 ∶ (𝑎 2 + 1)"
+        },
+        {
+          "id": "C",
+          "text": "2𝑎 ∶ (𝑎 2 − 1)"
+        },
+        {
+          "id": "D",
+          "text": "𝑎 ∶ (𝑎 2 − 1) Page 4 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given text, the blanks are numbered (i) − (iv). Select the best match for\nall the blanks.\nFollowing a row (i) the shopkeeper (ii) the price of a frying pan, the\ncook stood (iii) a row to withdraw cash (iv) the ATM booth.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.122,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) with (ii) over (iii) at (iv) with"
+        },
+        {
+          "id": "B",
+          "text": "(i) at (ii) over (iii) over (iv) in"
+        },
+        {
+          "id": "C",
+          "text": "(i) with (ii) over (iii) in (iv) at"
+        },
+        {
+          "id": "D",
+          "text": "(i) over (ii) with (iii) over (iv) at Page 5 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the following figure,\nCD = 5 cm, BE = 10 cm, AE = 12 cm,\n∠DAB = ∠DCB, and ∠DAE = ∠DBC = 90°\nPoints AFCD create a rhombus.\nThe length of BF (in cm) is",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 6 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The chart below shows the data of the number of cars bought by Millennials and\nGen X people in a country from the year 2010 to 2020 as well as the yearly fuel\nconsumption of the country (in Million liters).\nGen X Millenials Fuel Consumption\n100 100000\n90 90000\n80 80000\n70 70000\n60 60000\n50 50000\n40 40000\n30 30000\n20 20000\n10 10000 Number of people buying cars\nFuel Consumption (Million liters) 0 0\n2010 2015 2020\nYear\nConsidering the data presented in the chart, which one of the following options is\ntrue?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The percentage increase in fuel consumption from 2010 to 2015 is more than the percentage increase in fuel consumption from 2015 to 2020."
+        },
+        {
+          "id": "B",
+          "text": "The increase in the number of Millennial car buyers from 2015 to 2020 is less than the decrease in the number of Gen X car buyers from 2010 to 2015."
+        },
+        {
+          "id": "C",
+          "text": "The increase in the number of Millennial car buyers from 2010 to 2015 is more than the decrease in the number of Gen X car buyers from 2010 to 2015."
+        },
+        {
+          "id": "D",
+          "text": "The decrease in the number of Gen X car buyers from 2015 to 2020 is more than the increase in the number of Millennial car buyers from 2010 to 2015. Page 7 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The assembly shown below has three teethed circular objects (Pinions) and two\nteethed flat objects (Racks), which are perfectly mating with each other. Pinions can\nonly rotate clockwise or anti-clockwise staying at its own center. Racks can\ntranslate towards the left (←) or the right (→) direction.\nIf the object A (Rack) is translating towards the right (→) direction, the correct\nstatement among the following is",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Object B translates towards the right direction."
+        },
+        {
+          "id": "B",
+          "text": "Object B translates towards the left direction."
+        },
+        {
+          "id": "C",
+          "text": "Object R rotates in the anticlockwise direction."
+        },
+        {
+          "id": "D",
+          "text": "Object Q rotates in the clockwise direction. Page 8 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A surveyor has to measure the horizontal distance from her position to a distant\nreference point C. Using her position as the center, a 200 m horizontal line segment\nis drawn with the two endpoints A and B. Points A, B, and C are not collinear. Each\nof the angles ∠CAB and ∠CBA are measured as 87.8°. The distance (in m) of the\nreference point C from her position is nearest to",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2603"
+        },
+        {
+          "id": "B",
+          "text": "2606"
+        },
+        {
+          "id": "C",
+          "text": "2306"
+        },
+        {
+          "id": "D",
+          "text": "2063 Page 9 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following matrices has an inverse?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.122,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 4 8 [ 0 4 2 ] 0.5 2 4"
+        },
+        {
+          "id": "B",
+          "text": "1 2 3 [ 2 4 6 ] 3 2 9"
+        },
+        {
+          "id": "C",
+          "text": "1 4 8 [ 0 4 2 ] 1 2 4"
+        },
+        {
+          "id": "D",
+          "text": "1 4 8 [ 0 4 2 ] 3 12 24 Page 10 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The number of junctions in the circuit is",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9 Page 11 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "All the elements in the circuit are ideal. The power delivered by the\nwatts is\n𝛼 Ω\n10 V 1 Ω",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.59,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "100"
+        },
+        {
+          "id": "D",
+          "text": "dependent on the value of 𝛼 Page 12 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The circuit shown in the figure with the switch 𝑆 open, is in steady state. After the\nswitch 𝑆 is closed, the time constant of the circuit in seconds is\n𝑆 1 Ω 1 H\n1 Ω 1 H\n1 A\n1 H 1 H",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.25"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "1.5 Page 13 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Suppose signal 𝑦(𝑡) is obtained by the time-reversal of signal 𝑥(𝑡) , i.e.,\n𝑦(𝑡) = 𝑥(−𝑡), −∞ < 𝑡 < ∞ . Which one of the following options is always true\nfor the convolution of 𝑥(𝑡) and 𝑦(𝑡) ?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4133,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It is an even signal."
+        },
+        {
+          "id": "B",
+          "text": "It is an odd signal."
+        },
+        {
+          "id": "C",
+          "text": "It is a causal signal."
+        },
+        {
+          "id": "D",
+          "text": "It is an anti-causal signal."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If 𝑢(𝑡) is the unit step function, then the region of convergence (ROC) of the\nLaplace transform of the signal\n𝑥(𝑡) = 𝑒 𝑡 2 [𝑢(𝑡 − 1) − 𝑢(𝑡 − 10)]\nis",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4436,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−  Re( ) s  "
+        },
+        {
+          "id": "B",
+          "text": "Re( ) s  10"
+        },
+        {
+          "id": "C",
+          "text": "Re( ) s  1"
+        },
+        {
+          "id": "D",
+          "text": "1  Re( ) s  10 Page 14 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A three phase, 50 Hz, 6 pole induction motor runs at 960 rpm. The stator copper\nloss, core loss, and the rotational loss of the motor can be neglected. The percentage\nefficiency of the motor is",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "92"
+        },
+        {
+          "id": "B",
+          "text": "94"
+        },
+        {
+          "id": "C",
+          "text": "96"
+        },
+        {
+          "id": "D",
+          "text": "98 Page 15 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following options represents possible voltage polarities in a single\nphase two winding transformer? Here, 𝑉 𝑝\ninduced primary voltage, 𝑉 𝑠\ninduced secondary voltage.",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.595,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "+ + + + 𝑉 𝑝 𝐸 𝑝 𝐸 𝑠 𝑉 𝑠 − − − −"
+        },
+        {
+          "id": "B",
+          "text": "− − + + 𝑉 𝑝 𝐸 𝑝 𝐸 𝑠 𝑉 𝑠 + + − −"
+        },
+        {
+          "id": "C",
+          "text": "+ − − + 𝑉 𝑝 𝐸 𝑝 𝐸 𝑠 𝑉 − + + − 𝑠"
+        },
+        {
+          "id": "D",
+          "text": "+ − − − 𝑉 𝑝 𝐸 𝑝 𝐸 𝑠 𝑉 𝑠 − + + + Page 16 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The figure shows the single line diagram of a 4-bus power network. Branches 𝑏 1 ,\n𝑏 2 , 𝑏 3 , and 𝑏 4 have impedances 4𝑧 , 𝑧 , 2𝑧 , and 4𝑧 per-unit (pu), respectively, where\n𝑧 = 𝑟 + 𝑗𝑥 , with 𝑟 > 0 and 𝑥 > 0 . The current drawn from each load bus (marked\nas arrows) is equal to 𝐼 pu, where 𝐼 ≠ 0 . If the network is to operate with minimum\nloss, the branch that should be opened is\n𝑏 1 𝑏 2\n𝐼 𝑏 3 𝑏 4 𝐼\n𝐼",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑏 1"
+        },
+        {
+          "id": "B",
+          "text": "𝑏 2"
+        },
+        {
+          "id": "C",
+          "text": "𝑏 3"
+        },
+        {
+          "id": "D",
+          "text": "𝑏 4 Page 17 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For the block-diagram shown in the figure, the transfer function\n_\n𝑅(𝑠) + _\n+",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.595,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐺(𝑠) 1 + 2𝐺(𝑠)"
+        },
+        {
+          "id": "B",
+          "text": "𝐺(𝑠) − 1 + 2𝐺(𝑠)"
+        },
+        {
+          "id": "C",
+          "text": "𝐺(𝑠) 1 − 2𝐺(𝑠)"
+        },
+        {
+          "id": "D",
+          "text": "𝐺(𝑠) − 1 − 2𝐺(𝑠) Page 18 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝜔 2\nConsider the standard second-order system of the form 𝑛\nwith the\n+2𝜁𝜔 𝑛 𝑠+𝜔 𝑛 2\n𝑠 2\npoles 𝑝 and 𝑝 ∗ having negative real parts. The pole locations are also shown in the\nfigure. Now consider two such second-order systems as defined below:\nSystem 1: 𝜔 𝑛 = 3 rad/sec and 𝜃 = 60°\nSystem 2: 𝜔 𝑛 = 1 rad/sec and 𝜃 = 70°\nWhich one of the following statements is correct?\n𝑗𝜔\n𝑝 ×\n𝜃\n−𝜔 𝑛 0 𝜎\n×\n𝑝 ∗",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Settling time of System 1 is more than that of System 2."
+        },
+        {
+          "id": "B",
+          "text": "Settling time of System 2 is more than that of System 1."
+        },
+        {
+          "id": "C",
+          "text": "Settling times of both the systems are the same."
+        },
+        {
+          "id": "D",
+          "text": "Settling time cannot be computed from the given information. Page 19 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the cascaded system as shown in the figure. Neglecting the faster\ncomponent of the transient response, which one of the following options is a first-\norder pole-only approximation such that the steady-state values of the unit step\nresponses of the original and the approximated systems are same?\nInput 1\n𝑠 + 1",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 𝑠 + 1"
+        },
+        {
+          "id": "B",
+          "text": "2 𝑠 + 1"
+        },
+        {
+          "id": "C",
+          "text": "1 𝑠 + 20"
+        },
+        {
+          "id": "D",
+          "text": "2 𝑠 + 20 Page 20 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The table lists two instrument transformers and their features:\nInstrument Transformers Features\nP) Primary is connected in parallel to the grid\nX) Current Transformer (CT) Q) Open circuited secondary is not desirable\nY) Potential Transformer (PT) R) Primary current is the line current\nS) Secondary burden affects the primary current\nThe correct matching of the two columns is",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "X matches with P and Q; Y matches with R and S."
+        },
+        {
+          "id": "B",
+          "text": "X matches with P and R; Y matches with Q and S."
+        },
+        {
+          "id": "C",
+          "text": "X matches with Q and R; Y matches with P and S."
+        },
+        {
+          "id": "D",
+          "text": "X matches with Q and S; Y matches with P and R. Page 21 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Simplified form of the Boolean function\n𝐹(𝑃, 𝑄, 𝑅, 𝑆) = 𝑃̅𝑄̅ + 𝑃̅𝑄𝑆 + 𝑃𝑄̅𝑅̅𝑆̅ + 𝑃𝑄̅𝑅𝑆̅\nis",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.595,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑃̅𝑆 + 𝑄̅𝑆̅"
+        },
+        {
+          "id": "B",
+          "text": "𝑃̅𝑄̅ + 𝑄̅𝑆̅"
+        },
+        {
+          "id": "C",
+          "text": "𝑃̅𝑄 + 𝑅𝑆̅"
+        },
+        {
+          "id": "D",
+          "text": "𝑃𝑆̅ + 𝑄𝑅̅ Page 22 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the circuit, the present value of 𝑍 is 1. Neglecting the delay in the combinatorial\ncircuit, the values of 𝑆 and 𝑍 , respectively, after the application of the clock will be\n𝑍 𝐷 𝑍\n𝑄\n𝑋 = 1 𝑆 = 𝑋 ⊕ 𝑌 ⊕ 𝑍\n𝑆\nClock 𝑄 ̅\n𝑌 = 0\nCombinatorial D Flip - flop\nCircuit",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑆 = 0 , 𝑍 = 0"
+        },
+        {
+          "id": "B",
+          "text": "𝑆 = 0 , 𝑍 = 1"
+        },
+        {
+          "id": "C",
+          "text": "𝑆 = 1 , 𝑍 = 0"
+        },
+        {
+          "id": "D",
+          "text": "𝑆 = 1 , 𝑍 = 1 Page 23 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To obtain the Boolean function\nshould be\n𝑃\n𝑄\n𝑅\n𝑆",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.425,
+        "yStart": 0.0914,
+        "yEnd": 0.6258,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1010"
+        },
+        {
+          "id": "B",
+          "text": "1110"
+        },
+        {
+          "id": "C",
+          "text": "0110"
+        },
+        {
+          "id": "D",
+          "text": "0001"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If the following switching devices have similar power ratings, which one of them is\nthe fastest?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.122,
+        "yEnd": 0.381,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "SCR"
+        },
+        {
+          "id": "B",
+          "text": "GTO"
+        },
+        {
+          "id": "C",
+          "text": "IGBT"
+        },
+        {
+          "id": "D",
+          "text": "Power MOSFET"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A single-phase triac based AC voltage controller feeds a series RL load. The input\nAC supply is 230 V, 50 Hz. The values of R and L are 10 Ω and 18.37 mH,\nrespectively. The minimum triggering angle of the triac to obtain controllable output\nvoltage is",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4114,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15°"
+        },
+        {
+          "id": "B",
+          "text": "30°"
+        },
+        {
+          "id": "C",
+          "text": "45°"
+        },
+        {
+          "id": "D",
+          "text": "60° Page 25 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑋 be a discrete random variable that is uniformly distributed over the set\n{−10, −9, ⋯ , 0, ⋯ , 9, 10} . Which of the following random variables is/are\nuniformly distributed?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4148,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑋 2"
+        },
+        {
+          "id": "B",
+          "text": "𝑋 3"
+        },
+        {
+          "id": "C",
+          "text": "(𝑋 − 5) 2"
+        },
+        {
+          "id": "D",
+          "text": "(𝑋 + 10) 2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following complex functions is/are analytic on the complex plane?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4452,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑓(𝑧) = 𝑗Re(𝑧)"
+        },
+        {
+          "id": "B",
+          "text": "𝑓(𝑧) = Im(𝑧)"
+        },
+        {
+          "id": "C",
+          "text": "𝑓(𝑧) = 𝑒 |𝑧|"
+        },
+        {
+          "id": "D",
+          "text": "𝑓(𝑧) = 𝑧 2 − 𝑧 Page 26 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the complex function 𝑓(𝑧) = cos 𝑧 + 𝑒 𝑧 2 . The coefficient of 𝑧 5 in the\nTaylor series expansion of 𝑓(𝑧) about the origin is ______ (rounded off to 1\ndecimal place).\n2\nQ.32\nThe sum of the eigenvalues of the matrix A= [ 1 2\n] is ______ (rounded off to the\n3 4\nnearest integer).",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.3165,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let X (  ) be the Fourier transform of the signal\n𝑥(𝑡) = 𝑒 −𝑡 4 cos 𝑡, − ∞ < 𝑡 < ∞.\nThe value of the derivative of X (  ) at  = 0 is _______ (rounded off to 1 decimal\nplace).\nPage 27 of 46",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.347,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The incremental cost curves of two generators (Gen A and Gen B) in a plant\nsupplying a common load are shown in the figure. If the incremental cost of\nsupplying the common load is Rs. 7400 per MWh, then the common load in MW is\n_______ (rounded off to the nearest integer).\n13000\n12000\n11000\n/ MWh) 10000\n9000\n8000\nIncremental cost (Rs. 7000\n6000\n5000\n0 20 40 60 80 100 120 140 160\nGeneration (MW)\nPage 28 of 46",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A forced commutated thyristorized step-down chopper is shown in the figure.\nNeglect the ON-state drop across the power devices. Assume that the capacitor is\ninitially charged to 50 V with the polarity shown in the figure. The load current (𝐼 𝐿 )\ncan be assumed to be constant at 10 A. Initially, Th M is ON and Th A is OFF. The\nturn-off time available to Th M in microseconds, when Th A is triggered, is_________\n(rounded off to the nearest integer).\nTh M 𝐼\n𝐿 = 10 A\n+\n10 𝜇F\n−\n+ 𝐿\n50 V\n− Constant\nCurrent\nLoad\nTh A\nPage 29 of 46",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a vector 𝑢̅ = 2𝑥̂ + 𝑦̂ + 2𝑧̂ , where 𝑥̂, 𝑦̂, 𝑧̂ represent unit vectors along the\ncoordinate axes 𝑥, 𝑦, 𝑧 respectively. The directional derivative of the function\n𝑓(𝑥, 𝑦, 𝑧) = 2 ln(𝑥𝑦) + ln(𝑦𝑧) + 3 ln(𝑥𝑧) at the point (𝑥, 𝑦, 𝑧) = (1, 1, 1) in the\ndirection of 𝑢̅ is",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.122,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "7 5√2"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "21 Page 30 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The input 𝑥(𝑡) and the output 𝑦(𝑡)\n𝑡\n𝑦(𝑡) = 𝑒 −𝑡 ∫ 𝑒 𝜏 𝑥(𝜏) 𝑑𝜏,\n−∞\nThe system is",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.585,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "nonlinear."
+        },
+        {
+          "id": "B",
+          "text": "linear and time-invariant."
+        },
+        {
+          "id": "C",
+          "text": "linear but not time-invariant."
+        },
+        {
+          "id": "D",
+          "text": "noncausal. Page 31 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the discrete-time systems 𝑇 1 and 𝑇 2 defined as follows:\n{𝑇 1 𝑥}[𝑛] = 𝑥[0] + 𝑥[1] + ⋯ + 𝑥[𝑛]\n1 1\n{𝑇 2 𝑥}[𝑛] = 𝑥[0] + 𝑥[1] + ⋯ +\n𝑥[𝑛]\n2 2 𝑛\nWhich one of the following statements is true?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑇 1 and 𝑇 2 are BIBO stable."
+        },
+        {
+          "id": "B",
+          "text": "𝑇 1 and 𝑇 2 are not BIBO stable."
+        },
+        {
+          "id": "C",
+          "text": "𝑇 1 is BIBO stable but 𝑇 2 is not BIBO stable."
+        },
+        {
+          "id": "D",
+          "text": "𝑇 1 is not BIBO stable but 𝑇 2 is BIBO stable. Page 32 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If the Z -transform of a finite-duration discrete-time signal 𝑥[𝑛] is 𝑋(𝑧) , then the Z -\ntransform of the signal 𝑦[𝑛] = 𝑥[2𝑛] is",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4455,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑌(𝑧) = 𝑋(𝑧 2 )"
+        },
+        {
+          "id": "B",
+          "text": "1 𝑌(𝑧) = [𝑋(𝑧 −1/2 ) + 𝑋(−𝑧 −1/2 )] 2"
+        },
+        {
+          "id": "C",
+          "text": "1 𝑌(𝑧) = [𝑋(𝑧 1/2 ) + 𝑋(−𝑧 1/2 )] 2"
+        },
+        {
+          "id": "D",
+          "text": "1 𝑌(𝑧) = [𝑋(𝑧 2 ) + 𝑋(−𝑧 2 )] 2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A 3-phase, 11 kV, 10 MVA synchronous generator is connected to an inductive\nload of power factor (√3/2) via a lossless line with a per-phase inductive reactance\nof 5 Ω . The per-phase synchronous reactance of the generator is 30 Ω with\nnegligible armature resistance. If the generator is producing the rated current at the\nrated voltage, then the power factor at the terminal of the generator is",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4742,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.63 lagging."
+        },
+        {
+          "id": "B",
+          "text": "0.87 lagging."
+        },
+        {
+          "id": "C",
+          "text": "0.63 leading."
+        },
+        {
+          "id": "D",
+          "text": "0.87 leading. Page 33 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For the three-bus lossless power network shown in the figure, the voltage\nmagnitudes at all the buses are equal to 1 per unit (pu), and the differences of the\nvoltage phase angles are very small. The line reactances are marked in the figure,\nwhere 𝛼 , 𝛽 , 𝛾 , and 𝑥 are strictly positive. The bus injections 𝑃 1 and 𝑃 2 are in pu. If\n𝑃 1 = 𝑚𝑃 2 , where 𝑚 > 0 , and the real power flow from bus 1 to bus 2 is 0 pu, then\nwhich one of the following options is correct?\nbus 1 bus 2\n𝑃 1 𝑃 2\n𝑗𝛼𝑥 Ω\n𝑗𝛽𝑥 Ω 𝑗𝛾𝑥 Ω\nbus 3",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝛾 = 𝑚𝛽"
+        },
+        {
+          "id": "B",
+          "text": "𝛽 = 𝑚𝛾"
+        },
+        {
+          "id": "C",
+          "text": "𝛼 = 𝑚𝛾"
+        },
+        {
+          "id": "D",
+          "text": "𝛼 = 𝑚𝛽 Page 34 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A BJT biasing circuit is shown in the figure, where 𝑉 𝐵𝐸 = 0.7 V and 𝛽 = 100. The\nQuiescent Point values of 𝑉 𝐶𝐸 and 𝐼 𝐶 are respectively\n𝑉 𝐶𝐶 = +12 V\n𝑅 1 = 100 kΩ 𝑅 𝐶 = 2 kΩ\n𝐼 𝐶\n+\n𝑉 𝐶𝐸\n_\n𝑅 2 = 50 kΩ 𝑅 𝐸 = 1 kΩ",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4.6 V and 2.46 mA"
+        },
+        {
+          "id": "B",
+          "text": "3.5 V and 2.46 mA"
+        },
+        {
+          "id": "C",
+          "text": "2.61 V and 3.13 mA"
+        },
+        {
+          "id": "D",
+          "text": "4.6 V and 3.13 mA Page 35 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑓(𝑡) be a real-valued function whose second derivative is positive for\n−∞ < 𝑡 < ∞ . Which of the following statements is/are always true?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3974,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑓(𝑡) has at least one local minimum."
+        },
+        {
+          "id": "B",
+          "text": "𝑓(𝑡) cannot have two distinct local minima."
+        },
+        {
+          "id": "C",
+          "text": "𝑓(𝑡) has at least one local maximum."
+        },
+        {
+          "id": "D",
+          "text": "The minimum value of 𝑓(𝑡) cannot be negative."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the function 𝑓(𝑡) = (max(0, 𝑡)) 2 for −∞ < 𝑡 < ∞, where max(𝑎, 𝑏)\ndenotes the maximum of 𝑎 and 𝑏 . Which of the following statements is/are true?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4275,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑓(𝑡) is not differentiable."
+        },
+        {
+          "id": "B",
+          "text": "𝑓(𝑡) is differentiable and its derivative is continuous."
+        },
+        {
+          "id": "C",
+          "text": "𝑓(𝑡) is differentiable but its derivative is not continuous."
+        },
+        {
+          "id": "D",
+          "text": "𝑓(𝑡) and its derivative are differentiable. Page 36 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following differential equations is/are nonlinear?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4597,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑑𝑥(𝑡) 𝑡 𝑥(𝑡) + = 𝑡 2 𝑒 𝑡 , 𝑥(0) = 0 𝑑𝑡"
+        },
+        {
+          "id": "B",
+          "text": "1 𝑑𝑥(𝑡) 𝑒 𝑡 + 𝑥(𝑡) = 0, 𝑥(0) = 0 2 𝑑𝑡"
+        },
+        {
+          "id": "C",
+          "text": "𝑑𝑥(𝑡) 𝑥(𝑡) cos 𝑡 − sin 𝑡 = 1, 𝑥(0) = 0 𝑑𝑡"
+        },
+        {
+          "id": "D",
+          "text": "𝑑𝑥(𝑡) 𝑥(𝑡) + 𝑒 ( 𝑑𝑡 ) = 1, 𝑥(0) = 0"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For a two-phase network, the phase voltages 𝑉 𝑝 and 𝑉 𝑞 are to be expressed in terms\n𝑉 𝑉\nof sequence voltages 𝑉 𝛼 and 𝑉 𝛽 as [ 𝑉 𝑝 ] = 𝐒 [ 𝛼 . The possible option(s) for matrix\n]\n𝑞 𝑉\n𝛽\n𝐒 is/are",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4903,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[ 1 1 ] 1 −1"
+        },
+        {
+          "id": "B",
+          "text": "[ 1 1 ] 1 1"
+        },
+        {
+          "id": "C",
+          "text": "[ 1 1 ] 1 0"
+        },
+        {
+          "id": "D",
+          "text": "[ −1 1 ] 1 1 Page 37 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following options is/are correct for the Automatic Generation Control\n(AGC) and Automatic Voltage Regulator (AVR) installed with synchronous\ngenerators?",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "AGC response has a local effect on frequency while AVR response has a global effect on voltage."
+        },
+        {
+          "id": "B",
+          "text": "AGC response has a global effect on frequency while AVR response has a local effect on voltage."
+        },
+        {
+          "id": "C",
+          "text": "AGC regulates the field current of the synchronous generator while AVR regulates the generator’s mechanical power input."
+        },
+        {
+          "id": "D",
+          "text": "AGC regulates the generator’s mechanical power input while AVR regulates the field current of the synchronous generator. Page 38 of 46"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two passive two-port networks P and Q are connected as shown in the figure. The\nimpedance matrix of network P is 𝑍 𝐏 = [ 40 Ω 60 Ω ] . The admittance matrix of\n80 Ω 100 Ω\nnetwork Q is 𝑌 𝐐 = [ 5 S −2.5 S ] . Let the ABCD matrix of the two-port\n−2.5 S 1 S\n𝛼 𝛽\nnetwork R in the figure be [ 𝛾 𝛿 ] . The value of 𝛽 in Ω is _____________ (rounded\noff to 2 decimal places).\nTwo-port Two-port\nnetwork network\nP Q\nTwo-port network R",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4304,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For the circuit shown in the figure, the source frequency is 5000 rad/sec . The\nmutual inductance between the magnetically coupled inductors is 5 mH with their\nself inductances being 125 mH and 1 mH . The Thevenin’s impedance, 𝑍 𝑡ℎ ,\nbetween the terminals P and Q in Ω is _________ (rounded off to 2 decimal places).\n4 Ω 2 Ω\n𝑍 𝑠\nP\n50 𝜇F\nSource 𝑍 𝑡ℎ 4 Ω 125 mH\n1 mH\nQ\n5 mH\nPage 39 of 46",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4695,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the circuit shown, 𝑍 1 = 50∠ − 90° Ω and 𝑍 2 = 200∠ − 30° Ω . It is supplied by\na three phase 400 V source with the phase sequence being R-Y-B. Assume the watt\nmeters 𝑊 1 and 𝑊 2 to be ideal. The magnitude of the difference between the readings\nof 𝑊 1 and 𝑊 2 in watts is ___________ (rounded off to 2 decimal places).\ncc + _ 𝑊 1\nR\npc + _\n𝑍 1 𝑍 2\npc _ +\nB\n𝑊 2 cc\n_\nY +",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4187,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the (𝑥, 𝑦, 𝑧) coordinate system, three point-charges 𝑄 , 𝑄 , and 𝛼𝑄 are located in\nfree space at (−1, 0, 0), (1, 0, 0), and (0, −1, 0) , respectively. The value of 𝛼 for the\nelectric field to be zero at (0, 0.5, 0) is ______________ (rounded off to 1 decimal\nplace).",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4296,
+        "yEnd": 0.5404,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The given equation represents a magnetic field strength 𝐻̅(𝑟, 𝜃, 𝜙) in the spherical\ncoordinate system, in free space. Here, 𝑟̂ and 𝜃̂ represent the unit vectors along 𝑟\nand 𝜃 , respectively. The value of 𝑃 in the equation should be ____________\n(rounded off to the nearest integer).\n1\n𝐻̅(𝑟, 𝜃, 𝜙) =\n(𝑟̂𝑃 cos 𝜃 + 𝜃̂ sin 𝜃)\n𝑟 3",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5708,
+        "yEnd": 0.7457,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If the energy of a continuous-time signal 𝑥(𝑡) is 𝐸 and the energy of the signal\n2𝑥(2𝑡 − 1) is 𝑐𝐸 , then 𝑐 is _____ (rounded off to 1 decimal place).\nPage 40 of 46",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7745,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A 3-phase star connected slip ring induction motor has the following parameters\nreferred to the stator:\n𝑅 𝑠 = 3 Ω , 𝑋 𝑠 = 2 Ω , 𝑋 𝑟 ′ = 2 Ω , 𝑅 𝑟 ′ = 2.5 Ω\nThe per phase stator to rotor effective turns ratio is 3:1. The rotor winding is also\nstar connected. The magnetizing reactance and core loss of the motor can be\nneglected. To have maximum torque at starting, the value of the extra resistance in\nohms (referred to the rotor side) to be connected in series with each phase of the\nrotor winding is _________ (rounded off to 2 decimal places).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.122,
+        "yEnd": 0.3262,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A 5 kW, 220 V DC shunt motor has 0.5 Ω armature resistance including brushes.\nThe motor draws a no-load current of 3 A. The field current is constant at 1 A.\nAssuming that the core and rotational losses are constant and independent of the\nload, the current (in amperes) drawn by the motor while delivering the rated load,\nfor the best possible efficiency, is ________ (rounded off to 2 decimal places).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3567,
+        "yEnd": 0.4831,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The single line diagram of a lossless system is shown in the figure. The system is\noperating in steady-state at a stable equilibrium point with the power output of the\ngenerator being 𝑃 𝑚𝑎𝑥 sin 𝛿 , where 𝛿 is the load angle and the mechanical power\ninput is 0.5𝑃 𝑚𝑎𝑥 . A fault occurs on line 2 such that the power output of the generator\nis less than 0.5𝑃 𝑚𝑎𝑥 during the fault. After the fault is cleared by opening line 2, the\npower output of the generator is {𝑃 𝑚𝑎𝑥 /√2} sin 𝛿 . If the critical fault clearing angle\nis 𝜋/2 radians, the accelerating area on the power angle curve is ______ times 𝑃 𝑚𝑎𝑥\n(rounded off to 2 decimal places).\nLine 1\nLine 2\nGenerator Infinite\nbus bus\nPage 41 of 46",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5135,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the closed-loop system shown in the figure with\n𝐾(𝑠 2 − 2𝑠 + 2)\n𝐺(𝑠) = .\n(𝑠 2 + 2𝑠 + 5)\nThe root locus for the closed-loop system is to be drawn for 0 ≤ 𝐾 < ∞ . The angle\nof departure (between 0° and 360° ) of the root locus branch drawn from the pole\n(−1 + 𝑗2) , in degrees, is _________________ (rounded off to the nearest integer).\n𝑅(𝑠) + 𝐶(𝑠)\n𝐺(𝑠)\n_",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.122,
+        "yEnd": 0.4377,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the stable closed-loop system shown in the figure. The asymptotic Bode\nmagnitude plot of 𝐺(𝑠) has a constant slope of −20 dB/decade at least till\n100 rad/sec with the gain crossover frequency being 10 rad/sec. The asymptotic\nBode phase plot remains constant at −90° at least till 𝜔 = 10 rad/sec. The steady-\nstate error of the closed-loop system for a unit ramp input is ______________\n(rounded off to 2 decimal places).\n𝑅(𝑠) + 𝐶(𝑠)\n𝐺(𝑠)\n_\nPage 42 of 46",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4963,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the stable closed-loop system shown in the figure. The magnitude and\nphase values of the frequency response of 𝐺(𝑠) are given in the table. The value of\nthe gain 𝐾 𝐼 (> 0) for a 50° phase margin is _______ (rounded off to 2 decimal\nplaces).\n𝜔 in rad/sec Magnitude in dB Phase in degrees\n0.5 −7 −40\n1.0 −10 −80\n2.0 −18 −130\n10.0 −40 −200\n𝑅(𝑠) + 𝐾 𝐶(𝑠)\n𝐼 𝐺(𝑠)\n𝑠\n_\nPage 43 of 46",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.122,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given circuit, the diodes are ideal. The current 𝐼 through the diode 𝐷1 in\nmilliamperes is ___________ (rounded off to two decimal places).\n+10 V +3 V\n1 kΩ 𝐷1 𝐼\n𝐷2\n1 kΩ\n1 kΩ 1 kΩ\nPage 44 of 46",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.122,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A difference amplifier is shown in the figure. Assume the op-amp to be ideal. The\nCMRR (in dB) of the difference amplifier is _________ (rounded off to 2 decimal\nplaces).\n10.5 kΩ 101 kΩ\n+\n𝑣 in1\n_ _\n9.5 kΩ +\n+ 𝑣\n_ o\n+\n𝑣 in2 _ 101.5 kΩ",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4737,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A single-phase half-controlled bridge converter supplies an inductive load with\nripple free load current. The triggering angle of the converter is 60° . The ratio of\nthe rms value of the fundamental component of the input current to the rms value\nof the total input current of the bridge is _________ (rounded off to 3 decimal\nplaces).",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5366,
+        "yEnd": 0.663,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A single-phase full bridge voltage source inverter (VSI) feeds a purely inductive\nload. The inverter output voltage is a square wave in 180° conduction mode. The\nfundamental frequency of the output voltage is 50 Hz. If the DC input voltage of\nthe inverter is 100 V and the value of the load inductance is 20 mH, the peak-to-\npeak load current in amperes is _________ (rounded off to the nearest integer).\nPage 45 of 46",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6933,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the DC-DC converter shown in the figure, the current through the inductor is\ncontinuous. The switching frequency is 500 Hz. The voltage ( 𝑉 𝑜 ) across the load is\nassumed to be constant and ripple free. The peak inductor current in amperes is\n_________ (rounded off to the nearest integer).\n𝐿 = 2 mH\n𝐼 𝑖 𝐼 𝑜\n+ +\n𝑉 𝑖 = 20 V _ 𝑆 𝑉 𝑜 = 40 V _ 10 Ω",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3917,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-ee-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A single-phase full-controlled thyristor converter bridge is used for regenerative\nbraking of a separately excited DC motor with the following specifications:\nRated armature voltage 210 V\nRated armature current 10 A\nRated speed 1200 rpm\nArmature resistance 1 Ω\nInput to the converter bridge 240 V at 50 Hz\nThe armature of the DC motor is fed from the\nfull-controlled bridge and the field current is kept\nconstant.\nAssume that the motor is running at 600 rpm and the armature terminals of the\nmotor are suitably reversed for regenerative braking. If the armature current of the\nmotor is to be maintained at the rated value, the triggering angle of the converter\nbridge in degrees should be ____________ (rounded off to 2 decimal places).\nPage 46 of 46",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4613,
+        "yEnd": 0.9363,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::EE",
+    "contentHash": "e95a2bbe014d028b38a05431b8dd831590a3818dc2249b308dc0e962fa68c13b",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/EE24S8.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:32.689Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

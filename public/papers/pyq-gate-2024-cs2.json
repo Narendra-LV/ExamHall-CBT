@@ -1,0 +1,2409 @@
+{
+  "id": "pyq-gate-2024-cs2",
+  "title": "GATE 2024 — CS2",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565671788,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-cs2-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[walk → jog → sprint] is analogous to [bothered → ________ → daunted].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1481,
+        "yEnd": 0.4939,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "phased"
+        },
+        {
+          "id": "B",
+          "text": "phrased"
+        },
+        {
+          "id": "C",
+          "text": "fazed"
+        },
+        {
+          "id": "D",
+          "text": "fused"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two wizards try to create a spell using all the four elements, water , air , fire , and\nearth . For this, they decide to mix all these elements in all possible orders. They\nalso decide to work independently. After trying all possible combination of\nelements, they conclude that the spell does not work.\nHow many attempts does each wizard make before coming to this conclusion,\nindependently?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5237,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "12 Page 1 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an engineering college of 10,000 students, 1,500 like neither their core branches\nnor other branches. The number of students who like their core branches is 1/4 th of\nthe number of students who like other branches. The number of students who like\nboth their core and other branches is 500.\nThe number of students who like their core branches is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4552,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1,800"
+        },
+        {
+          "id": "B",
+          "text": "3,500"
+        },
+        {
+          "id": "C",
+          "text": "1,600"
+        },
+        {
+          "id": "D",
+          "text": "1,500"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For positive non-zero real variables 𝑥 and 𝑦, if\n𝑥 + 𝑦 1\nln ( ) = [ln (𝑥) + ln (𝑦)]\n2 2\n𝑥\n𝑦\nthen, the value of +\nis\n𝑦 𝑥",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.485,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1/2"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4 Page 2 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the sequence 6, 9, 14, x , 30, 41, a possible value of",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.525,
+        "yStart": 0.0907,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "20 Page 3 of"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Sequence the following sentences in a coherent passage.\nP: This fortuitous geological event generated a colossal amount of energy and\nheat that resulted in the rocks rising to an average height of 4 km across the\ncontact zone.\nQ: Thus, the geophysicists tend to think of the Himalayas as an active geological\nevent rather than as a static geological feature.\nR: The natural process of the cooling of this massive edifice absorbed large\nquantities of atmospheric carbon dioxide, altering the earth’s atmosphere and\nmaking it better suited for life.\nS: Many millennia ago, a breakaway chunk of bedrock from the Antarctic Plate\ncollided with the massive Eurasian Plate.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.118,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "QPSR"
+        },
+        {
+          "id": "B",
+          "text": "QSPR"
+        },
+        {
+          "id": "C",
+          "text": "SPRQ"
+        },
+        {
+          "id": "D",
+          "text": "SRPQ Page 4 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A person sold two different items at the same price. He made 10% profit in one\nitem, and 10% loss in the other item. In selling these two items, the person made a\ntotal of",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1% profit"
+        },
+        {
+          "id": "B",
+          "text": "2% profit"
+        },
+        {
+          "id": "C",
+          "text": "1% loss"
+        },
+        {
+          "id": "D",
+          "text": "2% loss Page 5 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A cube is to be cut into 8 pieces of equal size and shape. Here, each cut should be\nstraight and it should not stop till it reaches the other end of the cube.\nThe minimum number of such cuts required is",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8 Page 7 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the 4 × 4 array shown below, each cell of the first three rows has either a\ncross ( X ) or a number.\nThe number in a cell represents the count of the immediate neighboring cells\n(left, right, top, bottom, diagonals) NOT having a cross ( X ). Given that the last row\nhas no crosses ( X ), the sum of the four numbers to be filled in the last row is",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "9 Page 8 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "8 bytes in 1 cycle from a device to main memory through cycle stealing at regular\nintervals. Which one of the following is the data transfer rate ( in bits per second ) of\nthe DMA controller if 1% of the processor cycles are used for DMA?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1344,
+        "yEnd": 0.4518,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2,56,000"
+        },
+        {
+          "id": "B",
+          "text": "3,200"
+        },
+        {
+          "id": "C",
+          "text": "25,60,000"
+        },
+        {
+          "id": "D",
+          "text": "32,000"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑝 and 𝑞 be the following propositions:\n𝑝 : Fail grade can be given.\n𝑞 : Student scores more than 50% marks.\nConsider the statement: “ Fail grade cannot be given when student scores more than\n50% marks. ”\nWhich one of the following is the CORRECT representation of the above statement\nin propositional logic?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4815,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑞 → ¬ 𝑝"
+        },
+        {
+          "id": "B",
+          "text": "𝑞 → 𝑝"
+        },
+        {
+          "id": "C",
+          "text": "𝑝 → 𝑞"
+        },
+        {
+          "id": "D",
+          "text": "¬ 𝑝 → 𝑞 Page 9 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following C program. Assume parameters to a function are evaluated\nfrom right to left .\n#include <stdio.h>\nint g(int p) { printf(\"%d\", p); return p; }\nint h(int q) { printf(\"%d\", q); return q; }\nvoid f(int x, int y) {\ng(x);\nh(y);\n}\nint main() {\nf(g(10),h(20));\n}\nWhich one of the following options is the CORRECT output of the above\nC program?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20101020"
+        },
+        {
+          "id": "B",
+          "text": "10202010"
+        },
+        {
+          "id": "C",
+          "text": "20102010"
+        },
+        {
+          "id": "D",
+          "text": "10201020 Page 10 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The format of a single-precision floating-point number as per the\nIEEE 754 standard is:\nSign Exponent Mantissa\n(1bit) (8 bits) (23 bits)\nChoose the largest floating-point number among the following options.\nSign Exponent Mantissa\n0 0111 1111 1111 1111 1111 1111 1111 111",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sign Exponent Mantissa 0 1111 1110 1111 1111 1111 1111 1111 111"
+        },
+        {
+          "id": "B",
+          "text": "Sign Exponent Mantissa 0 1111 1111 1111 1111 1111 1111 1111 111"
+        },
+        {
+          "id": "C",
+          "text": "Sign Exponent Mantissa"
+        },
+        {
+          "id": "D",
+          "text": "0 0111 1111 0000 0000 0000 0000 0000 000 Page 11 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑇(𝑛) be the recurrence relation defined as follows:\n𝑇(0) = 1,\n𝑇(1) = 2, and\n𝑇(𝑛) = 5𝑇(𝑛 − 1) − 6𝑇(𝑛 − 2) for 𝑛 ≥ 2\nWhich one of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1072,
+        "yEnd": 0.4962,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑇(𝑛) = Θ(2 𝑛 )"
+        },
+        {
+          "id": "B",
+          "text": "𝑇(𝑛) = Θ(𝑛2 𝑛 )"
+        },
+        {
+          "id": "C",
+          "text": "𝑇(𝑛) = Θ(3 𝑛 )"
+        },
+        {
+          "id": "D",
+          "text": "𝑇(𝑛) = Θ(𝑛3 𝑛 )"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑓(𝑥) be a continuous function from ℝ to ℝ such that\n𝑓(𝑥) = 1 − 𝑓(2 − 𝑥)\nWhich one of the following options is the CORRECT value of ∫ 𝑓(𝑥)𝑑𝑥 0 2 ?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.526,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "−1 Page 12 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝐴 be the adjacency matrix of a simple undirected graph 𝐺 . Suppose 𝐴 is its own\ninverse. Which one of the following statements is always TRUE?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4158,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐺 is a cycle"
+        },
+        {
+          "id": "B",
+          "text": "𝐺 is a perfect matching"
+        },
+        {
+          "id": "C",
+          "text": "𝐺 is a complete graph"
+        },
+        {
+          "id": "D",
+          "text": "There is no such graph 𝐺"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "When six unbiased dice are rolled simultaneously, the probability of getting all\ndistinct numbers ( i.e. , 1, 2, 3, 4, 5, and 6) is\n1",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.468,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "324 5"
+        },
+        {
+          "id": "B",
+          "text": "324 7"
+        },
+        {
+          "id": "C",
+          "text": "324 11"
+        },
+        {
+          "id": "D",
+          "text": "324 Page 13 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Once the DBMS informs the user that a transaction has been successfully\ncompleted, its effect should persist even if the system crashes before all its changes\nare reflected on disk. This property is called",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4306,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "durability"
+        },
+        {
+          "id": "B",
+          "text": "atomicity"
+        },
+        {
+          "id": "C",
+          "text": "consistency"
+        },
+        {
+          "id": "D",
+          "text": "isolation"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the context of owner and weak entity sets in the ER (Entity-Relationship) data\nmodel, which one of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4828,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The weak entity set MUST have total participation in the identifying relationship"
+        },
+        {
+          "id": "B",
+          "text": "The owner entity set MUST have total participation in the identifying relationship"
+        },
+        {
+          "id": "C",
+          "text": "Both weak and owner entity sets MUST have total participation in the identifying relationship"
+        },
+        {
+          "id": "D",
+          "text": "Neither weak entity set nor owner entity set MUST have total participation in the identifying relationship Page 14 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following two sets:\nSet X\nP. Lexical Analyzer\nQ. Syntax Analyzer\nR. Intermediate Code Generator\nS. Code Optimizer\nWhich one of the following options is the CORRECT match from",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 4; Q – 1; R – 3; S – 2"
+        },
+        {
+          "id": "B",
+          "text": "P – 2; Q – 3; R – 1; S – 4"
+        },
+        {
+          "id": "C",
+          "text": "P – 2; Q – 1; R – 3; S – 4"
+        },
+        {
+          "id": "D",
+          "text": "P – 4; Q – 3; R – 2; S – 1 Page 15 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following regular expressions is equivalent to the language\naccepted by the DFA given below?\n0\n1 0\n1",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0 ∗ 1(0 + 10 ∗ 1) ∗"
+        },
+        {
+          "id": "B",
+          "text": "0 ∗ (10 ∗ 11) ∗ 0 ∗"
+        },
+        {
+          "id": "C",
+          "text": "0 ∗ 1(010 ∗ 1) ∗ 0 ∗"
+        },
+        {
+          "id": "D",
+          "text": "0(1 + 0 ∗ 10 ∗ 1) ∗ 0 ∗ Page 16 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Node X has a TCP connection open to node Y. The packets from X to Y go through\nan intermediate IP router R. Ethernet switch S is the first switch on the network path\nbetween X and R. Consider a packet sent from X to Y over this connection.\nWhich of the following statements is/are TRUE about the destination IP and MAC\naddresses on this packet at the time it leaves X?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4552,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The destination IP address is the IP address of R"
+        },
+        {
+          "id": "B",
+          "text": "The destination IP address is the IP address of Y"
+        },
+        {
+          "id": "C",
+          "text": "The destination MAC address is the MAC address of S"
+        },
+        {
+          "id": "D",
+          "text": "The destination MAC address is the MAC address of Y"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following tasks is/are the responsibility/responsibilities of the memory\nmanagement unit (MMU) in a system with paging-based memory management?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.485,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Allocate a new page table for a newly created process"
+        },
+        {
+          "id": "B",
+          "text": "Translate a virtual address to a physical address using the page table"
+        },
+        {
+          "id": "C",
+          "text": "Raise a trap when a virtual address is not found in the page table"
+        },
+        {
+          "id": "D",
+          "text": "Raise a trap when a process tries to write to a page marked with read-only permission in the page table Page 17 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a process P running on a CPU. Which one or more of the following events\nwill always trigger a context switch by the OS that results in process P moving to a\nnon-running state (e.g., ready, blocked)?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4081,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P makes a blocking system call to read a block of data from the disk"
+        },
+        {
+          "id": "B",
+          "text": "P tries to access a page that is in the swap space, triggering a page fault"
+        },
+        {
+          "id": "C",
+          "text": "An interrupt is raised by the disk to deliver data requested by some other process"
+        },
+        {
+          "id": "D",
+          "text": "A timer interrupt is raised by the hardware"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following file organizations is/are I/O efficient for the scan operation\nin DBMS?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4379,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sorted"
+        },
+        {
+          "id": "B",
+          "text": "Heap"
+        },
+        {
+          "id": "C",
+          "text": "Unclustered tree index"
+        },
+        {
+          "id": "D",
+          "text": "Unclustered hash index Page 18 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements about the Two Phase Locking (2PL) protocol\nis/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4245,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2PL permits only serializable schedules"
+        },
+        {
+          "id": "B",
+          "text": "With 2PL, a transaction always locks the data item being read or written just before every operation and always releases the lock just after the operation"
+        },
+        {
+          "id": "C",
+          "text": "With 2PL, once a lock is released on any data item inside a transaction, no more locks on any data item can be obtained inside that transaction"
+        },
+        {
+          "id": "D",
+          "text": "A deadlock is possible with 2PL"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements about IPv4 fragmentation is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4543,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The fragmentation of an IP datagram is performed only at the source of the datagram"
+        },
+        {
+          "id": "B",
+          "text": "The fragmentation of an IP datagram is performed at any IP router which finds that the size of the datagram to be transmitted exceeds the MTU"
+        },
+        {
+          "id": "C",
+          "text": "The reassembly of fragments is performed only at the destination of the datagram"
+        },
+        {
+          "id": "D",
+          "text": "The reassembly of fragments is performed at all intermediate routers along the path from the source to the destination Page 19 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statements is/are FALSE?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4246,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "An attribute grammar is a syntax-directed definition (SDD) in which the functions in the semantic rules have no side effects"
+        },
+        {
+          "id": "B",
+          "text": "The attributes in a L-attributed definition cannot always be evaluated in a depth- first order"
+        },
+        {
+          "id": "C",
+          "text": "Synthesized attributes can be evaluated by a bottom-up parser as the input is parsed"
+        },
+        {
+          "id": "D",
+          "text": "All L-attributed definitions based on LR(1) grammar can be evaluated using a bottom-up parsing strategy"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For a Boolean variable 𝑥 , which of the following statements is/are FALSE?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4544,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥. 1 = 𝑥"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 + 1 = 𝑥"
+        },
+        {
+          "id": "C",
+          "text": "𝑥. 𝑥 = 0"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 + 𝑥̅ = 1 Page 20 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An instruction format has the following structure:\nInstruction Number: Opcode destination reg, source reg-1, source reg-2\nConsider the following sequence of instructions to be executed in a pipelined\nprocessor:\nI1 : DIV R3, R1, R2\nI2 : SUB R5, R3, R4\nI3 : ADD R3, R5, R6\nI4 : MUL R7, R3, R8\nWhich of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "There is a RAW dependency on R3 between I1 and I2"
+        },
+        {
+          "id": "B",
+          "text": "There is a WAR dependency on R3 between I1 and I3"
+        },
+        {
+          "id": "C",
+          "text": "There is a RAW dependency on R3 between I2 and I3"
+        },
+        {
+          "id": "D",
+          "text": "There is a WAW dependency on R3 between I3 and I4 Page 21 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following fields of an IP header is/are always modified by any router\nbefore it forwards the IP packet?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3917,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Source IP Address"
+        },
+        {
+          "id": "B",
+          "text": "Protocol"
+        },
+        {
+          "id": "C",
+          "text": "Time to Live (TTL)"
+        },
+        {
+          "id": "D",
+          "text": "Header Checksum"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following C function definition.\nint fX(char *a){\nchar *b = a;\nwhile(*b)\nb++;\nreturn b - a;}\nWhich of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4215,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The function call fX( ” abcd ” ) will always return a value Assuming a character array c is declared as char c[] = ” abcd ” in main() ,"
+        },
+        {
+          "id": "B",
+          "text": "the function call fX(c) will always return a value"
+        },
+        {
+          "id": "C",
+          "text": "The code of the function will not compile"
+        },
+        {
+          "id": "D",
+          "text": "Assuming a character pointer c is declared as char *c = ” abcd ” in main() , the function call fX(c) will always return a value Page 22 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑃 be the partial order defined on the set {1,2,3,4} as follows\n𝑃 = {(𝑥, 𝑥) | 𝑥 ∈ {1,2,3,4}} ∪ {(1,2), (3,2), (3,4)}\nThe number of total orders on {1,2,3,4} that contain 𝑃 is __________",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.2131,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝐴 be an array containing integer values. The distance of 𝐴 is defined as the\nminimum number of elements in 𝐴 that must be replaced with another integer so\nthat the resulting array is sorted in non-decreasing order. The distance of the array\n[2, 5, 3, 1, 4, 2, 6] is ___________\nPage 23 of 40",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2429,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "What is the output of the following C program?\n#include <stdio.h>\nint main() {\ndouble a[2]={20.0, 25.0}, *p, *q;\np = a;\nq = p + 1;\nprintf( ”%d,%d”, (int)(q – p), (int)(*q – *p));\nreturn 0;}",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1452,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 , 8"
+        },
+        {
+          "id": "B",
+          "text": "1 , 5"
+        },
+        {
+          "id": "C",
+          "text": "8 , 5"
+        },
+        {
+          "id": "D",
+          "text": "1 , 8 Page 24 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a single processor system with four processes A, B, C, and D, represented\nas given below, where for each process the first value is its arrival time, and the\nsecond value is its CPU burst time.\nA (0, 10), B (2, 6), C (4, 3), and D (6, 7).\nWhich one of the following options gives the average waiting times when\npreemptive Shortest Remaining Time First (SRTF) and Non-Preemptive Shortest\nJob First (NP-SJF) CPU scheduling algorithms are applied to the processes?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5022,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "SRTF = 6, NP-SJF = 7"
+        },
+        {
+          "id": "B",
+          "text": "SRTF = 6, NP-SJF = 7.5"
+        },
+        {
+          "id": "C",
+          "text": "SRTF = 7, NP-SJF = 7.5"
+        },
+        {
+          "id": "D",
+          "text": "SRTF = 7, NP-SJF = 8.5"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following CIDR prefixes exactly represents the range of\nIP addresses 10.12.2.0 to 10.12.3.255?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.532,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10.12.2.0/23"
+        },
+        {
+          "id": "B",
+          "text": "10.12.2.0/24"
+        },
+        {
+          "id": "C",
+          "text": "10.12.0.0/22"
+        },
+        {
+          "id": "D",
+          "text": "10.12.2.0/22 Page 25 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "You are given a set 𝑉 of distinct integers. A binary search tree 𝑇 is created by\ninserting all elements of 𝑉 one by one, starting with an empty tree. The tree 𝑇\nfollows the convention that, at each node, all values stored in the left subtree of the\nnode are smaller than the value stored at the node. You are not aware of the sequence\nin which these values were inserted into 𝑇 , and you do not have access to 𝑇 .\nWhich one of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Inorder traversal of 𝑇 can be determined from 𝑉"
+        },
+        {
+          "id": "B",
+          "text": "Root node of 𝑇 can be determined from 𝑉"
+        },
+        {
+          "id": "C",
+          "text": "Preorder traversal of 𝑇 can be determined from 𝑉"
+        },
+        {
+          "id": "D",
+          "text": "Postorder traversal of 𝑇 can be determined from 𝑉 Page 26 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following context-free grammar where the start symbol is 𝑆 and the\nset of terminals is { 𝑎 , 𝑏 , 𝑐 , 𝑑 }.\n𝑆 → 𝐴𝑎𝐴𝑏 | 𝐵𝑏𝐵𝑎\n𝐴 → 𝑐𝑆 | 𝜖\n𝐵 → 𝑑𝑆 | 𝜖\nThe following is a partially-filled LL(1) parsing table.\n𝑎 𝑏 𝑐 𝑑 $\n𝑆 𝑆 → 𝐴𝑎𝐴𝑏 𝑆 → 𝐵𝑏𝐵𝑎 (1) (2)\n𝐴 𝐴 → 𝜖 (3) 𝐴 → 𝑐𝑆\n𝐵 (4) 𝐵 → 𝜖 𝐵 → 𝑑𝑆\nWhich one of the following options represents the CORRECT combination for the\nnumbered cells in the parsing table?\nNote: In the options, “blank” denotes that the corresponding cell is empty.",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) 𝑆 → 𝐴𝑎𝐴𝑏 (2) 𝑆 → 𝐵𝑏𝐵𝑎 (3) 𝐴 → 𝜖 (4) 𝐵 → 𝜖"
+        },
+        {
+          "id": "B",
+          "text": "(1) 𝑆 → 𝐵𝑏𝐵𝑎 (2) 𝑆 → 𝐴𝑎𝐴𝑏 (3) 𝐴 → 𝜖 (4) 𝐵 → 𝜖"
+        },
+        {
+          "id": "C",
+          "text": "(1) 𝑆 → 𝐴𝑎𝐴𝑏 (2) 𝑆 → 𝐵𝑏𝐵𝑎 (3) blank (4) blank"
+        },
+        {
+          "id": "D",
+          "text": "(1) 𝑆 → 𝐵𝑏𝐵𝑎 (2) 𝑆 → 𝐴𝑎𝐴𝑏 (3) blank (4) blank Page 27 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑀 be the 5-state NFA with 𝜖 -transitions shown in the diagram below.\nWhich one of the following regular expressions represents the language accepted\nby 𝑀 ?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0905,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(00) ∗ + 1(11) ∗"
+        },
+        {
+          "id": "B",
+          "text": "0 ∗ + (1 + 0(00) ∗ )(11) ∗"
+        },
+        {
+          "id": "C",
+          "text": "(00) ∗ + (1 + ( 00 ) ∗ )(11) ∗"
+        },
+        {
+          "id": "D",
+          "text": "0 + + 1(11) ∗ + 0(11) ∗ Page 28 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "be a sequence of array locations with consecutive indices.\nThe C code snippet given below has been written to compute the length of the\nlongest subarray of X that contains at most two distinct integers. The code has two\nmissing expressions labelled (𝑃) and (𝑄) .\nint first=0, second=0, len1=0, len2=0, maxlen=0;\nfor (int i=0; i < n; i++) {\nif (X[i] == first) {\nlen2++; len1++;\n} else if (X[i] == second) {\nlen2++;\nlen1 = (𝑃) ;\nsecond = first;\n} else {\nlen2 = (𝑄) ;\nlen1 = 1; second = first;\n}\nif (len2 > maxlen) {\nmaxlen = len2;\n}\nfirst = X[i];\n}\nWhich one of the following options gives the CORRECT missing expressions?\n( Hint: At the end of the i -th iteration, the value of len1 is the length of the longest\nsubarray ending with X[i] that contains all equal values, and len2 is the length\nof the longest subarray ending with X[i] that contains at most two distinct values.)",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(𝑃) len1+1 (𝑄) len2+1"
+        },
+        {
+          "id": "B",
+          "text": "(𝑃) 1 (𝑄) len1+1"
+        },
+        {
+          "id": "C",
+          "text": "(𝑃) 1 (𝑄) len2+1"
+        },
+        {
+          "id": "D",
+          "text": "(𝑃) len2+1 (𝑄) len1+1 Page 29 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following expression: 𝑥[𝑖] = (𝑝 + 𝑟) ∗ −𝑠[𝑖] + 𝑢/𝑤 . The following\nsequence shows the list of triples representing the given expression, with entries\nmissing for triples (1), (3), and (6).\n(0) + 𝑝 𝑟\n(1)\n(2) uminus (1)\n(3)\n(4) / 𝑢 𝑤\n(5) + (3) (4)\n(6)\n(7) = (6) (5)\nWhich one of the following options fills in the missing entries CORRECTLY?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) =[] 𝑠 𝑖 (3) * (0) (2) (6) []= 𝑥 𝑖"
+        },
+        {
+          "id": "B",
+          "text": "(1) []= 𝑠 𝑖 (3) – (0) (2) (6) =[] 𝑥 (5)"
+        },
+        {
+          "id": "C",
+          "text": "(1) =[] 𝑠 𝑖 (3) * (0) (2) (6) []= 𝑥 (5)"
+        },
+        {
+          "id": "D",
+          "text": "(1) []= 𝑠 𝑖 (3) – (0) (2) (6) =[] 𝑥 𝑖 Page 30 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑥 and 𝑦 be random variables, not necessarily independent, that take real values\nin the interval [0,1] . Let 𝑧 = 𝑥𝑦 and let the mean values of 𝑥, 𝑦, 𝑧 be 𝑥̅, 𝑦̅, 𝑧̅ ,\nrespectively. Which one of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4139,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑧̅ = 𝑥̅𝑦̅"
+        },
+        {
+          "id": "B",
+          "text": "𝑧̅ ≤ 𝑥̅𝑦̅"
+        },
+        {
+          "id": "C",
+          "text": "𝑧̅ ≥ 𝑥̅ 𝑦̅"
+        },
+        {
+          "id": "D",
+          "text": "𝑧̅ ≤ 𝑥̅"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The relation schema, Person(pid,city) , describes the city of residence for\nevery person uniquely identified by pid . The following relational algebra operators\nare available: selection, projection, cross product , and rename .\nTo find the list of cities where at least 3 persons reside, using the above operators,\nthe minimum number of cross product operations that must be used is",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4395,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4 Page 31 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "two semaphores: s1 (initialized to 1) and s2 (initialized to 0). The threads also\nshare a global variable x (initialized to 0). The threads execute the code shown\nbelow.\n// code of T1 // code of T2\nwait(s1); wait(s1);\nx = x+1; x = x+1;\nprint(x); print(x);\nwait(s2); signal(s2);\nsignal(s1); signal(s1);\nWhich of the following outcomes is/are possible when threads T1 and T2 execute\nconcurrently?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.6171,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1 runs first and prints 1, T2 runs next and prints 2"
+        },
+        {
+          "id": "B",
+          "text": "T2 runs first and prints 1, T1 runs next and prints 2"
+        },
+        {
+          "id": "C",
+          "text": "T1 runs first and prints 1, T2 does not print anything (deadlock)"
+        },
+        {
+          "id": "D",
+          "text": "T2 runs first and prints 1, T1 does not print anything (deadlock) Let 𝐴 be an 𝑛 × 𝑛 matrix over the set of all real numbers ℝ . Let 𝐵 be a matrix"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "obtained from 𝐴 by swapping two rows. Which of the following statements is/are\nTRUE?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.609,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The determinant of 𝐵 is the negative of the determinant of 𝐴"
+        },
+        {
+          "id": "B",
+          "text": "If 𝐴 is invertible, then 𝐵 is also invertible"
+        },
+        {
+          "id": "C",
+          "text": "If 𝐴 is symmetric, then 𝐵 is also symmetric"
+        },
+        {
+          "id": "D",
+          "text": "If the trace of 𝐴 is zero, then the trace of 𝐵 is also zero Page 32 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let S1 and S2 be two stacks. S1 has capacity of 4 elements. S2 has capacity of\n2 elements. S1 already has 4 elements: 100, 200, 300, and 400, whereas S2 is\nempty, as shown below.\n400 (Top)\n300\n200 Stack S2\n100\nStack S1\nOnly the following three operations are available:\nPushToS2 : Pop the top element from S1 and push it on S2 .\nPushToS1 : Pop the top element from S2 and push it on S1 .\nGenerateOutput : Pop the top element from S1 and output it to the\nuser.\nNote that the pop operation is not allowed on an empty stack and the push operation\nis not allowed on a full stack.\nWhich of the following output sequences can be generated by using the above\noperations?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "100, 200, 400, 300"
+        },
+        {
+          "id": "B",
+          "text": "200, 300, 400, 100"
+        },
+        {
+          "id": "C",
+          "text": "400, 200, 100, 300"
+        },
+        {
+          "id": "D",
+          "text": "300, 200, 400, 100 Page 33 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following is/are EQUAL to 224 in radix-5 (",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.505,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "64 in radix-10"
+        },
+        {
+          "id": "B",
+          "text": "100 in radix-8"
+        },
+        {
+          "id": "C",
+          "text": "50 in radix-16"
+        },
+        {
+          "id": "D",
+          "text": "121 in radix-7 Page 34"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider 4-variable functions f1, f2, f3, f4 expressed in sum-of-minterms form as\ngiven below.\nf1 = ∑(0,2,3,5,7,8,11,13)\nf2 = ∑(1,3,5,7,11,13, 15)\nf3 = ∑(0,1,4,11)\nf4 = ∑(0,2,6,13)\nWith respect to the circuit given above, which of the following options is/are\nCORRECT?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝒀 = ∑(0,1,2,11,13)"
+        },
+        {
+          "id": "B",
+          "text": "𝒀 = Π(3,4, 5,6,7,8,9,10,12,14,15)"
+        },
+        {
+          "id": "C",
+          "text": "𝒀 = ∑(0,1,2,3,4,5,6,7)"
+        },
+        {
+          "id": "D",
+          "text": "𝒀 = Π(8,9,10,11,12,13,14,15) Page 35 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝐺 be an undirected connected graph in which every edge has a positive integer\nweight. Suppose that every spanning tree in 𝐺 has even weight. Which of the\nfollowing statements is/are TRUE for every such graph 𝐺 ?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4264,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All edges in 𝐺 have even weight"
+        },
+        {
+          "id": "B",
+          "text": "All edges in 𝐺 have even weight OR all edges in 𝐺 have odd weight"
+        },
+        {
+          "id": "C",
+          "text": "In each cycle 𝐶 in 𝐺 , all edges in 𝐶 have even weight"
+        },
+        {
+          "id": "D",
+          "text": "In each cycle 𝐶 in 𝐺 , either all edges in 𝐶 have even weight OR all edges in 𝐶 have odd weight"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a context-free grammar 𝐺 with the following 3 rules.\n𝑆 → 𝑎𝑆, 𝑆 → 𝑎𝑆𝑏𝑆, 𝑆 → 𝑐\nLet 𝑤 ∈ 𝐿(𝐺) . Let 𝑛 𝑎 (𝑤), 𝑛 𝑏 (𝑤), 𝑛 𝑐 (𝑤) denote the number of times 𝑎, 𝑏, 𝑐\noccur in 𝑤, respectively. Which of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4561,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑛 𝑎 (𝑤) > 𝑛 𝑏 (𝑤)"
+        },
+        {
+          "id": "B",
+          "text": "𝑛 𝑎 (𝑤) > 𝑛 𝑐 (𝑤) − 2"
+        },
+        {
+          "id": "C",
+          "text": "𝑛 𝑐 (𝑤) = 𝑛 𝑏 (𝑤) + 1"
+        },
+        {
+          "id": "D",
+          "text": "𝑛 𝑐 (𝑤) = 𝑛 𝑏 (𝑤) ∗ 2 Page 36 of 40"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a disk with the following specifications: rotation speed of 6000 RPM,\naverage seek time of 5 milliseconds, 500 sectors/track, 512-byte sectors.\nA file has content stored in 3000 sectors located randomly on the disk. Assuming\naverage rotational latency, the total time ( in seconds, rounded off to 2 decimal\nplaces ) to read the entire file from the disk is _________",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.2246,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a TCP connection operating at a point of time with the congestion window\nof size 12 MSS (Maximum Segment Size), when a timeout occurs due to packet\nloss. Assuming that all the segments transmitted in the next two RTTs (Round Trip\nTime) are acknowledged correctly, the congestion window size ( in MSS ) during the\nthird RTT will be _________",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2625,
+        "yEnd": 0.3878,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider an Ethernet segment with a transmission speed of 10 8 bits/sec and a\nmaximum segment length of 500 meters. If the speed of propagation of the signal\nin the medium is 2×10 8 meters/sec, then the minimum frame size ( in bits ) required\nfor collision detection is _________",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4172,
+        "yEnd": 0.5272,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A functional dependency 𝐹: 𝑋 → 𝑌 is termed as a useful functional dependency if\nand only if it satisfies all the following three conditions:\n• 𝑋 is not the empty set.\n• 𝑌 is not the empty set.\n• Intersection of 𝑋 and 𝑌 is the empty set.\nFor a relation 𝑅 with 4 attributes, the total number of possible useful functional\ndependencies is ________",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5569,
+        "yEnd": 0.752,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A processor with 16 general purpose registers uses a 32-bit instruction format. The\ninstruction format consists of an opcode field, an addressing mode field, two register\noperand fields, and a 16-bit scalar field. If 8 addressing modes are to be supported,\nthe maximum number of unique opcodes possible for every addressing mode\nis _________\nPage 37 of 40",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7981,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A non-pipelined instruction execution unit operating at 2 GHz takes an average of\n6 cycles to execute an instruction of a program P. The unit is then redesigned to\noperate on a 5-stage pipeline at 2 GHz. Assume that the ideal throughput of the\npipelined unit is 1 instruction per cycle. In the execution of program P,\n20% instructions incur an average of 2 cycles stall due to data hazards and\n20% instructions incur an average of 3 cycles stall due to control hazards. The\nspeedup ( rounded off to one decimal place ) obtained by the pipelined design over\nthe non-pipelined design is _________",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.2656,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The number of distinct minimum-weight spanning trees of the following graph\nis _________\n3\nb c\n1 2 2 1\na 2 g 2 d\n2 2\n1 1\nf e\n3",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2954,
+        "yEnd": 0.5447,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The chromatic number of a graph is the minimum number of colours used in a\nproper colouring of the graph. The chromatic number of the following graph\nis _________\nPage 38 of 40",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5909,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A processor uses a 32-bit instruction format and supports byte-addressable memory\naccess. The ISA of the processor has 150 distinct instructions. The instructions are\nequally divided into two types, namely R-type and I-type, whose formats are shown\nbelow.\nR-type Instruction Format:\nOPCODE UNUSED DST Register SRC Register1 SRC Register 2\nI-type Instruction Format:\nOPCODE DST Register SRC Register # Immediate value/address\nIn the OPCODE, 1 bit is used to distinguish between I-type and R-type instructions\nand the remaining bits indicate the operation. The processor has 50 architectural\nregisters, and all register fields in the instructions are of equal size.\nLet 𝑋 be the number of bits used to encode the UNUSED field, 𝑌 be the number\nof bits used to encode the OPCODE field, and 𝑍 be the number of bits used to\nencode the immediate value/address field. The value of 𝑋 + 2𝑌 + 𝑍 is ________\nLet 𝐿 be the language represented by the regular expression 𝑏 ∗\n𝑎𝑏 ∗ (𝑎𝑏 ∗ 𝑎𝑏 ∗ ) ∗",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.5049,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "1\nand 𝐿 2 = { 𝑤 ∈ (𝑎 + 𝑏) ∗ | |𝑤| ≤ 4} , where |𝑤| denotes the length of string\n𝑤 . The number of strings in 𝐿 2 which are also in 𝐿 1 is ___________",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4927,
+        "yEnd": 0.6114,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let 𝑍 𝑛 be the group of integers {0, 1, 2, … , 𝑛 − 1} with addition modulo 𝑛 as the\ngroup operation. The number of elements in the group 𝑍 2 × 𝑍 3 × 𝑍 4 that are their\nown inverses is ________\nPage 39 of 40",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6633,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a 32-bit system with 4 KB page size and page table entries of size 4 bytes\neach. Assume 1 KB = 2 10 bytes. The OS uses a 2-level page table for memory\nmanagement, with the page table containing an outer page directory and an inner\npage table. The OS allocates a page for the outer page directory upon process\ncreation. The OS uses demand paging when allocating memory for the inner page\ntable, i.e., a page of the inner page table is allocated only if it contains at least one\nvalid page table entry.\nAn active process in this system accesses 2000 unique pages during its execution,\nand none of the pages are swapped out to disk. After it completes the page accesses,\nlet X denote the minimum and Y denote the maximum number of pages across the\ntwo levels of the page table of the process.\nThe value of X+Y is ________",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.3607,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-cs2-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following augmented grammar, which is to be parsed with a SLR\nparser. The set of terminals is { 𝑎 , 𝑏 , 𝑐 , 𝑑 ,#,@}\n𝑆 ′ → 𝑆\n𝑆 → 𝑆𝑆 | 𝐴𝑎 | 𝑏𝐴𝑐 | 𝐵𝑐 | 𝑏𝐵𝑎\n𝐴 → 𝑑#\n𝐵 → @\nLet 𝐼 0 = 𝐶𝐿𝑂𝑆𝑈𝑅𝐸({𝑆 ′ → • 𝑆}) . The number of items in the set 𝐺𝑂𝑇𝑂(𝐼 0 , 𝑆 )\nis ___________\nPage 40 of 40",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3916,
+        "yEnd": 0.9506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::CS2",
+    "contentHash": "b5012f2e7da399f4129e9ac5c1713493e3374ba9c9d30d600383dc535b3b5072",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:31.788Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "shift": "Shift 2",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

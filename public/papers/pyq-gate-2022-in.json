@@ -1,0 +1,2058 @@
+{
+  "id": "pyq-gate-2022-in",
+  "title": "GATE 2022 — IN",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565683538,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-in-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Inhaling the smoke from a burning _________ could _________ you quickly.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1592,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tire / tier"
+        },
+        {
+          "id": "B",
+          "text": "tire / tyre"
+        },
+        {
+          "id": "C",
+          "text": "tyre / tire"
+        },
+        {
+          "id": "D",
+          "text": "tyre / tier"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A sphere of radius 𝑟 cm is packed in a box of cubical shape.\nWhat should be the minimum volume (in cm 3 ) of the box that can enclose the\nsphere?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4773,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑟 ଷ 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑟 ଷ"
+        },
+        {
+          "id": "C",
+          "text": "2𝑟 ଷ"
+        },
+        {
+          "id": "D",
+          "text": "8𝑟 ଷ Page 1"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes,\nrespectively. Pipe R draws the water out from the storage tank at a rate of 34\nlitres per minute. P, Q and R operate at a constant rate.\nIf it takes one hour to completely empty a full storage tank with all the pipes\noperating simultaneously, what is the capacity of the storage tank (in litres)?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26.8"
+        },
+        {
+          "id": "B",
+          "text": "60.0"
+        },
+        {
+          "id": "C",
+          "text": "120.0"
+        },
+        {
+          "id": "D",
+          "text": "127.5 Page 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Six persons P, Q, R, S, T and U are sitting around a circular table facing the\ncenter not necessarily in the same order. Consider the following statements:\n P sits next to S and T.\n Q sits diametrically opposite to P.\n The shortest distance between S and R is equal to the shortest distance\nbetween T and U.\nBased on the above statements, Q is a neighbor of",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1411,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "U and S"
+        },
+        {
+          "id": "B",
+          "text": "R and T"
+        },
+        {
+          "id": "C",
+          "text": "R and U"
+        },
+        {
+          "id": "D",
+          "text": "P and S Page 3"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A building has several rooms and doors as shown in the top view of the building\ngiven below. The doors are closed initially.\nWhat is the minimum number of doors that need to be opened in order to go\nfrom the point P to the point Q?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1 Page 4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Rice, a versatile and inexpensive source of carbohydrate, is a critical component\nof diet worldwide. Climate change, causing extreme weather, poses a threat to\nsustained availability of rice. Scientists are working on developing Green Super\nRice (GSR), which is resilient under extreme weather conditions yet gives higher\nyields sustainably.\nWhich one of the following is the CORRECT logical inference based on the\ninformation given in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1883,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "GSR is an alternative to regular rice, but it grows only in an extreme weather"
+        },
+        {
+          "id": "B",
+          "text": "GSR may be used in future in response to adverse effects of climate change"
+        },
+        {
+          "id": "C",
+          "text": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice"
+        },
+        {
+          "id": "D",
+          "text": "Regular rice will continue to provide good yields even in extreme weather Page 5"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following inequalities.\n(i) 3𝑝 − 𝑞 < 4\n(ii) 3𝑞 − 𝑝 < 12\nWhich one of the following expressions below satisfies the above two\ninequalities?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1662,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑝 + 𝑞 < 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑝 + 𝑞 = 8"
+        },
+        {
+          "id": "C",
+          "text": "8 ≤ 𝑝 + 𝑞 < 16"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 + 𝑞 ≥ 16 Page 7"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are three statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some engineers are writers.\nStatement 2: No writer is an actor.\nStatement 3: All actors are engineers.\nConclusion I: Some writers are engineers.\nConclusion II: All engineers are actors.\nConclusion III: No actor is a writer.\nConclusion IV: Some actors are writers.\nWhich one of the following options can be logically inferred?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only conclusion I is correct"
+        },
+        {
+          "id": "B",
+          "text": "Only conclusion II and conclusion III are correct"
+        },
+        {
+          "id": "C",
+          "text": "Only conclusion I and conclusion III are correct"
+        },
+        {
+          "id": "D",
+          "text": "Either conclusion III or conclusion IV is correct Page 8"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following sets of pieces can be assembled to form a square\nwith a single round hole near the center? Pieces cannot overlap.\n(A)\n(B)\n(C)\n(D)\nPage 9",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The input 𝑥(𝑡) to a system is related to its output 𝑦(𝑡) as\n𝑑𝑦(𝑡)\n+ 𝑦(𝑡) = 3𝑥(𝑡 − 3)𝑢(𝑡 − 3)\n𝑑𝑡\nHere 𝑢(𝑡) represents a unit-step function.\nThe transfer function of this system is ________",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1468,
+        "yEnd": 0.5595,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑒 ି ଷ௦ 𝑠 + 3"
+        },
+        {
+          "id": "B",
+          "text": "3𝑒 ି ଷ௦ 𝑠 + 1"
+        },
+        {
+          "id": "C",
+          "text": "3𝑒 ି (௦ ଷ ⁄ ) 𝑠 + 1"
+        },
+        {
+          "id": "D",
+          "text": "𝑒 ି (௦ ଷ ⁄ ) 𝑠 + 3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A pneumatic nozzle-flapper system is conventionally used to convert ________",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5885,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Small changes in flapper’s velocity to large changes in output temperature"
+        },
+        {
+          "id": "B",
+          "text": "Small changes in flapper’s displacement to large changes in output temperature"
+        },
+        {
+          "id": "C",
+          "text": "Small changes in flapper’s velocity to large changes in output pressure"
+        },
+        {
+          "id": "D",
+          "text": "Small changes in flapper’s displacement to large changes in output pressure Page 10"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A periodic function 𝑓(𝑥) , with period 2, is defined as\n𝑓(𝑥) = ቄ −1 − 𝑥 −1 ≤ 𝑥 < 0\n1 − 𝑥 0 < 𝑥 ≤ 1\nThe Fourier series of this function contains ________",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4096,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both cos (𝑛𝜋𝑥) and sin (𝑛𝜋𝑥) where 𝑛 = 1, 2, 3, …"
+        },
+        {
+          "id": "B",
+          "text": "Only sin (𝑛𝜋𝑥) where 𝑛 = 1, 2, 3, …"
+        },
+        {
+          "id": "C",
+          "text": "Only cos (𝑛𝜋𝑥) where 𝑛 = 1, 2, 3, …"
+        },
+        {
+          "id": "D",
+          "text": "Only cos (2𝑛𝜋𝑥) where 𝑛 = 1, 2, 3, …"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The output of a system 𝑦(𝑡) is related to its input 𝑥(𝑡) according to the relation\n𝑦(𝑡) = 𝑥(𝑡) sin(2𝜋𝑡) . This system is ________",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.44,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Linear and time-variant"
+        },
+        {
+          "id": "B",
+          "text": "Non-linear and time-invariant"
+        },
+        {
+          "id": "C",
+          "text": "Linear and time-invariant"
+        },
+        {
+          "id": "D",
+          "text": "Non-linear and time-variant Page 11"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A unity-gain negative-feedback control system has a loop-gain 𝐿(𝑠) given by\n𝐿(𝑠) = ଺\n௦(௦ିହ )\nThe closed-loop system is ________",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4143,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Causal and stable"
+        },
+        {
+          "id": "B",
+          "text": "Causal and unstable"
+        },
+        {
+          "id": "C",
+          "text": "Non-causal and stable"
+        },
+        {
+          "id": "D",
+          "text": "Non-causal and unstable"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A sinusoidal carrier wave with amplitude 𝐴 ௖ and frequency 𝑓 ௖ is amplitude\nmodulated with a message signal 𝑚(𝑡) having frequency 0 < 𝑓 ௠ ≪ 𝑓 ௖ to generate\nthe modulated wave 𝑠(𝑡) given by\n𝑠(𝑡) = 𝐴 ௖ [1 + 𝑚(𝑡)]cos (2𝜋𝑓 ௖ 𝑡)\nThe message signal that can be retrieved completely using\nenvelope detection is ________",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4447,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑚(𝑡) = 0.5 cos(2𝜋𝑓 ௠ 𝑡)"
+        },
+        {
+          "id": "B",
+          "text": "𝑚(𝑡) = 1.5 sin(2𝜋𝑓 ௠ 𝑡)"
+        },
+        {
+          "id": "C",
+          "text": "𝑚(𝑡) = 2 sin(4𝜋𝑓 ௠ 𝑡)"
+        },
+        {
+          "id": "D",
+          "text": "𝑚(𝑡) = 2 cos (4𝜋𝑓 ௠ 𝑡) Page 12"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A Hall sensor is based on the principle of ________",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3952,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Photoelectric effect"
+        },
+        {
+          "id": "B",
+          "text": "Seebeck effect"
+        },
+        {
+          "id": "C",
+          "text": "Piezoelectric effect"
+        },
+        {
+          "id": "D",
+          "text": "Lorentz force"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A signal 𝑥(𝑡) is band-limited between 100 Hz and 200 Hz.\nA signal 𝑦(𝑡) is related to 𝑥(𝑡) as follows:\n𝑦(𝑡) = 𝑥(2𝑡 − 5)\nThe statement that is always true is________",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4869,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑦(𝑡) is band-limited between 50 Hz and 100 Hz"
+        },
+        {
+          "id": "B",
+          "text": "𝑦(𝑡) is band-limited between 100 Hz and 200 Hz"
+        },
+        {
+          "id": "C",
+          "text": "𝑦(𝑡) is band-limited between 200 Hz and 400 Hz"
+        },
+        {
+          "id": "D",
+          "text": "𝑦(𝑡) is not band-limited Page 13"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure shows a Chromel-Alumel thermocouple, where the junction A is held at\ntemperature 𝑇 ஺ , and a thermal emf 𝐸 ଵ is measured using an ideal voltmeter between\nthe open ends B1 and B2, both held at temperature 𝑇 ஻ . Two identical copper wires\nare introduced between B1-C1 and B2-C2 as shown in the figure. When C1 and C2\nare held at temperature 𝑇 ஼ , the voltmeter reads a thermal emf 𝐸 ଶ . Then, ________",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "E 1 < E 2"
+        },
+        {
+          "id": "B",
+          "text": "E 1 > E 2"
+        },
+        {
+          "id": "C",
+          "text": "E 1 = 2 E 2"
+        },
+        {
+          "id": "D",
+          "text": "E 1 = E 2 Page 14"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The resistance of a pure copper wire of length 10 cm and diameter 1 mm is to be\nmeasured. The most suitable method from amongst the choices given below is\n________",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Two wire method"
+        },
+        {
+          "id": "B",
+          "text": "Three wire method"
+        },
+        {
+          "id": "C",
+          "text": "Four wire method"
+        },
+        {
+          "id": "D",
+          "text": "Ellipsometry Page 15"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The logic block shown has an output 𝐹 given by ________",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐴 + 𝐵"
+        },
+        {
+          "id": "B",
+          "text": "𝐴. 𝐵 ത"
+        },
+        {
+          "id": "C",
+          "text": "𝐴 + 𝐵 ത"
+        },
+        {
+          "id": "D",
+          "text": "𝐵 ത Page 16"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-in-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In which of the following bridge(s) is the balancing condition\nfrequency-independent?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.3776,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Maxwell bridge"
+        },
+        {
+          "id": "B",
+          "text": "Wien bridge"
+        },
+        {
+          "id": "C",
+          "text": "Schering bridge"
+        },
+        {
+          "id": "D",
+          "text": "Wheatstone bridge"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The output F of the digital circuit shown can be written in the form(s) ________",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4079,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐴. 𝐵 തതതതത"
+        },
+        {
+          "id": "B",
+          "text": "𝐴̅ + 𝐵 ത"
+        },
+        {
+          "id": "C",
+          "text": "𝐴 + 𝐵 തതതതതതതത"
+        },
+        {
+          "id": "D",
+          "text": "𝐴̅. 𝐵 ത Page 17"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "2 3 7\nGiven M = ൥ 6 4 7 ൩, which of the following statement(s) is/are correct?\n4 6 14",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0899,
+        "yEnd": 0.4967,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The rank of M is 2"
+        },
+        {
+          "id": "B",
+          "text": "The rank of M is 3"
+        },
+        {
+          "id": "C",
+          "text": "The rows of M are linearly independent"
+        },
+        {
+          "id": "D",
+          "text": "The determinant of M is 0 NAT (1-mark)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An analog-to-digital converter with resolution 0.01 V converts analog signals\nbetween 0 V to +10 V to an unsigned binary output. The minimum number of bits\n(in integer) in the output is ________",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5025,
+        "yEnd": 0.5959,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider 24 voice signals being transmitted without latency using time-division\nmultiplexing. If each signal is sampled at 12 kHz and represented by an 8-bit\nword, the bit-duration (in microseconds) is ________ (round off to two decimal\nplaces)",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6263,
+        "yEnd": 0.736,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.42,
+        "max": 0.44
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A photodiode is made of a semiconductor with a bandgap of 1.42 eV. Given that\nPlanck’s constant is 6.626 × 10 ି ଷସ Js, the speed of light in vacuum\nis 3 × 10 ଼ m/s, and 1 eV = 1.6 × 10 ି ଵଽ J, the cut-off wavelength (in nanometers)\nof the photodiode is ________ (round off to one decimal place)\nPage 18",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7664,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 870,
+        "max": 880
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The global minimum of 𝑥 ଷ 𝑒 ି |௫| for 𝑥 ∈ (−∞, ∞) occurs at 𝑥 = ________\n(round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.1699,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": -3,
+        "max": -3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 440 V, 8 kW, 4-pole, 50 Hz, star-connected induction motor has a full load slip\nof 0.04. The rotor speed (in rpm) at full load is _________\n(round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2002,
+        "yEnd": 0.2937,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1440,
+        "max": 1440
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The transfer function of a system is:\n(𝑠 + 1)(𝑠 + 3)\n(𝑠 + 5)(𝑠 + 7)(𝑠 + 9)\nIn the state-space representation of the system, the minimum number of state\nvariables (in integer) necessary is ________",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3241,
+        "yEnd": 0.4934,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A Zener diode is used as a 4 V voltage regulator in the circuit shown. Given that\nthe diode requires a minimum current of 4 mA for voltage regulation, the\nmaximum current (in milliamperes) permitted to flow through the load 𝑅 ௅\nis ________ (round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5238,
+        "yEnd": 0.7192,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 6,
+        "max": 6
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A bag contains six red balls and four blue balls. If three balls are drawn in\nsuccession without replacement, the probability that the second and third balls\ndrawn are red is ________ (round off to two decimal places)\nPage 19",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8349,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.32,
+        "max": 0.34
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the bandpass filter circuit shown, 𝑅 ଴ = 50 Ω, 𝐿 ଴ = 1 mH, 𝐶 ଴ = 10 nF.\nThe Q factor of the filter is ________ (round off to two decimal places)\nThe Newton-Raphson method is applied to determine the solution",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1675,
+        "yEnd": 0.4431,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 6.22,
+        "max": 6.42
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "of 𝑓(𝑥) = 0 where 𝑓(𝑥) = 𝑥 − cos (𝑥) . If the initial guess of the solution\nis 𝑥 ଴ = 0 , the value of the next approximation 𝑥 ଵ is ________\n(round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4351,
+        "yEnd": 0.5323,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.99,
+        "max": 1.01
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An OPAMP has a gain of 10 ସ , an input impedance of 10 M  and an output\nimpedance of 100  . The OPAMP is used in unity-gain feedback configuration in\na voltage buffer circuit. The closed-loop output impedance of the OPAMP (in\nmilliohms) in the circuit is ________ (round off to one decimal place)\nPage 20",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5637,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 9.9,
+        "max": 10
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A signal 𝑉 ௜௡ (𝑡) shown is applied from 𝑡 = 0 ms to 𝑡 = 6 ms to the circuit shown.\nGiven the initial voltage across the capacitor is 0.3 V, and that the diode is ideal,\nthe open circuit voltage 𝑉 ௢௨௧ (𝑡) at 𝑡 = 5 ms is ________",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.192,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.3 V"
+        },
+        {
+          "id": "B",
+          "text": "0.6 V"
+        },
+        {
+          "id": "C",
+          "text": "0.7 V"
+        },
+        {
+          "id": "D",
+          "text": "1.0 V Page 21"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The signal flow graph of a system is shown.\nThe expression for 𝑌(𝑠)/𝑋(𝑠) is ________",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2𝐺 ଵ (𝑠)𝐺 ଶ (𝑠) + 2𝐺 ଵ (𝑠)𝐺 ଷ (𝑠) 1 + 𝐺 ଶ (𝑠)+𝐺 ଷ (𝑠)"
+        },
+        {
+          "id": "B",
+          "text": "𝐺 (𝑠) 2 + 𝐺 ଵ (𝑠) + 𝐺 ଷ (𝑠) + ଶ 1 + 𝐺 ଶ (𝑠)"
+        },
+        {
+          "id": "C",
+          "text": "𝐺 (𝑠) 𝐺 ଵ (𝑠) + 𝐺 ଷ (𝑠) − ଶ 2 + 𝐺 ଶ (𝑠)"
+        },
+        {
+          "id": "D",
+          "text": "2𝐺 ଵ (𝑠)𝐺 ଶ (𝑠) + 2𝐺 ଵ (𝑠)𝐺 ଷ (𝑠) − 𝐺 ଵ (𝑠) 1 + 𝐺 ଶ (𝑠)+𝐺 ଷ (𝑠) Page 22"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the transfer function\n1\n𝐻 ௖ (𝑠) =\n(𝑠 + 1)(𝑠 + 3)\nBilinear transformation with a sampling period of 0.1 s is employed to obtain the\ndiscrete-time transfer function 𝐻 ௗ (𝑧) . Then 𝐻 ௗ (𝑧) is ________",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.5138,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(1 + 𝑧 ି ଵ ) ଶ (19 − 21𝑧 ି ଵ )(23 − 17𝑧 ି ଵ )"
+        },
+        {
+          "id": "B",
+          "text": "(1 − 𝑧 ି ଵ ) ଶ (21 − 19𝑧 ି ଵ )(17 − 23𝑧 ି ଵ )"
+        },
+        {
+          "id": "C",
+          "text": "(1 + 𝑧 ି ଵ ) ଶ (21 − 19𝑧 ି ଵ )(23 − 17𝑧 ି ଵ )"
+        },
+        {
+          "id": "D",
+          "text": "(1 + 𝑧 ି ଵ ) ଶ (21 − 19𝑧 ି ଵ )(17 − 23𝑧 ି ଵ )"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A car is moving collinearly with a laser beam emitted by a transceiver. A laser\npulse emitted at 𝑡 = 0 s is received back by the transceiver 100 ns (nanoseconds)\nlater after reflection from the car. A second pulse emitted at 𝑡 = 0.1 s is received\nback 90 ns later. Given the speed of light is 3 × 10 ଼ m/s, the average speed of the\ncar in this interval is ________",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5442,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "54 kmph, moving towards the transceiver"
+        },
+        {
+          "id": "B",
+          "text": "108 kmph, moving towards the transceiver"
+        },
+        {
+          "id": "C",
+          "text": "54 kmph, moving away from the transceiver"
+        },
+        {
+          "id": "D",
+          "text": "108 kmph, moving away from the transceiver Page 23"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The signal 𝑥(𝑡) = (𝑡 − 1) ଶ 𝑢(𝑡 − 1) , where 𝑢(𝑡) is the unit-step function, has the\nLaplace transform 𝑋(𝑠) . The value of 𝑋(1) is________",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0906,
+        "yEnd": 0.3833,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 𝑒"
+        },
+        {
+          "id": "B",
+          "text": "2 𝑒"
+        },
+        {
+          "id": "C",
+          "text": "2𝑒"
+        },
+        {
+          "id": "D",
+          "text": "𝑒 ଶ"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A proportional-integral-derivative (PID) controller is employed to stably control a\nplant with transfer function\n1\n𝑃(𝑠) =\n(𝑠 + 1)(𝑠 + 2)\nNow, the proportional gain is increased by a factor of 2, the integral gain is\nincreased by a factor of 3, and the derivative gain is left unchanged. Given that the\nclosed-loop system continues to remain stable with the new gains, the steady-state\nerror in tracking a ramp reference signal ________",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4137,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Remains unchanged"
+        },
+        {
+          "id": "B",
+          "text": "Decreases by a factor of 2"
+        },
+        {
+          "id": "C",
+          "text": "Decreases by a factor of 3"
+        },
+        {
+          "id": "D",
+          "text": "Decreases by a factor of 5 Page 24"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A resistor ladder digital-to-analog converter (DAC) receives a digital input that\nresults in the circuit having the state as shown in the figure. For this digital input,\nthe Thevenin voltage, 𝑉 ௧௛ , and Thevenin resistance, 𝑅 ௧௛ , as seen at the output\nnode are ________",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑉 ௧௛ = 0.5 V, 𝑅 ௧௛ = 1 k "
+        },
+        {
+          "id": "B",
+          "text": "𝑉 ௧௛ = 0.5 V, 𝑅 ௧௛ = 2 k "
+        },
+        {
+          "id": "C",
+          "text": "𝑉 ௧௛ = 1 V, 𝑅 ௧௛ = 1 k "
+        },
+        {
+          "id": "D",
+          "text": "𝑉 ௧௛ = 1 V, 𝑅 ௧௛ = 2 k  Page 25"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Nyquist plot of a stable open-loop system 𝐺(𝑗𝜔) is plotted in the frequency\nrange 0 ≤ 𝜔 < ∞ as shown. It is found to intersect a unit circle with center at the\norigin at the point 𝑃 = −0.77 − 0.64𝑗 . The points 𝑄 and 𝑅 lie on 𝐺(𝑗𝜔) and\nassume values 𝑄 = 14.40 + 0.00𝑗 and 𝑅 = −0.21 + 0.00𝑗 . The phase margin\n(PM) and the gain margin (GM) of the system are ________\nUnit circle\n1\n=0\nR Q\nP",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "PM = 39.7° and GM = 4.76"
+        },
+        {
+          "id": "B",
+          "text": "PM = 39.7° and GM = 0.07"
+        },
+        {
+          "id": "C",
+          "text": "PM = ‒39.7° and GM = 4.76"
+        },
+        {
+          "id": "D",
+          "text": "PM = ‒39.7° and GM = 0.07 Page 26"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the small signal circuit shown, the enhancement mode n-channel MOSFET is\nbiased in saturation with transconductance 𝑔 ௠ . If channel length modulation is\nignored, the small signal impedance looking into the node P is given by ________",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.5643,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑅 ௌ || 𝑅 ௅ || 𝑔 ௠ି ଵ"
+        },
+        {
+          "id": "B",
+          "text": "𝑅 ௌ ||𝑔 ௠ି ଵ"
+        },
+        {
+          "id": "C",
+          "text": "(𝑅 ௌ + 𝑅 ௅ )||𝑔 ௠ି ଵ"
+        },
+        {
+          "id": "D",
+          "text": "𝑅 ௅ 𝑔 ௠ ||𝑔 ଵ (𝑅 ௠ି ) 1 + 𝑅 ௅ ௌ 𝑔 ௠"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the differential equation\nௗ௬ + 𝑦 ln(𝑦) = 0\nௗ௫\nIf 𝑦(0) = 𝑒 , then 𝑦(1) is ________",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5932,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑒 ௘"
+        },
+        {
+          "id": "B",
+          "text": "𝑒 ି ௘"
+        },
+        {
+          "id": "C",
+          "text": "𝑒 (ଵ/௘)"
+        },
+        {
+          "id": "D",
+          "text": "𝑒 (ି ଵ/௘) Page 27"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The digital circuit shown ________",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "is a divide-by-5 counter"
+        },
+        {
+          "id": "B",
+          "text": "is a divide-by-7 counter"
+        },
+        {
+          "id": "C",
+          "text": "is a divide-by-8 counter"
+        },
+        {
+          "id": "D",
+          "text": "does not function as a counter due to disjoint cycles of states Page 28"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the small signal circuit shown, the enhancement mode n-channel MOSFET is\nbiased in saturation with a transconductance 𝑔 ௠ . A small signal low-frequency\nvoltage 𝑣 ௗ injected at the supply terminal results in a small signal voltage\nfluctuation 𝑣 ை at the output. If the channel length modulation of the MOSFET is\nignored, the small signal gain 𝑣 ை /𝑣 ௗ is given by ________",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−𝑔 ௠ 𝑅 ଴ 1 + 𝑔 ௠ 𝑅 ଴"
+        },
+        {
+          "id": "B",
+          "text": "(𝑔 ௠ 𝑅 ଴ + 1) ି ଵ"
+        },
+        {
+          "id": "C",
+          "text": "−𝑔 ௠ 𝑅 ଴ 1 + 2𝑔 ௠ 𝑅 ଴ 𝑅 ଴ 3 ି ଵ"
+        },
+        {
+          "id": "D",
+          "text": "𝑔 ൬ ௠ + ൰ 2 2 Page 29"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝐴 = 𝑎 ଵ 𝑎 ଴ and 𝐵 = 𝑏 ଵ 𝑏 ଴ are two 2-bit unsigned binary numbers.\nIf 𝐹(𝑎 ଵ , 𝑎 ଴ , 𝑏 ଵ , 𝑏 ଴ ) is a Boolean function such that 𝐹 = 1 only when 𝐴 > 𝐵,\nand 𝐹 = 0 otherwise, then 𝐹 can be minimized to the form ________",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4507,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑎 ଵ 𝑏 ത ଵ + 𝑎 ଵ 𝑎 ଴ 𝑏 ത ଴"
+        },
+        {
+          "id": "B",
+          "text": "𝑎 ଵ 𝑏 ത ଵ + 𝑎 ଵ 𝑎 ଴ 𝑏 ത ଴ + 𝑎 ଴ 𝑏 ത ଴ 𝑏 ത ଵ"
+        },
+        {
+          "id": "C",
+          "text": "𝑎 ଵ 𝑎 ଴ 𝑏 ത ଴ + 𝑎 ଴ 𝑏 ത ଴ 𝑏 ത ଵ"
+        },
+        {
+          "id": "D",
+          "text": "𝑎 ଵ 𝑏 ത ଵ + 𝑎 ଵ 𝑎 ଴ 𝑏 ത ଴ + 𝑎 ଴ 𝑏 ത ଴ 𝑏 ଵ MSQ (2 marks)"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-in-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The matrix 𝐴 = ቂ 4 3 ቃ has eigenvalues −5 and 7 .\n9 −2\nThe eigenvector(s) is/are ________",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4558,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ቂ 1 ቃ 1"
+        },
+        {
+          "id": "B",
+          "text": "3 ൤ ൨ 4"
+        },
+        {
+          "id": "C",
+          "text": "2 ൤ ൨ −6"
+        },
+        {
+          "id": "D",
+          "text": "ቂ 2 ቃ 8 Page 30"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Monochromatic light of wavelength 532 nm is used to measure the absorption\ncoefficient of a material in a UV-Visible Spectrophotometer. The measured light\nintensity after transmission through a 1 cm thick sample of the material is\n0.414 mW/cm 2 . For a sample of thickness 2 cm, the measured light intensity is\n0.186 mW/cm 2 . The absorption coefficient (in cm ି ଵ ) of the material is ________\n(round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1729,
+        "yEnd": 0.3159,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.75,
+        "max": 0.85
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the circuit shown, the load is driven by a sinusoidal ac voltage source\n𝑉 ଵ = 100 ∠0 ଴ V at 50 Hz. Given 𝑅 ଵ = 20 Ω , 𝐶 ଵ = ቀ ଵ଴଴଴ ቁ μF, 𝐿 = ቀ ଶ଴\nቁ mH\nగ ଵ\nగ\nand 𝑅 ଶ = 4 Ω, the power factor is ________ (round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3463,
+        "yEnd": 0.548,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.8,
+        "max": 0.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a unity-gain feedback control system, the plant\n0.001\n𝑃(𝑠) =\n𝑠(2𝑠 + 1)(0.01𝑠 + 1)\nis controlled by a lag compensator\n𝑠 + 10\n𝐶(𝑠) =\n𝑠 + 0.1\nThe slope (in dB/decade) of the asymptotic Bode magnitude plot of the loop gain\nat 𝜔 = 3 rad/s is ________ (in integer)\nPage 32",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6744,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": -60,
+        "max": -60
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Given Circuit A with currents 𝐼 ଵ and 𝐼 ଶ as shown, the current 𝐼 ଷ in Circuit B (in\namperes), is ________(round off to one decimal place)\nIn the balanced three-phase circuit shown, 𝐶 ଴ = 8.2 μF and the line-to-line r.m.s.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.5157,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "voltage is 440 V at 50 Hz. The reading on the wattmeter (in watts) is _______\n(round off to two decimal places)\nPage 33",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5061,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 141.8,
+        "max": 146.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The circuit shown is driven by a sinusoidal input voltage, 𝑉 ௜௡ , resulting in the\noutput voltage, 𝑉 ௢௨௧ . The frequency (in kilohertz) at which the voltage gain is 0\ndB is ________ (round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.306,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 15.8,
+        "max": 16
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A conducting semi-circular loop of radius 𝑅 = 0.1 m, with its diameter centered at\nthe origin, rotates in the x - y plane about the origin with a constant angular\nvelocity, 𝜔 = 20 rad/s, as shown. A magnetic field of magnitude 𝐵 = 2 T and\nnormal to x - y plane exists in the region 𝑥 ≥ 0 as shown. If the loop has a\nresistance of 2  , and negligible inductance, the peak-to-peak current\n(in milliamperes) in the loop is __________ (round off to one decimal place)\nPage 34",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4569,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 200,
+        "max": 200
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "the npn BJT is 0.7 V and the collector-to-emitter voltage is 5.2 V,\nthe 𝛽 (current gain) of the BJT is ________ (round off to two decimal places)\nA capacitor is constructed using two concentric spheres and air as the dielectric",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4656,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 148,
+        "max": 152
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "medium (permittivity of air = 8.854 × 10 -12 F/m). The radii of the inner and outer\nspheres are 𝑎 =10 cm and 𝑏 =15 cm, respectively. The capacitance (in picofarads)\nis ________ (round off to 2 decimal places)\nA 1 kHz sine-wave generator having an internal resistance of 50 Ω generates an",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4576,
+        "yEnd": 0.5941,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 32.8,
+        "max": 33.9
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "open-circuit voltage of 10 V p-p . When a capacitor is connected across the output\nterminals, the voltage drops to 8 V p-p . The capacitance of the capacitor (in\nmicrofarads) is _______ (round off to two decimal places)\n1",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5861,
+        "yEnd": 0.7575,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2.35,
+        "max": 2.43
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the function 𝑓(𝑧) = (𝑧+1)(𝑧+2)(𝑧+3) . The residue of 𝑓(𝑧) at 𝑧 = −1 ,\nis ________\nPage 35",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7466,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.49,
+        "max": 0.51
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "the diode is ideal. The capacitor is initially charged to 10 V and the current in the\ninductor is initially zero. If the switch is closed at 𝑡 = 0 s, the voltage 𝑉 ௖ (𝑡) (in\nvolts) across the capacitor at 𝑡 = 0.5 s is ______ (round off to one decimal place)\nThe bridge shown is balanced when 𝑅 ଵ = 100 Ω, 𝑅 ଶ = 210 Ω, 𝐶 ଶ = 2.9 μ F,",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3727,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": -10.1,
+        "max": -9.9
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "and 𝑅 ସ = 50 Ω. The 2 kHz sine-wave generator supplies a voltage of 10 V p-p .\nThe value of 𝐿 ଷ (in millihenry) is _______ (round off to two decimal places)\nPage 36",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3632,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 14.4,
+        "max": 14.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "remains open thereafter. The time (in milliseconds) at which the output voltage\n𝑉 ௢௨௧ becomes LOW is ________ (round off to three decimal places)\nPage 37",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.365,
+        "max": 0.369
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-in-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the Wheatstone bridge circuit shown, 𝑅 ଵ = 1.5 kΩ and\n𝑅 ଶ = 𝑅 ଷ = 𝑅 ସ = 1 k Ω. The switch is initially open and the voltage between the\npoints C and D is 𝑉 ஼஽ . Upon closing the switch at 𝑡 = 0, the resistance in\nthe arm AD changes by an amount 𝛿𝑅 ଵ , and the voltage between C and D\nchanges by 𝛿𝑉 ஼஽ . The sensitivity of the bridge (in volt/kiloohm), defined as\n𝛿𝑉\nฬ 𝛿𝑅 𝐶𝐷 ฬ , is ________ (round off to two decimal places)\n1\nPage 38",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1.62,
+        "max": 1.72
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::IN",
+    "contentHash": "367a90d3132d9098dcc66fa53b8adfe3a58dd6387b5db4652216fe43fa7cbede",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/in_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/IN_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:43.538Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 96
+  }
+}

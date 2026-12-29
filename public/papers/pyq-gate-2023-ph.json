@@ -1,0 +1,2285 @@
+{
+  "id": "pyq-gate-2023-ph",
+  "title": "GATE 2023 — PH",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565677304,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2023-ph-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "“You are delaying the completion of the task. Send _______ contributions at the\nearliest.”",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4802,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "you are"
+        },
+        {
+          "id": "B",
+          "text": "your"
+        },
+        {
+          "id": "C",
+          "text": "you’re"
+        },
+        {
+          "id": "D",
+          "text": "yore"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "References : ______ : : Guidelines : Implement\n(By word meaning)",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5376,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sight"
+        },
+        {
+          "id": "B",
+          "text": "Site"
+        },
+        {
+          "id": "C",
+          "text": "Cite"
+        },
+        {
+          "id": "D",
+          "text": "Plagiarise Page 1 of 48"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, PQRS is a parallelogram with PS = 7 cm, PT = 4 cm and\nPV = 5 cm. What is the length of RS in cm? (The diagram is representative.)\nP 7\n5 90 °\n4\n90 ° V\nQ T R",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20 7"
+        },
+        {
+          "id": "B",
+          "text": "28 5"
+        },
+        {
+          "id": "C",
+          "text": "9 2"
+        },
+        {
+          "id": "D",
+          "text": "35 4 Page 2 of 48"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In 2022, June Huh was awarded the Fields medal, which is the highest prize in\nMathematics.\nWhen he was younger, he was also a poet. He did not win any medals in the\nInternational Mathematics Olympiads. He dropped out of college.\nBased only on the above information, which one of the following statements can be\nlogically inferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Every Fields medalist has won a medal in an International Mathematics Olympiad."
+        },
+        {
+          "id": "B",
+          "text": "Everyone who has dropped out of college has won the Fields medal."
+        },
+        {
+          "id": "C",
+          "text": "All Fields medalists are part-time poets."
+        },
+        {
+          "id": "D",
+          "text": "Some Fields medalists have dropped out of college. Page 3 of 48"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)\nP N\nM\nQ",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 4 of 48"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Human beings are one among many creatures that inhabit an imagined world. In\nthis imagined world, some creatures are cruel. If in this imagined world, it is given\nthat the statement “Some human beings are not cruel creatures” is FALSE, then\nwhich of the following set of statement(s) can be logically inferred with certainty ?\n(i) All human beings are cruel creatures.\n(ii) Some human beings are cruel creatures.\n(iii) Some creatures that are cruel are human beings.\n(iv) No human beings are cruel creatures.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5351,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only (i)"
+        },
+        {
+          "id": "B",
+          "text": "only (iii) and (iv)"
+        },
+        {
+          "id": "C",
+          "text": "only (i) and (ii)"
+        },
+        {
+          "id": "D",
+          "text": "(i), (ii) and (iii)"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To construct a wall, sand and cement are mixed in the ratio of 3:1. The cost of sand\nand that of cement are in the ratio of 1:2.\nIf the total cost of sand and cement to construct the wall is 1000 rupees, then what\nis the cost (in rupees) of cement used?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5792,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "400"
+        },
+        {
+          "id": "B",
+          "text": "600"
+        },
+        {
+          "id": "C",
+          "text": "800"
+        },
+        {
+          "id": "D",
+          "text": "200 Page 5 of 48"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Lanka, which is battling its worst economic crisis in decades, until the country has\nan adequate macroeconomic policy framework in place. In a statement, the World\nBank said Sri Lanka needed to adopt structural reforms that focus on economic\nstabilisation and tackle the root causes of its crisis. The latter has starved it of\nforeign exchange and led to shortages of food, fuel, and medicines. The bank is\nrepurposing resources under existing loans to help alleviate shortages of essential\nitems such as medicine, cooking gas, fertiliser, meals for children, and cash for\nvulnerable households.\nBased only on the above passage, which one of the following statements can be\ninferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.6096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "According to the World Bank, the root cause of Sri Lanka’s economic crisis is that it does not have enough foreign exchange."
+        },
+        {
+          "id": "B",
+          "text": "The World Bank has stated that it will advise the Sri Lankan government about how to tackle the root causes of its economic crisis."
+        },
+        {
+          "id": "C",
+          "text": "According to the World Bank, Sri Lanka does not yet have an adequate macroeconomic policy framework."
+        },
+        {
+          "id": "D",
+          "text": "The World Bank has stated that it will provide Sri Lanka with additional funds for essentials such as food, fuel, and medicines."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The coefficient of 𝑥 4 in the polynomial (𝑥 − 1) 3 (𝑥 − 2) 3 is equal to _______.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6305,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "̶ 3"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "21 Page 6 of 48"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following shapes can be used to tile (completely cover by\nrepeating) a flat plane, extending to infinity in all directions, without leaving any\nempty spaces in between them? The copies of the shape used to tile are identical\nand are not allowed to overlap.",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "circle"
+        },
+        {
+          "id": "B",
+          "text": "regular octagon"
+        },
+        {
+          "id": "C",
+          "text": "regular pentagon"
+        },
+        {
+          "id": "D",
+          "text": "rhombus Page 7 of 48"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following entropy ( S ) - temperature ( T ) diagrams CORRECTLY\nrepresents the Carnot cycle 𝑎𝑏𝑐𝑑𝑎 shown in the 𝑷 - 𝑽 diagram?\n(A)\n(B)\n(C)\n(D)\nPage 8 of 48",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is a dimensionless constant?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Permittivity of free space"
+        },
+        {
+          "id": "B",
+          "text": "Permeability of free space"
+        },
+        {
+          "id": "C",
+          "text": "Bohr magneton"
+        },
+        {
+          "id": "D",
+          "text": "Fine structure constant Page 9 of 48"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the most appropriate matching of the items in\nColumn 2 .\nColumn 1\n(i) PIN diode\n(ii) Tunnel diode\n(iii) Zener diode\n(iv) Photo diode",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.505,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) - Q; (ii) - S; (iii) - P; (iv) - R"
+        },
+        {
+          "id": "B",
+          "text": "(i) - R; (ii) - Q; (iii) - P; (iv) - S"
+        },
+        {
+          "id": "C",
+          "text": "(i) - R; (ii) - S; (iii) - P; (iv) - Q"
+        },
+        {
+          "id": "D",
+          "text": "(i) - P; (ii) - Q; (iii) - R; (iv) - S Page 10"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The atomic number of an atom is 6. What is the spectroscopic notation of its\nground state, according to Hund’s rules?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4515,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3 𝑃 0"
+        },
+        {
+          "id": "B",
+          "text": "3 𝑃 1"
+        },
+        {
+          "id": "C",
+          "text": "3 𝐷 3"
+        },
+        {
+          "id": "D",
+          "text": "3 𝑆 1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝐻 is the Hamiltonian, 𝐿⃗ the orbital angular momentum and 𝐿\n𝑧 is the\nz-component of 𝐿⃗ . The 1𝑠 state of the hydrogen atom in the non-relativistic\nformalism is an eigen function of which one of the following sets of operators?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4878,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐻 , 𝐿 2 and 𝐿 𝑧"
+        },
+        {
+          "id": "B",
+          "text": "𝐻 , 𝐿⃗ , 𝐿 2 and 𝐿 𝑧"
+        },
+        {
+          "id": "C",
+          "text": "𝐿 2 and 𝐿 𝑧 only"
+        },
+        {
+          "id": "D",
+          "text": "𝐻 and 𝐿 𝑧 only Page 11 of 48"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Hall experiment is carried out with a non-magnetic semiconductor. The\ncurrent 𝐼 is along the 𝑥 -axis and the magnetic field 𝐵 is along the 𝑧 -axis. Which\none of the following is the CORRECT representation of the variation of the\nmagnitude of the Hall resistivity 𝜌 𝑥𝑦 as a function of the magnetic field?\n(A)\n(B)\n(C)\n(D)\nPage 12 of 48",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a two dimensional Cartesian coordinate system in which a rank 2\ncontravariant tensor is represented by the matrix ( 0 1 ) . The coordinate system\n1 0\nis rotated anticlockwise by an acute angle 𝜃 with the origin fixed. Which one of\nthe following matrices represents the tensor in the new coordinate system?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.514,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( 0 cos 2𝜃 ) − sin 2𝜃 0"
+        },
+        {
+          "id": "B",
+          "text": "( sin 2𝜃 cos 2𝜃 ) cos 2𝜃 − sin 2𝜃"
+        },
+        {
+          "id": "C",
+          "text": "( sin 2𝜃 −cos 2𝜃 ) cos 2𝜃 sin 2𝜃"
+        },
+        {
+          "id": "D",
+          "text": "( sin 2𝜃 0 ) 0 − cos 2𝜃"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A compound consists of three ions X, Y and Z. The Z ions are arranged in an FCC\n1\narrangement. The X ions occupy of the tetrahedral voids and the Y ions occupy\n6\n1\nof the octahedral voids. Which one of the following is the CORRECT chemical\n3\nformula of the compound?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5428,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "XY 2 Z 4"
+        },
+        {
+          "id": "B",
+          "text": "XYZ 3"
+        },
+        {
+          "id": "C",
+          "text": "XYZ 2"
+        },
+        {
+          "id": "D",
+          "text": "XYZ 4 Page 13 of 48"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a non-magnetic metal, which one of the following graphs best represents the\n𝐶\nbehaviour of vs . 𝑇 2 , where 𝐶\n𝑇\n(A)\n(B)\n(C)\n(D)\nPage 14 of 48",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For nonrelativistic electrons in a solid, different energy dispersion relations (with\neffective masses 𝑚 𝑎 ∗ , 𝑚 𝑏 ∗ , and 𝑚 𝑐 ∗ ) are schematically shown in the plots.\nWhich one of the following options is CORRECT?\n∗ ∗",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑚 ∗ 𝑎 = 𝑚 𝑏 = 𝑚 𝑐"
+        },
+        {
+          "id": "B",
+          "text": "𝑚 ∗ ∗ ∗ 𝑏 > 𝑚 𝑐 > 𝑚 𝑎 ∗"
+        },
+        {
+          "id": "C",
+          "text": "𝑚 ∗ ∗ 𝑐 > 𝑚 𝑏 > 𝑚 𝑎 ∗"
+        },
+        {
+          "id": "D",
+          "text": "𝑚 ∗ ∗ 𝑎 > 𝑚 𝑏 > 𝑚 𝑐 Page 15 of 48"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure schematically shows the 𝑀 (magnetization) - 𝐻 (magnetic field) plots\nfor certain types of materials. Here 𝑀 and 𝐻 are plotted in the same scale and\nunits. Which one of the following is the most appropriate combination?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(Q) - Paramagnet; (R) - Type-I Superconductor; (S) - Antiferromagnet"
+        },
+        {
+          "id": "B",
+          "text": "(P) - Paramagnet; (Q) - Diamagnet; (R) - Type-I Superconductor"
+        },
+        {
+          "id": "C",
+          "text": "(P) - Paramagnet; (Q) - Antiferromagnet; (R) - Type-I Superconductor"
+        },
+        {
+          "id": "D",
+          "text": "(P) - Diamagnet; (R) - Paramagnet; (S) - Type-I Superconductor Page 16 of 48"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A 60 Co nucleus emits a 𝛽 -particle and is converted to 60 Ni * with 𝐽 𝑃 = 4 + ,\nwhich in turn decays to the 60 Ni ground state with 𝐽 𝑃 = 0 + by emitting two\nphotons in succession, as shown in the figure. Which one of the following\nstatements is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0901,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 + → 2 + is an electric octupole transition"
+        },
+        {
+          "id": "B",
+          "text": "4 + → 2 + is a magnetic quadrupole transition"
+        },
+        {
+          "id": "C",
+          "text": "2 + → 0 + is an electric quadrupole transition"
+        },
+        {
+          "id": "D",
+          "text": "2 + → 0 + is a magnetic quadrupole transition Page 18 of 48"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is CORRECT for the given logic circuit?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4985,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P = 1, Q = 1; X = 0"
+        },
+        {
+          "id": "B",
+          "text": "P = 1, Q = 0; X = 1"
+        },
+        {
+          "id": "C",
+          "text": "P = 0, Q = 1; X = 0"
+        },
+        {
+          "id": "D",
+          "text": "P = 0, Q = 0; X = 1"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An atom with non-zero magnetic moment has an angular momentum of\nmagnitude √12 ℏ . When a beam of such atoms is passed through a Stern-\nGerlach apparatus, how many beams does it split into?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5289,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "25 Page 19 of 48"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A 4 × 4 matrix 𝑀 has the property 𝑀 † = −𝑀 and 𝑀 4 = 𝟏 , where 𝟏 is the\n4 × 4 identity matrix. Which one of the following is the CORRECT set of\neigenvalues of the matrix 𝑀 ?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.4201,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(1, 1, −1, −1)"
+        },
+        {
+          "id": "B",
+          "text": "(𝑖, 𝑖, −𝑖, −𝑖)"
+        },
+        {
+          "id": "C",
+          "text": "(𝑖, 𝑖, 𝑖, −𝑖)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 1, −𝑖, −𝑖)"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Ξ 0∗ particle is a member of the Baryon decuplet with isospin state\n| 𝐼, 𝐼 3 〉 = | 1 , 1 〉 and strangeness quantum number −2 . In the quark model,\n2 2\nwhich one of the following is the flavour part of the Ξ 0∗ wavefunction?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.45,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 (𝑢𝑠𝑠 − 𝑠𝑠𝑢) √2"
+        },
+        {
+          "id": "B",
+          "text": "1 (𝑢𝑠𝑠 + 𝑠𝑢𝑠 + 𝑠𝑠𝑢) √3"
+        },
+        {
+          "id": "C",
+          "text": "1 (𝑢𝑠𝑠 + 𝑠𝑠𝑢) √2"
+        },
+        {
+          "id": "D",
+          "text": "1 (𝑢𝑠𝑠 − 𝑠𝑢𝑠 + 𝑠𝑠𝑢) √3 Page 20 of 48"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-ph-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is(are) the CORRECT option(s) for the Joule-Thomson\neffect?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3959,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It is an isentropic process"
+        },
+        {
+          "id": "B",
+          "text": "It is an isenthalpic process"
+        },
+        {
+          "id": "C",
+          "text": "It can result in cooling as well as heating"
+        },
+        {
+          "id": "D",
+          "text": "For an ideal gas it always results in cooling"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The deuteron is a bound state of a neutron and a proton. Which of the following\nstatements is(are) CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4262,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The deuteron has a finite value of electric quadrupole moment due to non- spherical electronic charge distribution"
+        },
+        {
+          "id": "B",
+          "text": "The magnetic moment of the deuteron is equal to the sum of the magnetic moments of the neutron and the proton"
+        },
+        {
+          "id": "C",
+          "text": "The deuteron state is an admixture of 3 S 1 and 3 D 1 states"
+        },
+        {
+          "id": "D",
+          "text": "The deuteron state is an admixture of 3 S 1 and 3 P 1 states Page 21 of 48"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The Geiger-Muller counter is a device to detect\ncylindrical tube filled with monatomic gases like argon, and polyatomic gases\nsuch as ethyl alcohol. The inner electrode is along the axis of the cylindrical tube\nand the outer electrode is the tube. Which of the following statements is(are)\nCORRECT?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.59,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Argon is used so that ambient light coming from the surroundings do not produce any signal in the detector"
+        },
+        {
+          "id": "B",
+          "text": "Ethyl alcohol is used as a quenching gas"
+        },
+        {
+          "id": "C",
+          "text": "The electric field strength decreases from the axis to the edge of the tube and the direction of the field is radially outward"
+        },
+        {
+          "id": "D",
+          "text": "The electric field increases from the axis to the edge of the tube and the field direction is radially inward Page 22 of 48"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider an isolated magnetized sphere of radius 𝑅 with a uniform magnetization\n𝑀⃗⃗ along the positive 𝑧 direction, with the north and south poles of the sphere\nlying on the 𝑧 axis. It is given that the magnetic field inside the sphere is\n𝐵⃗ = 2𝜇 0 𝑀⃗⃗ , where 𝜇\nis the permeability of vacuum. Which of the following\n3 0\nstatements is(are) CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The bound volume current density is zero"
+        },
+        {
+          "id": "B",
+          "text": "The bound surface current density has maximum magnitude at the equator, where this magnitude equals |𝑀⃗⃗|"
+        },
+        {
+          "id": "C",
+          "text": "The auxiliary field 𝐻⃗⃗ = − 2 𝑀⃗⃗ 3"
+        },
+        {
+          "id": "D",
+          "text": "Far from the sphere, the magnetic field is due to a dipole of moment 𝑚⃗⃗ , where 𝑚⃗⃗⃗ = 𝐵 𝑧̂ 4𝜋𝑅 3 2𝜇 0 Page 23 of 48"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following options represent(s) linearly independent pair(s) of\nfunctions of a real variable 𝑥 ?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑒 𝑖𝑥 and 𝑒 −𝑖𝑥"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 and 𝑒 𝑥"
+        },
+        {
+          "id": "C",
+          "text": "2 𝑥 and 2 −3+𝑥"
+        },
+        {
+          "id": "D",
+          "text": "𝑒 𝑖𝑥 and sin 𝑥 Page 24 of 48"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the vector model of angular momentum applied to atoms, what is the minimum\nangle in degrees (in integer) made by the orbital angular momentum vector and\nthe positive 𝑧 axis for a 2𝑝 electron?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.1876,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 45,
+        "max": 45
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a transistor amplifier, the frequency response is such that the mid band voltage\ngain is 200. The cutoff frequencies are 20 Hz and 20 kHz. What is the ratio\n(rounded off to two decimal places) of the voltage gain at 10 Hz to that at 100\nkHz?\nQ.35\nAn electric field as a function of radial coordinate 𝑟 has the form\n−𝑟 2\n𝐸⃗ = 𝛼 𝑒\n𝑟̂ , where 𝛼 is a constant. Assume that dimensions are\n𝑟\nappropriately taken care of. The electric flux through a sphere of radius √2 ,\nΦ\ncentered at the origin, is Φ . What is the value of ( rounded off to two decimal\n2𝜋𝛼\nplaces)?\nPage 25 of 48",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2182,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.2,
+        "max": 2.36
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "It is given that the electronic ground state of a diatomic molecule 𝑋 2 has even\nparity and the nuclear spin of 𝑋 is 0 . Which one of the following is the\nCORRECT statement with regard to the rotational Raman spectrum ( 𝐽 is the\nrotational quantum number) of this molecule?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lines of all 𝐽 values are present"
+        },
+        {
+          "id": "B",
+          "text": "Lines have alternating intensity in the ratio of 3: 1"
+        },
+        {
+          "id": "C",
+          "text": "Lines of only even 𝐽 values are present"
+        },
+        {
+          "id": "D",
+          "text": "Lines of only odd 𝐽 values are present Page 26 of 48"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An input voltage in the form of a square wave of frequency 1 kHz is given to a\ncircuit, which results in the output shown schematically below. Which one of the\nfollowing options is the CORRECT representation of the circuit?\n(A)\n(B)\n(C)\n(D)\nPage 27 of 48",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A simple harmonic oscillator with an angular frequency 𝜔 is in thermal\n2𝑘 𝑇\nequilibrium with a reservoir at absolute temperature 𝑇 , with 𝜔 = 𝐵 . Which\nℏ\none of the following is the partition function of the system?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑒 𝑒 2 − 1"
+        },
+        {
+          "id": "B",
+          "text": "𝑒 𝑒 2 + 1"
+        },
+        {
+          "id": "C",
+          "text": "𝑒 𝑒 − 1"
+        },
+        {
+          "id": "D",
+          "text": "𝑒 𝑒 + 1 Page 28 of 48"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is the most appropriate match between the\nitems given in Column 1 and Column 2 ?\nColumn 1 Column 2\n(i) Visible light P. Transition between core energy\nlevels of atoms\n(ii) X-rays Q. Transition between nuclear\nenergy levels\n(iii) Gamma rays R. Pair production\n(iv) Thermal neutrons S. Crystal structure determination\nT. Photoelectric effect",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) - T; (ii) - P,S,T; (iii) - Q,R; (iv) - S"
+        },
+        {
+          "id": "B",
+          "text": "(i) - P,T; (ii) - S; (iii) - R,S; (iv) - S,T"
+        },
+        {
+          "id": "C",
+          "text": "(i) - T; (ii) - R,S; (iii) - Q,R; (iv) - S"
+        },
+        {
+          "id": "D",
+          "text": "(i) - S,T; (ii) - P,S; (iii) - R,T; (iv) - S Page 29 of 48"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A rod 𝑃𝑄 of proper length 𝐿 lies along the 𝑥 -axis and moves towards the positive\n𝑥 direction with speed 𝑣 = 3𝑐 with respect to the ground (see figure), where\n5\n𝑐 is the speed of light in vacuum. An observer on the ground measures the\npositions of 𝑃 and 𝑄 at different times 𝑡 𝑃 and 𝑡 𝑄 respectively in the ground\n9𝐿\nframe, and finds the difference betwen them to be . What is the value\n10\nof 𝑡 𝑄 − 𝑡 𝑃 ?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐿 3𝑐"
+        },
+        {
+          "id": "B",
+          "text": "𝐿 5𝑐"
+        },
+        {
+          "id": "C",
+          "text": "𝐿 6𝑐"
+        },
+        {
+          "id": "D",
+          "text": "2𝐿 3𝑐 Page 30 of 48"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A particle of mass m is free to move on a frictionless horizontal two dimensional\n(𝑟, 𝜃) 𝑘\nplane, and is acted upon by a force 𝐹 = − being a\n𝑟̂ with 𝑘\n2𝑟 3\npositive constant. If 𝑝 𝑟 and 𝑝 𝜃 are the generalised momenta corresponding to\n𝑟 𝑑𝑝\nand 𝜃 respectively, then what is the value of 𝑟 ?\n𝑑𝑡",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0912,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑝 2 𝜃 − 2𝑚𝑘 2𝑚𝑟 3"
+        },
+        {
+          "id": "B",
+          "text": "2𝑝 2 𝜃 − 𝑚𝑘 𝑚𝑟 3"
+        },
+        {
+          "id": "C",
+          "text": "𝑝 2 𝜃 − 2𝑚𝑘 𝑚𝑟 3"
+        },
+        {
+          "id": "D",
+          "text": "2𝑝 2 𝜃 − 𝑚𝑘 2𝑚𝑟 3 Page 32 of 48"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider two real functions\n𝑈(𝑥, 𝑦) = 𝑥𝑦(𝑥 2 − 𝑦 2 ) ,\n𝑉(𝑥, 𝑦) = 𝑎𝑥 4 + 𝑏𝑦 4 + 𝑐𝑥 2 𝑦 2 + 𝑘 ,\nwhere 𝑘 is a real constant and 𝑎, 𝑏, 𝑐 are real coefficients. If 𝑈(𝑥, 𝑦) + 𝑖 𝑉(𝑥, 𝑦)\nis analytic, then what is the value of 𝑎 × 𝑏 × 𝑐 ?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 8"
+        },
+        {
+          "id": "B",
+          "text": "3 28"
+        },
+        {
+          "id": "C",
+          "text": "5 36"
+        },
+        {
+          "id": "D",
+          "text": "3 32 Page 33 of 48"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Young’s double slit experiment is performed using a beam of C 60 (fullerene)\nmolecules, each molecule being made up of 60 carbon atoms. When the slit\nseparation is 50 nm, fringes are formed on a screen kept at a distance of 1 m from\nthe slits. Now, the experiment is repeated with C 70 molecules with a slit\nseparation of 92.5 nm. The kinetic energies of both the beams are the same. The\nposition of the 4 th bright fringe for C 60 will correspond to the 𝑛 th bright fringe\nfor C 70 . What is the value of 𝑛 (rounded off to the nearest integer) ?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0912,
+        "yEnd": 0.4962,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A neutron beam with a wave vector 𝑘⃗ and an energy 20.4 meV diffracts from a\ncrystal with an outgoing wave vector 𝑘⃗ ′ . One of the diffraction peaks is observed\n−1\nfor the reciprocal lattice vector 𝐺\nof magnitude 3. 14 Å . What is the diffraction\nangle in degrees (rounded off to the nearest integer) that 𝑘⃗ makes with the plane?\n(Use mass of neutron = 1.67 × 10 −27 Kg)",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.532,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "60 Page 34 of 48"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the first Brillouin zone of a rectangular lattice (lattice constants 𝑎 = 6 Å and\n𝑏 = 4 Å ), three incoming phonons with the same wave vector\n〈1.2 Å −1 , 0.6 Å −1 〉 interact to give one phonon. Which one of the following is\nthe CORRECT wave vector of the resulting phonon?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "〈2.56 Å −1 , 0.23 Å −1 〉"
+        },
+        {
+          "id": "B",
+          "text": "〈3.60 Å −1 , 1.80 Å −1 〉"
+        },
+        {
+          "id": "C",
+          "text": "〈0.48 Å −1 , 0.23 Å −1 〉"
+        },
+        {
+          "id": "D",
+          "text": "〈3.60 Å −1 , −0.80 Å −1 〉 Page 35 of 48"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a covalently bonded solid consisting of ions of mass 𝑚 , the binding potential\ncan be assumed to be given by\n𝑟\n𝑈(𝑟) = − 𝜖 ( 𝑟 ) 𝑒 − 𝑟0 ,\n𝑟 0\nwhere 𝜖 and 𝑟 0 are positive constants. What is the Einstein frequency of the\nsolid in Hz ?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 𝜖𝑒 2𝜋 √ 𝑚𝑟 0 2"
+        },
+        {
+          "id": "B",
+          "text": "1 𝜖 2𝜋 √ 𝑚𝑒𝑟 0 2"
+        },
+        {
+          "id": "C",
+          "text": "1 2𝜖 √ 2𝜋 𝑚𝑒𝑟 0 2"
+        },
+        {
+          "id": "D",
+          "text": "1 𝜖𝑒 2𝜋 √ 2𝑚𝑟 0 2 Page 36 of 48"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a hadronic interaction, 𝜋 0 ’s are produced with different momenta, and they\nimmediately decay into two photons with an opening angle 𝜃 between them.\nAssuming that all these decays occur in one plane, which one of the following\nfigures depicts the behaviour of 𝜃 as a function of the 𝜋 0 momentum 𝑝 ?\n(A)\n(B)\n(C)\n(D)\nPage 37 of 48",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0901,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A particle has wavefunction\n𝜓(𝑥, 𝑦, 𝑧) = 𝑁 𝑧 𝑒 −𝛼(𝑥 2 +𝑦 2 +𝑧 2 ) ,\nwhere 𝑁 is a normalization constant and 𝛼 is a positive constant. In this state,\nwhich one of the following options represents the eigenvalues of 𝐿 2 and 𝐿 𝑧\nrespectively?\nSome values of 𝑌 ℓ 𝑚 are :\n𝑌 0 0 = √ 1 , 𝑌 0 3 𝑌 ±1 3 sin 𝜃 𝑒\n= √ cos 𝜃 , ±𝑖𝜙\n= ∓√\n4𝜋 1\n4𝜋 1\n8𝜋",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0 and 0"
+        },
+        {
+          "id": "B",
+          "text": "ℏ 2 and −ℏ"
+        },
+        {
+          "id": "C",
+          "text": "2ℏ 2 and 0"
+        },
+        {
+          "id": "D",
+          "text": "ℏ 2 and ℏ Page 38 of 48"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The wavefunction of a particle in one dimension is given by\n𝜓(𝑥) = { 𝑀, −𝑎 < 𝑥 < 𝑎\n0, otherwise.\nHere 𝑀 and 𝑎 are positive constants. If 𝜑(𝑝) is the corresponding momentum\nspace wavefunction, which one of the following plots best represents |𝜑(𝑝)| 2 ?\n(A)\n(B)\n(C)\n(D)\nPage 39 of 48",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a particle in a two dimensional infinite square well potential of side 𝐿 ,\nwith 0 ≤ 𝑥 ≤ 𝐿 and 0 ≤ 𝑦 ≤ 𝐿 . The wavefunction of the particle is zero only\n𝐿\nalong the line 𝑦 =\n, apart from the boundaries of the well. If the energy of the\n2\nparticle in this state is 𝐸 , what is the energy of the ground state?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 𝐸 4"
+        },
+        {
+          "id": "B",
+          "text": "2 𝐸 5"
+        },
+        {
+          "id": "C",
+          "text": "3 𝐸 8"
+        },
+        {
+          "id": "D",
+          "text": "1 𝐸 2 Page 40 of 48"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "1\nConsider two non-identical spin particles labelled 1 and 2 in the spin product\n2\n1 1\n1 , 〉 | , − 1 〉 .\nstate |\nThe Hamiltonian of the system is\n2 2 2 2\n𝐻 = 4λ\n𝑆 1 ⋅ 𝑆 2 ,\nℏ 2\nwhere 𝑆 1 and 𝑆 2 are the spin operators of particles 1 and 2 , respectively, and 𝜆\nis a constant with appropriate dimensions. What is the expectation value of 𝐻 in\nthe above state?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0899,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−𝜆"
+        },
+        {
+          "id": "B",
+          "text": "−2𝜆"
+        },
+        {
+          "id": "C",
+          "text": "𝜆"
+        },
+        {
+          "id": "D",
+          "text": "2𝜆 Page 41 of 48"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "1\nA spin particle is in a spin up state along the 𝑥 -axis (with unit vector 𝑥̂ ) and\n2\n1\n1 , 〉\nis denoted as |\n. What is the probability of finding the particle to be in a\n2 2 𝑥\nspin up state along the direction 𝑥̂ ′ , which lies in the 𝑥𝑦 -plane and makes an\nangle 𝜃 with respect to the positive 𝑥 -axis, if such a measurement is made?",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0899,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 𝜃 cos 2 2 4 𝜃"
+        },
+        {
+          "id": "B",
+          "text": "cos 2 4"
+        },
+        {
+          "id": "C",
+          "text": "1 𝜃 cos 2 2 2"
+        },
+        {
+          "id": "D",
+          "text": "𝜃 cos 2 2 Page 42 of 48"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Different spectral lines of the Balmer series (transitions 𝑛 → 2 , with 𝑛 being the\nprincipal quantum number) fall one at a time on a Young’s double slit apparatus.\nThe separation between the slits is 𝑑 and the screen is placed at a constant distance\nfrom the slits. What factor should 𝑑 be multiplied by to maintain a constant fringe\nwidth for various lines, as 𝑛 takes different allowed values?",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑛 2 − 4 4𝑛 2"
+        },
+        {
+          "id": "B",
+          "text": "𝑛 2 + 4 4𝑛 2"
+        },
+        {
+          "id": "C",
+          "text": "4𝑛 2 𝑛 2 − 4"
+        },
+        {
+          "id": "D",
+          "text": "4𝑛 2 𝑛 2 + 4 Page 43 of 48"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-ph-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Under parity and time reversal transformations, which of the following statements\nis(are) TRUE about the electric dipole moment 𝐩 and the magnetic dipole\nmoment 𝝁 ?",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4534,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐩 is odd under parity and 𝝁 is odd under time reversal"
+        },
+        {
+          "id": "B",
+          "text": "𝐩 is odd under parity and 𝝁 is even under time reversal"
+        },
+        {
+          "id": "C",
+          "text": "𝐩 is even under parity and 𝝁 is odd under time reversal"
+        },
+        {
+          "id": "D",
+          "text": "𝐩 is even under parity and 𝝁 is even under time reversal"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the complex function\n𝑧 2 sin 𝑧\n𝑓(𝑧) =\n.\n(𝑧 − 𝜋) 4\nAt 𝑧 = 𝜋 , which of the following options is(are) CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5067,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The order of the pole is 4"
+        },
+        {
+          "id": "B",
+          "text": "The order of the pole is 3"
+        },
+        {
+          "id": "C",
+          "text": "The residue at the pole is 𝜋 6"
+        },
+        {
+          "id": "D",
+          "text": "2𝜋 The residue at the pole is 3 Page 44 of 48"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the vector field 𝑉⃗ consisting of the velocities of points on a thin\nhorizontal disc of radius 𝑅 = 2 m , moving anticlockwise with uniform angular\nspeed 𝜔 = 2 rad/sec about an axis passing through its center. If 𝑉 = |𝑉⃗ | , then\nwhich of the following options is(are) CORRECT ? (In the options, 𝑟̂ and 𝜃̂ are\nunit vectors corresponding to the plane polar coordinates 𝑟 and 𝜃 ).\nYou may use the fact that in cylindrical coordinates (𝑠, 𝜙, 𝑧) ( s is the distance\nfrom the 𝑧 -axis), the gradient, divergence, curl and Laplacian operators are:\n∇⃗⃗𝑓 = 𝜕𝑓 𝑠̂ + 1 𝜕𝑓 𝜙̂ + 𝜕𝑓 𝑧̂ ;\n𝜕𝑠 𝑠 𝜕𝜙 𝜕𝑧\n∇⃗⃗. 𝐴 = 1 𝜕 (𝑠𝐴 ) + 1 𝜕𝐴 𝜙 𝑧 ;\n+ 𝜕𝐴\n𝑠 𝜕𝑠 𝑠\n𝑠 𝜕𝜙 𝜕𝑧\n∇⃗⃗ × 𝐴 = ( 1 𝜕𝐴 𝑧 − 𝜕𝐴 𝜙 ) 𝑠̂ + ( 𝜕𝐴 𝑠 − 𝜕𝐴 𝑧 ) 𝜙̂\n𝑠 𝜕𝜙 𝜕𝑧 𝜕𝑧 𝜕𝑠\n+ 1 ( 𝜕 (𝑠𝐴 ) − 𝜕𝐴 𝑠 ) 𝑧̂ ;\n𝑠 𝜕𝑠 𝜙 𝜕𝜙\n2 𝑓\n2 𝑓\n∇⃗⃗ 2 𝑓 = 1 𝜕 (𝑠 𝜕𝑓 ) + 1 𝜕\n+ 𝜕\n.\n𝑠 𝜕𝑠 𝜕𝑠 𝑠 2 𝜕𝜙 2 𝜕𝑧 2",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∇⃗⃗𝑉 = 2𝑟̂"
+        },
+        {
+          "id": "B",
+          "text": "∇⃗⃗. 𝑉⃗ = 2"
+        },
+        {
+          "id": "C",
+          "text": "∇⃗⃗ × 𝑉⃗ = 4𝑧̂ , where 𝑧̂ is a unit vector perpendicular to the (𝑟, 𝜃) plane"
+        },
+        {
+          "id": "D",
+          "text": "∇⃗⃗ 2 𝑉 = 4 at 𝑟 = 1.5 m 3 Page 45 of 48"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A slow moving 𝜋 − particle is captured by a deuteron (𝑑) and this reaction\nproduces two neutrons (𝑛) in the final state, i.e., 𝜋 − + 𝑑 → 𝑛 + 𝑛 . Neutron\nand deuteron have even intrinsic parities, whereas 𝜋 − has odd intrinsic parity. 𝐿\nand 𝑆 are the orbital and spin angular momenta, respectively of the system of two\nneutrons. Which of the following statements regarding the final two-neutron state\nis(are) CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0897,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It has odd parity"
+        },
+        {
+          "id": "B",
+          "text": "𝐿 + 𝑆 is odd"
+        },
+        {
+          "id": "C",
+          "text": "𝐿 = 1 , 𝑆 = 1"
+        },
+        {
+          "id": "D",
+          "text": "𝐿 = 2 , 𝑆 = 0 Page 46 of 48"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two independent electrostatic configurations are shown in the figure.\nConfiguration ( 𝐼 ) consists of an isolated point charge 𝑞 = 1 C, and configuration\n( 𝐼𝐼 ) consists of another identical charge surrounded by a thick conducting shell of\ninner radius 𝑅 1 = 1 𝑚 and outer radius 𝑅 2 = 2 𝑚 , with the charge being at\n𝜖\n𝜖\nthe center of the shell. 𝑊 𝐼 = 0 ∫ 𝐸 2\n𝑑𝑉 and 𝑊 𝐼𝐼 = 0 ∫ 𝐸 2\n𝑑𝑉 ,\n2 𝐼\n2 𝐼𝐼\nwhere 𝐸 𝐼 and 𝐸 𝐼𝐼 are the magnitudes of the electric fields for configurations ( 𝐼 )\nand ( 𝐼𝐼 ) respectively, 𝜖 0 is the permittivity of vacuum, and the volume\n8𝜋\n− 𝑊 𝐼𝐼 | = 1 , what is\nintegrations are carried out over all space. If |𝑊\n𝜖 𝐼\n0 𝑛\nthe value of the integer 𝑛 ?",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4473,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In pion nucleon scattering, the pion and nucleon can combine to form a short lived\nbound state called the Δ particle ( 𝜋 + 𝑁 → Δ ). The masses of the pion,\nnucleon and the Δ particle are 140 MeV/ 𝑐 2 , 938 MeV/ 𝑐 2 and 1230 MeV/ 𝑐 2 ,\nrespectively. In the lab frame, where the nucleon is at rest, what is the minimum\nenergy (in MeV/ 𝑐 2 , rounded off to one decimal place) of the pion to produce the\nΔ particle?",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.589,
+        "yEnd": 0.7492,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 326.9,
+        "max": 327.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider an electromagnetic wave propagating in the 𝑧 -direction in vacuum, with\nthe magnetic field given by 𝐵⃗ = 𝐵⃗ 0 𝑒 𝑖(𝑘𝑧−𝜔𝑡) . If 𝐵 0 = 10 −8 T , the average\npower passing through a circle of radius 1.0 m placed in the 𝑥𝑦 plane is 𝑃 (in\n10 3 𝑃\n2\nWatts). Using 𝜖 0 = 10 −11 𝐶\n(rounded off to\n, what is the value of\n𝑁 𝑚 2\n𝜋\none decimal place)?\nPage 47 of 48",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7802,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 11,
+        "max": 13.7
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An 𝛼 -particle is emitted from the decay of Americium ( Am ) at rest, i.e.,\n237\n241 237\n241\n94 Am →\n92 U + 𝛼 . The rest masses of\n94 Am , 92 U and 𝛼 are 224.544\nGeV/ c 2 , 220.811 GeV/ c 2 and 3.728 GeV/ c 2 respectively. What is the kinetic\nenergy (in MeV/ 𝑐 2 , rounded off to two decimal places) of the 𝛼 -particle?",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2073,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4.9,
+        "max": 4.94
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "1\nConsider 6 identical, non-interacting, spin atoms arranged on a crystal lattice\n2\nat absolute temperature 𝑇 . The 𝑧 -component of the magnetic moment of each of\nthese atoms can be ± 𝜇 𝐵 . If 𝑃 and 𝑄 are the probabilities of the net magnetic\nmoment of the solid being 2𝜇 𝐵 and 6𝜇 𝐵 respectively, what is the value of 𝑃 ( in\n𝑄\ninteger)?",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2372,
+        "yEnd": 0.4004,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 15,
+        "max": 15
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two identical, non-interacting 4 He 2 atoms are distributed among 4 different non-\ndegenerate energy levels. The probability that they occupy different energy levels\nis 𝑝 . Similarly, two 3 He 2 atoms are distributed among 4 different non-degenerate\nenergy levels, and the probability that they occupy different levels is 𝑞 . What is\n𝑝\nthe value of (rounded off to one decimal place)?\n𝑞",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4305,
+        "yEnd": 0.588,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.6,
+        "max": 0.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-ph-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two identical bodies kept at temperatures 800 K and 200 K act as the hot and the\ncold reservoirs of an ideal heat engine, respectively. Assume that their heat\ncapacity ( 𝐶 ) in Joules/K is independent of temperature and that they do not\nundergo any phase change. Then, the maximum work that can be obtained from\nthe heat engine is 𝑛 × 𝐶 Joules. What is the value of 𝑛 (in integer)?\nEND OF QUESTION PAPER\nPage 48 of 48",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6179,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 200,
+        "max": 200
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2023::PH",
+    "contentHash": "213f490fb324fbd651d8f2d10d395e827f19ca920fd4b9e9c200ff30296eec2b",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ph_2023.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/PH_ANS_GATE2023.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:37.304Z"
+  },
+  "metadata": {
+    "year": "2023",
+    "language": "English",
+    "totalMarks": 96
+  }
+}

@@ -1,0 +1,2281 @@
+{
+  "id": "pyq-gate-2022-es",
+  "title": "GATE 2022 — ES",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565682491,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-es-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Mr. X speaks _________ Japanese _________ Chinese.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1591,
+        "yEnd": 0.4405,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "neither / or"
+        },
+        {
+          "id": "B",
+          "text": "either / nor"
+        },
+        {
+          "id": "C",
+          "text": "neither / nor"
+        },
+        {
+          "id": "D",
+          "text": "also / but"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A sum of money is to be distributed among P, Q, R, and S in the\nproportion 5 : 2 : 4 : 3, respectively.\nIf R gets ₹ 1000 more than S , what is the share of Q (in ₹ )?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.477,
+        "yEnd": 0.9275,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "500"
+        },
+        {
+          "id": "B",
+          "text": "1000"
+        },
+        {
+          "id": "C",
+          "text": "1500"
+        },
+        {
+          "id": "D",
+          "text": "2000 Page 1"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A trapezium has vertices marked as P, Q, R and S (in that order anticlockwise).\nThe side PQ is parallel to side SR .\nFurther, it is given that, PQ = 11 cm, QR = 4 cm, RS = 6 cm and SP = 3 cm.\nWhat is the shortest distance between PQ and SR (in cm)?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9275,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.80"
+        },
+        {
+          "id": "B",
+          "text": "2.40"
+        },
+        {
+          "id": "C",
+          "text": "4.20"
+        },
+        {
+          "id": "D",
+          "text": "5.76 Page 2"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The figure shows a grid formed by a collection of unit squares. The unshaded\nunit square in the grid represents a hole.\nWhat is the maximum number of squares without a “hole in the interior” that\ncan be formed within the 4 × 4 grid using the unit squares as building blocks?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1411,
+        "yEnd": 0.9276,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "26 Page 3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An art gallery engages a security guard to ensure that the items displayed are\nprotected. The diagram below represents the plan of the gallery where the\nboundary walls are opaque. The location the security guard posted is identified\nsuch that all the inner space (shaded region in the plan) of the gallery is within\nthe line of sight of the security guard.\nIf the security guard does not move around the posted location and has a 360 o\nview, which one of the following correctly represents the set of ALL possible\nlocations among the locations P, Q, R and S, where the security guard can be\nposted to watch over the entire inner space of the gallery.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9276,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P and Q"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "Q and S"
+        },
+        {
+          "id": "D",
+          "text": "R and S Page 4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Mosquitoes pose a threat to human health. Controlling mosquitoes using\nchemicals may have undesired consequences. In Florida, authorities have used\ngenetically modified mosquitoes to control the overall mosquito population. It\nremains to be seen if this novel approach has unforeseen consequences.\nWhich one of the following is the correct logical inference based on the\ninformation in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1881,
+        "yEnd": 0.9275,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Using chemicals to kill mosquitoes is better than using genetically modified mosquitoes because genetic engineering is dangerous"
+        },
+        {
+          "id": "B",
+          "text": "Using genetically modified mosquitoes is better than using chemicals to kill mosquitoes because they do not have any side effects"
+        },
+        {
+          "id": "C",
+          "text": "Both using genetically modified mosquitoes and chemicals have undesired consequences and can be dangerous"
+        },
+        {
+          "id": "D",
+          "text": "Using chemicals to kill mosquitoes may have undesired consequences but it is not clear if using genetically modified mosquitoes has any negative consequence Page 5"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following inequalities.\n(i) 2𝑥 − 1 > 7\n(ii) 2𝑥 − 9 < 1\nWhich one of the following expressions below satisfies the above two\ninequalities?\n(A) 𝑥 ≤ −4\n(B) −4 < 𝑥 ≤ 4\n(C) 4 < 𝑥 < 5\n(D) 𝑥 ≥ 5\nFour points P (0, 1), Q (0, −3) , R (−2, −1), and S (2, −1) represent the vertices\nQ.8\nof a quadrilateral.\nWhat is the area enclosed by the quadrilateral?\n(A) 4\n(B) 4ඥ 2\n(C) 8\n(D) 8√2\nPage 6",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1334,
+        "yEnd": 0.9275,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a class of five students P, Q, R, S and T, only one student is known to have\ncopied in the exam. The disciplinary committee has investigated the situation\nand recorded the statements from the students as given below.\nStatement of P : R has copied in the exam.\nStatement of Q : S has copied in the exam.\nStatement of R : P did not copy in the exam.\nStatement of S : Only one of us is telling the truth.\nStatement of T : R is telling the truth.\nThe investigating team had authentic information that S never lies.\nBased on the information given above, the person who has copied in the exam is",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1569,
+        "yEnd": 0.9275,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "R"
+        },
+        {
+          "id": "B",
+          "text": "P"
+        },
+        {
+          "id": "C",
+          "text": "Q"
+        },
+        {
+          "id": "D",
+          "text": "T Page 7"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following square with the four corners and the\ncenter marked as P, Q, R, S and T respectively.\nLet X, Y and Z represent the following operations:\nX: rotation of the square by 180 degree with respect to the\nS-Q axis.\nY: rotation of the square by 180 degree with respect to the P-R axis.\nZ: rotation of the square by 90 degree clockwise with respect to the axis\nperpendicular, going into the screen and passing through the point T.\nConsider the following three distinct sequences of operation (which are applied\nin the left to right order).\n(1) XYZZ\n(2) XY\n(3) ZZZZ\nWhich one of the following statements is correct as per the information\nprovided above?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9276,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The sequence of operations (1) and (2) are equivalent"
+        },
+        {
+          "id": "B",
+          "text": "The sequence of operations (1) and (3) are equivalent"
+        },
+        {
+          "id": "C",
+          "text": "The sequence of operations (2) and (3) are equivalent"
+        },
+        {
+          "id": "D",
+          "text": "The sequence of operations (1), (2) and (3) are equivalent Page 8"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A student reported following arsenic concentrations in water samples:\nArsenic concentration (mg/L) 0.10 0.12 0.20 0.05 0.40 0.30 0.35\nWhich one of the following is a correct statement about arsenic concentration\ndistribution?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1734,
+        "yEnd": 0.52,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Arsenic concentration distribution is symmetric"
+        },
+        {
+          "id": "B",
+          "text": "Arsenic concentration distribution is positively skewed"
+        },
+        {
+          "id": "C",
+          "text": "Arsenic concentration distribution is negatively skewed"
+        },
+        {
+          "id": "D",
+          "text": "Arsenic concentration is following Weibull distribution"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "X is normally distributed with following data (25.8, 36.6, 26.3, 21.8, 27.2). Select\nthe correct statement about X (t crit, α=0.05,4 = 2.132):",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5498,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Population mean < 25 with 95% confidence"
+        },
+        {
+          "id": "B",
+          "text": "Population mean < 25 with 100% confidence"
+        },
+        {
+          "id": "C",
+          "text": "Population mean > 25 with 95% confidence"
+        },
+        {
+          "id": "D",
+          "text": "Population mean > 25 with 100% confidence Page 9"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Assuming s > 0; Laplace transform for 𝑓(𝑥) = sin 𝑎𝑥 is",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1179,
+        "yEnd": 0.4114,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑎 𝑠 ଶ + 𝑎 ଶ"
+        },
+        {
+          "id": "B",
+          "text": "𝑠 𝑠 ଶ + 𝑎 ଶ"
+        },
+        {
+          "id": "C",
+          "text": "𝑎 𝑠 ଶ − 𝑎 ଶ"
+        },
+        {
+          "id": "D",
+          "text": "𝑠 𝑠 ଶ − 𝑎 ଶ"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given P is m × n matrix, Q is n × l matrix, R and S are n × n matrices, and superscript\nT denotes transpose. Consider\nRelationship 1: ( PQ ) T = Q T P T\nRelationship 2: ( RS ) -1 = S -1 R -1\nWhich one of the following is correct?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4396,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Relationship 1 is false; Relationship 2 is false"
+        },
+        {
+          "id": "B",
+          "text": "Relationship 1 is true; Relationship 2 is false"
+        },
+        {
+          "id": "C",
+          "text": "Relationship 1 is true; Relationship 2 is true"
+        },
+        {
+          "id": "D",
+          "text": "Relationship 1 is false; Relationship 2 is true Page 10"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Specific conductance is used in water analysis to indirectly estimate dissolved\nsolids. The measurements used in the method accounts for",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.3465,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cations only"
+        },
+        {
+          "id": "B",
+          "text": "All ions"
+        },
+        {
+          "id": "C",
+          "text": "Anions only"
+        },
+        {
+          "id": "D",
+          "text": "Un-ionized species"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Ten litres of the sample was filtered through a membrane filter and the filter was\ntransferred to solid agar media which supports growth of coliform organisms. After\nincubation at 37 o C for 48 hours, the agar plates showed an average of 64 colonies\nper plate. What was the average concentration of coliform organisms (in C olony\nF orming U nits per unit volume) in the original water sample?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3763,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "64 CFU/ml"
+        },
+        {
+          "id": "B",
+          "text": "640 CFU/ml"
+        },
+        {
+          "id": "C",
+          "text": "6.4 × 10 -3 CFU/ml"
+        },
+        {
+          "id": "D",
+          "text": "64 × 10 -3 CFU/ml Page 11"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Reverse Transcriptase Polymerase Chain Reaction is an analytical procedure used\nin detection of pathogenic microorganisms. Which one of the following statements\nis NOT correct in this context?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.3629,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It is used for identifying presence or absence of specific RNA in samples."
+        },
+        {
+          "id": "B",
+          "text": "It is used only for identifying Corona Viruses, including SARS CoV2 in samples."
+        },
+        {
+          "id": "C",
+          "text": "It cannot differentiate between viable and inactivated viruses."
+        },
+        {
+          "id": "D",
+          "text": "It is based on conversion of RNA to DNA followed by DNA amplification."
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following statements\nStatement 1: Goodrich method for reservoir routing is based on hydrologic flood\nrouting method.\nStatement 2: Muskingum method for channel routing is based on hydraulic flood\nrouting method.\nWhich one of the following is correct?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3926,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement 1 is false; Statement 2 is false"
+        },
+        {
+          "id": "B",
+          "text": "Statement 1 is true; Statement 2 is false"
+        },
+        {
+          "id": "C",
+          "text": "Statement 1 is true; Statement 2 is true"
+        },
+        {
+          "id": "D",
+          "text": "Statement 1 is false; Statement 2 is true Page 12"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The correct order of hydraulic conductivity for the geologic formations is",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Aquifer > Aquitard > Aquiclude > Aquifuge"
+        },
+        {
+          "id": "B",
+          "text": "Aquifer < Aquitard < Aquiclude < Aquifuge"
+        },
+        {
+          "id": "C",
+          "text": "Aquitard > Aquifer > Aquifuge > Aquiclude"
+        },
+        {
+          "id": "D",
+          "text": "Aquifer > Aquiclude >Aquitard > Aquifuge Page 13"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Centrifugal pumps with suction pipe (shown by solid arrow) and delivery pipe\n(shown by dotted arrow) are shown in the figures. Choose the option that gives the\ncorrect connection\n(A)\n(B)\n(C)\n(D)\nPage 14",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Carbon dioxide is used in recarbonation process. A solution has 1 mole/L\nsupersaturated calcium carbonate. Estimated amount of carbon dioxide (in grams)\nneeded to completely convert calcium carbonate to calcium ions in 1 litre solution\nis",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.3793,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "44.000 gram"
+        },
+        {
+          "id": "B",
+          "text": "0.044 gram"
+        },
+        {
+          "id": "C",
+          "text": "40.000 gram"
+        },
+        {
+          "id": "D",
+          "text": "0.040 gram"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A river water sample has pH of 4 and suspended solids concentration of\n100 mg/L. If, alum is chosen as a coagulant, what will be the coagulation\nmechanism?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.409,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ionic layer compression only"
+        },
+        {
+          "id": "B",
+          "text": "Sweep coagulation and Polymer bridging"
+        },
+        {
+          "id": "C",
+          "text": "Polymer bridging only"
+        },
+        {
+          "id": "D",
+          "text": "Charge neutralization, surface adsorption, ionic layer compression Page 15"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is most commonly used raw material in flue gas\ndesulfurization units?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.3465,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Limestone"
+        },
+        {
+          "id": "B",
+          "text": "Titanium Oxide"
+        },
+        {
+          "id": "C",
+          "text": "Fenton reagent"
+        },
+        {
+          "id": "D",
+          "text": "Beryllium Oxide"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Leachate generated from a legacy municipal solid waste dumping site has to be\ncollected and managed carefully. Which one of the following statements is correct\nin the context of treatment of leachate from such a site?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3763,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Settling chamber followed by micro-filtration units are required."
+        },
+        {
+          "id": "B",
+          "text": "Modular treatment units targeting dissolved organic matter and salts are required."
+        },
+        {
+          "id": "C",
+          "text": "Only biological treatment units like ASP with extended aeration are required."
+        },
+        {
+          "id": "D",
+          "text": "Only a combination of anaerobic-aerobic treatment units is required. Page 16"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements is correct regarding Global warming?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4017,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Water vapour does not contribute to global warming."
+        },
+        {
+          "id": "B",
+          "text": "Global warming is likely to increase the productivity of plants due to CO 2 fertilization."
+        },
+        {
+          "id": "C",
+          "text": "CFCs do not cause global warming, but can cause ozone layer depletion in stratosphere."
+        },
+        {
+          "id": "D",
+          "text": "HFCs and HCFCs are good substitutes for the ozone depleting substances as they cause neither global warming nor ozone layer depletion."
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In context of ecosystems, which one of the following is NOT a correct statement?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4538,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The growth of an organism such as a plant may be dependent on a number of different factors such as sunlight, mineral nutrients (nitrates, phosphates, etc.), etc. Liegib’s law states that, growth occurs at the rate permitted by the most limiting factor."
+        },
+        {
+          "id": "B",
+          "text": "The carrying capacity of a population is determined by its limiting resources. Carrying capacity is the upper limit of an ecosystem up to which it can provide the basic needs to the population under given circumstances."
+        },
+        {
+          "id": "C",
+          "text": "The Ramsar convention on lakes and backwater systems of International importance is an international treaty for the conservation and sustainable use of lakes and backwater systems. The treaty was signed in 1981 and became effective in 1985."
+        },
+        {
+          "id": "D",
+          "text": "A Red Data Book contains lists of species whose continued existence is threatened. Species are classified into different categories of perceived risk. Each Red Data Book usually deals with a specific group of animals or plants and fungi. Page 17"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements correctly defines the concept of ‘Extended\nProducer’s Responsibility’?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4794,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The responsibility of a producer for environmentally sound disposal of the product after the end of its life"
+        },
+        {
+          "id": "B",
+          "text": "The responsibility of a producer for environmentally sound manufacturing process for the product"
+        },
+        {
+          "id": "C",
+          "text": "The responsibility of a producer for environmentally sound management of the product from manufacturing stage until it is sold in the market"
+        },
+        {
+          "id": "D",
+          "text": "The responsibility of a producer for environmentally sound management of the product until the end of its life MSQ"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-es-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "If G represents Gibbs free energy, select the correct statement(s)",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4867,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "If ΔG = 0, reaction will proceed only in one direction"
+        },
+        {
+          "id": "B",
+          "text": "If ΔG = 0, reaction will be in equilibrium"
+        },
+        {
+          "id": "C",
+          "text": "If ΔG < 0, reaction will proceed forward"
+        },
+        {
+          "id": "D",
+          "text": "If ΔG > 0, reaction will not proceed forward Page 18"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For effluents generated by a molasses based distillery and wood based pulp and\npaper industry, which of the following statement(s) is/are NOT correct?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.369,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both the effluents have dark colour."
+        },
+        {
+          "id": "B",
+          "text": "Both the effluents have high toxicity."
+        },
+        {
+          "id": "C",
+          "text": "Both the effluents generally have BOD greater than 15,000 ppm."
+        },
+        {
+          "id": "D",
+          "text": "Both the effluents have high pH."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "PM 2.5 concentrations in ambient air can be measured using",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4211,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Beta attenuation method"
+        },
+        {
+          "id": "B",
+          "text": "Chemiluminescence method"
+        },
+        {
+          "id": "C",
+          "text": "Gravimetric method"
+        },
+        {
+          "id": "D",
+          "text": "Non dispersive infrared spectroscopy method Page 19"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Biodegradable wastes like vegetable peelings from kitchen are usually processed\nby composting techniques. Which of the following option(s) regarding the\nprocessing of biodegradable wastes is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4508,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Vermi-composting is relatively faster than windrow composting, however vermi- composting is not frequently used on large commercial scale."
+        },
+        {
+          "id": "B",
+          "text": "The windrow height should be as short as possible as large windrow height may cause compaction due to the self-weight."
+        },
+        {
+          "id": "C",
+          "text": "The windrow height should be as large as possible as that will help to ensure appropriate temperature within the windrow."
+        },
+        {
+          "id": "D",
+          "text": "Earthworms facilitate the growth of microorganisms and break down complex organic molecules to simpler ones using enzymatic secretions."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "As per ‘Hazardous and Other Wastes (Management and Transboundary Movement)\nRules, 2016 of Govt. of India, the import of hazardous and other wastes from any\ncountry shall NOT be permitted for which of the following option(s)?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5031,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Recovery, reuse and recycle"
+        },
+        {
+          "id": "B",
+          "text": "Disposal in abandoned mines"
+        },
+        {
+          "id": "C",
+          "text": "Safe disposal in engineered landfills"
+        },
+        {
+          "id": "D",
+          "text": "Utilization, including co-processing Page 20"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The Ministry of Environment, Forest and Climate Change (MoEF&CC), Govt. of\nIndia has published the Environment Impact Assessment (EIA) draft Notification\n2020, intended to replace the existing EIA Notification, 2006 under the\nEnvironment (Protection) Act, 1986. Which of the following is/are the key\nchange(s) from existing regulation?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4673,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Removal of several project/ activities from the purview of public consultation."
+        },
+        {
+          "id": "B",
+          "text": "A list of projects has been included under Category B2, expressly exempted from the requirement of an EIA."
+        },
+        {
+          "id": "C",
+          "text": "All the project related activities are brought under the purview of necessary public consultation."
+        },
+        {
+          "id": "D",
+          "text": "A list of projects has been included under Category B2, bringing them under the requirement of detailed EIA."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "lim √ଵା௫ ି ଵ is _________( rounded off to one decimal place )\n௫→଴ ௫\nPage 21",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5195,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The following figure shows a 2-hour unit hydrograph (1 cm rainfall excess) for a\ncatchment area of 540 hectare.\nDischarge\n1 hour 2 hour\nTime (hour)\nThe peak discharge (in m 3 /s, rounded off to one decimal place ) of the above unit\nhydrograph is __________\nPage 22",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1826,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given, 𝑦 = 𝑓(𝑥) ; ௗ మ ௬\n+ 4y = 0; y(0) = 0; ௗ௬ (0) = 1 . The problem is a/an\nௗ௫ మ\nௗ௫",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1448,
+        "yEnd": 0.4111,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "initial value problem having solution y = 𝑥"
+        },
+        {
+          "id": "B",
+          "text": "boundary value problem having solution y = 𝑥"
+        },
+        {
+          "id": "C",
+          "text": "initial value problem having solution y = ଵ sin 2𝑥 ଶ"
+        },
+        {
+          "id": "D",
+          "text": "boundary value problem having solution y = ଵ sin 2𝑥 ଶ"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Eigen values of the matrix ቂ 0 1 ቃ are\n−2 3",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4385,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3"
+        },
+        {
+          "id": "C",
+          "text": "1 and −2"
+        },
+        {
+          "id": "D",
+          "text": "0 and 3 Page 23"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For an exponentially growing microbial culture, the specific growth rate (μ) is related\nto its doubling time (t d ) by which one of the following relations?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.3736,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "t d = μ"
+        },
+        {
+          "id": "B",
+          "text": "t d = μ 2"
+        },
+        {
+          "id": "C",
+          "text": "t ଵ d = μ ln 2"
+        },
+        {
+          "id": "D",
+          "text": "t ଵ d = ଶ ln μ"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A microbial culture, with a specific growth rate of μ 1 (per hour), is being grown in a\ncontinuous reactor at steady state with hydraulic retention time (HRT) of 24 hours.\nThis reactor is subjected to a perturbation by reducing the HRT to 12 hours. The\nreactor recovers from the perturbation and comes to a new steady state with a new\nspecific growth rate of μ 2 (per hour). Which one of the following statements is correct?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4017,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "μ 1 = μ 2"
+        },
+        {
+          "id": "B",
+          "text": "μ 1 = 0.5 μ 2"
+        },
+        {
+          "id": "C",
+          "text": "μ 2 = 0.5 μ 1"
+        },
+        {
+          "id": "D",
+          "text": "μ 2 = e 0.5 μ 1 Page 24"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements is NOT correct with respect to a batch reactor?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1214,
+        "yEnd": 0.3608,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "No reactant is added after the reactor has started operation."
+        },
+        {
+          "id": "B",
+          "text": "No product is withdrawn during the course of the reactor operation."
+        },
+        {
+          "id": "C",
+          "text": "The reactor operates under steady state."
+        },
+        {
+          "id": "D",
+          "text": "The reactor operation is carried out for a pre-specified duration."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A bag filter is used for removal of particulate matter having a range of sizes. The\ncorrect sequence of air filtration mechanisms for their removal, in order of decreasing\nsize, is",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3905,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Diffusion, Impaction, Disintegration"
+        },
+        {
+          "id": "B",
+          "text": "Disintegration, Impaction, Interception"
+        },
+        {
+          "id": "C",
+          "text": "Diffusion, Impaction, Interception"
+        },
+        {
+          "id": "D",
+          "text": "Impaction, Interception, Diffusion Page 25"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A relatively calm room has background sound power level (SPL) of 30 decibels (dB).\nA television and a radio with SPL of 80 dB and 70 dB, respectively, started operating\nsimultaneously in this room. Given the reference sound power is 10 -12 Watts, what\nwill be the resulting SPL in the room, assuming all the sources operate independently?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4465,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "180.0 dB"
+        },
+        {
+          "id": "B",
+          "text": "80.4 dB"
+        },
+        {
+          "id": "C",
+          "text": "82.4 dB"
+        },
+        {
+          "id": "D",
+          "text": "150.0 dB MSQ"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-es-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "During night, in troposphere, which of the following is/are NOT correct",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4538,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "NO 2 + hʋ  NO + O"
+        },
+        {
+          "id": "B",
+          "text": "Most of the NOx (i.e., NO + NO 2 ) converts to NO"
+        },
+        {
+          "id": "C",
+          "text": "NO + O 3  NO 2 + O 2"
+        },
+        {
+          "id": "D",
+          "text": "Most of the NOx (i.e., NO + NO 2 ) converts to NO 2 Page 26"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A typical plasmid-free bacterial cell having a single chromosome consists of ~55%\nprotein, ~3% DNA and ~21% RNA, where “%” represents percentage of dry weight.\nAssuming there are 2500 different types of protein molecules (with at least one copy\nnumber) being expressed in a living bacterial cell at any given time, which of the\nfollowing statement(s) is/are NOT correct with respect to the number of intracellular\nDNA, RNA and protein molecules?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4121,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "DNA = RNA = Protein ≥ 2500"
+        },
+        {
+          "id": "B",
+          "text": "DNA = RNA = 1; Protein ≥ 2500"
+        },
+        {
+          "id": "C",
+          "text": "DNA = 1; RNA = Protein ≥ 2500"
+        },
+        {
+          "id": "D",
+          "text": "DNA = 1; RNA > Protein ≥ 2500"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Average values of the re-aeration rate constant for river X and river Y are 0.92 per\nday and 1.12 per day, respectively. Average de-oxygenation rate constants for the\nsame rivers are 0.23 per day and 0.35 per day respectively. Then, which of the\nfollowing statement(s) is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4419,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Self-purification capacity of river Y is more than that of river X."
+        },
+        {
+          "id": "B",
+          "text": "Self-purification capacity of river X is more than that of river Y."
+        },
+        {
+          "id": "C",
+          "text": "River Y has higher turbulence and/or higher velocity and/or higher algal growth compared to river X."
+        },
+        {
+          "id": "D",
+          "text": "Pollutants in river X are more biodegradable than that in river Y. Page 27"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) is/are NOT correct while comparing\ncontinuously stirred tank reactor (CSTR) and plug flow reactor (PFR)?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.3793,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CSTR and PFR are normally operated under steady state condition."
+        },
+        {
+          "id": "B",
+          "text": "There is complete homogeneity in the CSTR while there are concentration variations within the PFR."
+        },
+        {
+          "id": "C",
+          "text": "The overall reaction carried out in a PFR is always higher than that in a CSTR for same total volume."
+        },
+        {
+          "id": "D",
+          "text": "Reaction kinetics do not play any role in choosing between a CSTR and PFR."
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "According to the National Ambient Air Quality Standards (Central Pollution Control\nBoard, Govt. of India, notification 2009) which of the following statement(s) is/are\ncorrect?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.409,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "SO 2 and NO 2 have annual average standards; while O 3 and CO have eight hour average standards."
+        },
+        {
+          "id": "B",
+          "text": "SO 2 and CO have annual average standards; while O 3 and NO 2 have eight hour average standards."
+        },
+        {
+          "id": "C",
+          "text": "SO 2 and CO have eight hour average standards; while O 3 and NO 2 have hourly average standards."
+        },
+        {
+          "id": "D",
+          "text": "SO 2 and NO 2 have 24 hour average standards; while O 3 and CO have hourly average standards. Page 28"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the figure shown below for three different cases:\nWhich of the following statement(s) is/are correct for surface level emissions, given\nthe environmental temperature?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Case P represents unstable atmosphere and results in higher dispersion of emissions."
+        },
+        {
+          "id": "B",
+          "text": "Case Q represents subsidence inversion and results in higher dispersion of emissions than Case P."
+        },
+        {
+          "id": "C",
+          "text": "Case Q represents elevated inversion and results in lower dispersion of emissions than Case P."
+        },
+        {
+          "id": "D",
+          "text": "Case R represents subsidence inversion and results in lower dispersion of emissions than Case P. Page 29"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "As per the Solid Waste Management Rules of 2016 (Govt. of India), which of the\nfollowing statement(s) is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4121,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Biodegradable wastes should be processed biologically preferably in decentralized facilities at the sources of generation."
+        },
+        {
+          "id": "B",
+          "text": "Biodegradable wastes should be processed biologically preferably in centralized facilities away from the sources of generation."
+        },
+        {
+          "id": "C",
+          "text": "Used sanitary pads and napkins should be wrapped and disposed into the domestic hazardous waste containers."
+        },
+        {
+          "id": "D",
+          "text": "Non-biodegradable components with a heat content more than 1500 kcal/kg should be used for power generation or Refuse Derived Fuel (RDF) manufacture."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Carbon cycle, nitrogen cycle and phosphorus cycle play important role in the\necosystems. Which of the following statement(s) is/are NOT correct about the\nphosphorus cycle?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4419,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Shortage of phosphorus can be a limiting factor in many ecosystems, however, its excess can stimulate eutrophication."
+        },
+        {
+          "id": "B",
+          "text": "Organic phosphates exist in various rock and soil minerals."
+        },
+        {
+          "id": "C",
+          "text": "Like carbon cycle, phosphorus also has a gaseous phase and can move into far away ecosystems."
+        },
+        {
+          "id": "D",
+          "text": "Human interventions like application of phosphorus fertilizers cause much phosphorus to get into the ocean. Page 30"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) is/are correct regarding National Green Tribunal\n(NGT) of India?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4284,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "NGT Act 2010 draws inspiration from the India's constitutional provision of Article 21 - Protection of life and personal liberty, which assures the citizens of India the right to a healthy environment."
+        },
+        {
+          "id": "B",
+          "text": "A retired Judge of the Supreme Court, can be the Chairperson of the NGT."
+        },
+        {
+          "id": "C",
+          "text": "NGT Act 2017 is based on the India's constitutional provision of Article 361 - Protection of Biodiversity and Environmental Protection, which bestows the citizens of India with a duty to protect all abiotic and biotic components of the environment."
+        },
+        {
+          "id": "D",
+          "text": "The NGT is mandated to make and endeavor for disposal of applications or appeals finally within 45 days of filing of the same."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The area of the region ( rounded off to one decimal place ) enclosed between the curves\n𝑦 = 𝑥 and 𝑦 = 3√𝑥 and between the lines 𝑥 = 0 and 𝑥 = 1 is ________units.",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4582,
+        "yEnd": 0.5364,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1.5,
+        "max": 1.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An individual has four different email accounts. 60% of emails come into his\ncorporate account, 30% come into his gmail account and remaining 10% are equally\ndivided into his yahoo and zoho accounts. Only 1% of the emails in his corporate\naccounts are spam, whereas corresponding percentages for gmail, yahoo and zoho\naccounts are 2%, 3% and 3%, respectively. Assuming that the same spam filter is used\nin all the four email accounts, the probability (in percentage, rounded off to one\ndecimal place ) of having a randomly selected email as spam is ___________",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5661,
+        "yEnd": 0.7244,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1.5,
+        "max": 1.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A solution has 0.001 mole/L zinc ions having pH of 6. Solubility product of zinc\nhydroxide is given as 8×10 -18 (mole/L) 3 . Ignoring activity corrections, the ratio\n( rounded off to two decimal places ) of reaction coefficient to solubility product would\nbe ___________\nPage 31",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7541,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0.01,
+        "max": 0.02
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The Henry’s law constant of CO 2 is 3.4×10 -2 M per atm in neutral water at 25 0 C. The\ndissolved CO 2 (i.e., CO 2 .H 2 O) at equilibrium undergoes the following reactions.\nCO ଶ . H ଶ O ⇌ H ା + HCO ଷି (Equilibrium constant = 4.3 × 10 -7 M)\nHCO ଷି ⇌ H ା + CO ଶି ଷ (Equilibrium constant = 4.7 × 10 -11 M)\nIf ambient CO 2 concentration is 300 ppm, the total dissolved CO 2 (in μM, rounded off\nto one decimal place ) is ________.",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.2764,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 54,
+        "max": 54.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An isolated storm of 3 hours occurred over a catchment area in the following manner\nRainfall (cm)\n% Catchment  -index\nArea (cm/hour)\n1 st hour 2 nd hour 3 rd hour\n15 0.5 0.4 2.5 1.6\n35 1.0 0.8 3.0 2.1\n50 0.8 0.6 2.6 1.9\nTotal rainfall excess (in cm, rounded off to one decimal place ) over the catchment for\nthe above storm is ____________.\nPage 32",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3061,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two reservoirs having a difference of 20 m in their water surface elevations are\nconnected through a confined aquifer (thickness = 5 m, length = 2 km, hydraulic\nconductivity K = 3 × 10 -3 m/s, and porosity  = 0.3) as shown in the following figure\n(drawn not to scale).\nRL 120 m\nImpervious Clay RL 100 m\nReservoir 1\nReservoir 2\nAquifer K = 3×10 -3 m/s;  = 0.3 5 m\nImpervious Clay 2 km\nIf the Reservoir 1 is contaminated by a pollutant then the time (in days, rounded off\nto one decimal place ) taken by the pollutant to reach to the Reservoir 2 under\nadvection will be ____________.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0908,
+        "yEnd": 0.4883,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 230,
+        "max": 233
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A venturimeter along with a differential manometer was installed to measure flow in\na water pipeline as shown in the following figure (not drawn to scale).\nVenturimeter\nP\n10 cm\nQ\n8 cm\n5 cm\nMercury\nSG = 13.6\nTaking specific weight of water as 9810 N/m 3 , the pressure difference (in Pa, rounded\noff to one decimal place ) between point Q and P is ____________.\nPage 33",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5181,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 7160,
+        "max": 7163
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two reservoirs having a difference of 10 m in their water surface elevations are\nconnected by a pipeline (diameter = 10 cm, length = 50 m, and friction factor f = 0.02).\nIf the last 25 m length of the pipeline is replaced by a same material pipe of diameter\n20 cm then neglecting minor losses the discharge (in %, rounded off to one decimal\nplace ) will increase by ____________.",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1357,
+        "yEnd": 0.2611,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 39,
+        "max": 40
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The depth of flow (in m, rounded off to two decimal places ) in a hydraulically efficient\nrectangular channel ( n = 1/80) to carry a discharge of 64 m 3 /s at bed slope 0.01 is\n__________.",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2908,
+        "yEnd": 0.3836,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1.95,
+        "max": 2.05
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Clean water is passed through a bed of uniform spherical sand at a filtration velocity\nof 0.002 m/sec. The sand grains are 0.4 mm in diameter and have a specific gravity of\n2.65. Bed depth is 0.67m and porosity (  ) is 0.35. Given, water density = 998.2 kg/m 3 ;\nwater dynamic viscosity = 1.002×10 -3 Pa.s. Friction factor ( f ) is given as:\nf =1.75+{150× (1-  )/(Re)} where Re is Reynolds number. The headloss (in m,\nrounded off to three decimal places ) calculated using the Carmen-Kozney equation is\n____________.",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4134,
+        "yEnd": 0.5736,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1.15,
+        "max": 1.35
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A sewage treatment plant with a capacity of 10 million litres per day (MLD) is treating\nthe sewage through an aerobic biological process. The inlet and outlet BOD are\nmeasured as 100 and 30 mg/l, respectively. If the mixed microbial culture has an\nobserved biomass yield of 0.5 g Volatile Suspended Solids (VSS)/g BOD, the sludge\nproduction rate (in kg per day , rounded off to one decimal place ) when the plant is\noperating at 80% capacity will be _________.",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6034,
+        "yEnd": 0.7453,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 280,
+        "max": 280
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A centrifuge is processing 1000 litres per hour of water containing 2 g per litre of\nsuspended solids. The thickened slurry coming out of the centrifuge has solids\nconcentration of 20 g per 100 ml. If the centrifuge has 99% efficiency based on solids\nseparation, the flow rate (in litres per hour, rounded off to one decimal place ) of the\nsupernatant stream will be __________.\nPage 34",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7751,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 989,
+        "max": 991
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A ground level source emits 1000 g per day of SO2. In vicinity of the source, ambient\ntemperature is measured at 10 m and 110 m as 25°C and 24.5°C, respectively. The\nmean wind speed is found to be 2 m per second. The dispersion coefficients at 1000\nm downwind distance from the source are given in table below:\nDispersion coefficients (in m)\nStable Neutral Unstable\nCrosswind direction 50.5 80.0 156.0\nVertical direction 21.4 41.5 110.2\nEstimated ground level concentration (in μg/m 3 , rounded off to two decimal places )\nof SO2 at a downwind distance of 1000 m (at the plume centerline) from the source\nis _________.",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1356,
+        "yEnd": 0.5049,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1.68,
+        "max": 1.72
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-es-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Figure below gives the heat inflow into the furnace of a waste-to-energy plant along\nwith the heat outflows from the furnace.\nAssume: (i) total heat loss equal to 3% of heat released while burning waste, (ii)\nsensible heat of the waste is negligible, (iii) complete burning of the waste is ensured.\nIf the waste feed rate into this plant is 70 kg/h, the heat content of the waste (in kcal/kg,\nrounded off to one decimal place ) is ____________.\nPage 35",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5346,
+        "yEnd": 0.9497,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1467,
+        "max": 1469
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::ES",
+    "contentHash": "89825031828d52528a12b0609f8108d41826efe6c65c87b68f85ea0d329b24d1",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/es_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/ES_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:42.491Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 98
+  }
+}

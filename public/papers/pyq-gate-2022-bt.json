@@ -1,0 +1,1911 @@
+{
+  "id": "pyq-gate-2022-bt",
+  "title": "GATE 2022 — BT",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565680119,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-bt-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "You should _________ when to say _________.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1592,
+        "yEnd": 0.4406,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "no / no"
+        },
+        {
+          "id": "B",
+          "text": "no / know"
+        },
+        {
+          "id": "C",
+          "text": "know / know"
+        },
+        {
+          "id": "D",
+          "text": "know / no"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two straight lines pass through the origin (𝑥 ଴ , 𝑦 ଴ ) = (0,0) . One of them passes\nthrough the point (𝑥 ଵ , 𝑦 ଵ ) = (1,3) and the other passes through the point\n(𝑥 ଶ , 𝑦 ଶ ) = (1,2) .\nWhat is the area enclosed between the straight lines in the interval [0, 1] on\nthe 𝑥 -axis?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.477,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "1.0"
+        },
+        {
+          "id": "C",
+          "text": "1.5"
+        },
+        {
+          "id": "D",
+          "text": "2.0 BT Page 1 of 42"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If\n𝑝 ∶ 𝑞 = 1 ∶ 2\n𝑞 ∶ 𝑟 = 4 ∶ 3\n𝑟 ∶ 𝑠 = 4 ∶ 5\nand 𝑢 is 50% more than 𝑠 , what is the ratio",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.505,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 ∶ 15"
+        },
+        {
+          "id": "B",
+          "text": "16 ∶ 15"
+        },
+        {
+          "id": "C",
+          "text": "1: 5"
+        },
+        {
+          "id": "D",
+          "text": "16: 45 BT"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given the statements:\n P is the sister of Q.\n Q is the husband of R.\n R is the mother of S.\n T is the husband of P.\nBased on the above information, T is ______ of S.",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.545,
+        "yStart": 0.1411,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "the grandfather"
+        },
+        {
+          "id": "B",
+          "text": "an uncle"
+        },
+        {
+          "id": "C",
+          "text": "the father"
+        },
+        {
+          "id": "D",
+          "text": "a brother BT"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the following diagram, the point R is the center of the circle. The lines PQ\nand ZV are tangential to the circle. The relation among the areas of the squares,\nPXWR, RUVZ and SPQT is",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Area of SPQT = Area of RUVZ = Area of PXWR"
+        },
+        {
+          "id": "B",
+          "text": "Area of SPQT = Area of PXWR  Area of RUVZ"
+        },
+        {
+          "id": "C",
+          "text": "Area of PXWR = Area of SPQT  Area of RUVZ"
+        },
+        {
+          "id": "D",
+          "text": "Area of PXWR = Area of RUVZ  Area of SPQT BT Page 4 of 42"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Healthy eating is a critical component of healthy aging. When should one start\neating healthy? It turns out that it is never too early. For example, babies who\nstart eating healthy in the first year are more likely to have better overall health\nas they get older.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1883,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Healthy eating is important for those with good health conditions, but not for others"
+        },
+        {
+          "id": "B",
+          "text": "Eating healthy can be started at any age, earlier the better"
+        },
+        {
+          "id": "C",
+          "text": "Eating healthy and better overall health are more correlated at a young age, but not older age"
+        },
+        {
+          "id": "D",
+          "text": "Healthy eating is more important for adults than kids BT Page 5 of 42"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "P invested ₹ 5000 per month for 6 months of a year and Q invested ₹ 𝑥 per\nmonth for 8 months of the year in a partnership business. The profit is shared in\nproportion to the total investment made in that year.\nସ\nIf at the end of that investment year, Q receives of the total profit, what is the\nଽ\nvalue of 𝑥 (in ₹ )?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2500"
+        },
+        {
+          "id": "B",
+          "text": "3000"
+        },
+        {
+          "id": "C",
+          "text": "4687"
+        },
+        {
+          "id": "D",
+          "text": "8437 BT Page 6 of 42"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "16\n14\n14\n12 11\n10 9\n8 7\nFrequency 6 4\n4 3\n2\n2\n0\n3 4 5 6 7 8 9\nMarks\nThe above frequency chart shows the frequency distribution of marks obtained\nby a set of students in an exam.\nFrom the data presented above, which one of the following is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1077,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "mean > mode > median"
+        },
+        {
+          "id": "B",
+          "text": "mode > median > mean"
+        },
+        {
+          "id": "C",
+          "text": "mode > mean > median"
+        },
+        {
+          "id": "D",
+          "text": "median > mode > mean BT Page 7 of 42"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the square grid shown on the left, a person standing at P2 position is required\nto move to P5 position.\nThe only movement allowed for a step involves, “two moves along one\ndirection followed by one move in a perpendicular direction”. The permissible\ndirections for movement are shown as dotted arrows in the right.\nFor example, a person at a given position Y can move only to the positions\nmarked X on the right.\nWithout occupying any of the shaded squares at the end of each step, the\nminimum number of steps required to go from P2 to P5 is\n1 2 3 4 5\nP\nQ\nR\nS\nT\nExample: Allowed steps for a person at Y",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7 BT Page 8 of 42"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "What is the order of the differential equation given below?\nd y 2\n2  6 x  3 x 4  2 x 3  2\ndx",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1247,
+        "yEnd": 0.4669,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If the eigenvalues of a 2 × 2 matrix P are 4 and 2, then the eigenvalues of the\nmatrix P  1 are",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5038,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0, 0"
+        },
+        {
+          "id": "B",
+          "text": "0.0625, 0.25"
+        },
+        {
+          "id": "C",
+          "text": "0.25, 0.5"
+        },
+        {
+          "id": "D",
+          "text": "2, 4 BT Page 10 of 42"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a double-pipe heat exchanger, the inside and outside heat transfer coefficients\nare 100 and 200 W m -2 K -1 , respectively. The thickness and thermal conductivity\nof the thin-walled inner pipe are 1 cm and 10 W m -1 K -1 , respectively. The value\nof the overall heat transfer coefficient is ___________ W m -2 K -1 .",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.016"
+        },
+        {
+          "id": "B",
+          "text": "42.5"
+        },
+        {
+          "id": "C",
+          "text": "62.5"
+        },
+        {
+          "id": "D",
+          "text": "310 BT Page 11 of 42"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the media component (Column I) with its role (Column II).\nColumn I\nP. Sucrose\nQ. Zinc chloride\nR. Ammonium sulphate\nS. Silicone oil",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.535,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-1, Q-2, R-3, S-4"
+        },
+        {
+          "id": "B",
+          "text": "P-2, Q-1, R-3, S-4"
+        },
+        {
+          "id": "C",
+          "text": "P-3, Q-2, R-4, S-1"
+        },
+        {
+          "id": "D",
+          "text": "P-3, Q-4, R-2, S-1 BT"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The binding free energy of a ligand to its receptor protein is − 11.5 kJ mol -1 at\n300 K. What is the value of the equilibrium binding constant?\nUse R = 8.314 J mol -1 K -1 .",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0909,
+        "yEnd": 0.4371,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.01"
+        },
+        {
+          "id": "B",
+          "text": "1.0"
+        },
+        {
+          "id": "C",
+          "text": "4.6"
+        },
+        {
+          "id": "D",
+          "text": "100.5"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The overall stoichiometry for an aerobic cell growth is\n3C 6 H 12 O 6 + 2.5NH 3 + O 2  1.5C a H b O c N d + 3CO 2 + 5H 2 O\nWhat is the elemental composition formula of the biomass?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.474,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "C 9 H 18.2 O 5 N 1.667"
+        },
+        {
+          "id": "B",
+          "text": "C 9 H 22.33 O 6 N 1.667"
+        },
+        {
+          "id": "C",
+          "text": "C 10 H 18.2 O 5 N 1.667"
+        },
+        {
+          "id": "D",
+          "text": "C 10 H 22.33 O 6 N 1.667 BT Page 13 of 42"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In binomial nomenclature, the name of a bacterial strain is written with the first\nletter of ___________ word(s) being capitalized.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1216,
+        "yEnd": 0.428,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "first"
+        },
+        {
+          "id": "B",
+          "text": "second"
+        },
+        {
+          "id": "C",
+          "text": "neither"
+        },
+        {
+          "id": "D",
+          "text": "first and second"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The type of nucleic acid present in  phage is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4649,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Double stranded DNA"
+        },
+        {
+          "id": "B",
+          "text": "Single stranded circular DNA"
+        },
+        {
+          "id": "C",
+          "text": "Single stranded DNA"
+        },
+        {
+          "id": "D",
+          "text": "Single stranded RNA BT Page 14 of 42"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In animal cells, the endogenously produced miRNAs silence gene expression by",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3801,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "base pairing with the 3 ' -untranslated region of specific mRNAs"
+        },
+        {
+          "id": "B",
+          "text": "blocking mRNA synthesis"
+        },
+        {
+          "id": "C",
+          "text": "binding to the operator site"
+        },
+        {
+          "id": "D",
+          "text": "base pairing with the 3 ' region of specific rRNAs"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Terpenoids are made of ___________ units",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4179,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "amino acid"
+        },
+        {
+          "id": "B",
+          "text": "carbohydrate"
+        },
+        {
+          "id": "C",
+          "text": "isoprene"
+        },
+        {
+          "id": "D",
+          "text": "triacylglycerol BT Page 17 of 42"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the microbial product (Column I) with its respective application\n(Column II).\nColumn I\nP. Methane\nQ. Glycolipids\nR. Polyhydroxy alkanoate",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-1, Q-2, R-3"
+        },
+        {
+          "id": "B",
+          "text": "P-2, Q-1, R-3"
+        },
+        {
+          "id": "C",
+          "text": "P-3, Q-2, R-1"
+        },
+        {
+          "id": "D",
+          "text": "P-3, Q-1, R-2 BT"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following is NOT used for generating an optimal alignment of two\nnucleotide sequences?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3978,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gap penalties"
+        },
+        {
+          "id": "B",
+          "text": "Match scores"
+        },
+        {
+          "id": "C",
+          "text": "Mismatch scores"
+        },
+        {
+          "id": "D",
+          "text": "Nucleotide composition"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The recognition sequences of four Type-II restriction enzymes (RE) are given\nbelow. The symbol (↓) indicates the cleavage site. Identify the RE that generates\nsticky ends.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4347,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "RE1 - 5̍ G ↓ GATCC 3̍"
+        },
+        {
+          "id": "B",
+          "text": "RE2 - 5̍ CTG ↓ CAG 3̍"
+        },
+        {
+          "id": "C",
+          "text": "RE3 - 5̍ CCC ↓ GGG 3̍"
+        },
+        {
+          "id": "D",
+          "text": "RE4 - 5̍ AG ↓ CT 3̍ BT Page 19 of 42"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among individuals in a human population, minor variations exist in nucleotide\nsequences of chromosomes. These variations can lead to gain or loss of sites for\nspecific restriction enzymes. Which of the following technique is used to identify\nsuch variations?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.447,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Polymerase dependent fragment insertion"
+        },
+        {
+          "id": "B",
+          "text": "Real-time polymerase chain reaction"
+        },
+        {
+          "id": "C",
+          "text": "Restriction fragment length polymorphism"
+        },
+        {
+          "id": "D",
+          "text": "Reverse transcriptase polymerase chain reaction"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bt-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Assuming independent assortment and no recombination, the number of different\ncombinations of maternal and paternal chromosomes in gametes of an organism\nwith a diploid number of 12 is _________________.",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4839,
+        "yEnd": 0.6002,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 64,
+        "max": 64
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A microorganism is grown in a batch culture using glucose as a carbon source.\nThe apparent growth yield is 0.5 ୥ ୠ୧୭୫ୟୱୱ . The initial concentrations of biomass\n୥ ୱ୳ୠୱ୲୰ୟ୲ୣ\nand substrate are 2 g L -1 and 200 g L -1 , respectively. Assuming that there is no\nendogenous metabolism, the maximum biomass concentration that can be\nachieved is _________________ g L -1 .\nBT Page 20 of 42",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6371,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 102,
+        "max": 102
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The degree of reduction of lactic acid (C 3 H 6 O 3 ) is ________________.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.1591,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a nonlinear algebraic equation, 𝑥𝑙𝑛𝑥 + 𝑥 − 1 = 0 . Using the Newton-\nRaphson method, with the initial guess of 𝑥 ଴ = 3 , the value of 𝑥 after one\niteration (rounded off to one decimal place) is __________.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1954,
+        "yEnd": 0.3127,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1.2,
+        "max": 1.4
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The probability density function of a random variable X is p x ( )  2 e  2 x . The\nprobability P (1  X  2) (rounded off to two decimal places) is __________.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3496,
+        "yEnd": 0.4485,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.11,
+        "max": 0.13
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The maximum value of the function f ( ) x  3 x 2  2 x 3 for x  0 is ___________.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4866,
+        "yEnd": 0.5581,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The specific growth rate of a yeast having a doubling time of 0.693 h (rounded\noff to nearest integer) is___________h -1 .\nA fermentation broth of density 1000 kg m -3 and viscosity 10 -3 kg m -1 s -1 is mixed\nQ.34\nin a 100 L fermenter using a 0.1 m diameter impeller, rotating at a speed of 2 s -1 .\nThe impeller Reynolds number is ____________.\nBT Page 21 of 42",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5963,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "ௗ௉\nat − 2 ˚C is − 5.0665×10 6 Pa K -1 .\nௗ்\nThe difference between the molar volumes of the liquid and solid phase at\n− 2 ˚C is − 4.5×10 -6 m 3 mol -1 .\nThe value of the latent heat of fusion (rounded off to nearest integer) is\n__________ J mol -1 .\nBT Page 22 of 42",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 6097,
+        "max": 6223
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the media component used in mammalian cell culture (Column I) with its\nrespective role (Column II).\nColumn I\nP. Hydrocortisone\nQ. Fibronectin\nR. Epidermal growth factor\nS. Riboflavin",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.56,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-3, Q-4, R-1, S-2"
+        },
+        {
+          "id": "B",
+          "text": "P-3, Q-4, R-2, S-1"
+        },
+        {
+          "id": "C",
+          "text": "P-4, Q-3, R-1, S-2"
+        },
+        {
+          "id": "D",
+          "text": "P-4, Q-3, R-2, S-1 BT"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following are CORRECT about protein structure?\nP. Secondary structure is formed by a repeating pattern of interactions\namong the polypeptide backbone atoms\nQ. Tertiary structure is the three-dimensional arrangement of the\npolypeptide backbone atoms only\nR. Quaternary structure refers to an assembly of multiple polypeptide\nsubunits",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P and Q only"
+        },
+        {
+          "id": "B",
+          "text": "P and R only"
+        },
+        {
+          "id": "C",
+          "text": "Q and R only"
+        },
+        {
+          "id": "D",
+          "text": "P, Q and R BT Page 29 of 42"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The enzymes involved in ubiquitinylation of cell-cycle proteins are",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3739,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "E 1 and E 2 only"
+        },
+        {
+          "id": "B",
+          "text": "E 1 and E 3 only"
+        },
+        {
+          "id": "C",
+          "text": "E 1 and E 4 only"
+        },
+        {
+          "id": "D",
+          "text": "E 1 , E 2 and E 3"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The maximum parsimony method is used to construct a phylogenetic tree for a\nset of sequences. Which one of the following statements about the method is\nCORRECT?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4102,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It predicts the tree that minimizes the steps required to generate the observed variations"
+        },
+        {
+          "id": "B",
+          "text": "It predicts the tree that maximizes the steps required to generate the observed variations"
+        },
+        {
+          "id": "C",
+          "text": "It predicts the tree with the least number of branch points"
+        },
+        {
+          "id": "D",
+          "text": "It employs probability calculations to identify the tree BT Page 30 of 42"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following spectroscopic technique(s) can be used to identify all the\nfunctional groups of an antibiotic contaminant in food?\nP. Infrared\nQ. Circular dichroism\nR. Nuclear magnetic resonance\nS. UV-Visible",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P only"
+        },
+        {
+          "id": "B",
+          "text": "P and R only"
+        },
+        {
+          "id": "C",
+          "text": "P, Q and R only"
+        },
+        {
+          "id": "D",
+          "text": "P, Q, R and S BT Page 31 of 42"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Adenine can undergo a spontaneous change to hypoxanthine in a cell, leading to\na DNA base pair mismatch. The CORRECT combination of enzymes that are\ninvolved in repairing this damage is",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4225,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nuclease, DNA polymerase, DNA ligase"
+        },
+        {
+          "id": "B",
+          "text": "Nuclease, DNA ligase, helicase"
+        },
+        {
+          "id": "C",
+          "text": "Primase, DNA polymerase, DNA ligase"
+        },
+        {
+          "id": "D",
+          "text": "Primase, helicase, DNA polymerase"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bt-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the ordinary differential equation dy\n f ( , x y )  2 x 2  y 2 .\ndx\nIf y (1)  1 , the value(s) of y (1.5) , using the Euler’s implicit method\n[𝑦 ௡ାଵ = 𝑦 ௡ + ℎ𝑓(𝑥 ௡ାଵ , 𝑦 ௡ାଵ )] with a step size of h = 0.5, is (are)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4594,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−1 − 5√0.3"
+        },
+        {
+          "id": "B",
+          "text": "−1 + 5√0.3"
+        },
+        {
+          "id": "C",
+          "text": "1 + 5√0.3"
+        },
+        {
+          "id": "D",
+          "text": "1 − 5√0.3 BT Page 32 of 42"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements are CORRECT for an enzyme entrapped in a\nspherical particle?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.447,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Effectiveness factor is ratio of the reaction rate with diffusion-limitation to the reaction rate without diffusion-limitation"
+        },
+        {
+          "id": "B",
+          "text": "Internal diffusion is rate-limiting at low values of Thiele modulus"
+        },
+        {
+          "id": "C",
+          "text": "Effectiveness factor increases with decrease in Thiele modulus"
+        },
+        {
+          "id": "D",
+          "text": "Internal diffusion-limitation can be reduced by decreasing the size of the particle"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is(are) COMMON feature(s) for both aerobic and\nanaerobic bacterial cultures?",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4839,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Glycolysis"
+        },
+        {
+          "id": "B",
+          "text": "NAD + is the oxidising agent"
+        },
+        {
+          "id": "C",
+          "text": "Oxidative phosphorylation"
+        },
+        {
+          "id": "D",
+          "text": "Two net ATP molecules formed per glucose molecule BT Page 33 of 42"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following plot(s) is(are) CORRECT for an enzyme that obeys\nMichaelis-Menten kinetics, assuming [𝑆] ≪ 𝐾 ௠ ?\n[𝑆] is the concentration of the substrate, 𝐾 ௠ is the Michaelis constant, and v 0 is\nthe initial reaction velocity.\n(A)\n(B)\n(C)\n(D)\nBT Page 34 of 42",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) is(are) CORRECT regarding the lac operon\nin E . coli when grown in the presence of glucose and lactose?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3622,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "At low glucose level, the operon is activated"
+        },
+        {
+          "id": "B",
+          "text": "At high glucose level, the operon is activated to enable the utilization of lactose"
+        },
+        {
+          "id": "C",
+          "text": "The lac repressor binds to operator region inactivating the operon"
+        },
+        {
+          "id": "D",
+          "text": "Binding of lactose to the lac repressor induces the operon"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Emerging viruses such as SARS-CoV2 cause epidemics. Which of the following\nprocess(es) contribute to the rise of such viruses?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3919,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mutation of existing virus"
+        },
+        {
+          "id": "B",
+          "text": "Jumping of existing virus from current to new hosts"
+        },
+        {
+          "id": "C",
+          "text": "Spread of virus in the new host population"
+        },
+        {
+          "id": "D",
+          "text": "Replication of virus outside a host BT Page 35 of 42"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Introduction of foreign genes into plant cells can be carried out using",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3632,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Agrobacterium"
+        },
+        {
+          "id": "B",
+          "text": "CaCl 2 mediated plasmid uptake"
+        },
+        {
+          "id": "C",
+          "text": "Electroporation"
+        },
+        {
+          "id": "D",
+          "text": "Gene gun"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statement(s) regarding trafficking in eukaryotic cells\nis(are) CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3996,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dynamin binds GTP and is involved in vesicle budding"
+        },
+        {
+          "id": "B",
+          "text": "Dynamin is involved in cytoskeletal remodelling"
+        },
+        {
+          "id": "C",
+          "text": "Dynein binds ATP and is involved in movement of organelles along microtubules"
+        },
+        {
+          "id": "D",
+          "text": "Dynein binds GTP and is involved in movement of organelles along microtubules BT Page 36 of 42"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a random variable X with mean 𝜇 ௑ = 0.1 and variance 𝜎 ௑ ଶ = 0.2. A new\nrandom variable 𝑌 = 2𝑋 + 1 is defined. The variance of the random variable Y\n(rounded off to one decimal place) is _________________.",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0915,
+        "yEnd": 0.2093,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.8,
+        "max": 0.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For x x  x\n1  0 and x 2  0 , the value of lim\n1 2 is __________.\nx 1  x 2  x \nx 2 ln  1\n x 2  \nBT Page 37 of 42",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2457,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Figure below depicts simplified metabolic and transport reactions taking place in\nthe production of B from A in a cell. The subscript ‘ i ’ refers to intracellular\nmetabolites. r j is the j th reaction flux in ୥ . Under pseudo-steady-state\n(୥ ୢ ୰୷ ୫ୟୱୱ) ୦\ncondition, the following reaction fluxes are available.\nr 1 = 4, r 3 = 1 a nd r 6 = 1.\nThe transport flux of B, r 4 , is _____________ ୥ .\n(୥ ୢ ୰୷ ୫ୟୱୱ) ୦",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4324,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The amount of biomass in a reactor at the end of the batch process is 50 g. Fed-\nbatch operation is initiated by feeding the substrate solution at a constant rate of\n1 L h -1 . The concentration of substrate in the feed is 50 g L -1 . The maximum\nbiomass yield ( 𝑌 ௑ௌ ெ ) is 0.4 ୥ ୠ୧୭୫ୟୱୱ . Assuming the system is at quasi-steady state,\n୥ ୱ୳ୠୱ୲୰ୟ୲ୣ\nthe maximum amount of biomass after 5 h of feeding is _____________ g.\nBT Page 38 of 42",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5732,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 150,
+        "max": 150
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An enzyme catalyzes the conversion of substrate A into product B. The rate\nequation for this reaction is\nC\n r A  A mol L -1 min -1\n5  C A\nSubstrate A at an initial concentration of 10 mol L -1 enters an ideal mixed flow\nreactor (MFR) at a flow rate of 10 L min -1 . The volume of the MFR required for\n50% conversion of substrate to product is ___________ L.",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.334,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 100,
+        "max": 100
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Liquid-phase mass transfer coefficient ( k L ) is measured in a stirred tank vessel\nusing steady-state method by sparging air. Oxygen uptake by the microorganism\nis measured. The bulk concentration of O 2 is 10 -4 mol L -1 . Solubility of O 2 in\nwater at 25 ˚C is 10 -3 mol L -1 .\nIf the oxygen consumption rate is 9×10 -4 mol L -1 s -1 , and interfacial area is\n100 m 2 /m 3 , the value of k L is __________cm s -1 .\nBT Page 39 of 42",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3708,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a piston-cylinder assembly shown in the figure below. The walls of the\ncylinder are insulated. The cylinder contains 1 mole of an ideal gas at 300 K and\nthe piston is held initially at the position z 1 using a stopper. After the stopper is\nremoved, the piston suddenly rises against atmospheric pressure (1.013×10 5 Pa)\nto the new position z 2 where it is held by another stopper.\nThe heat capacity ( C v ) of the gas is 12.5 J mol -1 K -1 . The cross-sectional area of\nthe cylinder is 10 -3 m 2 . Assume the piston is weightless and frictionless.\nIf 𝑧 ଶ − 𝑧 ଵ = 1 m, the final temperature of the gas (rounded off to nearest integer)\nis ___________K.\nBT Page 40 of 42",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 291,
+        "max": 293
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the growth of S. cerevisiae under aerobic condition in a bioreactor and\nthe specific growth rate of yeast is 0.5 h -1 . The overall reaction of the process is\n2C 6 H 12 O 6 +0.2NH 3 +10.35O 2  CH 1.8 O 0.5 N 0.2 +0.2C 2 H 6 O+10.6CO 2 +10.8H 2 O\nThe heat of combustion values for different compounds are tabulated below with\nthe reference to CO 2 , H 2 O, O 2 , and N 2 at standard conditions.\nCompound Heat of combustion\n(kJ mol -1 )\nC 6 H 12 O 6 2802\nNH 3 383\nCH 1.8 O 0.5 N 0.2 560\nC 2 H 6 O 1366\nThe specific rate of heat production (rounded off to nearest integer) is\n_____________ kJ mol -1 h -1 .\nBT Page 41 of 42",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2420,
+        "max": 2430
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A pilot sterilization was carried out in a vessel containing 100 m 3 medium with\nan initial spore concentration of 10 8 spores/ml. The accepted level of\ncontamination after sterilization is 1 spore in the entire vessel. The specific death\nrate constant for the spore is 2 min -1 at 121 ˚C. Assuming no death takes place\nduring the heating and cooling cycles, the holding time at 121 ˚C (rounded off to\nnearest integer) is _____________min.",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0906,
+        "yEnd": 0.2815,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 17,
+        "max": 19
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A circular plasmid has three different but unique restriction sites for enzymes\n‘a’, ‘b’ and ‘c.’ When enzymes ‘a’ and ‘b’ are used together, two fragments of\nequal size are generated. Enzyme ‘c’ creates fragments of equal size only from\none of the fragments generated by those cleaved by ‘a’ and ‘b’. The plasmid is\ntreated with a mixture of ‘a’, ‘b’ and ‘c’ and analysed by agarose gel\nelectrophoresis. The number of bands observed in the gel is __________.",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3184,
+        "yEnd": 0.5084,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bt-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A bacterial strain is grown in nutrient medium at 37 ˚C under aerobic conditions.\nThe medium is inoculated with 10 2 cells from a seed culture. If the number of\ncells in the culture is 10 5 after 10 hours of growth, the doubling time of the strain\n(rounded off to nearest integer) is ____________h.\nEND OF THE QUESTION PAPER\nBT Page 42 of 42",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5453,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::BT",
+    "contentHash": "143225755e35314ca018be2aeb6e112e9c2f772f65ca091a1aa8c6b6f0638ba4",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/bt_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/BT_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:40.119Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 85
+  }
+}

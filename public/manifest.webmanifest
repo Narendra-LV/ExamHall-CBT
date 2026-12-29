@@ -1,0 +1,17 @@
+{
+  "name": "ExamHall CBT — Offline Competitive Exam Simulator",
+  "short_name": "ExamHall CBT",
+  "description": "100% local, zero-login, offline-first CBT exam simulator for JEE Main, NEET UG, SSC CGL, Banking & GATE.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

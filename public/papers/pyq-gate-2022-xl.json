@@ -1,0 +1,4078 @@
+{
+  "id": "pyq-gate-2022-xl",
+  "title": "GATE 2022 — XL",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565686595,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-xl-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The movie was funny and I _________.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1555,
+        "yEnd": 0.4364,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "could help laughing"
+        },
+        {
+          "id": "B",
+          "text": "couldn’t help laughed"
+        },
+        {
+          "id": "C",
+          "text": "couldn’t help laughing"
+        },
+        {
+          "id": "D",
+          "text": "could helped laughed"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "ଵ\nଵ : ଵ .\n𝑥 ∶ 𝑦 ∶ 𝑧 = :\nଶ ଷ ସ\n௫ା௭ି௬\nWhat is the value of ?\n௬",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4722,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.75"
+        },
+        {
+          "id": "B",
+          "text": "1.25"
+        },
+        {
+          "id": "C",
+          "text": "2.25"
+        },
+        {
+          "id": "D",
+          "text": "3.25 Page 1 of 71"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "ଷ\nBoth the numerator and the denominator of are increased by a positive\nସ\nଵହ\ninteger, 𝑥 , and those of are decreased by the same integer. This operation\nଵ଻\nresults in the same value for both the fractions.\nWhat is the value of 𝑥 ?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0899,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4 Page 2 of 71"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A survey of 450 students about their subjects of interest resulted in the\nfollowing outcome.\n 150 students are interested in Mathematics.\n 200 students are interested in Physics.\n 175 students are interested in Chemistry.\n 50 students are interested in Mathematics and Physics.\n 60 students are interested in Physics and Chemistry.\n 40 students are interested in Mathematics and Chemistry.\n 30 students are interested in Mathematics, Physics and Chemistry.\n Remaining students are interested in Humanities.\nBased on the above information, the number of students interested in\nHumanities is",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1411,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "45 Page 3 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the last few years, several new shopping malls were opened in the city. The\ntotal number of visitors in the malls is impressive. However, the total revenue\ngenerated through sales in the shops in these malls is generally low.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1848,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Fewer people are visiting the malls but spending more"
+        },
+        {
+          "id": "B",
+          "text": "More people are visiting the malls but not spending enough"
+        },
+        {
+          "id": "C",
+          "text": "More people are visiting the malls and spending more"
+        },
+        {
+          "id": "D",
+          "text": "Fewer people are visiting the malls and not spending enough Page 5 of 71"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a partnership business the monthly investment by three friends for the first\nsix months is in the ratio 3: 4: 5 . After six months, they had to increase their\nmonthly investments by 10% , 15% and 20% , respectively, of their initial\nmonthly investment. The new investment ratio was kept constant for the next\nsix months.\nWhat is the ratio of their shares in the total profit (in the same order) at the end\nof the year such that the share is proportional to their individual total investment\nover the year?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "22 : 23 : 24"
+        },
+        {
+          "id": "B",
+          "text": "22 : 33 : 50"
+        },
+        {
+          "id": "C",
+          "text": "33 : 46 : 60"
+        },
+        {
+          "id": "D",
+          "text": "63 : 86 : 110 Page 6 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following equations of straight lines:\nLine L1: 2𝑥 − 3𝑦 = 5\nLine L2: 3𝑥 + 2𝑦 = 8\nLine L3: 4𝑥 − 6𝑦 = 5\nLine L4 : 6𝑥 − 9𝑦 = 6\nWhich one among the following is the correct statement?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "L1 is parallel to L2 and L1 is perpendicular to L3"
+        },
+        {
+          "id": "B",
+          "text": "L2 is parallel to L4 and L2 is perpendicular to L1"
+        },
+        {
+          "id": "C",
+          "text": "L3 is perpendicular to L4 and L3 is parallel to L2"
+        },
+        {
+          "id": "D",
+          "text": "L4 is perpendicular to L2 and L4 is parallel to L3 Page 7 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are two statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some soaps are clean.\nStatement 2: All clean objects are wet.\nConclusion I: Some clean objects are soaps.\nConclusion II: No clean object is a soap.\nConclusion III: Some wet objects are soaps.\nConclusion IV: All wet objects are soaps.\nWhich one of the following options can be logically inferred?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1405,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only conclusion I is correct"
+        },
+        {
+          "id": "B",
+          "text": "Either conclusion I or conclusion II is correct"
+        },
+        {
+          "id": "C",
+          "text": "Either conclusion III or conclusion IV is correct"
+        },
+        {
+          "id": "D",
+          "text": "Only conclusion I and conclusion III are correct Page 8 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An ant walks in a straight line on a plane leaving behind a trace of its\nmovement. The initial position of the ant is at point P facing east.\nThe ant first turns 72 o anticlockwise at P , and then does the following two\nsteps in sequence exactly FIVE times before halting.\n1. moves forward for 10 cm.\n2. turns 144 o clockwise.\nThe pattern made by the trace left behind by the ant is\n(A)\n(B)\n(C)\n(D)\nPage 9 of 71",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a second order reaction,\nThe concentration of A is represented as [A].\nWhich of the following is the CORRECT plot for determining the rate constant for\nthe above reaction?\n(A)\n(B)\n(C)\n(D)\nPage 10 of 71",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which among the following has the least second ionization energy?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3794,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Al"
+        },
+        {
+          "id": "B",
+          "text": "Si"
+        },
+        {
+          "id": "C",
+          "text": "P"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which among the following metal ions has the highest enthalpy of hydration?\n(Assume the given metal ions have the same counter ion.)\nGiven : Atomic numbers of Ti, V, Cr and Mn are 22, 23, 24 and 25, respectively.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ti 2+"
+        },
+        {
+          "id": "B",
+          "text": "V 2+"
+        },
+        {
+          "id": "C",
+          "text": "Cr 2+"
+        },
+        {
+          "id": "D",
+          "text": "Mn 2+ Page 11 of 71"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among the following, the one having smallest bond angle is",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.38,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "PH 3"
+        },
+        {
+          "id": "B",
+          "text": "PF 3"
+        },
+        {
+          "id": "C",
+          "text": "NF 3"
+        },
+        {
+          "id": "D",
+          "text": "NH 3"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following is the CORRECT statement about hexoses?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "D-mannose is C- 4 epimer of D-glucose"
+        },
+        {
+          "id": "B",
+          "text": "D-galactose is C- 2 epimer of D-glucose"
+        },
+        {
+          "id": "C",
+          "text": "D-glucose and L-glucose are diastereomers"
+        },
+        {
+          "id": "D",
+          "text": "D-glucose and D-galactose are diastereomers Page 12 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The bases present in DNA are",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3794,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "adenine, cytosine, guanine and thymine"
+        },
+        {
+          "id": "B",
+          "text": "adenine, guanine, thymine and uracil"
+        },
+        {
+          "id": "C",
+          "text": "adenine, cytosine, thymine and uracil"
+        },
+        {
+          "id": "D",
+          "text": "cytosine, guanine, thymine and uracil"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The CORRECT order of basicity for the following compounds is",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I > II > III"
+        },
+        {
+          "id": "B",
+          "text": "II > III > I"
+        },
+        {
+          "id": "C",
+          "text": "II > I > III"
+        },
+        {
+          "id": "D",
+          "text": "III > I > II Page 13 of 71"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Molar conductance of monobromoacetic acid at infinite dilution is calculated to be\nx × 10 – 4 S m 2 mol –1 at 25 o C.\nThe value of x is ( round off to the nearest integer )\nGiven :\nElectrolyte Limiting molar conductance\nat 25 o C in 10 – 4 S m 2 mol – 1\nHBr 427.95\nKBr 151.64\nCH 2 BrCOOK 112.72",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.5273,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "164"
+        },
+        {
+          "id": "B",
+          "text": "195"
+        },
+        {
+          "id": "C",
+          "text": "389"
+        },
+        {
+          "id": "D",
+          "text": "467"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A sample of benzene, contaminated with a non-volatile and non-ionic solute, boils\nat 0.31°C higher than that of pure benzene. The molality of the solute in the\ncontaminated solution is ______ ( round off to two decimal places ).\nGiven : Gas constant = 8.314 J K  1 mol  1\nMolecular weight of benzene is 78.11 g mol  1\nNormal boiling point of benzene is 80.1°C\nEnthalpy of vaporization of benzene is 30.76 kJ mol  1\nPage 14 of 71",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5577,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.11,
+        "max": 0.13
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Among the following statements about cobalt complexes, which is/are CORRECT?\nGiven: Atomic number of Co is 27",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[Co(NH 3 ) 4 ] 2+ exhibits square planar geometry"
+        },
+        {
+          "id": "B",
+          "text": "[Co(en) 3 ] 3+ does not show optical isomerism (en = ethylenediamine)"
+        },
+        {
+          "id": "C",
+          "text": "[Co(H 2 O) 6 ] 3+ is paramagnetic in nature"
+        },
+        {
+          "id": "D",
+          "text": "[Co(NH 3 ) 5 Cl)] 2+ shows ligand-to-metal charge transfer Page 15 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the following reaction:\nThe CORRECT statement(s) related to mono-chlorination at carbon-2 position\nis/are",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The reaction proceeds through alkyl radical intermediate"
+        },
+        {
+          "id": "B",
+          "text": "Complete inversion of configuration at carbon-2 takes place"
+        },
+        {
+          "id": "C",
+          "text": "Complete retention of configuration at carbon-2 takes place"
+        },
+        {
+          "id": "D",
+          "text": "A mixture of enantiomers is formed Page 16 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the following enzyme catalyzed reaction:\nwhere E is enzyme, S is substrate, ES is enzyme-substrate complex and P is\nproduct.\nThe CORRECT statement(s) for the above reaction is/are",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Maximum possible rate of product formation is dependent on k 2 and initial concentration of enzyme."
+        },
+        {
+          "id": "B",
+          "text": "For a low substrate concentration, the rate of product formation is first order with respect to enzyme and also first order with respect to the substrate."
+        },
+        {
+          "id": "C",
+          "text": "The rate of product formation is independent of the concentration of enzyme- substrate complex."
+        },
+        {
+          "id": "D",
+          "text": "For a very high substrate concentration, initial rate of product formation is zero order with respect to the substrate. Page 17 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the following reaction:\nThe CORRECT pathway(s) involved in the reaction is/are",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4756,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "E2 followed by isomerization"
+        },
+        {
+          "id": "B",
+          "text": "E1 followed by isomerization"
+        },
+        {
+          "id": "C",
+          "text": "S N 1 followed by isomerization"
+        },
+        {
+          "id": "D",
+          "text": "Isomerization through carbocation"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An aqueous solution of aspirin (HA) is prepared at pH 7.4. The ratio of\nconcentration of A  and HA at equilibrium is ______ ( round off to the nearest\ninteger ).\nGiven : K a of aspirin is 3.98 × 10 – 4",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.506,
+        "yEnd": 0.6417,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 9700,
+        "max": 10000
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The total number of 3-centre-2-electron bonds in B 4 H 10 is ______ ( in integer ).\nPage 18 of 71",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6739,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The equilibrium constant for isomerization of 1-butene to trans -2-butene at 27 o C\nis ______ ( round off to one decimal place ).\nGiven : Gas constant = 8.314 J K –1 mol –1\nΔ f G o of 1-butene = +71.39 kJ mol –1\nΔ f G o of trans -2-butene = + 63.06 kJ mol –1",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0906,
+        "yEnd": 0.2431,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 28.2,
+        "max": 28.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 16 mW monochromatic light emits 4×10 16 photons in 1 second. When this light\nincidents on a metal strip, photoelectrons are emitted. The wavelength of the emitted\nphotoelectrons (in Å) is ______ ( round off to one decimal place ).\nGiven : Work function of the metal = 2.0 eV\nCharge of an electron = 1.6 × 10 –19 C\nMass of an electron = 9.1 × 10  31 kg\nPlanck’s constant = 6.626 × 10 –34 J s\nPage 19 of 71",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2738,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 17.3,
+        "max": 17.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the immune cells listed below are agranular?\nP. Eosinophils\nQ. Mast cells\nR. Monocytes\nS. T-cells",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.5252,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P and Q only"
+        },
+        {
+          "id": "B",
+          "text": "Q and R only"
+        },
+        {
+          "id": "C",
+          "text": "R and S only"
+        },
+        {
+          "id": "D",
+          "text": "S and P only"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following enzymes is located in the outer mitochondrial\nmembrane?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5556,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Citrate synthase"
+        },
+        {
+          "id": "B",
+          "text": "Fumarase"
+        },
+        {
+          "id": "C",
+          "text": "Monoamine oxidase"
+        },
+        {
+          "id": "D",
+          "text": "Succinate dehydrogenase Page 20 of 71"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements about the DNA polymerase III of E. coli is\nNOT correct?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3506,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It catalyzes nick translation."
+        },
+        {
+          "id": "B",
+          "text": "Its absence is lethal to E. coli."
+        },
+        {
+          "id": "C",
+          "text": "It synthesizes a complementary DNA strand using a single-stranded template."
+        },
+        {
+          "id": "D",
+          "text": "It possesses 3′ → 5′ exonuclease activity."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following compounds is NOT a translation inhibitor?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.381,
+        "yEnd": 0.6236,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Chloramphenicol"
+        },
+        {
+          "id": "B",
+          "text": "Cycloheximide"
+        },
+        {
+          "id": "C",
+          "text": "Puromycin"
+        },
+        {
+          "id": "D",
+          "text": "Rifampicin"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A dye was allowed to undergo migration on a chromatographic paper using a\nsolvent. The dye, and the solvent-front migrated 5 and 20 𝑐𝑚 , respectively, from\nthe point of origin. The retention factor ( rounded off to two places of decimals ) for\nthe dye is _____.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6539,
+        "yEnd": 0.7641,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.25,
+        "max": 0.25
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The 𝑝𝐾 ௔ values of the carboxylic and amino groups of an amino acid with a\nnon-ionizable side chain are 2.17 and 9.13 , respectively. The isoelectric point\n( rounded off to two places of decimals ) of this amino acid is _____.\nPage 21 of 71",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7945,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 5.65,
+        "max": 5.65
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The number of ATP molecules required for the complete assimilation of one\nmolecule of CO 2 in Calvin cycle is _____.",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.1685,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The absorbance of a 5 × 10 ି ସ 𝑀 solution of tyrosine at 280 𝑛𝑚 wavelength is\n0.75 . The path length of the cuvette is 1 𝑐𝑚 . The molar absorption coefficient at\nthe given wavelength in 𝑀 ି ଵ 𝑐𝑚 ି ଵ , correct to the nearest integer , is _____.\nPage 22 of 71",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.198,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1500,
+        "max": 1500
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Filamentous photosynthetic algae were placed on a microscopic slide and\nilluminated with light of different colors as illustrated.\nSlide\nAlgae\nBlue Green Yellow Red\nThe bacteria that are known to migrate towards the region of high 𝑂 ଶ were also\nadded uniformly on the slide. Which one of the following options illustrates the\ndistribution of bacteria along the length of the microscopic slide after\nillumination?\n(A)\n(B)\n(C)\n(D)\nPage 23 of 71",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two RNAs shown below were used separately as templates in an in vitro\ntranslation system, which can generate proteins in all possible reading frames.\n𝑅𝑁𝐴 ଵ : 5 ᇱ − (𝐴𝐺) ௡ − 3 ᇱ\n𝑅𝑁𝐴 ଶ : 5 ᇱ − (𝐴𝐴𝐺) ௡ − 3 ᇱ\nThe 𝑅𝑁𝐴 ଵ translated product contained Arg and Glu.\nThe 𝑅𝑁𝐴 ଶ translated product contained Arg, Glu, and Lys.\nWhich one of the following codons directs the incorporation of Arg?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4977,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "AAG"
+        },
+        {
+          "id": "B",
+          "text": "AGA"
+        },
+        {
+          "id": "C",
+          "text": "GAA"
+        },
+        {
+          "id": "D",
+          "text": "GAG"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following statements about endogenous synthesis of insulin are\ncorrect?\nP. Insulin is synthesized as preproinsulin.\nQ. Preproinsulin is converted to proinsulin.\nR. Single-site cleavage of proinsulin eliminates C chain.\nS. Mature insulin consists of disulphide-linked A and B chains.",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5281,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P, Q, and R"
+        },
+        {
+          "id": "B",
+          "text": "P, Q, and S"
+        },
+        {
+          "id": "C",
+          "text": "P, R, and S"
+        },
+        {
+          "id": "D",
+          "text": "Q, R, and S Page 24 of 71"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following enzymes converts testosterone to estradiol?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.334,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Aromatase"
+        },
+        {
+          "id": "B",
+          "text": "3β-hydroxysteroid dehydrogenase"
+        },
+        {
+          "id": "C",
+          "text": "5α-reductase"
+        },
+        {
+          "id": "D",
+          "text": "17β-hydroxysteroid dehydrogenase"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Purification of 6×His-tagged protein using Ni-NTA column is an example\nof ________",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3643,
+        "yEnd": 0.6233,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "affinity chromatography"
+        },
+        {
+          "id": "B",
+          "text": "hydrophobic-interaction chromatography"
+        },
+        {
+          "id": "C",
+          "text": "ion-exchange chromatography"
+        },
+        {
+          "id": "D",
+          "text": "size-exclusion chromatography"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following carbohydrates has/have a 𝛽1 → 4 glycosidic linkage?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6536,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cellulose"
+        },
+        {
+          "id": "B",
+          "text": "Chitin"
+        },
+        {
+          "id": "C",
+          "text": "Lactose"
+        },
+        {
+          "id": "D",
+          "text": "Maltose Page 25 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements about IgA is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3567,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It is secreted into colostrum."
+        },
+        {
+          "id": "B",
+          "text": "It is transported across the cell by transcytosis."
+        },
+        {
+          "id": "C",
+          "text": "Its secretion is facilitated by poly-Ig receptor."
+        },
+        {
+          "id": "D",
+          "text": "It primarily exists as a dimer in serum."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The standard free energy changes for conversion of phosphoenol pyruvate (𝑃𝐸𝑃)\nto pyruvate, and 𝐴𝑇𝑃 synthesis are shown below.\n𝑃𝐸𝑃 + 𝐻 ଶ 𝑂 ⇌ 𝑝𝑦𝑟𝑢𝑣𝑎𝑡𝑒 + 𝑃 ௜ ∆𝐺 ᇱ௢ = −61.9 𝑘𝐽 ∙ 𝑚𝑜𝑙 ି ଵ\n𝐴𝐷𝑃 + 𝑃 ௜ ⇌ 𝐴𝑇𝑃 + 𝐻 ଶ 𝑂 ∆𝐺 ᇱ௢ = 30.5 𝑘𝐽 ∙ 𝑚𝑜𝑙 ି ଵ\nThe starting concentrations of 𝑃𝐸𝑃 , 𝐴𝐷𝑃 , 𝑝𝑦𝑟𝑢𝑣𝑎𝑡𝑒 , and 𝐴𝑇𝑃 are 25 , 25 , 50 ,\nand 50 𝑚𝑀 , respectively. The value of universal gas constant ( R ) is\n8.315 𝐽 ∙ 𝑚𝑜𝑙 ି ଵ 𝐾 ି ଵ . The actual free energy change in 𝑘𝐽 ∙ 𝑚𝑜𝑙 ି ଵ for the reaction\n𝑃𝐸𝑃 + 𝐴𝐷𝑃 → 𝑝𝑦𝑟𝑢𝑣𝑎𝑡𝑒 + 𝐴𝑇𝑃\ncarried out at 37 ℃ will be _____ ( rounded off to one place of decimal ).",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.6984,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": -28.1,
+        "max": -27.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The dissociation constant for a receptor-ligand pair is 0.25 × 10 ି ଻ 𝑀 . The ligand\nwas added to a solution of the receptor such that the receptor was 50% saturated\nat equilibrium. Assume that the receptor has one ligand binding site. The\nconcentration of the free ligand at equilibrium in 𝑛𝑀 , correct to the nearest\ninteger , should be _____.\nPage 26 of 71",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7511,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 25,
+        "max": 25
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The half-maximal velocity of an enzyme catalyzed reaction was found at a\nsubstrate concentration of 0.5 × 10 ି ଺ 𝑀 . This enzyme follows Michaelis-Menten\nkinetics. In the presence of a competitive inhibitor, the half-maximal velocity was\nfound at a substrate concentration of 1.5 × 10 ି ଺ 𝑀 . Given that the enzyme-\ninhibitor pair has a dissociation constant of 2 × 10 ି ଻ 𝑀 , the concentration of the\ncompetitive inhibitor in μ𝑀 , rounded off to one place of decimal , was_____.",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2583,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.4,
+        "max": 0.4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A forty-times diluted sample of ssRNA gave an 𝐴 ଶ଺଴ of 0.01 . The concentration\nof the ssRNA before the dilution in μ𝑔/𝑚𝐿 was _____ ( correct to the nearest\ninteger ).\nPage 27 of 71",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3114,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 16,
+        "max": 16
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In Angiosperms, normally ‘Exarch Xylem’ occurs in",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1468,
+        "yEnd": 0.4349,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "dicot stem"
+        },
+        {
+          "id": "B",
+          "text": "monocot stem"
+        },
+        {
+          "id": "C",
+          "text": "dicot root"
+        },
+        {
+          "id": "D",
+          "text": "dicot leaf"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "‘Quiescent Center’ is present in",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4652,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "leaf meristem"
+        },
+        {
+          "id": "B",
+          "text": "root apical meristem"
+        },
+        {
+          "id": "C",
+          "text": "shoot apical meristem"
+        },
+        {
+          "id": "D",
+          "text": "floral meristem Page 28 of 71"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "With reference to virulence ( vir ) region of nopaline type Ti plasmid of\nAgrobacterium tumefaciens , match Group-I ( vir gene) and Group-II (coded\nprotein) in CORRECT combination.\nGroup-I Group-II\nP . vir A I . Single strand T-DNA binding protein\nQ . vir B II . Topoisomerase\nR . vir E III . Membrane protein, channel for T-DNA\nS . vir D IV . Sensor protein, constitutive expression",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.5192,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - IV , Q - III , R - II , S - I"
+        },
+        {
+          "id": "B",
+          "text": "P - IV , Q - III , R - I , S - II"
+        },
+        {
+          "id": "C",
+          "text": "P - IV , Q - II , R - I , S - III"
+        },
+        {
+          "id": "D",
+          "text": "P - I , Q - III , R - II , S - IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Anomalous secondary growth is observed in",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5496,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Triticum"
+        },
+        {
+          "id": "B",
+          "text": "Oryza"
+        },
+        {
+          "id": "C",
+          "text": "Zea"
+        },
+        {
+          "id": "D",
+          "text": "Dracaena Page 29 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following plant diseases is/are caused by bacteria?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3794,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Angular leaf spot of cotton"
+        },
+        {
+          "id": "B",
+          "text": "Citrus canker"
+        },
+        {
+          "id": "C",
+          "text": "Apple scab"
+        },
+        {
+          "id": "D",
+          "text": "Leaf curl of papaya"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Phylogenetic system of classification is/are proposed by",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Carolus Linnaeus"
+        },
+        {
+          "id": "B",
+          "text": "John Hutchinson"
+        },
+        {
+          "id": "C",
+          "text": "Engler and Prantl"
+        },
+        {
+          "id": "D",
+          "text": "Bentham and Hooker Page 30 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are part of marine ecosystem?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3791,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Open ocean"
+        },
+        {
+          "id": "B",
+          "text": "Chaparral"
+        },
+        {
+          "id": "C",
+          "text": "Deep sea"
+        },
+        {
+          "id": "D",
+          "text": "Estuaries"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In NADP + -malic enzyme type C 4 photosynthesis cycle, n molecule(s) of ATP is/are\nrequired for the assimilation of one molecule of CO 2 . The value of n is ________\n( in integer ).\nPage 31 of 71",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.409,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 5,
+        "max": 5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An Arabidopsis thaliana mutant plant developed defective flowers with altered\nfloral organ identity and patterning. In this mutant, the four floral whorls contain\nSepal-Sepal-Carpel-Carpel, from the periphery to the center of the flower.\nBased on the typical ABC model of floral organ patterning, which among the\nfollowing are mutated in this plant?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Class A gene(s)"
+        },
+        {
+          "id": "B",
+          "text": "Class B gene(s)"
+        },
+        {
+          "id": "C",
+          "text": "Class C gene(s)"
+        },
+        {
+          "id": "D",
+          "text": "Double mutant for Class A and Class C genes Page 32 of 71"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the secondary metabolites in Group-I with types of secondary metabolites\nin Group-II in CORRECT order.\nGroup-I Group-II\nP . Myrcene I . Sesquiterpene\nQ . β -Farnesene II . Cyanogenic glycoside\nR . Amygdalin III . Flavone\nS . Nicotine IV . Alkaloid\nT . Luteolin V . Monoterpene",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - I , Q - V , R - II , S - IV , T - III"
+        },
+        {
+          "id": "B",
+          "text": "P - V , Q - II , R - IV , S - I , T - III"
+        },
+        {
+          "id": "C",
+          "text": "P - II , Q - III , R - IV , S - V , T - I"
+        },
+        {
+          "id": "D",
+          "text": "P - V , Q - I , R - II , S - IV , T - III Page 33 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match Group-I (enzyme), Group-II (reaction catalyzed by the enzyme), and\nGroup-III (subcellular localization of the enzyme and the associated metabolic\nprocess) in CORRECT combination.\nGroup-I Group-II Group-III\nP. PEP I. 2 Glycolate + 2 O 2 = a. Cytosol –\nCarboxylase 2 Glyoxylate + 2 H 2 O 2 C 4 cycle\nII. Pyruvate + NAD + + CoA = b. Peroxisome –\nQ. Rubisco\nAcetyl-CoA + CO 2 + NADH C 2 cycle\nc. Mitochondria\nR. Glycolate III. Phosphoenolpyruvate +\n– aerobic\noxidase HCO 3 – = Oxaloacetate + Pi\nrespiration\nIV. 3 (Ribulose 1,5-bisphosphate)\nS. Pyruvate d. Chloroplast –\n+ 3 CO\n+ 3 H 2 O =\ndehydrogenase 2\nC\ncycle\n6 (3-phosphoglycerate) + 6 H + 3",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - III - a , Q - IV - d , R - I - b , S - II - c"
+        },
+        {
+          "id": "B",
+          "text": "P - II - a , Q - III - d , R - I - b , S - IV - c"
+        },
+        {
+          "id": "C",
+          "text": "P - IV - a , Q - II - b , R - I - d , S - III - c"
+        },
+        {
+          "id": "D",
+          "text": "P - IV - a , Q - II - d , R - I - b , S - III - c Page 34 of 71"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match Group-I (selection agent)\ncombination.\nGroup-I\nP . Kanamycin\nQ . Hygromycin\nR . Phosphinothricin\nS . Mannose",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.5,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - III , Q - VI , R - II , S - I"
+        },
+        {
+          "id": "B",
+          "text": "P - IV , Q - III , R - II , S - I"
+        },
+        {
+          "id": "C",
+          "text": "P - I , Q - VI , R - III , S - II"
+        },
+        {
+          "id": "D",
+          "text": "P - II , Q - I , R - V , S - VI Page 35"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match Group I (plant natural product), Group II (class) and Group III (source\nplant) in CORRECT combination.\nGroup-I Group-II Group-III\nP . Reserpine I. Stilbenes a . Manihot esculanta\nQ . Resveratrol II. Cyanogenic glycoside b . Crocus sativus\nR . Picrocrocin III. Alkaloid c . Vitis vinifera\nS . Linamarin IV. Monoterpene glycoside d . Rauwolfia serpentina",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1226,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - I - d , Q - II - c , R - IV - a , S - III - b"
+        },
+        {
+          "id": "B",
+          "text": "P - III - d , Q - IV - b , R - I - c , S - II - a"
+        },
+        {
+          "id": "C",
+          "text": "P - II - a , Q - III - b , R - I - d , S - IV - c"
+        },
+        {
+          "id": "D",
+          "text": "P - III - d , Q - I - c , R - IV - b , S - II - a Page 36 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match Group I (plant disease), Group II (causal organism) and Group III\n(affected plant) in CORRECT combination.\nGroup-I Group-II Group-III\nP . Karnal Bunt I. Phytophthora infestans a . Rice\nQ . Ergot II. Blumeria graminis b . Potato\nR . Late blight III. Neovossia indica c . Rye\nS . Powdery mildew IV. Puccinia recondita d . Wheat\nV. Claviceps purpurea e . Barley\nVI. Alternaria solani f . Brinjal",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - II - a , Q - V - b , R - III - d , S - I - e"
+        },
+        {
+          "id": "B",
+          "text": "P - III - d , Q - V - c , R - II - e , S - IV - f"
+        },
+        {
+          "id": "C",
+          "text": "P - III - d , Q - V - c , R - I - b , S - II - e"
+        },
+        {
+          "id": "D",
+          "text": "P - V - c , Q - I - d , R - VI - b , S - II - e Page 37 of 71"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Make CORRECT match between Group-I and Group-II , in relation to interaction\nbetween two species.\nGroup-I Group-II\nP . Neutralism I. neither can survive under natural condition without\nthe other\nQ . Allelopathy II. direct inhibition of one species by the other species\nusing toxic compound\nR . Amensalism III. neither is affected by the association with the other\nS . Mutualism IV. one is inhibited and the other is not affected",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - I , Q - II , R - III , S - IV"
+        },
+        {
+          "id": "B",
+          "text": "P - III , Q - II , R - IV , S - I"
+        },
+        {
+          "id": "C",
+          "text": "P - IV , Q - III , R - II , S - I"
+        },
+        {
+          "id": "D",
+          "text": "P - III , Q - IV , R - II , S - I Page 38 of 71"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following matches is/are CORRECT ?",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3837,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Surface fibre – Cotton – Gossypium hirsutum"
+        },
+        {
+          "id": "B",
+          "text": "Bast fibre – Flax – Corchorus capsularis"
+        },
+        {
+          "id": "C",
+          "text": "Drying oil – Safflower oil – Helianthus annuus"
+        },
+        {
+          "id": "D",
+          "text": "Non-drying oil – Castor oil – Ricinus communis"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are phanerogamic parasite(s)?",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.414,
+        "yEnd": 0.7021,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuscuta reflexa"
+        },
+        {
+          "id": "B",
+          "text": "Orobanche cernua"
+        },
+        {
+          "id": "C",
+          "text": "Ocimum sanctum"
+        },
+        {
+          "id": "D",
+          "text": "Santalum album"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "When a true breeding tall plant containing red flowers was crossed with the true\nbreeding dwarf plant containing white flowers, all F1 plants were tall with red\nflowers. When the F1 plant was self-pollinated, considering independent assortment\nof plant height and flower colour traits, the calculated percentage probability of\ndwarf plants bearing red flowers in the F2 generation is ________ percent ( round\noff to 2 decimal places ).\nPage 39 of 71",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7324,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 18.75,
+        "max": 18.75
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A hypothetical plant gene ADSH22 is encoded by the nuclear genome. The length\nof the mature mRNA for ADSH22 is 2150 nucleotides (nts). This mRNA has a 270\nnts long 5′ UTR and 200 nts long 3′ UTR. Taking average molecular weight of an\namino acid as 115 Dalton (Da), the calculated molecular weight of ADSH22 protein\nis ________ kDa ( round off to 1 decimal place ).\nPage 40 of 71",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 64.2,
+        "max": 64.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q66",
+      "number": 66,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The terminal acceptor of electron during anaerobic respiration in Methanococcus\nis ______________.",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4003,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nitrate ion"
+        },
+        {
+          "id": "B",
+          "text": "Sulfate ion"
+        },
+        {
+          "id": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "D",
+          "text": "Oxygen"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q67",
+      "number": 67,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following mutagens convert DNA’s adenine to hypoxanthine?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4534,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ultraviolet light"
+        },
+        {
+          "id": "B",
+          "text": "Mitomycin C"
+        },
+        {
+          "id": "C",
+          "text": "Methyl methanesulfonate"
+        },
+        {
+          "id": "D",
+          "text": "Nitrous acid Page 41 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q68",
+      "number": 68,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following leukocytes are present in the largest proportion in\nhealthy human blood?",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3731,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Neutrophils"
+        },
+        {
+          "id": "B",
+          "text": "Eosinophils"
+        },
+        {
+          "id": "C",
+          "text": "Basophiles"
+        },
+        {
+          "id": "D",
+          "text": "Monocytes"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q69",
+      "number": 69,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The site of photosynthesis in cyanobacteria is ____________.",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Chloroplast"
+        },
+        {
+          "id": "B",
+          "text": "Chromatophores"
+        },
+        {
+          "id": "C",
+          "text": "Thylakoids"
+        },
+        {
+          "id": "D",
+          "text": "Chlorosomes Page 42 of 71"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q70",
+      "number": 70,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The antimicrobial activity of vancomycin is due to the ____________.",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3567,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "inhibition of nucleic acid synthesis"
+        },
+        {
+          "id": "B",
+          "text": "damage to the cytoplasmic membrane"
+        },
+        {
+          "id": "C",
+          "text": "inhibition of cell wall synthesis"
+        },
+        {
+          "id": "D",
+          "text": "regulation of DNA supercoiling"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q71",
+      "number": 71,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Phenolics act as disinfectant by ____________.",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "rupturing plasma membrane followed by leakage of cellular contents"
+        },
+        {
+          "id": "B",
+          "text": "bond formation between adjacent pyrimidine bases"
+        },
+        {
+          "id": "C",
+          "text": "forming adduct with amino acid and unsaturated fatty acids"
+        },
+        {
+          "id": "D",
+          "text": "alkylation of proteins Page 43 of 71"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q72",
+      "number": 72,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following methods are used for the identification of\nmicroorganisms?",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3731,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nucleic acid hybridization"
+        },
+        {
+          "id": "B",
+          "text": "Southern blotting"
+        },
+        {
+          "id": "C",
+          "text": "16s rRNA sequencing"
+        },
+        {
+          "id": "D",
+          "text": "Percentage G-C content"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q73",
+      "number": 73,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following are present in Gram-negative bacteria?",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lipopolysaccharide"
+        },
+        {
+          "id": "B",
+          "text": "Teichoic acid"
+        },
+        {
+          "id": "C",
+          "text": "Periplasm"
+        },
+        {
+          "id": "D",
+          "text": "Endotoxin Page 44 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q74",
+      "number": 74,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Nonsense suppressor mutation is found in _________________.",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.3839,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "rRNA"
+        },
+        {
+          "id": "B",
+          "text": "tRNA"
+        },
+        {
+          "id": "C",
+          "text": "start codon of mRNA"
+        },
+        {
+          "id": "D",
+          "text": "stop codon of mRNA"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q75",
+      "number": 75,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the correct match for structural components of bacteria to their function.\nStructural component Function\n(P) Flagella (i) prevent cell lysis\n(Q) Cell wall (ii) chemotaxis\n(R) Metachromatic granules (iii) storage for ATP\n(S) Magnetosomes (iv) cell orientation",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.437,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(P)-(ii), (Q)-(iii), (R)-(i), (S)-(iv)"
+        },
+        {
+          "id": "B",
+          "text": "(P)-(ii), (Q)-(i), (R)-(iii), (S)-(iv)"
+        },
+        {
+          "id": "C",
+          "text": "(P)-(ii), (Q)-(i), (R)-(iv), (S)-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "(P)-(i), (Q)-(iv), (R)-(iii), (S)-(ii) Page 45 of 71"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q76",
+      "number": 76,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the pathogen with the appropriate disease.\nPathogen\n(P) Streptococcus pyogenes\n(Q) Brucella species\n(R) Mycobacterium tuberculosis\n(S) Escherichia coli",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.51,
+        "yStart": 0.1823,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(P)-(ii), (Q)-(iii), (R)-(i), (S)-(iv)"
+        },
+        {
+          "id": "B",
+          "text": "(P)-(ii), (Q)-(i), (R)-(iii), (S)-(iv)"
+        },
+        {
+          "id": "C",
+          "text": "(P)-(i), (Q)-(iv), (R)-(ii), (S)-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "(P)-(i), (Q)-(iv), (R)-(iii), (S)-(ii) Page 46"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q77",
+      "number": 77,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the correct mode of cell division with respective bacteria.\nBacteria\n(P) Streptomyces species\n(Q) Rhodopseudomonas acidophila\n(R) Bacillus subtilis\n(S) Nocardia species\nMode of cell division",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(P)-(ii), (Q)-(iii), (R)-(i), (S)-(iv)"
+        },
+        {
+          "id": "B",
+          "text": "(P)-(ii), (Q)-(i), (R)-(iii), (S)-(iv)"
+        },
+        {
+          "id": "C",
+          "text": "(P)-(iv), (Q)-(ii), (R)-(i), (S)-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "(P)-(i), (Q)-(iv), (R)-(iii), (S)-(ii) Page 47 of 71"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q78",
+      "number": 78,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The correct sequence of overall biochemical reaction which expresses the process\nof denitrification is ____",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.56,
+        "yStart": 0.0913,
+        "yEnd": 0.3736,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2NO 3 - 2NO 2 - N 2 O"
+        },
+        {
+          "id": "B",
+          "text": "2NO 3 - 2NO 2 - 2NO"
+        },
+        {
+          "id": "C",
+          "text": "2NO 3 - 2NO 2NO 2 -"
+        },
+        {
+          "id": "D",
+          "text": "2NO 3 - N 2 O 2NO"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q79",
+      "number": 79,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following diseases are caused by family of DNA viruses?",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.56,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hepatitis B"
+        },
+        {
+          "id": "B",
+          "text": "Smallpox"
+        },
+        {
+          "id": "C",
+          "text": "Influenza"
+        },
+        {
+          "id": "D",
+          "text": "Rabies Page 48 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q80",
+      "number": 80,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following Gram-positive cocci are found in biofilm of dental\nplaque?",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3761,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gonococcus"
+        },
+        {
+          "id": "B",
+          "text": "Streptococcus mutans"
+        },
+        {
+          "id": "C",
+          "text": "Streptococcus sobrinus"
+        },
+        {
+          "id": "D",
+          "text": "Fusobacterium species"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q81",
+      "number": 81,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements are TRUE for archaea?",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4293,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cell wall in archaea contains muramic acid and D-amino acid"
+        },
+        {
+          "id": "B",
+          "text": "N -Formylmethionine is the first amino acid to initiate new polypeptide chain synthesis in archaea"
+        },
+        {
+          "id": "C",
+          "text": "Methionine is the first amino acid used during protein synthesis in archaea"
+        },
+        {
+          "id": "D",
+          "text": "Membrane of archaea contains phytanyl rather than fatty acids Page 49 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q82",
+      "number": 82,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If the plasmid given below is digested with restriction enzymes HindIII and\nEcoRI, considering complete digestion, how many DNA fragments will be\nreleased?",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3349,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q83",
+      "number": 83,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Escherichia coli growing under favorable conditions doubles in every 20 minutes.\nIf the initial number of Escherichia coli cells is 100, what will be the logarithmic\nnumber of cells at 17 th generation? (Answer up to 1 decimal place)",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5154,
+        "yEnd": 0.6315,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 7.1,
+        "max": 7.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q84",
+      "number": 84,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "What will be value of the Numerical Aperture (NA), if half aperture angle is 58°\nand oil immersed objective is used for the process of light microscopy? (Answer\nup to 1 decimal place)\nConsider Sin 58° = 0.85 and refractive index of immersion oil used is = 1.50.\nPage 50 of 71",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6846,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1.2,
+        "max": 1.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q85",
+      "number": 85,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following organic compounds is composed of only (i) a nitrogen\ncontaining base, (ii) a single five-carbon sugar, and (iii) a triphosphate?",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1729,
+        "yEnd": 0.4472,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nucleoside"
+        },
+        {
+          "id": "B",
+          "text": "Nucleotide"
+        },
+        {
+          "id": "C",
+          "text": "Base"
+        },
+        {
+          "id": "D",
+          "text": "Nucleic acid"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q86",
+      "number": 86,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following animals develops adaptive predator avoidance\nmorphology because of the presence of high predator number in its habitat?",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4929,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Daphnia sp."
+        },
+        {
+          "id": "B",
+          "text": "Scaphiopus sp."
+        },
+        {
+          "id": "C",
+          "text": "Wolbachia sp."
+        },
+        {
+          "id": "D",
+          "text": "Rhodnius sp. Page 51 of 71"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q87",
+      "number": 87,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "To which class of Drosophila developmental genes does\n(A) Gap genes\n(B) Segment polarity genes\n(C) Pair rule genes\n(D) Maternal effect genes\nQ.88\nof substrate?\n(A) Uncompetitive inhibitors\n(B) Competitive inhibitors\n(C) Non-specific inhibitors\n(D) Allosteric inhibitors\nPage 52",
+      "pdfMeta": {
+        "pageNumber": 52,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.52,
+        "yStart": 0.1186,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q89",
+      "number": 89,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Mendel deduced the genetic principle of inheritance by experimenting on sweet pea\nplants. One of the experiments involved crossing plants with two contrasting\ncharacters, tall (dominant) and dwarf (recessive), which yielded all tall plants in the\nfirst generation. When the same genetic cross was independently repeated by a\nresearcher, only short plants were obtained. Which one of the following can\npossibly explain the altered outcome?",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.477,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tall plants were heterozygous"
+        },
+        {
+          "id": "B",
+          "text": "An enhancer for the tall allele is present in the dwarf plant"
+        },
+        {
+          "id": "C",
+          "text": "A suppressor for the tall allele is present in the dwarf plant"
+        },
+        {
+          "id": "D",
+          "text": "Dwarf plants are homozygous Q.90 – Q.92 Multiple Select Question (MSQ) carry ONE mark each (no negative marks)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q90",
+      "number": 90,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are responsible for reversible receptor  ligand\ninteraction?",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4829,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ionic interactions"
+        },
+        {
+          "id": "B",
+          "text": "Hydrogen bonding"
+        },
+        {
+          "id": "C",
+          "text": "Peptide bonding"
+        },
+        {
+          "id": "D",
+          "text": "Hydrophobic interactions Page 53 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q91",
+      "number": 91,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In the human body, which of the following is/are involved in processing of a foreign\nantigen?",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1181,
+        "yEnd": 0.3813,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "B-cells"
+        },
+        {
+          "id": "B",
+          "text": "Macrophages"
+        },
+        {
+          "id": "C",
+          "text": "Red blood cells"
+        },
+        {
+          "id": "D",
+          "text": "Platelets"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q92",
+      "number": 92,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Animals can be classified as ‘specialists’ or ‘generalists’ with respect to diet and\nhabitat selection. Which of the following organism/s belong/s to the specialist\ncategory?",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4159,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Raccoon"
+        },
+        {
+          "id": "B",
+          "text": "Panda"
+        },
+        {
+          "id": "C",
+          "text": "Polar Bear"
+        },
+        {
+          "id": "D",
+          "text": "Koala Bear Page 54 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q97",
+      "number": 97,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the hormones listed in Column I with their primary source tissues in\nColumn II and the primary target tissues listed in Column III\nColumn I Column II Column III\nP. Epinephrine (i) Hypothalamus a. Pituitary\nQ. Prolactin (ii) Thyroid b. Heart\nR. Calcitonin (iii) Pituitary c. Bone\nS. Thyrotropin releasing (iv) Chromaffin tissue d. Pigeon’s crop\nhormone",
+      "pdfMeta": {
+        "pageNumber": 59,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1181,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-(iii)-b, Q-(iv)-c, R-(ii)-a, S-(i)-d"
+        },
+        {
+          "id": "B",
+          "text": "P-(iv)-c, Q-(iii)-b, R-(ii)-a, S-(i)-d"
+        },
+        {
+          "id": "C",
+          "text": "P-(iv)-b, Q-(iii)-d, R-(ii)-c, S-(i)-a"
+        },
+        {
+          "id": "D",
+          "text": "P-(iii)-b, Q-(iv)-c, R-(ii)-d, S-(i)-a Page 59 of 71"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q98",
+      "number": 98,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "2-Deoxyglucose (2-DG) inhibits the proliferation of cells and hence finds use as an\nanti-cancer agent. It is also used in COVID therapy, where it blocks\nhyperproliferation of virus-infected cells. Mechanistically, 2-DG blocks glycolysis\nby inhibiting the activities of which of the following enzyme/s?",
+      "pdfMeta": {
+        "pageNumber": 60,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1362,
+        "yEnd": 0.4323,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hexokinase"
+        },
+        {
+          "id": "B",
+          "text": "Glucose 6-phosphate isomerase"
+        },
+        {
+          "id": "C",
+          "text": "Glucose-6 phosphate dehydrogenase"
+        },
+        {
+          "id": "D",
+          "text": "Phosphofructokinase"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q99",
+      "number": 99,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "According to Abbe’s equation on microscopy, the ability to resolve two entities\ninside a cell by light microscopy depends on which of the following factor/s?",
+      "pdfMeta": {
+        "pageNumber": 60,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4669,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Magnification of the objective lens"
+        },
+        {
+          "id": "B",
+          "text": "Intensity of incident light"
+        },
+        {
+          "id": "C",
+          "text": "Wavelength"
+        },
+        {
+          "id": "D",
+          "text": "Numerical aperture of the objective lens Page 60 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q100",
+      "number": 100,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Match the animal inactivity behaviors listed in Column I with representative animals\nin Column II and their definitions listed in Column III.\nColumn I Column II Column III\nP. Torpor (i) Australian a. Prolonged period of inactivity without\nburrowing frogs reducing body temperature\nQ. Hibernation (ii) Polar Bears b. Inactivity period which accompanies\nextended periods of dryness\nR. Winter sleep (iii) Ground c. Decreased metabolism with lowered\nSquirrels body temperature occurring in daily\nactivity cycles\nS. Aestivation (iv) Hummingbirds d. Decreased metabolism and lower body\ntemperature for weeks or months",
+      "pdfMeta": {
+        "pageNumber": 61,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-(ii)-c, Q-(iv)-b, R-(i)-a, S-(iii)-d"
+        },
+        {
+          "id": "B",
+          "text": "P-(iv)-c, Q-(iii)-d, R-(ii)-a, S-(i)-b"
+        },
+        {
+          "id": "C",
+          "text": "P-(iv)-c, Q-(ii)-b, R-(i)-a, S-(iii)-d"
+        },
+        {
+          "id": "D",
+          "text": "P-(iv)-b, Q-(i)-c, R-(ii)-d, S-(iii)-a Page 61 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q101",
+      "number": 101,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If the vital capacity (VC) of an individual is 4900 ml, the tidal volume (TV) is\n500 ml, and the inspiratory reserve volume (IRV) is 3300 ml, the expiratory reserve\nvolume (ERV) of the individual is ________ml. ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 62,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1629,
+        "yEnd": 0.2895,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1100,
+        "max": 1100
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q102",
+      "number": 102,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A typical food chain involves producers, herbivores, primary carnivores and\nsecondary carnivores. Based on Lindeman’s law of trophic efficiency, if producers\nhave 40 kJ of energy, the energy that will be stored in secondary carnivores\nis _____ kJ. ( round off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 62,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.348,
+        "yEnd": 0.4937,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.04,
+        "max": 0.04
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q103",
+      "number": 103,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The average body length of Drosophila nasuta collected from Andaman and\nNicobar Islands is 2 mm. From this population, a few males and females having a\nbody length of 3 mm were selected and interbred. The average body length of the\nresultant progeny was 2.5 mm. The heritability (h 2 ) of the body length in this\npopulation is ______. ( round off to one decimal place )\nPage 62 of 71",
+      "pdfMeta": {
+        "pageNumber": 62,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5526,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q104",
+      "number": 104,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which among the given options truly depict the lines 1 and 2 in the figure below\nwith respect to the effect of heat processing on food?",
+      "pdfMeta": {
+        "pageNumber": 63,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1468,
+        "yEnd": 0.6294,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1-Safety, 2-Quality"
+        },
+        {
+          "id": "B",
+          "text": "1-Yield, 2-Safety"
+        },
+        {
+          "id": "C",
+          "text": "1-Yield, 2-Quality"
+        },
+        {
+          "id": "D",
+          "text": "1-Quality, 2-Safety"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q105",
+      "number": 105,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Homogenization of milk leads to disintegration of fat globules by",
+      "pdfMeta": {
+        "pageNumber": 63,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6598,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Turbulence and pasteurization"
+        },
+        {
+          "id": "B",
+          "text": "Pasteurization and cavitation"
+        },
+        {
+          "id": "C",
+          "text": "Pasteurization and pressurization"
+        },
+        {
+          "id": "D",
+          "text": "Turbulence and cavitation Page 63 of 71"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q106",
+      "number": 106,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The lowest water activity (a w ) supporting the growth of Staphylococcus aureus in\nfood under aerobic condition is",
+      "pdfMeta": {
+        "pageNumber": 64,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.98"
+        },
+        {
+          "id": "B",
+          "text": "0.91"
+        },
+        {
+          "id": "C",
+          "text": "0.89"
+        },
+        {
+          "id": "D",
+          "text": "0.86"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-xl-q107",
+      "number": 107,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Cultures used in industrial production of yogurt are",
+      "pdfMeta": {
+        "pageNumber": 64,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lactococcus lactis subsp. lactis"
+        },
+        {
+          "id": "B",
+          "text": "Streptococcus thermophilus"
+        },
+        {
+          "id": "C",
+          "text": "Leuconostoc mesenteroides subsp. cremoris"
+        },
+        {
+          "id": "D",
+          "text": "Lactobacillus delbrueckii subsp. bulgaricus Page 64 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q108",
+      "number": 108,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In a dairy plant, spray drying technology is used to produce whey powder. The rate\nof spray drying depends on",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3503,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Temperature of the incoming air"
+        },
+        {
+          "id": "B",
+          "text": "Shape of the cyclone separator"
+        },
+        {
+          "id": "C",
+          "text": "Diameter of the whey droplet"
+        },
+        {
+          "id": "D",
+          "text": "Heat transfer coefficient of hot air"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q109",
+      "number": 109,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The parboiling of paddy results into",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.6233,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase in the milling losses"
+        },
+        {
+          "id": "B",
+          "text": "Increase in the nutritional value of rice"
+        },
+        {
+          "id": "C",
+          "text": "Increase in the head rice recovery"
+        },
+        {
+          "id": "D",
+          "text": "Increase in the broken rice percentage"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q110",
+      "number": 110,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "One hundred kg paddy is dried from 18% wet basis to 13% wet basis moisture\ncontent. The amount of water removed (in kg) from the paddy is _______ ( round\noff to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6536,
+        "yEnd": 0.747,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 5.5,
+        "max": 6
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q111",
+      "number": 111,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a canning industry, the total process time (F 0 ) was calculated as 3 min. If each\ncan contains 20 spores having decimal reduction time of 1.6 min, the probability of\nspoilage would be ______ in 100 cans ( round off to the nearest integer ).\nPage 65 of 71",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7773,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 25,
+        "max": 28
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q113",
+      "number": 113,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Make the correct pair of food packaging technology given in Column I with\noperating principle or description in Column II.\nColumn I Column II\nP. Aseptic packaging 1. Control of the concentration of O 2\nand CO 2 inside the package\nQ. Active packaging 2. Create a skin tight package wall\nR. Modified atmosphere packaging 3. Independent sterilization of food\nand packaging material and\npackaging under sterile\nenvironment\nS. Vacuum packaging 4. Makes non-passive contribution to\nproduct development",
+      "pdfMeta": {
+        "pageNumber": 67,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-3, Q-4, R-1, S-2"
+        },
+        {
+          "id": "B",
+          "text": "P-3, Q-2, R-1, S-4"
+        },
+        {
+          "id": "C",
+          "text": "P-1, Q-4, R-3, S-2"
+        },
+        {
+          "id": "D",
+          "text": "P-3, Q-1, R-4, S-2 Page 67 of 71"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q114",
+      "number": 114,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following is not a caramel flavour producing compound?\n(A) 3-Hydroxy-2-methylpyran-4-one\n(B) 2H-4-Hydroxy-5-methylfuran-3-one\n(C) 3-Hydroxy-2-acetylfuran\n(D) p-Amino benzoicacid\nQ.115\nColumn II.\nColumn I\nP. Hammer mill\nQ. Burr mill\nR. Crushing rolls\nS. Rotary knife\n(A) P-2, Q-4, R-1, S-3\n(B) P-3, Q-1, R-2, S-4\n(C) P-4, Q-1, R-2, S-3\n(D) P-3, Q-4, R-2, S-1\nPage 68",
+      "pdfMeta": {
+        "pageNumber": 68,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.52,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q116",
+      "number": 116,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Most commonly used refrigerant in direct immersion freezing of food is",
+      "pdfMeta": {
+        "pageNumber": 69,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.334,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Monochlorodifluoromethane"
+        },
+        {
+          "id": "B",
+          "text": "Dichlorodifluoromethane"
+        },
+        {
+          "id": "C",
+          "text": "Liquid nitrogen"
+        },
+        {
+          "id": "D",
+          "text": "Freon"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-xl-q117",
+      "number": 117,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which among the following are  -6 poly unsaturated essential fatty acids?",
+      "pdfMeta": {
+        "pageNumber": 69,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3643,
+        "yEnd": 0.6101,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18:2 Linoleic acid"
+        },
+        {
+          "id": "B",
+          "text": "18:3  -Linolenic acid"
+        },
+        {
+          "id": "C",
+          "text": "18:3  -Linolenic acid"
+        },
+        {
+          "id": "D",
+          "text": "20:4 Arachidonic acid"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q118",
+      "number": 118,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which among the following statements are true with respect to protein\ndenaturation?",
+      "pdfMeta": {
+        "pageNumber": 69,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6405,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "There may be an increase in  -helix and  -sheet structure"
+        },
+        {
+          "id": "B",
+          "text": "It is an irreversible process"
+        },
+        {
+          "id": "C",
+          "text": "When fully denatured, globular proteins resemble a random coil"
+        },
+        {
+          "id": "D",
+          "text": "The peptide bonds are broken Page 69 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q119",
+      "number": 119,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Identify the correct pair(s) of milling equipment and the grain for which it is used.",
+      "pdfMeta": {
+        "pageNumber": 70,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.3794,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mist polisher–Rice"
+        },
+        {
+          "id": "B",
+          "text": "Break roll–Wheat"
+        },
+        {
+          "id": "C",
+          "text": "Rubber roll–Pigeon pea"
+        },
+        {
+          "id": "D",
+          "text": "Beall degermer–Maize"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q120",
+      "number": 120,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which among the following expression(s) is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 70,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4098,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Reynolds number = ஽௘௡௦௜௧௬ × ௏௘௟௢௖௜௧௬ × ஼௛௔௥௔௖௧௘௥௜௦௧௜௖ ௗ௜௠௘௡௦௜௢௡ ௏௜௦௖௢௦௜௧௬"
+        },
+        {
+          "id": "B",
+          "text": "Nusselt number = ஼௢௡௩௘௖௧௜௩௘ ௛௘௔௧ ௧௥௔௡௦௙௘௥ ௖௢௘௙௙௜௖௜௘௡௧ × ஼௛௔௥௔௖௧௘௥௜௦௧௜௖ ௗ௜௠௘௡௦௜௢௡் ௛௘௥௠௔௟ ௖௢௡ௗ௨௖௧௜௩௜௧௬ ௢௙ ௦௢௟௜ௗ"
+        },
+        {
+          "id": "C",
+          "text": "Schmidt number = ௄௜௡௘௠௔௧௜௖ ௩௜௦௖௢௦௜௧௬ ௢௙ ௙௟௨௜ௗ ஽௜௙௙௨௦௜௩௜௧௬"
+        },
+        {
+          "id": "D",
+          "text": "Biot number = ஼௢௡௩௘௖௧௜௩௘ ௛௘௔௧ ௧௥௔௡௦௙௘௥ ௖௢௘௙௙௜௖௜௘௡௧ × ஼௛௔௥௔௖௧௘௥௜௦௧௜௖ ௗ௜௠௘௡௦௜௢௡் ௛௘௥௠௔௟ ௖௢௡ௗ௨௖௧௜௩௜௧௬ ௢௙ ௙௟௨௜ௗ Page 70 of 71"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q121",
+      "number": 121,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a dairy processing plant, milk enters a 30 m long and 2 cm diameter tube at\n60  C and leaves at 57  C. The total heat loss over the tube length is 381.15 W. The\nspecific heat capacity, density, and viscosity of milk are 3.85 kJ kg -1 K -1 ,\n1020 kg m -3 , and 1.20 cP, respectively. The Reynolds number for the flow is ______\n( round off to the nearest integer ).\nGiven: π = 3.14",
+      "pdfMeta": {
+        "pageNumber": 71,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.3709,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1700,
+        "max": 1800
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-xl-q122",
+      "number": 122,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The dry bulb temperature and relative humidity of air inside a storage chamber are\n37  C and 50%, respectively. The saturation pressure of water vapour at 37  C and\nbarometric pressure are 6.28 kPa and 101.32 kPa, respectively. The humidity ratio\nof air inside the chamber is ______ kg water (kg dry air) -1 ( round off to three\ndecimal places ).\nGiven: Molecular weight of water vapour and dry air are 18.02 g mol -1 and\n28.97 g mol -1 , respectively.\nPage 71 of 71",
+      "pdfMeta": {
+        "pageNumber": 71,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4773,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.017,
+        "max": 0.021
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::XL",
+    "contentHash": "bd8a735bde40f0304a4f9fd19344e8a3444c7003b9f3cea8e307c5c4d23eda7c",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/xl_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/XL_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:46.595Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 176
+  }
+}

@@ -1,0 +1,2119 @@
+{
+  "id": "pyq-jee-adv-2017-p2",
+  "title": "JEE Advanced 2017 — P2",
+  "subtitle": "Official IITs / JAB (JEE Advanced Archive) Paper",
+  "examType": "JEE_ADV",
+  "defaultSkin": "nta",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565995918,
+  "sections": [
+    {
+      "id": "phy",
+      "name": "Physics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-jee-adv-2017-p2-q1",
+      "number": 1,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider an expanding sphere of instantaneous radius 𝑅 whose total mass remains\nconstant. The expansion is such that the instantaneous density 𝜌 remains uniform\nthroughout the volume. The rate of fractional change in density ! !\" is constant. The\n! !\"\nvelocity 𝑣 of any point on the surface of the expanding sphere is proportional to\n[A] 𝑅 [B] 𝑅 ! [C] ! [D] 𝑅 ! / !\n!\nSpace for rough work\nAnswer for the above question\nAns for Q.1: (A)\n3/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3796,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q2",
+      "number": 2,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider regular polygons with number of sides 𝑛 = 3 , 4 , 5 …… as shown in the figure.\nThe center of mass of all the polygons is at height ℎ from the ground. They roll on a\nhorizontal surface about the leading vertex without slipping and sliding as depicted. The\nmaximum increase in height of the locus of the center of mass for each polygon is ∆ . Then\n∆ depends on 𝑛 and ℎ as\nh h h\n[A] ∆ = ℎ sin ! ! [B] ∆ = ℎ ! − 1\n! !\"# !\n!\n[C] ∆ = ℎ sin ! ! [D] ∆ = ℎ tan ! !\n! ! !\nSpace for rough work\nAnswer for the above question\nAns for Q.2: (B)\n4/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q3",
+      "number": 3,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A photoelectric material having work-function 𝜙 ! is illuminated with light of wavelength\n𝜆 𝜆 < ! ! . The fastest photoelectron has a de Broglie wavelength 𝜆\n. A change in\n! !\n!\nwavelength of the incident light by ∆ 𝜆 results in a change ∆ 𝜆 ! in 𝜆 ! . Then the ratio\n∆ 𝜆 ! / ∆ 𝜆 is proportional to\n[A] 𝜆 ! / 𝜆 [B] 𝜆 ! ! / 𝜆 ! [C] 𝜆 ! ! / 𝜆 [D] 𝜆 ! ! / 𝜆 !",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.2299,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q4",
+      "number": 4,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A symmetric star shaped conducting wire loop is carrying a steady state current 𝐼 as shown\nin the figure. The distance between the diametrically opposite vertices of the star is 4 𝑎 .\nThe magnitude of the magnetic field at the center of the loop is\nI\n4 a\n[A] ! ! ! 6 [ 3 − 1 ] [B] ! ! ! 6 [ 3 + 1 ]\n! !\" ! !\"\n[C] ! ! ! 3 [ 3 − 1 ] [D] ! ! ! 3 [ 2 − 3 ]\n! !\" ! !\"\nSpace for rough work\nAnswers for the above questions\nAns for Q.3: (D) Ans for Q.4: (A)\n5/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2297,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q5",
+      "number": 5,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Three vectors 𝑃 , 𝑄 and 𝑅 are shown in the figure. Let 𝑆 be any point on the vector 𝑅 . The\ndistance between the points 𝑃 and 𝑆 is 𝑏 | 𝑅 | . The general relation among vectors 𝑃 , 𝑄 and\n𝑆 is\n[A] 𝑆 = 1 − 𝑏 𝑃 + 𝑏 𝑄 [B] 𝑆 = ( 𝑏 − 1 ) 𝑃 + 𝑏 𝑄\n[C] 𝑆 = 1 − 𝑏 ! 𝑃 + 𝑏 𝑄 [D] 𝑆 = 1 − 𝑏 𝑃 + 𝑏 ! 𝑄\nSpace for rough work\nAnswer for the above question\nAns for Q.5: (A)\n6/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1046,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q6",
+      "number": 6,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A rocket is launched normal to the surface of the Earth, away from the Sun, along the line\njoining the Sun and the Earth. The Sun is 3 × 10 ! times heavier than the Earth and is at a\ndistance 2 . 5 × 10 ! times larger than the radius of the Earth. The escape velocity from\nEarth’s gravitational field is 𝑣 ! = 11 . 2 km s ! ! . The minimum initial velocity ( 𝑣 ! ) required\nfor the rocket to be able to leave the Sun-Earth system is closest to\n( Ignore the rotation and revolution of the Earth and the presence of any other planet )\n[A] 𝑣 ! = 22 km s ! ! [B] 𝑣 ! = 42 km s ! !\n[C] 𝑣 ! = 62 km s ! ! [D] 𝑣 ! = 72 km s ! !",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1017,
+        "yEnd": 0.2848,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q7",
+      "number": 7,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A person measures the depth of a well by measuring the time interval between dropping a\nstone and receiving the sound of impact with the bottom of the well. The error in his\nmeasurement of time is 𝛿𝑇 = 0 . 01 seconds and he measures the depth of the well to be\n𝐿 = 20 meters. Take the acceleration due to gravity 𝑔 = 10 ms -2 and the velocity of sound\nis 300 ms -1 . Then the fractional error in the measurement, 𝛿𝐿 / 𝐿 , is closest to\n[A] 0.2% [B] 1% [C] 3% [D] 5%\nSpace for rough work\nAnswers for the above questions\nAns for Q.6: (B) Ans for Q.7: (B)\n7/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2844,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q8",
+      "number": 8,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A uniform magnetic field 𝐵 exists in the region between 𝑥 = 0 and 𝑥 = ! ! (region 2 in the\n!\nfigure) pointing normally into the plane of the paper. A particle with charge + 𝑄 and\nmomentum 𝑝 directed along x -axis enters region 2 from region 1 at point 𝑃 ! ( 𝑦 = − 𝑅 ).\nWhich of the following option(s) is/are correct?\ny\nRegion 1 Region 2 Region 3\n× × ×\nB\n× × ×\n× × ×\n× × ×\nO × × ×\nP2 x\n× × ×\n+Q P1 × × ×\n( y = - R ) × × ×\n× × ×\n3R/2\n[A] For 𝐵 > ! ! , the particle will re-enter region 1\n! !\"\n[B] For 𝐵 = ! ! , the particle will enter region 3 through the point 𝑃 on x\n-axis\n!\" !\" !\n[C] When the particle re-enters region 1 through the longest possible path in region 2,\nthe magnitude of the change in its linear momentum between point 𝑃 ! and the\nfarthest point from 𝑦 -axis is 𝑝 / 2\n[D] For a fixed 𝐵 , particles of same charge 𝑄 and same velocity 𝑣 , the distance between\nthe point 𝑃 ! and the point of re-entry into region 1 is inversely proportional to the\nmass of the particle\nSpace for rough work\nAnswer for the above question\nAns for Q.8: (A) and (B)\n9/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1015,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q9",
+      "number": 9,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The instantaneous voltages at three terminals marked 𝑋 , 𝑌 and 𝑍 are given by\n𝑉 ! = 𝑉 ! sin 𝜔𝑡 ,\n𝑉 ! = 𝑉 ! sin 𝜔𝑡 + ! ! and\n!\n4 𝜋\n𝑉 ! = 𝑉 ! sin 𝜔𝑡 + .\n3\nAn ideal voltmeter is configured to read rms value of the potential difference between its\nterminals. It is connected between points 𝑋 and 𝑌 and then between 𝑌 and 𝑍 . The\nreading(s) of the voltmeter will be\n[A] 𝑉 !\" !\"# = 𝑉 ! !\n!\n[B] 𝑉 !\" !\"# = 𝑉 ! !\n!\n[C] 𝑉 !\" !\"# = 𝑉 !\n[D] independent of the choice of the two terminals",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.4103,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q10",
+      "number": 10,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A point charge + Q is placed just outside an imaginary hemispherical surface of radius R as\nshown in the figure. Which of the following statements is/are correct?\n[A] The electric flux passing through the curved surface of the hemisphere is\n− ! 1 − !\n! ! ! !\n[B] Total flux through the curved and the flat surfaces is !\n! !\n[C] The component of the electric field normal to the flat surface is constant over the\nsurface\n[D] The circumference of the flat surface is an equipotential\nSpace for rough work\nAnswers for the above questions\nAns for Q.9: (A) and (D) Ans for Q.10: (A) and (D)\n10/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4198,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q11",
+      "number": 11,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Two coherent monochromatic point sources 𝑆 ! and 𝑆 ! of wavelength 𝜆 = 600 nm are\nplaced symmetrically on either side of the center of the circle as shown. The sources are\nseparated by a distance 𝑑 = 1 . 8 mm . This arrangement produces interference fringes\nvisible as alternate bright and dark spots on the circumference of the circle. The angular\nseparation between two consecutive bright spots is ∆ 𝜃 . Which of the following options\nis/are correct?\n[A] A dark spot will be formed at the point 𝑃 !\n[B] At 𝑃 ! the order of the fringe will be maximum\n[C] The total number of fringes produced between 𝑃 ! and 𝑃 ! in the first quadrant is close\nto 3000\n[D] The angular separation between two consecutive bright spots decreases as we move\nfrom 𝑃 ! to 𝑃 ! along the first quadrant\nSpace for rough work\nAnswer for the above question\nAns for Q.11: (B) and (C)\n11/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q12",
+      "number": 12,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A source of constant voltage 𝑉 is connected to a resistance 𝑅 and two ideal inductors 𝐿 !\nand 𝐿 ! through a switch 𝑆 as shown. There is no mutual inductance between the two\ninductors. The switch 𝑆 is initially open. At 𝑡 = 0 , the switch is closed and current begins\nto flow. Which of the following options is/are correct?\n[A] After a long time, the current through 𝐿 ! will be ! ! !\n! ! ! ! ! !\n[B] After a long time, the current through 𝐿 ! will be ! ! !\n! ! ! ! ! !\n[C] The ratio of the currents through 𝐿 ! and 𝐿 ! is fixed at all times ( 𝑡 > 0 )\n[D] At 𝑡 = 0 , the current through the resistance 𝑅 is !\n!",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.4489,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q13",
+      "number": 13,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A rigid uniform bar AB of length 𝐿 is slipping from its vertical position on a frictionless\nfloor (as shown in the figure). At some instant of time, the angle made by the bar with the\nvertical is 𝜃 . Which of the following statements about its motion is/are correct?\n[A] The midpoint of the bar will fall vertically downward\n[B] The trajectory of the point 𝐴 is a parabola\n[C] Instantaneous torque about the point in contact with the floor is proportional to sin 𝜃\n[D] When the bar makes an angle θ with the vertical, the displacement of its midpoint\nfrom the initial position is proportional to ( 1 − cos 𝜃 )\nAnswers for the above questions\nAns for Q.12: (A), (B), and (C) Ans for Q.13: (A), (C), and (D)\n12/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4569,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q14",
+      "number": 14,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A wheel of radius 𝑅 and mass 𝑀 is placed at the bottom of a fixed step of height 𝑅 as\nshown in the figure. A constant force is continuously applied on the surface of the wheel\nso that it just climbs the step without slipping. Consider the torque 𝜏 about an axis normal\nto the plane of the paper passing through the point 𝑄 . Which of the following options is/are\ncorrect?\nS\nP Q\nR\nX\n[A] If the force is applied at point 𝑃 tangentially then 𝜏 decreases continuously as the\nwheel climbs\n[B] If the force is applied normal to the circumference at point 𝑋 then 𝜏 is constant\n[C] If the force is applied normal to the circumference at point 𝑃 then 𝜏 is zero\n[D] If the force is applied tangentially at point 𝑆 then 𝜏 ≠ 0 but the wheel never climbs\nthe step\nSpace for rough work\nAnswer for the above question\nAns for Q.14: {(C)} or {(C) and (D)}\n13/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q15",
+      "number": 15,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In Process 1, the energy stored in the capacitor 𝐸 ! and heat dissipated across resistance 𝐸 !\nare related by:\n[A] 𝐸 ! = 𝐸 ! [B] 𝐸 ! = 𝐸 ! ln 2\n[C] 𝐸 ! = ! 𝐸 𝐸\n[D] ! = 2 𝐸 !\n! !",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5701,
+        "yEnd": 0.6931,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q16",
+      "number": 16,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In Process 2, total energy dissipated across the resistance ED is:\n[A] 𝐸 ! = ! 𝐶 𝑉 ! ! [B] 𝐸 ! = 3 ! 𝐶 𝑉 !\n! ! !\n[C] 𝐸 ! = ! ! 𝐶 𝑉 ! [D] 𝐸 = 3 𝐶 𝑉 !\n! ! ! ! !\nAnswers for the above questions\nAns for Q.15: (A) Ans for Q.16: (C)\n15/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6926,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q17",
+      "number": 17,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The total kinetic energy of the ring is\n[A] 𝑀 𝜔 ! ! 𝑅 ! [B] ! 𝑀 𝜔 ! 𝑅 − 𝑟 ) !\n(\n! !\n[C] 𝑀 𝜔 ! ! ( 𝑅 − 𝑟 ) ! [D] ! 𝑀 𝜔 ! − )\n( 𝑅 𝑟 !\n! !",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.468,
+        "yEnd": 0.582,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q18",
+      "number": 18,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The minimum value of 𝜔 ! below which the ring will drop down is\n[A] ! [B] ! ! [C] ! ! [D] !\n! ( ! ! ! ) ! ( ! ! ! ) ! ! ( ! ! ! ) ! ! ( ! ! ! )\nEND OF PART I : PHYSICS\nAnswers for the above questions",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5817,
+        "yEnd": 0.7343,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q19",
+      "number": 19,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Due to internal review, all\ncandidates are awarded +3 marks. Ans for Q.18: (A)\n16/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7357,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q20",
+      "number": 20,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Pure water freezes at 273 K and 1 bar. The addition of 34.5 g of ethanol to 500 g of water\nchanges the freezing point of the solution. Use the freezing point depression constant of\nwater as 2 K kg mol − 1 . The figures shown below represent plots of vapour pressure (V.P.)\nversus temperature (T). [molecular weight of ethanol is 46 g mol − 1 ]\nAmong the following, the option representing change in the freezing point is\n[A] [B]\n[C] [D]\nAnswer for the above question\nAns for Q.19: (C)\n17/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3794,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q21",
+      "number": 21,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For the following cell,\nZn ( s ) ZnSO 4 ( aq ) CuSO 4 ( aq ) Cu ( s )\nwhen the concentration of Zn 2 + is 10 times the concentration of Cu 2 + , the expression for\nΔ G (in J mol − 1 ) is\n[F is Faraday constant; R is gas constant; T is temperature; E o ( cell ) = 1 . 1 V ]\n[A] 1.1F [B] 2.303RT − 2.2F\n[C] 2.303RT + 1.1F [D] − 2.2F",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1017,
+        "yEnd": 0.2838,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q22",
+      "number": 22,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The standard state Gibbs free energies of formation of C(graphite ) and C(diamond) at\nT = 298 K are\nΔ f G o [ C(graphite ) ] = 0 kJ mol − 1\nΔ f G o [ C(diamond) ] = 2 . 9 kJ mol − 1 .\nThe standard state means that the pressure should be 1 bar, and substance should be pure at\na given temperature. The conversion of graphite [ C(graphite ) ] to diamond [ C(diamond) ]\nreduces its volume by 2 × 10 − 6 m 3 mol − 1 . If C(graphite ) is converted to C(diamond)\nisothermally at T = 298 K, the pressure at which C(graphite ) is in equilibrium with\nC(diamond) , is\n[Useful information: 1 J = 1 kg m 2 s − 2 ; 1 Pa = 1 kg m − 1 s − 2 ; 1 bar = 10 5 Pa]\n[A] 14501 bar [B] 58001 bar [C] 1450 bar [D] 29001 bar",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.285,
+        "yEnd": 0.5297,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q23",
+      "number": 23,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Which of the following combination will produce H2 gas?\n[A] Fe metal and conc. HNO3\n[B] Cu metal and conc. HNO3\n[C] Zn metal and NaOH(aq)\n[D] Au metal and NaCN(aq) in the presence of air\nSpace for rough work\nAnswers for the above questions\nAns for Q.20: (B) Ans for Q.21: (A) Ans for Q.22: (C)\n18/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.531,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q24",
+      "number": 24,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The order of the oxidation state of the phosphorus atom in H3PO2, H3PO4, H3PO3, and\nH4P2O6 is\n[A] H3PO3 > H3PO2 > H3PO4 > H4P2O6 [B] H3PO4 > H3PO2 > H3PO3 > H4P2O6\n[C] H3PO4 > H4P2O6 > H3PO3 > H3PO2 [D] H3PO2 > H3PO3 > H4P2O6 > H3PO4",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1017,
+        "yEnd": 0.2153,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q25",
+      "number": 25,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The major product of the following reaction is\n[A] [B]\n[C] [D]",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2166,
+        "yEnd": 0.5414,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q26",
+      "number": 26,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The order of basicity among the following compounds is\n[A] II > I > IV > III [B] IV > II > III > I\n[C] IV > I > II > III [D] I > IV > III > II\nSpace for rough work\nAnswers for the above questions\nAns for Q.23: (C) Ans for Q.24: (C) Ans for Q.25: (C)\n19/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5792,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q27",
+      "number": 27,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The correct statement(s) about surface properties is(are)\n[A] Adsorption is accompanied by decrease in enthalpy and decrease in entropy of the\nsystem\n[B] The critical temperatures of ethane and nitrogen are 563 K and 126 K, respectively.\nThe adsorption of ethane will be more than that of nitrogen on same amount of\nactivated charcoal at a given temperature\n[C] Cloud is an emulsion type of colloid in which liquid is dispersed phase and gas is\ndispersion medium\n[D] Brownian motion of colloidal particles does not depend on the size of the particles\nbut depends on viscosity of the solution\nSpace for rough work\nAnswer for the above question\nAns for Q.26: (A) and (B)\n20/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4603,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q28",
+      "number": 28,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For a reaction taking place in a container in equilibrium with its surroundings, the effect of\ntemperature on its equilibrium constant K in terms of change in entropy is described by\n[A] With increase in temperature, the value of K for exothermic reaction decreases\nbecause the entropy change of the system is positive\n[B] With increase in temperature, the value of K for endothermic reaction increases\nbecause unfavourable change in entropy of the surroundings decreases\n[C] With increase in temperature, the value of K for endothermic reaction increases\nbecause the entropy change of the system is negative\n[D] With increase in temperature, the value of K for exothermic reaction decreases\nbecause favourable change in entropy of the surroundings decreases",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1017,
+        "yEnd": 0.3563,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q29",
+      "number": 29,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In a bimolecular reaction, the steric factor P was experimentally determined to be 4.5. The\ncorrect option(s) among the following is(are)\n[A] The activation energy of the reaction is unaffected by the value of the steric factor\n[B] Experimentally determined value of frequency factor is higher than that predicted by\nArrhenius equation\n[C] Since P = 4.5, the reaction will not proceed unless an effective catalyst is used\n[D] The value of frequency factor predicted by Arrhenius equation is higher than that\ndetermined experimentally\nSpace for rough work\nAnswers for the above questions\nAns for Q.27: (B) and (D) Ans for Q.28: (A) and (B)\n21/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3657,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q30",
+      "number": 30,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For the following compounds, the correct statement(s) with respect to nucleophilic\nsubstitution reactions is(are)\n[A] I and III follow SN1 mechanism\n[B] I and II follow SN2 mechanism\n[C] Compound IV undergoes inversion of configuration\n[D] The order of reactivity for I , III and IV is: IV > I > III",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1017,
+        "yEnd": 0.3435,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q31",
+      "number": 31,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Among the following, the correct statement(s) is(are)\n[A] Al(CH3)3 has the three-centre two-electron bonds in its dimeric structure\n[B] BH3 has the three-centre two-electron bonds in its dimeric structure\n[C] AlCl3 has the three-centre two-electron bonds in its dimeric structure\n[D] The Lewis acidity of BCl3 is greater than that of AlCl3",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3489,
+        "yEnd": 0.4908,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q32",
+      "number": 32,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The option(s) with only amphoteric oxides is(are)\n[A] Cr2O3, BeO, SnO, SnO2 [B] Cr2O3, CrO, SnO, PbO\n[C] NO, B2O3, PbO, SnO2 [D] ZnO, Al2O3, PbO, PbO2\nSpace for rough work\nAnswers for the above questions\nAns for Q.29: {(A), (B), and (C)} or {(A), (B), (C), and (D)}\nAns for Q.30: (A), (B), and (D) Ans for Q.31: (A) and (D)\n22/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4962,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q33",
+      "number": 33,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Compounds P and R upon ozonolysis produce Q and S , respectively. The molecular\nformula of Q and S is C8H8O. Q undergoes Cannizzaro reaction but not haloform reaction,\nwhereas S undergoes haloform reaction but not Cannizzaro reaction.\nThe option(s) with suitable combination of P and R , respectively, is(are)\n[A] [B]\n[C] [D]\nSpace for rough work\nAnswer for the above question\nAns for Q.32: (A) and (B)\n23/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1017,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q34",
+      "number": 34,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "W and X are, respectively\n[A] O3 and P4O6 [B] O2 and P4O6\n[C] O2 and P4O10 [D] O3 and P4O10",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4463,
+        "yEnd": 0.5515,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q35",
+      "number": 35,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Y and Z are, respectively\n[A] N2O3 and H3PO4 [B] N2O5 and HPO3\n[C] N2O4 and HPO3 [D] N2O4 and H3PO3\nSpace for rough work\nAnswers for the above questions\nAns for Q.33: (C) Ans for Q.34: (B)\n24/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5609,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q36",
+      "number": 36,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The product S is\n[A] [B]\n[C] [D]",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.293,
+        "yEnd": 0.5141,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q37",
+      "number": 37,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The reactions, Q to R and R to S , are\n[A] Dehydration and Friedel-Crafts acylation\n[B] Aromatic sulfonation and Friedel-Crafts acylation\n[C] Friedel-Crafts alkylation, dehydration and Friedel-Crafts acylation\n[D] Friedel-Crafts alkylation and Friedel-Crafts acylation\nEND OF PART II : CHEMISTRY\nSpace for rough work\nAnswers for the above questions\nAns for Q.35: (A) Ans for Q.36: (D)\n25/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5581,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q38",
+      "number": 38,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The equation of the plane passing through the point (1, 1, 1) and perpendicular to the\nplanes 2 𝑥 + 𝑦 − 2 𝑧 = 5 and 3 𝑥 − 6 𝑦 − 2 𝑧 = 7 , is\n[A] 14 𝑥 + 2 𝑦 − 15 𝑧 = 1 [B] 14 𝑥 − 2 𝑦 + 15 𝑧 = 27\n[C] 14 𝑥 + 2 𝑦 + 15 𝑧 = 31 [D] − 14 𝑥 + 2 𝑦 + 15 𝑧 = 3",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3794,
+        "yEnd": 0.5021,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q39",
+      "number": 39,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑂 be the origin and let 𝑃𝑄𝑅 be an arbitrary triangle. The point 𝑆 is such that\n𝑂𝑃 ⋅ 𝑂𝑄 + 𝑂𝑅 ⋅ 𝑂𝑆 = 𝑂𝑅 ⋅ 𝑂𝑃 + 𝑂𝑄 ⋅ 𝑂𝑆 = 𝑂𝑄 ⋅ 𝑂𝑅 + 𝑂𝑃 ⋅ 𝑂𝑆\nThen the triangle 𝑃𝑄𝑅 has 𝑆 as its\n[A] centroid [B] circumcentre\n[C] incentre [D] orthocenter\nSpace for rough work\nAnswers for the above questions\nAns for Q.37: (C) Ans for Q.38: (D)\n26/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5116,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q40",
+      "number": 40,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝑦 = 𝑦 ( 𝑥 ) satisfies the differential equation\n− 1\n8 𝑥 9 + 𝑥 𝑑𝑦 = 4 + 9 + 𝑥 𝑑𝑥 , 𝑥 > 0\nand 𝑦 0 = 7 , then 𝑦 256 =\n[A] 3 [B] 9 [C] 16 [D] 80",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.2567,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q41",
+      "number": 41,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝑓 : ℝ → ℝ is a twice differentiable function such that 𝑓 !! 𝑥 > 0 for all 𝑥 ∈ ℝ , and\n𝑓 ! = ! , 𝑓 1 = 1 , then\n! !\n[A] 𝑓 ! 1 ≤ 0 [B] 0 < 𝑓 ! 1 ≤ !\n!\n[C] ! < 𝑓 ! 1 ≤ 1 [D] 𝑓 ! 1 > 1\n!\nSpace for rough work\nAnswers for the above questions\nAns for Q.39: (A) Ans for Q.40: (D)\n27/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2659,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q42",
+      "number": 42,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "How many 3 × 3 matrices 𝑀 with entries from 0 , 1 , 2 are there , for which the sum of the\ndiagonal entries of 𝑀 ! 𝑀 is 5?\n[A] 126 [B] 198 [C] 162 [D] 135",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.1917,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q43",
+      "number": 43,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑆 = 1 , 2 , 3 , … , 9 . For 𝑘 = 1 , 2 , … , 5 , let 𝑁 ! be the number of subsets of 𝑆 , each\ncontaining five elements out of which exactly 𝑘 are odd. Then 𝑁 ! + 𝑁 ! + 𝑁 ! + 𝑁 ! + 𝑁 ! =\n[A] 210 [B] 252 [C] 125 [D] 126",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2012,
+        "yEnd": 0.2906,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q44",
+      "number": 44,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Three randomly chosen nonnegative integers 𝑥 , 𝑦 and 𝑧 are found to satisfy the equation\n𝑥 + 𝑦 + 𝑧 = 10 . Then the probability that 𝑧 is even, is\n[A] !\" [B] ! [C] ! [D] !\n!! !! ! !!\nSpace for rough work\nAnswers for the above questions\nAns for Q.41: (B) Ans for Q.42: (D) Ans for Q.43: (B)\n28/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3001,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q45",
+      "number": 45,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝑔 𝑥 = !\"# !\"# ! ( ! ! ) sin ! ! ( 𝑡 ) 𝑑𝑡 , then\n[A] 𝑔 ! ! = − 2 𝜋 [B] 𝑔 ! − ! = 2 𝜋\n! !\n[C] 𝑔 ! ! = 2 𝜋 [D] 𝑔 ! − ! = − 2 𝜋\n! !",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4771,
+        "yEnd": 0.6093,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q46",
+      "number": 46,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝛼 and 𝛽 be nonzero real numbers such that 2 cos 𝛽 − cos 𝛼 + cos 𝛼 cos 𝛽 = 1 . Then\nwhich of the following is/are true?\n[A] tan ! + 3 tan ! = 0 [B] 3 tan ! + tan ! = 0\n! ! ! !\n[C] tan ! − 3 tan ! = 0 [D] 3 tan ! − tan ! = 0\n! ! ! !\nAnswers for the above questions",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6177,
+        "yEnd": 0.7858,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q47",
+      "number": 47,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Due to internal review, Q.45: Due to internal review,\nall candidates are awarded all candidates are awarded\n+4 marks. +4 marks.\n29/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7872,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q48",
+      "number": 48,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝑓 : ℝ → ℝ is a differentiable function such that 𝑓 ′ ( 𝑥 ) > 2 𝑓 ( 𝑥 ) for all 𝑥 ∈ ℝ , and\n𝑓 0 = 1 , then\n[A] 𝑓 ( 𝑥 ) is increasing in ( 0 , ∞ ) [B] 𝑓 𝑥 is decreasing in 0 , ∞\n[C] 𝑓 𝑥 > 𝑒 ! ! in ( 0 , ∞ ) [D] 𝑓 ′ 𝑥 < 𝑒 ! ! in ( 0 , ∞ )",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.102,
+        "yEnd": 0.2252,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q49",
+      "number": 49,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑓 𝑥 = ! ! ! ! ! | ! ! ! | cos ! for 𝑥 ≠ 1 . Then\n| ! ! ! | ! ! !\n[A] lim ! → ! ! 𝑓 𝑥 = 0 [B] lim ! → ! ! 𝑓 𝑥 does not exist\n[C] lim ! → ! ! 𝑓 𝑥 = 0 [D] lim ! → ! ! 𝑓 𝑥 does not exist\ncos ( 2 𝑥 ) cos ( 2 𝑥 ) sin ( 2 𝑥 )",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2349,
+        "yEnd": 0.3828,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q50",
+      "number": 50,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝑓 𝑥 = − cos 𝑥 cos 𝑥 − sin 𝑥 , then\nsin 𝑥 sin 𝑥 cos 𝑥\n[A] 𝑓 ! 𝑥 = 0 at exactly three points in − 𝜋 , 𝜋\n[B] 𝑓 ! 𝑥 = 0 at more than three points in − 𝜋 , 𝜋\n[C] 𝑓 𝑥 attains its maximum at 𝑥 = 0\n[D] 𝑓 𝑥 attains its minimum at 𝑥 = 0\nSpace for rough work\nAnswers for the above questions\nAns for Q.46: (A) and (C) Ans for Q.47: (A) and (D)\nAns for Q.48: (B) and (C)\n30/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3757,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q51",
+      "number": 51,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If the line 𝑥 = 𝛼 divides the area of region 𝑅 = { 𝑥 , 𝑦 ∈ ℝ ! : 𝑥 ! ≤ 𝑦 ≤ 𝑥 , 0 ≤ 𝑥 ≤ 1 } into\ntwo equal parts, then\n[A] 0 < 𝛼 ≤ ! [B] ! < 𝛼 < 1\n! !\n[C] 2 𝛼 ! − 4 𝛼 ! + 1 = 0 [D] 𝛼 ! + 4 𝛼 ! − 1 = 0\n!\"",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1015,
+        "yEnd": 0.2568,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q52",
+      "number": 52,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝐼 = ! ! ! ! ! ! ! 𝑑𝑥 , then\n! ! ! ! ( ! ! ! )\n[A] 𝐼 > log ! 99 [B] 𝐼 < log ! 99\n[C] 𝐼 < !\" [D] 𝐼 > !\"\n!\" !\"\nSpace for rough work\nAnswers for the above questions\nAns for Q.49: (B) and (C) Ans for Q.50: (B) and (D)\n31/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2468,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q53",
+      "number": 53,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "∣ 𝑂𝑋 × 𝑂𝑌 ∣ =\n[A] sin ( 𝑃 + 𝑄 ) [B] sin 2 𝑅 [C] sin ( 𝑃 + 𝑅 ) [D] sin ( 𝑄 + 𝑅 )",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4387,
+        "yEnd": 0.5116,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q54",
+      "number": 54,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If the triangle 𝑃𝑄𝑅 varies, then the minimum value of\ncos 𝑃 + 𝑄 + cos 𝑄 + 𝑅 + cos 𝑅 + 𝑃\nis\n[A] − ! [B] − ! [C] ! [D] !\n! ! ! !\nSpace for rough work\nAnswers for the above questions\nAns for Q.51: (A) Ans for Q.52: (B)\n32/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5213,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q55",
+      "number": 55,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "𝑎 !\" =\n[A] 𝑎 !! − 𝑎 !\" [B] 𝑎 !! + 𝑎 !\" [C] 2 𝑎 !! + 𝑎 !\" [D] 𝑎 !! + 2 𝑎 !\"",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2212,
+        "yEnd": 0.2957,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2017-p2-q56",
+      "number": 56,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝑎 ! = 28 , then 𝑝 + 2 𝑞 =\n[A] 21 [B] 14 [C] 7 [D] 12\nEND OF THE QUESTION PAPER\nSpace for rough work\nAnswers for the above questions\nAns for Q.53: (B) Ans for Q.54: (D)\n33/36 Paper-2 Code 1",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3038,
+        "yEnd": 0.9315,
+        "pageWidth": 595,
+        "pageHeight": 842
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    }
+  ],
+  "officialSource": {
+    "authority": "IITs / JAB (JEE Advanced Archive)",
+    "sourceTier": "official",
+    "canonicalKey": "JEE_ADV::2017::P2",
+    "contentHash": "624e95110d7b7cfcca7a199989bda9ff8516bc6e7b7e26d40e89d0a981eaf47c",
+    "questionPaperUrl": "https://jeeadv.ac.in/past_qps/2017_2.pdf",
+    "portalUrl": "https://jeeadv.ac.in/archive.html",
+    "syncedAt": "2026-12-29T17:39:55.917Z"
+  },
+  "metadata": {
+    "year": "2017",
+    "shift": "Paper 2",
+    "language": "English",
+    "totalMarks": 224
+  }
+}

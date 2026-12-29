@@ -1,0 +1,2408 @@
+{
+  "id": "pyq-gate-2024-es",
+  "title": "GATE 2024 — ES",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565672567,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2024-es-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[sick → infirm → moribund] is analogous to [silly → _______ → daft].\nWhich one of the given options is appropriate to fill the blank?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "frown"
+        },
+        {
+          "id": "B",
+          "text": "fawn"
+        },
+        {
+          "id": "C",
+          "text": "vein"
+        },
+        {
+          "id": "D",
+          "text": "vain Page 1 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The 15 parts of the given figure are to be painted such that no two adjacent parts\nwith shared boundaries (excluding corners) have the same color. The minimum\nnumber of colors required is",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 2 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "How many 4-digit positive integers divisible by 3 can be formed using only the\ndigits {1, 3, 4, 6, 7} , such that no digit appears more than once in a number?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3962,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The sum of the following infinite series is\n1 1 1 1 1 1 1\n2 + + + + + + + + ⋯\n2 3 4 8 9 16 27",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4266,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11/3"
+        },
+        {
+          "id": "B",
+          "text": "7/2"
+        },
+        {
+          "id": "C",
+          "text": "13/4"
+        },
+        {
+          "id": "D",
+          "text": "9/2 Page 3 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In an election, the share of valid votes received by the four candidates A, B, C, and\nD is represented by the pie chart shown. The total number of votes cast in the\nelection were 1,15,000, out of which 5,000 were invalid.\nShare of valid votes\nD\n15%\nA\nC 40%\n20%\nB\n25%\nBased on the data provided, the total number of valid votes received by the\ncandidates B and C is",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "45,000"
+        },
+        {
+          "id": "B",
+          "text": "49,500"
+        },
+        {
+          "id": "C",
+          "text": "51,750"
+        },
+        {
+          "id": "D",
+          "text": "54,000 Page 4 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Thousands of years ago, some people began dairy farming. This coincided with a\nnumber of mutations in a particular gene that resulted in these people developing\nthe ability to digest dairy milk.\nBased on the given passage, which of the following can be inferred?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4701,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All human beings can digest dairy milk."
+        },
+        {
+          "id": "B",
+          "text": "No human being can digest dairy milk."
+        },
+        {
+          "id": "C",
+          "text": "Digestion of dairy milk is essential for human beings."
+        },
+        {
+          "id": "D",
+          "text": "In human beings, digestion of dairy milk resulted from a mutated gene."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The probability of a boy or a girl being born is 1/2. For a family having only\nthree children, what is the probability of having two girls and one boy?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5005,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3/8"
+        },
+        {
+          "id": "B",
+          "text": "1/8"
+        },
+        {
+          "id": "C",
+          "text": "1/4"
+        },
+        {
+          "id": "D",
+          "text": "1/2 Page 5 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Person 1 and Person 2 invest in three mutual funds A, B, and C. The amounts they\ninvest in each of these mutual funds are given in the table.\nMutual fund A Mutual fund B Mutual fund C\nPerson 1 ₹10,000 ₹20,000 ₹20,000\nPerson 2 ₹20,000 ₹15,000 ₹15,000\nAt the end of one year, the total amount that Person 1 gets is ₹500 more than\nPerson 2. The annual rate of return for the mutual funds B and C is 15% each. What\nis the annual rate of return for the mutual fund A?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7.5%"
+        },
+        {
+          "id": "B",
+          "text": "10%"
+        },
+        {
+          "id": "C",
+          "text": "15%"
+        },
+        {
+          "id": "D",
+          "text": "20% Page 6 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Three different views of a dice are shown in the figure below.\nThe piece of paper that can be folded to make this dice is\n(A)\n(B)\n(C)\n(D)\nPage 7 of 33",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Ten cards in a pack are numbered as 1, 2, 3, . . .10. The probability of drawing a card with\nan even number or a number which is a multiple of 5 from the pack is _______.",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.3919,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4/10"
+        },
+        {
+          "id": "B",
+          "text": "6/10"
+        },
+        {
+          "id": "C",
+          "text": "2/10"
+        },
+        {
+          "id": "D",
+          "text": "3/10"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Hardness in water is NOT caused by _______.",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4222,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ca 2+"
+        },
+        {
+          "id": "B",
+          "text": "Si 2+"
+        },
+        {
+          "id": "C",
+          "text": "Mg 2+"
+        },
+        {
+          "id": "D",
+          "text": "𝐶𝑂 3 2− Page 9 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The maximum coordination number of Sn 4+ is _______.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Rod shaped bacterial cells are called _______.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bacilli"
+        },
+        {
+          "id": "B",
+          "text": "Cocci"
+        },
+        {
+          "id": "C",
+          "text": "Spirilla"
+        },
+        {
+          "id": "D",
+          "text": "Diplococci Page 10 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Tuberculosis is predominantly caused by _______.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3647,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Entamoeba histolytica"
+        },
+        {
+          "id": "B",
+          "text": "Salmonella typhi"
+        },
+        {
+          "id": "C",
+          "text": "Mycobacterium bovis"
+        },
+        {
+          "id": "D",
+          "text": "Bacillus cereus"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following conversions belongs to nonsymbiotic nitrogen fixation?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.395,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Atmospheric nitrogen to ammonia by Rhizobium bacteria in nodules attached to roots of legumes"
+        },
+        {
+          "id": "B",
+          "text": "Atmospheric nitrogen to ammonia by Azotobacter species"
+        },
+        {
+          "id": "C",
+          "text": "Nitrate to gaseous nitrogen under anaerobic conditions"
+        },
+        {
+          "id": "D",
+          "text": "Nitrate to ammonia under aerobic conditions Page 11 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Crown corrosion of reinforced cement concrete sewer is caused by _______.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "sulfur oxidizing bacteria"
+        },
+        {
+          "id": "B",
+          "text": "iron oxidizing bacteria"
+        },
+        {
+          "id": "C",
+          "text": "denitrifying bacteria"
+        },
+        {
+          "id": "D",
+          "text": "fermentative bacteria"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The processes of removal of particles in a rapid sand filter with their description is given in\nthe table.\nProcess Description\n(i) Straining P: Removes only particles in the water large enough to get\ncaught in the pores of the filter\n(ii) Sedimentation Q: Larger and heavier particles do not follow the fluid\nstreamline around the sand grain and settle on the grain\n(iii) Interception R: Particles that do follow the streamline, but are too large\nand are caught because they brush up against the sand grains\n(iv) Diffusion S: Very small particles are experiencing Brownian motion\nand may collide with the sand grains by chance\nSelect the correct match.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "i- S; ii-P; iii-Q; iv-R"
+        },
+        {
+          "id": "B",
+          "text": "i-Q; ii-R; iii-S; iv-P"
+        },
+        {
+          "id": "C",
+          "text": "i-R; ii- S; iii- P; iv-Q"
+        },
+        {
+          "id": "D",
+          "text": "i-P; ii-Q; iii-R; iv-S Page 12 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The environmental temperature increases by 6  C/km with height at a particular location.\nThe stability condition of the atmosphere at the location is _______.",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3515,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "stable"
+        },
+        {
+          "id": "B",
+          "text": "unstable"
+        },
+        {
+          "id": "C",
+          "text": "inversion"
+        },
+        {
+          "id": "D",
+          "text": "neutral"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "As per the United Nations agenda for sustainable development adopted in September 2015,\nthe number of Sustainable Development Goals (SDGs) are _______ and the proposed target\nyear to achieve them is _______.",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3819,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15; 2035"
+        },
+        {
+          "id": "B",
+          "text": "17; 2030"
+        },
+        {
+          "id": "C",
+          "text": "20; 2050"
+        },
+        {
+          "id": "D",
+          "text": "18; 2047 Page 13 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is NOT a greenhouse gas?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3346,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CO 2"
+        },
+        {
+          "id": "B",
+          "text": "CH 4"
+        },
+        {
+          "id": "C",
+          "text": "H 2 S"
+        },
+        {
+          "id": "D",
+          "text": "H 2 O"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "As per the United Nations Environmental Program (UNEP) guidelines 2004, the\nmaximum size of microplastics is _______.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10 mm"
+        },
+        {
+          "id": "B",
+          "text": "5 mm"
+        },
+        {
+          "id": "C",
+          "text": "10 μm"
+        },
+        {
+          "id": "D",
+          "text": "5 μm Page 14 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The costliest functional element in an urban centralized Municipal Solid Waste\nmanagement infrastructure for a typical Indian Tier I city is _______.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3496,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "biological treatment"
+        },
+        {
+          "id": "B",
+          "text": "collection and transport"
+        },
+        {
+          "id": "C",
+          "text": "disposal in a sanitary landfill"
+        },
+        {
+          "id": "D",
+          "text": "thermal treatment"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The eigen values of the matrix [ 4 3 ] are\n3 4",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3792,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "4 Page 15 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If X is a vector, and A and B are linear operators; then the correct mathematical\nrelationship(s) is/are",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3647,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( A + B ) X = AX + BX"
+        },
+        {
+          "id": "B",
+          "text": "(λ A ) X = λ( AX )"
+        },
+        {
+          "id": "C",
+          "text": "( AB ) X = A ( BX )"
+        },
+        {
+          "id": "D",
+          "text": "( A + B ) X = A T X + B T X"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the context of fluid flow, which of the following statement(s) is/are correct?\nStreamline is a line, tangent to which at any point gives the direction of the",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.395,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "velocity vector"
+        },
+        {
+          "id": "B",
+          "text": "Streakline is the actual path traversed by a given fluid particle in an unsteady flow"
+        },
+        {
+          "id": "C",
+          "text": "Streakline and streamline are same for a steady flow"
+        },
+        {
+          "id": "D",
+          "text": "Pathline and streamline are same for a steady flow Page 16 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a rectangular open channel, the flow is critical, and the flow depth is 2 m. Select the\ncorrect statement(s)",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3504,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Specific energy for the flow is 3.0 m"
+        },
+        {
+          "id": "B",
+          "text": "Specific energy for the flow is 2.0 m"
+        },
+        {
+          "id": "C",
+          "text": "Froude number is 1.0"
+        },
+        {
+          "id": "D",
+          "text": "Froude number is 1.5"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "With respect to particle settling in wastewater treatment systems; the correct statement(s)\nis/are",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Settling in grit chamber and primary sedimentation tanks are examples of Type-I settling"
+        },
+        {
+          "id": "B",
+          "text": "Settling in primary sedimentation tank and secondary sedimentation tank are examples of Type-II settling"
+        },
+        {
+          "id": "C",
+          "text": "Settling in grit chamber is an example of Type-I settling, whereas settling in primary sedimentation tank is an example of Type-II settling"
+        },
+        {
+          "id": "D",
+          "text": "Settling in secondary sedimentation tank is an example of Type-III settling, whereas settling in primary sedimentation tank is an example of Type-II settling Page 17 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The equipment that can be used to control particulate air pollution in an industrial unit\nis/are",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3504,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Electrostatic precipitator"
+        },
+        {
+          "id": "B",
+          "text": "Cyclone separator"
+        },
+        {
+          "id": "C",
+          "text": "Gravity settler"
+        },
+        {
+          "id": "D",
+          "text": "Incinerator"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which is/are the secondary air pollutant(s)?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "O 3"
+        },
+        {
+          "id": "B",
+          "text": "HNO 3"
+        },
+        {
+          "id": "C",
+          "text": "CO 2"
+        },
+        {
+          "id": "D",
+          "text": "H 2 SO 4 Page 18 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "As per the Hazardous Waste (Management and Handling) Rules, 2016, of India, which\nis/are the characteristic(s) that must be exhibited by a waste to be classified as a\n“characteristic” hazardous waste?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4029,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignitability"
+        },
+        {
+          "id": "B",
+          "text": "Reactivity"
+        },
+        {
+          "id": "C",
+          "text": "Radioactivity"
+        },
+        {
+          "id": "D",
+          "text": "Toxicity 3 2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑓(𝑥) = 𝑥 − 4.5𝑥 − 12𝑥 has a local maximum at x = _______ ( an integer value )\nin the range x = – 2 to + 2.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3904,
+        "yEnd": 0.4825,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the equation 𝑑𝑦 − 𝑥 2 + 𝑒 𝑥 = 0; with y =1 at x = 0.\n𝑑𝑥\nThe value of y at x = 1 is _______ ( rounded off to 2 decimal places ).\nTake the value of e (base of natural logarithm) as 2.7 .",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5183,
+        "yEnd": 0.6487,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A municipal solid waste digester generates 1000 kg of methane gas. The volume of\nthe tank needed to store this gas at 30 °C and 3 atmospheric pressure is _______ liters\n( an integer value ).\nUse R=0.082 L-atm/mole-K, Atomic weights of C=12, and H=1\nPage 19 of 33",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6791,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A Class-A pan was setup adjacent to a lake for measuring evaporation losses in the lake.\nThe depth of water in the pan at the beginning of a certain week was 250 mm. In that week,\nthere was a rainfall event with 10 mm depth. Water depth in the pan at the end of the week\nwas 240 mm. The pan coefficient is 0.8.\nThe estimated lake evaporation during the week was _______ mm ( an integer value ).\nPage 20 of 33",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A population (with mean μ) follows normal distribution. Ten samples (N) are drawn\nat random with a mean value of “ x” and standard deviation of “ S” . Following table\nprovides the confidence limits, C(t) of the cumulative probability function for\nStudent’s t – distribution two-tailed test with degree of freedom, D.\nWhich one of the following expression is correct for testing the null hypothesis\nH 0 : μ = 0 at 10% significance level?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−1.81 < 𝑥 𝑆 < 1.81 √𝑁 − 1"
+        },
+        {
+          "id": "B",
+          "text": "−1.83 < 𝑥 < 1.83 𝑆 √𝑁 − 1"
+        },
+        {
+          "id": "C",
+          "text": "−1.37 < 𝑥 𝑆 < 1.37 √𝑁 − 1"
+        },
+        {
+          "id": "D",
+          "text": "−2.23 < 𝑥 𝑆 < 2.23 √𝑁 − 1 Page 21 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one is the solution y(x) for the following ordinary differential equation and the\nspecified boundary conditions?\n𝑑 2 𝑦 + 2𝑦 = 2𝑒 −𝑥 𝑦(0) = 2; 𝑑𝑦 ) = 1\n− 3 𝑑𝑦 ; (\n𝑑𝑥 2\n𝑑𝑥 𝑑𝑥 𝑥=0",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1226,
+        "yEnd": 0.5044,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 1 𝑦(𝑥) = 𝑒 −𝑥 − 2𝑒 𝑥 − 𝑒 2𝑥 3 3"
+        },
+        {
+          "id": "B",
+          "text": "1 1 𝑦(𝑥) = 𝑒 𝑥 + 2𝑒 𝑥 − 𝑒 2𝑥 3 3"
+        },
+        {
+          "id": "C",
+          "text": "1 1 𝑦(𝑥) = 𝑒 −𝑥 + 2𝑒 −𝑥 − 𝑒 2𝑥 3 3"
+        },
+        {
+          "id": "D",
+          "text": "1 1 𝑦(𝑥) = 𝑒 −𝑥 + 2𝑒 𝑥 − 𝑒 2𝑥 3 3"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A saturated CaCO 3 stock solution is existing at 25°C. In one experiment (i) 25 g\nNa 2 CO 3 is added to the stock solution. In another experiment (ii) 25 g Na 2 SO 4 is added\nto the stock solution. Select the correct statement from the following.",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5333,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Addition of (i) increases the concentration of Ca 2+ and addition of (ii) decreases the concentration of Ca 2+"
+        },
+        {
+          "id": "B",
+          "text": "Addition of (i) decreases the concentration of Ca 2+ and addition of (ii) increases the concentration of Ca 2+"
+        },
+        {
+          "id": "C",
+          "text": "Addition of (i) and (ii) increase the concentration of Ca 2+"
+        },
+        {
+          "id": "D",
+          "text": "Addition of (i) and (ii) decrease the concentration of Ca 2+ Page 22 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider second order kinetics ( 𝑟 𝑐 = −𝑘𝐶 2 ) under steady state condition. The ratio of\nvolume of a complete mixed reactor (CMR) to that of a plug flow reactor (PFR) to achieve\n90% reduction in the concentration is _______.\nInlet concentrations in both the reactors are same.",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1532,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10.0"
+        },
+        {
+          "id": "B",
+          "text": "1.0"
+        },
+        {
+          "id": "C",
+          "text": "0.1"
+        },
+        {
+          "id": "D",
+          "text": "2.3 Page 23 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider two horizontal layers of an aquifer as shown in figure. Each layer is isotropic\nand homogeneous. Flow is parallel to the stratification. Thickness and horizontal\nhydraulic conductivity of layer-1 are h 1 and K 1 , respectively. Thickness and horizontal\nhydraulic conductivity of layer-2 are h 2 and K 2 , respectively, where h 1 is not equal to h 2 .\nThe equivalent horizontal conductivity K x for the aquifer system is given by _______.",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1532,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐾 . ℎ 1 + 𝐾 2 . ℎ 2 𝐾 1 𝑥 = ℎ 1 + ℎ 2"
+        },
+        {
+          "id": "B",
+          "text": "𝐾 + 𝐾 𝐾 𝑥 = 1 2 2"
+        },
+        {
+          "id": "C",
+          "text": "𝐾 . ℎ . ℎ + 𝐾 2 1 𝐾 2 1 𝑥 = ℎ 1 + ℎ 2"
+        },
+        {
+          "id": "D",
+          "text": "𝐾 𝑥 = √𝐾 1 . 𝐾 2 Page 24 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A gravity settling chamber of height ‘ H ’ and length ‘ L ’ is designed to control particulate\nair pollution. In the chamber, the h orizontal velocity of air flow is ‘ 𝑉 ℎ ’ and terminal\nsettling velocity of the target particle is ‘ 𝑉 𝑡 ’.\nWhich one of the following expressions is the correct concept used to calculate the\nminimum size of the target particle that will be removed with 100% efficiency?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1226,
+        "yEnd": 0.479,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑉 𝑡 𝑉 = ℎ 𝐿 𝐻"
+        },
+        {
+          "id": "B",
+          "text": "𝑉 ℎ × 𝑉 𝑡 = 𝐿 × 𝐻"
+        },
+        {
+          "id": "C",
+          "text": "𝑉 ℎ = 𝑉 𝑡 × 𝐿 × 𝐻"
+        },
+        {
+          "id": "D",
+          "text": "𝑉 𝑡 𝑉 = ℎ 𝐻 𝐿"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the function 𝑓(𝑥) = ln(sin(𝑥)).\nExpand f(x+h) using Taylor’s series. In this context, the correct statement(s) is/are",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5078,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Second term in the Taylor’s series i.e., the term which includes h is: ℎ. ln(sin(𝑥))"
+        },
+        {
+          "id": "B",
+          "text": "First term is ln(sin(𝑥))"
+        },
+        {
+          "id": "C",
+          "text": "Third term in the Taylor’s series i.e., the term which includes h 2 is: −ℎ 2 2(sin(𝑥)) 2"
+        },
+        {
+          "id": "D",
+          "text": "Third term in the Taylor’s series i.e., the term which includes h 2 is: 2ℎ 2 (sin(𝑥)) 2 Page 25 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Enzymes with the class of enzymes are listed in the table.\nEnzyme Class of Enzyme\n(a) Lactate dehydrogenase (i) Isomerases\n(b) Alanine racemase (ii) Transferases\n(c) Lipase (iii) Oxidoreductases\n(d) Hexokinase (iv) Hydrolases\nSelect the correct match(es)",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.607,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(a) - (iii); (b) - (i)"
+        },
+        {
+          "id": "B",
+          "text": "(c) - (iv); (d) - (ii)"
+        },
+        {
+          "id": "C",
+          "text": "(a) - (ii); (b) - (iv)"
+        },
+        {
+          "id": "D",
+          "text": "(c) - (iii); (d) - (i)"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "With reference to disinfection, which of the following statement(s) is/are CORRECT ?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6373,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethanol damages lipid structures in the bacterial cell membrane."
+        },
+        {
+          "id": "B",
+          "text": "Mercuric chloride inactivates cellular enzymes containing sulfhydryl groups."
+        },
+        {
+          "id": "C",
+          "text": "Glutaraldehyde inactivates protein."
+        },
+        {
+          "id": "D",
+          "text": "Isopropyl alcohol cannot be used as a disinfectant. Page 26 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statement(s) is/are CORRECT ?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.334,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "DNA is composed of nucleotides."
+        },
+        {
+          "id": "B",
+          "text": "Five types of nitrogenous bases occur in DNA."
+        },
+        {
+          "id": "C",
+          "text": "Each phosphate is attached to two deoxyribose units in a single strand of DNA."
+        },
+        {
+          "id": "D",
+          "text": "The ratio of adenine to guanine is always 1:1 in a double stranded DNA."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Streeter–Phelp’s oxygen sag equation for a river is based on a few assumptions.\nThe correct assumption(s) is/are",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3644,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "At any instant the deoxygenation rate is directly proportional to the amount of oxidizable organic material present."
+        },
+        {
+          "id": "B",
+          "text": "At any instant the deoxygenation rate is inversely proportional to the amount of oxidizable organic material present."
+        },
+        {
+          "id": "C",
+          "text": "The reoxygenation rate is directly proportional to the dissolved oxygen deficit."
+        },
+        {
+          "id": "D",
+          "text": "The reoxygenation rate and deoxygenation rate are directly proportional to the saturation concentration of dissolved oxygen. Page 27 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Water is flowing FULL through a rectangular tunnel of size 3 m (width) × 2 m (height).\nThe average velocity of flow is 1 m/s. The frictional head loss is observed to be 1 m per\nkm. Consider acceleration due to gravity (g) as 10 m/s 2 . The correct statement(s) is/are",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hydraulic radius is 0.6 m"
+        },
+        {
+          "id": "B",
+          "text": "Darcy-Weisbach friction factor is 0.048"
+        },
+        {
+          "id": "C",
+          "text": "Hydraulic radius is 2 m"
+        },
+        {
+          "id": "D",
+          "text": "Darcy-Weisbach friction factor is 0.024 Page 28 of 33"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Based on the ISO 14040 methodology for Life Cycle Assessment, match the terms with\nthe descriptions in the table.\nTerm Description\n(i) Based on the product or system, the\n(a) Goal and Scope comparative unit must be carefully defined and\nbe same for all scenarios\n(ii) The problem is described, and the objective of\n(b) Functional Unit the study are defined\n(iii) Evaluates the environmental implications due\n(c) Life Cycle Inventory to the inventorized emissions\n(iv) Process based approach and input-output\n(d) Impact Assessment approach\nThe correct match(es) is/are",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.648,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(a)-(ii); b-(i);"
+        },
+        {
+          "id": "B",
+          "text": "(a)-(iii), b-(i)"
+        },
+        {
+          "id": "C",
+          "text": "(c)-(iii), (d)-(iv)"
+        },
+        {
+          "id": "D",
+          "text": "(c)-(iv), (d)-(iii)"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the equation for a curve, 𝑦 = 𝑓(𝑥) = 𝑥 2 + 𝑥 .\nThe area enclosed by the curve, the 𝑥 -axis ( 𝑦 = 0 line); the vertical lines passing through\n𝑥 = 1 and 𝑥 = 2 is _______ ( rounded off to 2 decimal places )",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6779,
+        "yEnd": 0.7875,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The pH of a solution containing 0.1M of acetic acid and 0.05 M of sodium acetate is\n________ ( rounded off to 2 decimal places ).\nThe pK a value of ionization of acetic acid is 4.76.\nPage 29 of 33",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8178,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The ionic strength of a solution containing 0.01M of CaCl 2 and 0.001M of Na 2 SO 4 is\n________ M ( rounded off to 3 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.2139,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The concentration of Ozone corresponding to a mixing ratio of 120 ppbv at pressure of 1\natmosphere and temperature of 25°C is ________ μg/m 3 ( rounded off to 1 decimal place ).\nAtomic weight of oxygen = 16; R= 8.314 J/K-g.mole.",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2443,
+        "yEnd": 0.352,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "One million liters per day (MLD) of wastewater with a soluble BOD of 200 mg/L is\ntreated in an activated sludge process. The BOD of treated wastewater is 20 mg/L. The\nobserved yield coefficient of the biological system is 0.35.\nThe daily biomass generation in the system is ________ kg ( an integer value ).",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3823,
+        "yEnd": 0.5063,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An industry discharges 2 million liters per day (MLD) of wastewater with a temperature\nof 45℃ and a pH of 2, whereas the neighboring industry produces 3 MLD of wastewater\nwith a temperature of 30℃ and pH of 8. If both the wastewaters are mixed and carried\nthrough a pipeline, then the resultant pH of mixed wastewater is ________ ( rounded off\nto 2 decimal places ).\nNeglect buffering capacity of the system and the temperature effect on pH.\nPage 30 of 33",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5367,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a watershed and isohyets as shown in the figure. The average rainfall in the\nwatershed is _______ mm (an integer value ).",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2899,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "With reference to the gate shown in the figure, the gate will start opening automatically\nwhen the water level ‘h’ above the hinge is _______ m\n( rounded off to 2 decimal places ).\nPage 31 of 33",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4417,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a cyclone separator of radius 25 cm, a particle is travelling with a gas stream at velocity\nof 18 m/s. The ratio of centrifugal force to the gravitational force acting on the particle is\n_______ ( rounded off to 2 decimal places ).\nConsider acceleration due to gravity (g) as 9.8 m/s 2 .",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2154,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two sources of noise, adjacent to each other in a room, have sound pressure levels of 30\nand 40 decibel (dB). The combined sound pressure level in the room is _______ dB\n( rounded off to 2 decimal places ).\nUse reference sound pressure as 20 μPa.",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2457,
+        "yEnd": 0.3699,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An industrial stack emits 100 g/s of CO at an effective height of ‘H’, where the wind\nspeed is 5 m/s. At 3 km distance downwind, the values of dispersion coefficient in y-\ndirection and z-direction are 50 m and 25 m, respectively. The CO concentration at the\ncenterline of the plume at 3 km distance downwind is _______ mg/m 3 (rounded off to 2\ndecimal places )?\nUse Gaussian plume model and value of π = 3.14. Neglect reactions and the ground effect\nof plume in the calculations.",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4003,
+        "yEnd": 0.5735,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two hypothetical organic waste streams A and B are mixed prior to the composting\nprocess. Waste-A has 2.16% of C and 1.20% of N. Waste-B has 19.10% of C and 0.14%\nof N. The quantity of Waste-B that should be mixed with per kg of Waste-A to achieve\nthe desired C:N ratio of 25 is _______kg ( rounded off to 2 decimal places ).\nAssume both the waste streams are completely dry.\nPage 32 of 33",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6038,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Food waste, paper waste and plastic waste have typical densities of 280 kg/m 3 , 80 kg/m 3 ,\nand 50 kg/m 3 , respectively. The mixed waste is composed of 70% food waste, 20% paper\nwaste and 10% plastic waste. The density of the mixed waste is _______ kg/m 3 ( rounded\noff to 2 decimal places ).\nNeglect compaction effect.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.2471,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For a biodegradable waste with a chemical formula C 50 H 100 O 40 N, the maximum\ntheoretical methane production per ton of waste is _______ kg ( rounded off to 2 decimal\nplaces ).\nAssume 100% anaerobic conversion. Atomic weights of C-12; H-1; O-16; N-14",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2928,
+        "yEnd": 0.4169,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A person consumes 2.5 liters of water per day. The water quality test indicated that the\nsupplied water has a Pb concentration of 0.6 mg/L. If the weight of the person is 75 kg,\nthe exposure level for Pb for this person from this drinking water source is\n_______mg/kg/day ( rounded off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4473,
+        "yEnd": 0.5571,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a region, total annual consumption of gasoline is 30.6 million tons. The land required\nfor growing sugarcane to produce enough bioethanol to replace the gasoline completely\nis _______ km 2 (an integer value ).\nEthanol energy equivalent is 67% of gasoline, gasoline density is 850 kg/m 3 , yield of\nbioethanol produced from sugarcane per hectare of land is 3750 L, and 1 km 2 = 100\nhectares.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5874,
+        "yEnd": 0.7215,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2024-es-q65",
+      "number": 65,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Initially a bottle contained 400 g of ethanol. Half of ethanol was used by a student for\npreparing the stock solution in an environmental chemistry laboratory just before summer\nvacation of 90 days. After completing the procedure, the student left the bottle uncorked.\nIf the unsealed bottle losses ethanol at a rate of 0.5 g/day, the ethanol that will be left in\nthe bottle at the end of the summer vacation is _______ g ( an integer value ).\nPage 33 of 33",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7291,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2024::ES",
+    "contentHash": "2709fa096dce83f8c4c2ab044183645b7f8fda95811f97cf29811435f16de5ac",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/ES24S1.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:32.567Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

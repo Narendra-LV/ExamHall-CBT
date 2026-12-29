@@ -1,0 +1,2045 @@
+{
+  "id": "pyq-jee-adv-2026-p2",
+  "title": "JEE Advanced 2026 — P2",
+  "subtitle": "Official IITs / JAB (JEE Advanced Archive) Paper",
+  "examType": "JEE_ADV",
+  "defaultSkin": "nta",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565990002,
+  "sections": [
+    {
+      "id": "phy",
+      "name": "Physics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-jee-adv-2026-p2-q1",
+      "number": 1,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑎⃗ , 𝑏⃗⃗ be two vectors, and let 𝑃, 𝑄 and 𝑅 be the points with position vectors 𝑎⃗ , 𝑏⃗⃗ and 𝑎⃗ + 𝑏⃗⃗ ,\nrespectively, with respect to the origin 𝑂 . If |𝑎⃗ + 𝑏⃗⃗| = √21 , |𝑎⃗ − 𝑏⃗⃗| = 3 , and 𝑎⃗ and (𝑎⃗ − 𝑏⃗⃗) are\nperpendicular to each other , then the area of the triangle 𝑂𝑃𝑅 is\n(A) √3 (B) √3 (C) 3√3 (D) 3\n2 2 2\nAnswer Q1: C",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2926,
+        "yEnd": 0.4499,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q2",
+      "number": 2,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑇 be the tangent to the parabola 𝑦 2 = 16𝑥 at the point (64, 32) . Let 𝐿 be the tangent to the same\nparabola at another point (𝑥 1 , 𝑦 1 ) on the parabola. If 𝐿 and 𝑇 are perpendicular to each other, then\nthe distance between the point (𝑥 1 , 𝑦 1 ) and the focus of the parabola, is\n(A) 15 (B) 4 (C) 17 (D) 5\n4 4\nAnswer Q2: C",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4504,
+        "yEnd": 0.6132,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q3",
+      "number": 3,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑦 ∶ (−∞, ∞) → (0, ∞) be the solution of the differential equation\n𝑑𝑦 𝑒 5𝑥 𝑦 3 + 𝑦 3\n=\n,\n𝑑𝑥 𝑒 𝑥 + 𝑒 𝑥 𝑦 4\nsatisfying 𝑦(0) = 1 . Then the value of 𝑦(log 2) is\n√2 𝑒\n(A) (B)\n√ 5 + √35 √ 7 + √53\n2 2\n(C) 7 + √53 (D) 5 + √35\n2 2\nAnswer Q3: B",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6137,
+        "yEnd": 0.8962,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q4",
+      "number": 4,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of the definite integral\nis\n(A) 1 (B)\n2\nAnswer Q4: B",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.415,
+        "yStart": 0.0552,
+        "yEnd": 0.2284,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q5",
+      "number": 5,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let ℝ denote the set of all real numbers. Consider the polynomial function 𝑓: ℝ → ℝ defined by\n𝑑 10\n((𝑥 2 − 1) 10 ), for all 𝑥 ∈ ℝ .\n𝑓(𝑥) =\n𝑑𝑥 10\n10\nHere 𝑑\n((𝑥 2 − 1) 10 ) is the 10 th order derivative of the function (𝑥 2 − 1) 10 .\n𝑑𝑥 10\nThen which of the following statements is (are) TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5336,
+        "yEnd": 0.8581,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The coefficient of 𝑥 8 in the polynomial 𝑓(𝑥) is (−10) ( 18! ) 8!"
+        },
+        {
+          "id": "B",
+          "text": "The value of 𝑓(1) + 𝑓(−1) is equal to 10! 2 11"
+        },
+        {
+          "id": "C",
+          "text": "The degree of the polynomial 𝑓(𝑥) is 10"
+        },
+        {
+          "id": "D",
+          "text": "The constant term of the polynomial 𝑓(𝑥) is − ( 10! ) 5! Answer Q5: ABC"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q6",
+      "number": 6,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑎, 𝑏, 𝑐 be positive integers in arithmetic progression such that the equation\n𝑎𝑥 2 + 𝑏𝑥 + 𝑐 = 0\nhas only integer solutions.\nThen which of the following statements is (are) TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.3169,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑐 − 𝑏 is an integer multiple of 𝑎"
+        },
+        {
+          "id": "B",
+          "text": "Both the roots of the equation 𝑎𝑥 2 + 𝑏𝑥 + 𝑐 = 0 are odd integers"
+        },
+        {
+          "id": "C",
+          "text": "If 𝑐 = 15 , then 𝑎𝑏 = 8"
+        },
+        {
+          "id": "D",
+          "text": "If 𝑏 = 8 , then 𝑥 = 3 is a root of the equation 𝑎𝑥 2 + 𝑏𝑥 + 𝑐 = 0 Answer Q6: ABC"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q7",
+      "number": 7,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝐿 be the straight line joining the points 𝑃(1, 2, −1) and 𝑄(2, 3, 1) . Let 𝑆 be the foot of the\nperpendicular drawn from the point 𝑅(4, −1, 5) to the line 𝐿 . Another line passing through 𝑅\nintersects 𝐿 at a point 𝑇 such that the point 𝑆 divides the line segment 𝑃𝑇 internally in the ratio\n|𝑃𝑆| ∶ |𝑆𝑇| = 1 ∶ 2 , where |𝑃𝑆| and |𝑆𝑇| are the lengths of the line segments 𝑃𝑆 and 𝑆𝑇 ,\nrespectively.\nThen which of the following statements is (are) TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3174,
+        "yEnd": 0.6016,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The orthocentre of the triangle 𝑃𝑅𝑇 is ( 23 , −4, 31 ) 5 5"
+        },
+        {
+          "id": "B",
+          "text": "The orthocentre of the triangle 𝑃𝑅𝑇 is (4, 3, 5)"
+        },
+        {
+          "id": "C",
+          "text": "The area of the triangle 𝑃𝑅𝑇 is 6√5"
+        },
+        {
+          "id": "D",
+          "text": "The area of the triangle 𝑃𝑅𝑇 is 18√5 Answer Q7: AD"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q8",
+      "number": 8,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑦 = 𝑓(𝑥) be the real valued function defined on the interval (0, ∞) , satisfying 𝑦(1) = 0 and\nthe differential equation\n𝑑𝑦\n𝑥 = 𝑦 − 𝑥 3 .\n𝑑𝑥\nThen which of the following statements is (are) TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6096,
+        "yEnd": 0.934,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The function 𝑓 has a local minimum at 𝑥 = 1 √3"
+        },
+        {
+          "id": "B",
+          "text": "The function 𝑓 has a local maximum at 𝑥 = 1 √3"
+        },
+        {
+          "id": "C",
+          "text": "The function 𝑓 is increasing in the interval (1, 2)"
+        },
+        {
+          "id": "D",
+          "text": "If 𝑔(𝑥) = 4𝑥 3 − 5𝑥 2 + 3 𝑥 for 𝑥 > 0, then the number of elements in the set 2 {𝑥 ∈ (0, ∞) ∶ 𝑓(𝑥) = 𝑔(𝑥)} is 2 Answer Q8: BD"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q9",
+      "number": 9,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let ℝ denote the set of all real numbers and let 𝑖 = √−1 . Consider the matrices\n𝑆 = [ 0 −1 ] and 𝑇 = [ 1 1 ] .\n1 0 0 1\nLet 𝑎, 𝑏, 𝑐, 𝑑 be real numbers such that\n𝑆𝑇 = [ 𝑎 𝑏 ] .\n𝑐 𝑑\nLet\n𝐻 = { 𝑥 + 𝑖𝑦 ∶ 𝑥, 𝑦 ∈ ℝ and 𝑦 > 0 } .\nThen which of the following statements is (are) TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1002,
+        "yEnd": 0.5529,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑏+𝑖𝑎 = 𝑖 𝑑+𝑖𝑐"
+        },
+        {
+          "id": "B",
+          "text": "If 𝜔 = −1+𝑖√3 , then 𝑎𝜔+𝑏 = 𝜔 2 𝑐𝜔+𝑑"
+        },
+        {
+          "id": "C",
+          "text": "If 𝑚 is an integer greater than 2 such that (𝑆𝑇) 2 = (𝑆𝑇) 𝑚 , then 𝑚 is an integer multiple of 8"
+        },
+        {
+          "id": "D",
+          "text": "If 𝑧 ∈ 𝐻 , then 𝑎𝑧+𝑏 ∈ 𝐻 𝑐𝑧+𝑑 Answer Q9: BD"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q10",
+      "number": 10,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let ℕ denote the set of all positive integers. Consider the sets\n𝐴 = {1, 2, 3, 4, 5} and 𝐵 = {1, 2, 3, 4, 5, 6, 7} .\nLet 𝑆 be the set of all functions 𝑓: 𝐴 → 𝐵 such that 𝑓(2) ≠ 2 and 𝑓(4) ≠ 4 . Consider the set\n𝑇 = {𝑓 ∈ 𝑆 ∶ there exists a function 𝑔 ∶ 𝐵 → ℕ such that 𝑔(𝑓(𝑥)) = 2 𝑥 for all 𝑥 ∈ 𝐴} .\nThen the number of elements in the set 𝑇 is ___________ .\nAnswer Q10: [1860]",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.32,
+        "yEnd": 0.5344,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q11",
+      "number": 11,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A bookshelf contains 6 distinct books of Mathematics and 5 distinct books of Physics. From these\n11 books, 6 books are chosen at random. Let 𝑋 be the absolute value of the difference between the\nnumber of Mathematics books chosen and the number of Physics books chosen. If 𝛼 is the mean of\nthe random variable 𝑋 , then the value of 77𝛼 is ___________ .\nAnswer Q11: [99 to 101]",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5349,
+        "yEnd": 0.6596,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q12",
+      "number": 12,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider a data consisting of 10 observations 𝑥 1 , 𝑥 2 , … , 𝑥 10 , whose mean is 5 and variance is 7 .\nIf the mean and the variance of the first 8 observations 𝑥 1 , 𝑥 2 , … , 𝑥 8 are 4 and 3.5 , respectively,\nand 𝑥 9 < 𝑥 10 , then the value of 3𝑥 9 + 2𝑥 10 is ___________ .\nAnswer Q12: [44]",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6601,
+        "yEnd": 0.7807,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q13",
+      "number": 13,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider the ellipse 𝐸 given by 𝑥 2 + 𝑦 2 = 1 . Let 𝐻 be the hyperbola whose eccentricity is the\n18 12\nrecip r ocal of the eccentricity of 𝐸 and whose foci are the same as that of 𝐸 . Let 𝑃 and 𝑄 be the\npoints of intersection of 𝐻 and the parabola √5 𝑦 = 𝑥 2 in the first quadrant. Let 𝑑 be the distance\nbetween 𝑃 and 𝑄 .\nIf 𝑎 and 𝑏 are the integers such that 𝑑 2 = 𝑎 + 𝑏√5 , then the value of 𝑎 − 𝑏 is __________ .\nAnswer Q13: [18]",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.2235,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q14",
+      "number": 14,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For a real number 𝛼 , let [𝛼] denote the greatest integer less than or equal to 𝛼 . For a finite set 𝑆 ,\nlet |𝑆| denote the number of elements in the set 𝑆 .\nConsider the functions 𝑓 ∶ (−3, 3) → (−∞, ∞) and 𝑔 ∶ (−3, 3) → (−∞, ∞) defined by\n𝑓(𝑥) = [𝑥 3 ] log 𝑒 (1 + sin 2 (𝜋(𝑥 − [𝑥])))\nand\n𝑔(𝑥) = 𝑥 3 sin 2 (𝜋 log 𝑒 (1 + 𝑥 − [𝑥])).\nLet\n𝐴 = {𝑥 ∈ (−3, 3) ∶ 𝑓 is discontinuous at 𝑥}\nand\n𝐵 = {𝑥 ∈ (−3, 3) ∶ 𝑔 is discontinuous at 𝑥}.\nThen the value of |𝐴| + 2|𝐵| − |𝐴 ∩ 𝐵| is ___________ .\nAnswer Q14: [56]",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.224,
+        "yEnd": 0.5513,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q15",
+      "number": 15,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝑛 is ___________ .\nAnswer Q15: [11]",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6111,
+        "yEnd": 0.6982,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q16",
+      "number": 16,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝛽 be the area of the region enclosed between the curves 𝐶 1 , 𝐶 2 , and the lines\n𝑥 = 𝛼 1 and 𝑥 = 𝛼 4 . Then the value of\n1 𝜋\n− log (𝛽 − 2 𝑒 − 2\n)\n𝜋 𝑒\nis ___________ .\nAnswer Q16: [2.4 to 2.6]",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7061,
+        "yEnd": 0.8638,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q17",
+      "number": 17,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑃 be the point in the first quadrant where the given ellipses intersect. If 𝜃 is the acute angle\nbetween the tangents to the given ellipses at the point 𝑃 , then the value of 4 tan 𝜃 is ___________ .\nAnswer Q17: [7.4 to 7.6]",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2254,
+        "yEnd": 0.3325,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q18",
+      "number": 18,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If 𝛼 is the area of the common region that lies inside both the given ellipses, then the value of\ncot 𝛼 is ___________ .\nAnswer Q18: [0.74 to 0.76]",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3405,
+        "yEnd": 0.4436,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q19",
+      "number": 19,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A metal wire of cross-sectional area 0.5 mm 2 and length 100 m is connected across a battery of\ne.m.f. 2 V and internal resistance 1 Ω . The density, atomic mass and electrical conductivity of the\nmetal are 6.35 × 10 3 kg m −3 , 63.5 gm/mole and 2 × 10 8 mho m −1 , respectively. Assuming one\nconduction electron per atom of the metal, the drift velocity ( in mm s − 1 ) of the electrons in the\nwire is:\n[Take Avogadro’s number as 6 × 10 23 and charge of the electron as 1.6 × 10 −19 C.]\n(A) 0.052 (B) 0.104 (C) 0.208 (D) 0.156\nAnswer Q1: C",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3074,
+        "yEnd": 0.4993,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q20",
+      "number": 20,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A nuclear reactor starts producing a radioactive nuclide 𝑋 from 𝑡 = 0 , at a constant rate of 𝛼 per\nsecond . E ach decay of 𝑋 produce s energy 𝐸 0 , which is utilized to heat a liquid of mass 𝑚 and\nspecific heat 𝑠 . Assuming no heat loss from the liquid and taking 𝜆 as the decay constant of 𝑋 , the\nrate of increase in the temperature of the liquid is :\n(A) 𝛼𝐸 0\n(B) 𝛼𝐸\n) 0 (𝑒 𝜆𝑡 − 1)\n(1 − 𝑒 −𝜆𝑡\n𝑚 𝑠 𝑚 𝑠\n(C) 𝜆𝐸 0 (D) 𝐸\n(1 − 𝑒 −𝜆𝑡 ) 0 (𝛼 − 𝜆𝑒 −𝜆𝑡 )\n𝑚 𝑠 𝑚 𝑠\nAnswer Q2: A",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5072,
+        "yEnd": 0.7046,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q21",
+      "number": 21,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A beam of polychromatic light passes through a thin prism of prism angle 6° . The refractive index\nof the material of the prism varies with wavelength ( 𝜆 ) as 𝑛(𝜆) = 𝛼𝜆 + 𝛽 , where 𝛼 = 3 𝜇m −1 and\n𝜆 2\n𝛽 = 0.096 𝜇m 2 . If 𝜆 min is the wavelength at which the angle of minimum deviation 𝐷 𝑚 is\nsmallest, then the correct value of 𝐷 𝑚 at 𝜆 min is\n(A) 6.4° (B) 4.8° (C) 3.2° (D) 2.4°\nAnswer Q3: B",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7049,
+        "yEnd": 0.8653,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q22",
+      "number": 22,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A particle of mass 𝑚, and angular momentum ℓ is moving in a circular orbit of radius 𝑟 0\nunder the influence of an attractive force 𝐹⃗(𝑟) = − 𝑘 . Keeping its angular momentum\n𝑟̂\n𝑟 2\nunchanged, the particle is displaced radially by a small distance 𝛿𝑟 ≪ 𝑟 0 , due to which its radial\ndistance varies periodically. The corresponding time period is:\n(A) 2𝜋ℓ 3 (B) 𝑚 (C) 2𝜋ℓ 3 (D) 2𝜋ℓ 3\n2𝜋√\n𝑚𝑘 2 𝑘 3𝑚𝑘 2 5𝑚𝑘 2\nAnswer Q4: A",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.2538,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q23",
+      "number": 23,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider two isosceles prisms 1 and 2 with prism angles 𝐴 1 and 𝐴 2 and refractive indices 𝑛 1 and\n𝑛 2 , respectively, as shown in the figure. The faces 𝑎 1 𝑏 1 and 𝑎 2 𝑏 2 are parallel to each other and\nperpendicular to the mirror 𝑀 . If a ray of light is incident on the face 𝑎 1 𝑐 1 and emerges from the\nface 𝑎 2 𝑐 2 , then the correct statement(s) is/are:",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.5401,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "If both the prisms are at minimum deviation condition, then 𝑛 2 = sin ( 𝐴 1 ) / sin ( 𝐴 2 ) . 𝑛 1 2 2"
+        },
+        {
+          "id": "B",
+          "text": "If prism 2 is at minimum deviation condition, then sin 𝑖 𝐴 ) is always true. 2 1 = 𝑛 2 sin ( 2"
+        },
+        {
+          "id": "C",
+          "text": "If both the prisms 1 and 2 are thin and are at minimum deviation condition with angles of deviation 𝛿 𝑚1 and 𝛿 𝑚2 , respectively, then 𝜃 = 𝛿 𝑚1 + 𝛿 𝑚2 . 2(𝑛 1 −1) 2(𝑛 2 −1)"
+        },
+        {
+          "id": "D",
+          "text": "If prism 1 is at minimum deviation condition, then sin 𝑖 𝐴 1 2 = 𝑛 1 sin ( 2 ) is always true. Answer Q5: ACD"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q24",
+      "number": 24,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In a vacuum chamber, a particle of charge 1 𝜇C and mass 1 mg is projected with a velocity\n(𝑖̂ + 2𝑗̂) ms −1 from the 𝑋𝑍 plane at time 𝑡 = 0 in an electric field of 1𝑖̂ Vm −1 . At 𝑡 = 0.2 s , the\nelectric field is switched off and a magnetic field of 6𝑗̂ T is switched on. The acceleration due to\ngravity is −10𝑗̂ ms −2 . Correct option(s) is/are:",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5404,
+        "yEnd": 0.7646,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The vertical distance of the particle from the 𝑋𝑍 plane at 𝑡 = 0.3 s is 15 cm ."
+        },
+        {
+          "id": "B",
+          "text": "The vertical distance of the particle from the 𝑋𝑍 plane at 𝑡 = 0.4 s is 10 cm ."
+        },
+        {
+          "id": "C",
+          "text": "The radius of the trajectory of the particle for 𝑡 > 0.2 s is 20 cm ."
+        },
+        {
+          "id": "D",
+          "text": "The particle will be in the 𝑋𝑍 plane at 𝑡 = 0.35 s . Answer Q6: AC"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q25",
+      "number": 25,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Two charges 𝑄 1 = 𝑞 and 𝑄 2 = 𝑚𝑞 are placed at the points 𝑃 1 (𝑎, 𝑏) and 𝑃 2 (𝑚𝑎, 𝑚𝑏) , respectively,\nin the 𝑋𝑌 plane, where 𝑎, 𝑏 ≠ 0 and 𝑚 ≠ 0, 1 . If 𝑉 1 is the potential at a point in the 𝑋𝑌 plane due\nto charge 𝑄 1 and 𝑉 2 is the potential at that point due to charge 𝑄 2 . Correct statement(s) for the\npoints at which |𝑉 1 | = |𝑉 2 | is/are:",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.2743,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "For 𝑚 = −1 , locus of these points is 𝑎𝑥 + 𝑏𝑦 = 0 ."
+        },
+        {
+          "id": "B",
+          "text": "For 𝑚 = 2 , the locus of these points is a circle of radius 2 √𝑎 2 + 𝑏 2 centered at ( 2 𝑎, 2 𝑏) 3 3 3"
+        },
+        {
+          "id": "C",
+          "text": "For 𝑚 = −2 , the locus of these points is a circle of radius 2√𝑎 2 + 𝑏 2 centered at (2𝑎, 2𝑏)"
+        },
+        {
+          "id": "D",
+          "text": "For 𝑚 = −3 , locus of these points is 3𝑏𝑥 + 3𝑎𝑦 = 0 . Answer Q7: ABC"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q26",
+      "number": 26,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider an electric dipole comprising two charges +𝑞 and −𝑞 each with mass 𝑚 , separated by a\nfixed distance 𝑑 and initially at rest with its dipole moment pointing along 𝑖 . ̂ A uniform electric\nfield 𝐸 𝑗 ̂ is turned on at time 𝑡 = 0 and it is turned off at 𝑡 = 𝑡 𝑓 , when the dipole moment makes an\nangle 𝜃 𝑓 with 𝑖 ̂ . N eglecting any source s of energy loss , correct option(s) is/are :",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2822,
+        "yEnd": 0.529,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The center of mass of the dipole is deflected towards 𝑗̂ in the presence of the field."
+        },
+        {
+          "id": "B",
+          "text": "If the magnitude of the final angular velocity 𝜔 𝑓 = √ 2𝑞𝐸 , then 𝜃 = 𝜋 . 𝑚𝑑 𝑓 6"
+        },
+        {
+          "id": "C",
+          "text": "If 𝜃 𝑓 = 𝜋/3, then the change in kinetic energy of the dipole is given by 2√3 𝑞𝐸𝑑 ."
+        },
+        {
+          "id": "D",
+          "text": "For 𝜃 𝑓 = 𝜋/4 , the dipole rotates around its center of mass with a constant angular velocity after 𝑡 > 𝑡 𝑓 . Answer Q8: BD or D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q27",
+      "number": 27,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Ten moles of a n ideal monoatomic gas , initially in state 𝒂 at atmospheric pressure and temperature\n𝑇 𝑎 = 27°C , is enclosed in a metal cylinder of volume 𝑉 0 fitted with a frictionless piston. The gas is\nsuddenly compressed to state 𝒃 with volume 𝑉 0 / 3 . Now , keeping the piston stationary, the cylinder\nis submerged in a water bath of temperature 11 ℃ until the gas reaches the temperature of the water\nbath, whic h is denoted as state 𝒄 . Finally, while still in the water bath, the piston is brought slowly\nto its initial position, which is denoted as state 𝒇 . If 𝑅 is universal gas constant, then the correct\noption(s) is/are :\n[Given: 9 1/3 = 2.08 ]",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.538,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The schematic P-V diagram of the processes described above is :"
+        },
+        {
+          "id": "B",
+          "text": "The change in internal energy in going from state 𝒂 to 𝒃 is 4860R ."
+        },
+        {
+          "id": "C",
+          "text": "The net change in the internal energy in the whole process is −240R ."
+        },
+        {
+          "id": "D",
+          "text": "The pressure and temperature of the state 𝒃 are 2.08 times the atmospheric pressure and 624 K, respectively. Answer Q9: ABC"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q28",
+      "number": 28,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Two thin wires, Wire-1 of diameter 0.650 mm and Wire-2 of unknown diameter 𝑑 are given. To\nobtain the value of 𝑑 , the diameters of the two wires are measured with a screw gauge. The screw\ngauge has a pitch of 0.5 mm and there are 100 divisions on the circular scale (CS). The smallest\ndivision on the linear scale (LS) is 0.5 mm . The table shows the readings of LS and CS for the\nmeasurements. The value of 𝑑 (in μm ) is:\nAnswer Q10: [1915]",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3488,
+        "yEnd": 0.5742,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q29",
+      "number": 29,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In a single slit diffraction experiment, a slit of width (0.016 ± 0.002) mm is used to measure the\nwavelength of a monochromatic light source. In the diffraction pattern, the angular distance\nbetween the central maximum and first minimum is measured to be (2° ± 40′) . The value of the\nfractional error in the measurement of wavelength is:\n[ Given: sin(2°) = 0.035]\nAnswer Q11: [0.43 to 0.50]",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5745,
+        "yEnd": 0.7134,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q30",
+      "number": 30,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "As shown in the figure, a ray 𝐴𝐵 of unpolarized light enters from water of refractive index 𝑛 𝑤 =\n4/3 into a medium of refractive index 𝑛 𝑝 = 4/√3 after passing through a glass plate of refractive\nindex 𝑛 𝑔 = 1.5 and a layer of water. At a particular incident angle 𝑖 the reflected ray 𝐶𝐷 is\npolarized in the direction as shown in the figure. The value of 𝑖 (in degrees) is:\nAnswer Q12: [60]",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.3816,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q31",
+      "number": 31,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "As shown in the figure, the resistance of a galvanometer 𝐺 can be found by the half-deflection\nmethod. Here the resistance 𝑅 2 is adjusted such that when the key 𝐾 is closed the deflection in the\ngalvanometer becomes half of the value as compared to when 𝐾 is open. Half-deflection is obtained\nat 𝑅 2 = 4 Ω and thus the galvanometer resistance is found to be 6 Ω. In this half-deflection\ncondition the current (in mA) through the resistor 𝑅 1 is:\nAnswer Q13: [690 to 710]",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3894,
+        "yEnd": 0.7522,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q32",
+      "number": 32,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In a new system of units, the units of mass, length, time and current are 5 kg , 5 m , 5 s and 5 A ,\nrespectively. If μ 0 and 𝜖 0 are the permeability and permittivity of free space, respectively, then in this\nnew system of units, the magnitude of one SI unit of √𝜇 0 /𝜖 0 , is:\nAnswer Q14: [25]",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.76,
+        "yEnd": 0.8771,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q33",
+      "number": 33,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The height (in m ) of the liquid in left chamber at 𝑡 = 500 s is:\nAnswer Q15: [1.25]",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4787,
+        "yEnd": 0.5488,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q34",
+      "number": 34,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The difference in the capacitance (in F) between the metal plates at 𝑡 = 0 and that at 𝑡 = 500 s\nis (8 − 𝑛)𝜖 0 , where 𝜖 0 is the permittivity of free space. The value of 𝑛 is:\nAnswer Q16: [1.90 to 2.10]",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5534,
+        "yEnd": 0.6368,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q35",
+      "number": 35,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "After the collision the disk starts to rotate around point 𝐶 in the 𝑋𝑌 plane. The maximum change in\nthe height (in m ) of its center 𝑂 is:\nAnswer Q17: [0.14 to 0.16]",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3814,
+        "yEnd": 0.4686,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q36",
+      "number": 36,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Amount of energy loss (in J) in the collision is:\nAnswer Q18: [17 to 18]",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4764,
+        "yEnd": 0.5513,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q37",
+      "number": 37,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "At 300 K, the molar conductivities of the aqueous solutions of three salts at two different\nconcentrations are given below:\nThe conductivity of a saturated aqueous solution of AgCl is 1.40×10 −6 S cm −1 at 300 K. If the\nsolubility of AgCl in water at 300 K is X mol L −1 , then log 10 ( X −1 ) is\n(Assume that AgCl dissolved in water ionizes completely and that the molar conductivity of saturated\nAgCl solution is equal to its limiting molar conductivity.)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2763,
+        "yEnd": 0.73,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Answer Q1: C"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q38",
+      "number": 38,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The correct order of ONO bond angle in the given species is",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7303,
+        "yEnd": 0.8904,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "NO 2 + < NO 2 < NO 3 – < NO 2 –"
+        },
+        {
+          "id": "B",
+          "text": "NO 2 – < NO 3 – < NO 2 < NO 2 +"
+        },
+        {
+          "id": "C",
+          "text": "NO 3 – < NO 2 – < NO 2 < NO 2 +"
+        },
+        {
+          "id": "D",
+          "text": "NO 2 – < NO 3 – < NO 2 + < NO 2 Answer Q2: B"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q39",
+      "number": 39,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Natural rubber on complete ozonolysis (O 3 /Zn-H 2 O) gives compound X as the major product. X gives\npositive iodoform and Tollen’s tests. X on heating with aqueous NaOH gives Y as the major product.\nY is\n(A) (B)\n(C) (D)\nAnswer Q3: A",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.3527,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q40",
+      "number": 40,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A known artificial sweetener X is composed of 4-chloro-4-deoxy- α-D-galactose and 1,6-dichloro-\n1,6-dideoxy-β-D-fructose joined by a glycosidic linkage. Structure of D-galactose is given below:\nThe correct structure of X is\n(A)\n(B)\n(C)\n(D)\nAnswer Q4: A",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.7651,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q41",
+      "number": 41,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For a first-order reaction R ⟶ P at a given temperature, k is the rate constant. For this reaction, at\nthe given temperature, the concentrations of R and P at a time t are [ R ] and [ P ], respectively. The\ncorrect graphical representation(s) for this reaction is(are)\n(A) (B)\n(C) (D)\nAnswer Q5: CD",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.513,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q42",
+      "number": 42,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Correct statement(s) about the compounds P , Q and R is(are)",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5133,
+        "yEnd": 0.8748,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P has two lone pairs of electrons on the central atom."
+        },
+        {
+          "id": "B",
+          "text": "Q has a perfect octahedral geometry."
+        },
+        {
+          "id": "C",
+          "text": "Q can act as a fluorinating agent."
+        },
+        {
+          "id": "D",
+          "text": "The molecular structure of R is trigonal pyramidal. Answer Q6: ACD"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q43",
+      "number": 43,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The correct statement(s) regarding the periodic properties of elements is(are)",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.2337,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Second ionization enthalpy of carbon atom is less than that of boron atom."
+        },
+        {
+          "id": "B",
+          "text": "Increasing order of ionic radii: Al 3+ < Mg 2+ < Na +"
+        },
+        {
+          "id": "C",
+          "text": "Under identical conditions, in solid state, the density of potassium metal is more than density of sodium metal."
+        },
+        {
+          "id": "D",
+          "text": "The H–H bond is weaker than F–F bond. Answer Q7: AB"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q44",
+      "number": 44,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In the following reaction sequence, P , Q , S and T are the major products.\nThe correct statement(s) about P , Q , S and T is(are)",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2415,
+        "yEnd": 0.6542,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Q on treatment with ethanol generates an aromatic aldehyde."
+        },
+        {
+          "id": "B",
+          "text": "S gives positive phthalein dye test."
+        },
+        {
+          "id": "C",
+          "text": "P is a dinitro compound."
+        },
+        {
+          "id": "D",
+          "text": "T is a coloured compound. Answer Q8: BD"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q45",
+      "number": 45,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The correct statement(s) regarding sugars is(are)\nGiven: Specific rotations of L -(−)-glucose and L -(+)-fructose are −52.5  and +92.5  , respectively.",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6545,
+        "yEnd": 0.8962,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "On treatment with HNO 3 , gluconic acid is oxidized to saccharic acid, whereas glucose is not oxidized to saccharic acid."
+        },
+        {
+          "id": "B",
+          "text": "Fructose gives a positive Fehling’s test because it isomerises to glucose and another aldohexose in the presence of Fehling’s reagent."
+        },
+        {
+          "id": "C",
+          "text": "Invert sugar is an equimolar mixture of D -glucose and D -fructose formed after hydrolysis of the corresponding disaccharide."
+        },
+        {
+          "id": "D",
+          "text": "Specific rotation of invert sugar is −40  . Answer Q9: BC"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q46",
+      "number": 46,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "X a+ and Y b+ are hydrogen-like species. The wavelength of light absorbed during the transition\nbetween the states with principal quantum numbers 𝑛 = 1 and 𝑛 = 2 of X a+ is 𝜆 . The wavelength of\nlight absorbed during the transition between the states with principal quantum numbers 𝑛 = 2 and\n𝑛 = 4 of Y b+ is 9𝜆 . The lowest possible value of ( a + b ) is ____.\nAnswer Q10: [3]",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3337,
+        "yEnd": 0.482,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q47",
+      "number": 47,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "At a given temperature, 0.45 g of acetic acid in 50 mL of water is shaken with 1.0 g of charcoal and\nthe pH of the resulting solution is 3.0. Assume, the adsorption of acetic acid from the aqueous solution\nby charcoal follows Freundlich isotherm,\n𝑥\n= 𝑘𝐶 1/𝑛\n𝑚\nIf the plot of log 10 ( x/m ) against log 10 C gives a straight line with slope 1, the value of k in\nL mol −1 is ____.\nGiven: The molar mass of acetic acid is 60 g mol −1 .\nThe acid dissociation constant of acetic acid is 1.0×10 −5 at the given temperature.\nx is the mass (in grams) of acetic acid adsorbed.\nm is the mass (in grams) of charcoal.\nC is the equilibrium concentration of acetic acid in the solution after the adsorption is complete.\nk and n are constants for acetic acid–charcoal system at the given temperature.\nAnswer Q11: [1.45 to 1.52]",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4824,
+        "yEnd": 0.8168,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q48",
+      "number": 48,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In a solvent S , a compound B is partially dissociated into C and D as given below:\nB ⇌ 2 C + 2 D\nB , C and D are non-volatile in nature. The molar mass of B is 10 times the molar mass of S . The\nstandard boiling point and the standard enthalpy of vaporization of S are 400 K and\n10 R J mol −1 , respectively ( R is the gas constant in J K −1 mol −1 ). A solution of B in S with an initial\nconcentration of B as 0.25% (mass/mass) has a boiling point of 408 K at 1 bar pressure. In this\nsolution, the mole percent of B that has been dissociated is ____.\nAnswer Q12: [31.60 to 33.33]",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.285,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q49",
+      "number": 49,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider that the coordinating atoms of the ligands in cis -[Co(NH 3 ) 4 Cl 2 ]Cl and mer -[Co(NH 3 ) 3 Cl 3 ]\noctahedral complexes are at the vertices of an octahedron. The sum of total number of the triangular\nfaces in both the complexes having one N atom and two Cl atoms at their corners is____.\nAnswer Q13: [6]",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2853,
+        "yEnd": 0.3941,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q50",
+      "number": 50,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In the following reaction sequence, major products X and Y are acyclic monomers.\n500 mol of X completely reacts with 500 mol of Y to give 1 mol of a single biodegradable acyclic\ncopolymer Z as the only product. The amount of Z formed in grams is ____.\nGiven:\nAtomic mass (in amu): H : 1, C : 12, N : 14, O : 16, Br : 80\nAnswer Q14: [85018 to 85138.02]",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3944,
+        "yEnd": 0.6909,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q51",
+      "number": 51,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "At 300 K, the ratio of the molar volume of pure B in vapour phase to its molar volume in liquid\nphase is ____.\nAnswer Q15: [1991 to 2053]",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5724,
+        "yEnd": 0.6595,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q52",
+      "number": 52,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The mole fraction of B in vapour phase which is in equilibrium with this solution is ____.\nAnswer Q16: [0.16]",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6673,
+        "yEnd": 0.7338,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q53",
+      "number": 53,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The volume of 1 M aqueous H 2 SO 4 required to completely neutralize the ammonia evolved\nfrom 5.72 g of L in Kjeldahl’s method of nitrogen estimation is ____ mL.\nAnswer Q17: [10]",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.444,
+        "yEnd": 0.5313,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2026-p2-q54",
+      "number": 54,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In sulphur estimation by Carius method, the amount of BaSO 4 formed from 3.79 g of M is\n____ g.\nAnswer Q18: [2.33]\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5391,
+        "yEnd": 0.7133,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    }
+  ],
+  "officialSource": {
+    "authority": "IITs / JAB (JEE Advanced Archive)",
+    "sourceTier": "official",
+    "canonicalKey": "JEE_ADV::2026::P2",
+    "contentHash": "1cbf4be256594129810ba247681a4b7a96df7344c428a8194c77684d98094e38",
+    "questionPaperUrl": "https://jeeadv.ac.in/past_qps/2026_2_English.pdf",
+    "portalUrl": "https://jeeadv.ac.in/archive.html",
+    "syncedAt": "2026-12-29T17:39:50.002Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "shift": "Paper 2",
+    "language": "English",
+    "totalMarks": 216
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://examhall-cbt.local/schemas/paper-schema.json",
+  "title": "ExamHall CBT Paper Schema",
+  "description": "JSON schema for importing or contributing open, original, or official public government previous-year exam papers into ExamHall CBT.",
+  "type": "object",
+  "required": ["id", "title", "examType", "defaultSkin", "durationMinutes", "sections", "questions"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "subtitle": { "type": "string" },
+    "examType": {
+      "type": "string",
+      "enum": ["JEE_MAIN", "JEE_ADV", "NEET_UG", "SSC_CGL", "GATE", "UPSC", "STATE_CET", "STATE_PSC", "CUSTOM"]
+    },
+    "defaultSkin": {
+      "type": "string",
+      "enum": ["nta", "tcs-ion", "gate"]
+    },
+    "durationMinutes": { "type": "number", "minimum": 1 },
+    "source": {
+      "type": "string",
+      "enum": ["builtin", "pdf", "imported"]
+    },
+    "createdAt": { "type": "number" },
+    "instructions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "year": { "type": "string" },
+        "shift": { "type": "string" },
+        "region": { "type": "string" },
+        "language": { "type": "string" },
+        "totalMarks": { "type": "number" }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "defaultMarks": { "type": "number", "minimum": 0 },
+          "defaultNegative": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "number", "sectionId", "type", "marks", "negativeMarks"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "number": { "type": "integer", "minimum": 1 },
+          "sectionId": { "type": "string", "minLength": 1 },
+          "type": { "type": "string", "enum": ["MCQ", "MSQ", "NAT"] },
+          "text": { "type": "string" },
+          "codeBlock": { "type": "string" },
+          "imageDataUrl": { "type": "string" },
+          "topic": { "type": "string" },
+          "marks": { "type": "number", "minimum": 0 },
+          "negativeMarks": { "type": "number", "minimum": 0 },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "text"],
+              "properties": {
+                "id": { "type": "string", "enum": ["A", "B", "C", "D"] },
+                "text": { "type": "string" }
+              }
+            }
+          },
+          "correctAnswer": {
+            "oneOf": [
+              { "type": "string" },
+              { "type": "array", "items": { "type": "string" } },
+              { "type": "number" },
+              {
+                "type": "object",
+                "required": ["min", "max"],
+                "properties": {
+                  "min": { "type": "number" },
+                  "max": { "type": "number" }
+                }
+              }
+            ]
+          },
+          "explanation": { "type": "string" }
+        }
+      }
+    }
+  }
+}

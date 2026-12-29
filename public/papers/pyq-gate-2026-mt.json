@@ -1,0 +1,1899 @@
+{
+  "id": "pyq-gate-2026-mt",
+  "title": "GATE 2026 — MT",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565665012,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-mt-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘The team ______ more than 300 runs in 20 overs ___________ rains.\nHowever, some players needed to improve their batting skills.’\nChoose the option with the correct sequence of words to fill the blanks.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4767,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "score; despite"
+        },
+        {
+          "id": "B",
+          "text": "scoring; instead of"
+        },
+        {
+          "id": "C",
+          "text": "scored; despite"
+        },
+        {
+          "id": "D",
+          "text": "scoring; in spite of"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If a positive real 𝑥 satisfies the following equation\nlog 2 𝑥 + log √2 𝑥 = 48 ,\nthen the value of 𝑥 is _________________",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4394,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 16"
+        },
+        {
+          "id": "B",
+          "text": "4 16"
+        },
+        {
+          "id": "C",
+          "text": "2 14"
+        },
+        {
+          "id": "D",
+          "text": "4 14"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The next figure (indicated by ‘?’) in the sequence is\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.7506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘All the mangoes in the basket are good.’\nIf the above statement is false , then which one of the following statements is\nnecessarily true?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4223,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All the mangoes in the basket are not good."
+        },
+        {
+          "id": "B",
+          "text": "No mango in the basket is good."
+        },
+        {
+          "id": "C",
+          "text": "In the basket, some of the mangoes are good and some are not good."
+        },
+        {
+          "id": "D",
+          "text": "There exists at least one mango in the basket that is not good."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following statements about four numbers:\n(S1) The average of the four numbers is 25\n(S2) Each number is at most 40\n(S3) Each number is at least 20\nChoose the option that is necessarily correct.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4978,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(S1) and (S2) together imply (S3)"
+        },
+        {
+          "id": "B",
+          "text": "(S2) and (S3) together imply (S1)"
+        },
+        {
+          "id": "C",
+          "text": "(S1) and (S3) together imply (S2)"
+        },
+        {
+          "id": "D",
+          "text": "(S1) implies (S3)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘People are crowding around ___ pit into which ___ elephant has fallen. I have\nnever seen an elephant looking more bewildered ___ miserable. Here it is in a\nmost undignified position, thrust into a pit and made to look up ___ a vast,\ncuriosity-stricken crowd.’\nChoose the option with the correct sequence of words to fill the blanks.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4823,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an; a; at; and"
+        },
+        {
+          "id": "B",
+          "text": "a; an; and; at"
+        },
+        {
+          "id": "C",
+          "text": "and; a; an; at"
+        },
+        {
+          "id": "D",
+          "text": "at; a; an; and"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The table lists the unit selling price of five products P, Q, R, S, and T. On a\nparticular day, 250 items were sold with the average selling price of Rs. 60.\nThe following observations were made:\n(i) The quantity of S sold was twice that of T.\n(ii) The quantity of R sold was thrice that of T.\n(iii) The quantity of Q sold was four times that of T.\nProduct P Q R S T\nUnit selling price (Rs.) 100 50 40 60 60\nWhat is the quantity of product P sold on that day?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.628,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a string P of length 𝑙 that is laid out as a straight-line segment. Another\nstring K is laid out as a semicircular arc with string P as its diameter, as\nrepresented in Figure (i). When both the strings are shortened by a length 𝑥 they\ncan be re-arranged such that the shortened string K forms a full circle with the\nshortened string P as its diameter, as represented in Figure (ii). The value of 𝑥/𝑙\nis __________",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7081,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜋"
+        },
+        {
+          "id": "B",
+          "text": "𝜋−1 2𝜋"
+        },
+        {
+          "id": "C",
+          "text": "𝜋 2(𝜋−1)"
+        },
+        {
+          "id": "D",
+          "text": "𝜋 𝜋−1"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The Roman senator Meritorius, his brother, his son, and his daughter have\nvarying oratory skill levels. They are seated in rows and columns as shown\nin the figure with exactly one person sitting in each box. It is known that\n(i) Meritorius’ daughter and his brother are seated in the same column.\n(ii) His son is seated diagonally across the sibling of the worst orator.\n(iii) The best and worst orators are seated in the same row.\nWho is the best orator?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7196,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Meritorius"
+        },
+        {
+          "id": "B",
+          "text": "Meritorius’ brother"
+        },
+        {
+          "id": "C",
+          "text": "Meritorius’ son"
+        },
+        {
+          "id": "D",
+          "text": "Meritorius’ daughter"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the patterns labelled P, Q, R, and S is used to generate the following\nfigure?\nP Q\nR S",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8206,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given a function f t ( )  e  at , where a is a constant. The Laplace transform of the\nfunction is ℒ [ f t ( )]  F s ( ) . Which one of the following options is correct?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1652,
+        "yEnd": 0.5199,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "F s ( )  1 ( s  a )"
+        },
+        {
+          "id": "B",
+          "text": "F s ( )  s ( s 2  a 2 )"
+        },
+        {
+          "id": "C",
+          "text": "F s ( )  a ( s 2  a 2 )"
+        },
+        {
+          "id": "D",
+          "text": "F s ( )  1 ( s  a )"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "3 Choose one correct option.\nGiven w  f ax (  by ) where a and b are constants.\nThe value of   b  w  a  w \n  x  y   is:",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.104,
+        "yEnd": 0.4803,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " a"
+        },
+        {
+          "id": "B",
+          "text": "b"
+        },
+        {
+          "id": "C",
+          "text": "b  a"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Heat-Affected Zone (HAZ)?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.167,
+        "yEnd": 0.426,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Submerged Arc Welding (SAW)"
+        },
+        {
+          "id": "B",
+          "text": "Tungsten Inert Gas Welding (TIG)"
+        },
+        {
+          "id": "C",
+          "text": "Electron Beam Welding (EBW)"
+        },
+        {
+          "id": "D",
+          "text": "Oxy-Acetylene Welding (OAW)"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct?\nIn a face-centered cubic metal, Shockley partial is:",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.4437,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Perfect and mobile dislocation"
+        },
+        {
+          "id": "B",
+          "text": "Perfect and immobile dislocation"
+        },
+        {
+          "id": "C",
+          "text": "Imperfect and immobile dislocation"
+        },
+        {
+          "id": "D",
+          "text": "Imperfect and mobile dislocation"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "face-centered cubic metals?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.605,
+        "yStart": 0.1397,
+        "yEnd": 0.4029,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a/2 [0  1 1]  a/6 [1  2 1] + a/6 [  1  1 2]"
+        },
+        {
+          "id": "B",
+          "text": "a/2 [0  1 1]  a/6 [1 1 2] + a/6 [2 1  1]"
+        },
+        {
+          "id": "C",
+          "text": "a/2 [0  1 1]  a/6 [1  1 2] + a/6 [  1  2  1]"
+        },
+        {
+          "id": "D",
+          "text": "a/2 [0  1 1]  a/6 [1  2 1] + a/6 [2  1  1]"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct?\nFor Al - 4 % Ag alloy (composition in atom %) , the correct sequence of operations involved in\nprecipitation hardening is:",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.4371,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Quenching  Aging  Solution treatment"
+        },
+        {
+          "id": "B",
+          "text": "Solution treatment  Aging  Quenching"
+        },
+        {
+          "id": "C",
+          "text": "Aging  Solution treatment  Quenching"
+        },
+        {
+          "id": "D",
+          "text": "Solution treatment  Quenching  Aging"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is NOT a state function?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.3988,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Enthalpy"
+        },
+        {
+          "id": "B",
+          "text": "Entropy"
+        },
+        {
+          "id": "C",
+          "text": "Work"
+        },
+        {
+          "id": "D",
+          "text": "Internal Energy"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a regular solution, which one of the following statements is correct?\n(  Hmix is the enthalpy of mixing and  Smix is the entropy of mixing)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.4075,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both  Hmix and  Smix are finite"
+        },
+        {
+          "id": "B",
+          "text": " Hmix is zero and  Smix is finite"
+        },
+        {
+          "id": "C",
+          "text": " Hmix is finite and  Smix is zero"
+        },
+        {
+          "id": "D",
+          "text": "Both  Hmix and  Smix are zero"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct?\nIn a binary alloy system, during spinodal decomposition, uphill diffusion occurs:",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.4437,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "From higher to lower concentration and from higher to lower chemical potential"
+        },
+        {
+          "id": "B",
+          "text": "From higher to lower concentration and from lower to higher chemical potential"
+        },
+        {
+          "id": "C",
+          "text": "From lower to higher concentration and from lower to higher chemical potential"
+        },
+        {
+          "id": "D",
+          "text": "From lower to higher concentration and from higher to lower chemical potential"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct?\nIn Al - 4 wt.% Cu alloy during isothermal aging, the correct precipitation\nsequence is:",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.4371,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "      GP zone"
+        },
+        {
+          "id": "B",
+          "text": "GP zone     "
+        },
+        {
+          "id": "C",
+          "text": "      GP zone"
+        },
+        {
+          "id": "D",
+          "text": "GP zone      "
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct?\nAfter cold-working of a metallic specimen, during the recovery stage, its electrical\nconductivity:",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.4601,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Always increases"
+        },
+        {
+          "id": "B",
+          "text": "Always decreases"
+        },
+        {
+          "id": "C",
+          "text": "Can increase or decrease"
+        },
+        {
+          "id": "D",
+          "text": "Remains unaffected"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct?\nRed mud is generated in the production of:",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.4165,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Aluminium"
+        },
+        {
+          "id": "B",
+          "text": "Iron"
+        },
+        {
+          "id": "C",
+          "text": "Titanium"
+        },
+        {
+          "id": "D",
+          "text": "Copper"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Residual stress present in a material can be determined by which one of the\nfollowing techniques:",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.4151,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "X-ray Diffraction (XRD)"
+        },
+        {
+          "id": "B",
+          "text": "Tensile Testing"
+        },
+        {
+          "id": "C",
+          "text": "Thermo-Gravimetric Analysis (TGA)"
+        },
+        {
+          "id": "D",
+          "text": "Optical Microscopy"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct?\nIn a convective heat transfer for laminar flow over a flat plate, Nusselt number is a\nfunction of Reynolds number and Prandtl number. Similarly, in a convective mass\ntransfer for laminar flow over a flat plate, Sherwood number is a function of:",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.167,
+        "yEnd": 0.5037,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Schmidt number and Reynolds number"
+        },
+        {
+          "id": "B",
+          "text": "Weber number and Reynolds number"
+        },
+        {
+          "id": "C",
+          "text": "Schmidt number and Weber number"
+        },
+        {
+          "id": "D",
+          "text": "Weber number and Prandtl number"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct?\nFor a solid immersed in a fluid, the convective heat transfer coefficient across the solid-fluid\ninterface is NOT dependent on:",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.4329,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Solid-fluid interfacial area"
+        },
+        {
+          "id": "B",
+          "text": "Thermal conductivity of solid"
+        },
+        {
+          "id": "C",
+          "text": "Roughness of solid surface"
+        },
+        {
+          "id": "D",
+          "text": "Viscosity of fluid"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Ergun equation is NOT applied in which one of the following unit operations to\nanalyze gas flow behavior:",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.388,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Blast Furnace"
+        },
+        {
+          "id": "B",
+          "text": "Sintering"
+        },
+        {
+          "id": "C",
+          "text": "Roasting"
+        },
+        {
+          "id": "D",
+          "text": "LD Converter"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the correct option(s).\nHere ‘A’ is the Helmholtz free energy and ‘G’ is the Gibbs free energy.",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.482,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "‘A’ provides a criterion for equilibrium in a system with constant temperature and constant pressure"
+        },
+        {
+          "id": "B",
+          "text": "‘G’ provides a criterion for equilibrium in a system with constant temperature and constant pressure"
+        },
+        {
+          "id": "C",
+          "text": "‘A’ provides a criterion for equilibrium in a system with constant temperature and constant volume"
+        },
+        {
+          "id": "D",
+          "text": "‘G’ provides a criterion for equilibrium in a system with constant temperature and constant volume"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which of the following elements, when present in iron, enhance(s) its corrosion\nresistance?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.4151,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "H"
+        },
+        {
+          "id": "B",
+          "text": "Cr"
+        },
+        {
+          "id": "C",
+          "text": "S"
+        },
+        {
+          "id": "D",
+          "text": "C"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Value of scalar triple product a . ( b  c ) is (answer in integer) _____________.\n\na  2  i  3  j  4 k \n\nb    i 2  j  3 k \n\nc  3  i  4  j  k \nHere,  i ,  j and k  are mutually orthogonal unit vectors.",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.3461,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-mt-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A box contains 20 thermometers, 3 of which are defective. One person randomly\ndraws 2 thermometers from the box, one-by-one, without replacement. The\nprobability in percent (rounded-off to two decimal places) that none of these TWO\nthermometers is defective, is ________________ %.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.2232,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For an equilibrium phase diagram of a binary A-B alloy at a constant pressure as\nshown in the figure, the degree of freedom at ‘ X ’ is (answer in integer)\n_______________.",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.2068,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "apart. The upper plate is stationary and the lower plate moves with a velocity of\n4 m/s. A force per unit area of 5 N/m 2 is applied parallel to the lower plate to maintain\nits motion . The viscosity of the liquid (rounded off to two decimal places)\nis _______  10 –3 N.s/m 2",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.2406,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 36,
+        "max": 36
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The equation below represents a steady-state laminar flow of a fluid through a\nhorizontal tube:\n1 𝑑 𝑑𝑣௭ 𝑑𝑃\n ൬𝑟 ൰ െ ൌ 0\n𝑟 𝑑𝑟 𝑑𝑟 𝑑𝑧\n𝑃 is fluid pressure\n is dynamic viscosity\n( 𝑟 , 𝑧 ): coordinates of cylindrical polar system, and\n𝑣௭ is axial velocity in z -direction\nWhich one of the following statements related to the above case is NOT correct?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.7419,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 71,
+        "max": 72
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Choose the correct option(s).\nPermeability of a porous bed made of spherical particles is /are :",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.4165,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a distribution with the following probability density function\nf x ( )   0.5, 0  x  2 .\n0.0, Otherwise\nGiven that the mean of the above probability distribution is 1, the variance\n(rounded off to two decimal places) is _______________.",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.2502,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 2.4,
+        "max": 2.6
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": " 0.3 e  x 2\nTaking number of intervals n = 3, the value of the integral dx using\n0\nTrapezoidal method, is ________________ (rounded off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1123,
+        "yEnd": 0.1852,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "2\nd y dy\nSolution of the differential equation 10 2\nx 2  20 x  22.4 y  0 is\ndx dx\ny  c x 1 m 1  c x 2 m 2 where m 1  m 2 .\nThe value of m 1  m 2 (answer in integer) is _____________",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.2687,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Iron powder is compacted at room temperature to 75% of its theoretical density.\nThe as-pressed iron compact is sintered in inert-gas atmosphere at 1200 °C to 90%\nof its theoretical density. Assuming isotropic shrinkage, the linear shrinkage (in\npercent) undergone by the iron compact during sintering (rounded off to one\ndecimal place) is ________________ %",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.2124,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An alloy having composition W-20 wt.% Ni is prepared by mixing elemental\npowders. The resulting powder mixture is liquid phase sintered at 1550 °C for 1\nhour. The liquid phase sintered microstructure consists of interconnected,\nspherical tungsten grains dispersed in nickel. The tungsten grain size is 70 μm and\nthe W-W interparticle neck diameter is 35 μm. If W-Ni interfacial energy is 0.30\nJ/m 2 , the W-W interfacial energy (in J/m 2 ), rounded off to two decimal places is\n___________________\n(Given: melting point of W: 3410 °C and melting point of Ni: 1455 °C )",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.276,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A metal having body-centered cubic structure is analyzed through X-ray\ndiffraction using monochromatic X-ray of wavelength 0.154 nm. The diffraction\nangle (2  ) corresponding to {2 0 0} plane is 60° (for first order reflection).\nThe atomic radius of this element (rounded off to three decimal places) is\n_______________nm.",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0983,
+        "yEnd": 0.2157,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A cylindrical single crystal of copper having 10 mm diameter is deformed under a\nuniaxial tensile load of 2200 N. The angle between the normal to the slip plane\nand the tensile loading axis is  , whereas, the angle between slip direction and the\ntensile axis is  . The slip direction is in the plane defined by the stress axis and the\nnormal to the slip plane.\nIf  =  , the critical resolved shear stress (CRSS), rounded off to one decimal\nplace, is ________ MPa.",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.2628,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For plane strain fracture toughness (KIc) testing of Maraging steel, the minimum\nthickness to achieve valid KIc is (answer in integer) ______________ mm.\n(Given: KIc = 90 MPa  m and yield stress = 900 MPa)",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.1806,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-mt-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The lattice parameter of Ni (face-centered cubic) is 0.35 nm and its shear modulus\nis 76 GPa. The strain energy per unit length of a screw dislocation in Ni crystal\n(rounded off to two decimal places) is _________  10 -9 J/m.",
+      "pdfMeta": {
+        "pageNumber": 52,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.2069,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "20 g of gold (Au) and 20 g of silver (Ag) are mixed to form a single-phase solid\nsolution (assume ideal mixing). The atomic weight of Au is 197 g/mol and the\natomic weight of Ag is 108 g/mol. The value of universal gas constant R is\n8.314 J/mol-K. The total entropy of mixing (rounded off to two decimal places) is\n___________ J/K.",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.2124,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 0.32,
+        "max": 0.34
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "2 moles of an ideal gas is reversibly expanded from 10 liter to 20 liter at\nisothermal condition. The value of universal gas constant R is 8.314 J/mol-K. If\nthe temperature of the gas is 27 °C, the magnitude of work done in the process\n(rounded off to two decimal places) is ______________ Joules.",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.196,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 0.27,
+        "max": 0.31
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Specific heat capacity at constant pressure ( 𝐶௣ ) of a solid metal is given by the\nfollowing expression:\n𝐶௣ ሺ𝑖𝑛 J/mol-Kሻ ൌ 20 ൅ ሺ5 ൈ 10ି ଷ ሻ  𝑇 (for T = 298 K to 1000 K)\nAt constant pressure, if the temperature ( T in K) of 2 moles of metal is increased\nfrom 300 K to 600 K, the change in enthalpy of the metal (answer in integer) is\n___________ Joules.",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.2615,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "With reference to the Ellingham diagram, the standard Gibbs free energy change\nfor the oxidation of solid metal M (s) and liquid metal M (l) is given below:\nReaction I:\nM (s) + O2 (g)  MO2 (s)\n G o = (– 338900 – 15.2T lnT + 247T) Joules;\nfrom T = 300 K to melting point.\nReaction II:\nM (l) + O2 (g)  MO2 (s)\n G o = (– 390800 – 15.2T lnT + 285.3T) Joules;\nfrom melting point to T = 1800 K\nThe melting point of the metal M (rounded off to one decimal place)\nis _______________ Kelvin.",
+      "pdfMeta": {
+        "pageNumber": 56,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.5149,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 5.8,
+        "max": 6.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "form a spherical solid nucleus (consider homogeneous nucleation). The Gibbs free\nenergy of solidification (  Gv ) is (– 0.5  10 8 ) J/m 3 . The solid-liquid interfacial\nenergy (  ) is isotropic and its value is 0.1 J/m 2 .\nThe critical nucleus size for a stable nucleus is __________ nm\n(answer in integer).",
+      "pdfMeta": {
+        "pageNumber": 57,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.2603,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.54
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 50 mm flat aluminium plate is reduced in thickness to 25 mm in a single pass\ncold-rolling operation with the rolling diameter of 1250 mm. For this case, the\nminimum required coefficient of friction between the plate and the roll (rounded\noff to two decimal places) is ___________.",
+      "pdfMeta": {
+        "pageNumber": 58,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.2232,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 0.132,
+        "max": 0.134
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "section of cylindrical surface area) and A2 (inner section of bottom surface area) are\nmaintained at 1873 K. The sides and bottom are assumed to be black bodies, well\ninsulated and heated electrically. The top area (A3) is open to atmosphere\nmaintained at 300 K, resulting in loss of heat ‘q’.\nGiven:\nView factors F13 = 0.1175 and F23 = 0.06, where Fij is the fraction of radiation leaving\nsurface ‘i’ that is intercepted by surface ‘j’.\nStefan-Boltzmann constant = 5.67  10 -8 W/m 2 - K 4 .\nThe power needed to maintain the furnace at 1873 K, is (approximate to the nearest\ninteger) __________________W.\n`",
+      "pdfMeta": {
+        "pageNumber": 59,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.4216,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 12.8,
+        "max": 14.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "During carburizing of a steel, the surface concentration is kept constant at 1.4 wt.%\ncarbon. Diffusivity of carbon for the steel at 950 °C is 6.25\nthe time required to carburize the steel with an initial composition of 0.2 wt.%\ncarbon to 0.8859 wt.% carbon at a depth of 0.2 mm is ______________ seconds\n(approximate to the nearest integer).\nUse the nearest value of the error function from the table given below for your\ncalculation.\nz\n0.3\n0.4\n0.5",
+      "pdfMeta": {
+        "pageNumber": 60,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.1125,
+        "yEnd": 0.3928,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 25,
+        "max": 25
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "composition 20 vol.% O2 and 80 vol.% N2, the estimated adiabatic flame\ntemperature (rounded off to one decimal place) is ________________ Kelvin.\nCH4 (g) + 2 O2 (g)  CO2 (g) + 2 H2O (g)\nGiven:  H = – 850 kJ/mol at 298 K\nAssume specific heat at constant pressure (Cp) for each reactant and product\nis 50 J/mol-K and is independent of temperature.",
+      "pdfMeta": {
+        "pageNumber": 61,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.309,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 2.3,
+        "max": 2.38
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A copper ore contains 30 wt.% chalcopyrite (CuFeS2) and remaining gangue\nmaterial. Assuming no copper in gangue material, the amount of copper in the ore\n(rounded off to one decimal place) is ______________ wt.%.\nGiven: Atomic weights of Fe, Cu and S are 56, 63.5, and 32 g/mol, respectively.",
+      "pdfMeta": {
+        "pageNumber": 62,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1397,
+        "yEnd": 0.2375,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 1.5,
+        "max": 1.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A blast furnace produces hot metal with the following composition:\n4 wt.% C, 1.5 wt.% Si, and rest Fe.\nOnly input of iron is through iron ore containing 85 wt.% Fe2O3 and 15 wt.%\ngangue consisting of SiO2 and Al2O3.\n2% of all iron (by weight) is lost in slag.\nThe amount of ore used to produce 1000 kg of hot metal (rounded off to one\ndecimal place) is _________________ kg.\nGiven: Atomic weights of Fe and O are 56 g/mol and 16 g/mol, respectively.",
+      "pdfMeta": {
+        "pageNumber": 63,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1125,
+        "yEnd": 0.333,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 3440,
+        "max": 3492
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-mt-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Given a scalar field  ( , x y z , )  x 2  yz\nMagnitude of a vector in the direction of the most rapid increase of  at a point P\n(3,4,1), rounded-off to two decimal places, is _______________",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1112,
+        "yEnd": 0.2226,
+        "pageWidth": 572.5917,
+        "pageHeight": 791.138641
+      },
+      "correctAnswer": {
+        "min": 13340,
+        "max": 13360
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::MT",
+    "contentHash": "ee52d47b82be7737b83d59b349d36140577b913b20e45309692d33b804a2877b",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/MT.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/MT_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:25.012Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 80
+  }
+}

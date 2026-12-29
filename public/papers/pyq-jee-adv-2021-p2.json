@@ -1,0 +1,2156 @@
+{
+  "id": "pyq-jee-adv-2021-p2",
+  "title": "JEE Advanced 2021 — P2",
+  "subtitle": "Official IITs / JAB (JEE Advanced Archive) Paper",
+  "examType": "JEE_ADV",
+  "defaultSkin": "nta",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565992537,
+  "sections": [
+    {
+      "id": "phy",
+      "name": "Physics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-jee-adv-2021-p2-q1",
+      "number": 1,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "One end of a horizontal uniform beam of weight 𝑊 and length 𝐿 is hinged on a\nvertical wall at point O and its other end is supported by a light inextensible rope.\nThe other end of the rope is fixed at point Q , at a height 𝐿 above the hinge at point\nO. A block of weight 𝛼𝑊 is attached at the point P of the beam, as shown in the\nfigure (not to scale). The rope can sustain a maximum tension of (2 √2)𝑊 . Which\nof the following statement(s) is(are) correct?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0547,
+        "yEnd": 0.5393,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The vertical component of reaction force at O does not depend on 𝛼"
+        },
+        {
+          "id": "B",
+          "text": "The horizontal component of reaction force at O is equal to 𝑊 for 𝛼 = 0.5"
+        },
+        {
+          "id": "C",
+          "text": "The tension in the rope is 2 𝑊 for 𝛼 = 0.5"
+        },
+        {
+          "id": "D",
+          "text": "The rope breaks if 𝛼 > 1.5"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q2",
+      "number": 2,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A source, approaching with speed 𝑢 towards the open end of a stationary pipe of\nlength 𝐿 , is emitting a sound of frequency 𝑓 𝑠 . The farther end of the pipe is closed.\nT he speed of sound in air is 𝑣 and 𝑓 0 is the fundamental frequency of the pipe. For\nwhich of the following combination(s) of 𝑢 and 𝑓 𝑠 , will the sound reaching the pipe\nlea d to a resonance?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5617,
+        "yEnd": 0.7985,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑢 = 0.8𝑣 and 𝑓 𝑠 = 𝑓 0"
+        },
+        {
+          "id": "B",
+          "text": "𝑢 = 0.8𝑣 and 𝑓 𝑠 = 2𝑓 0"
+        },
+        {
+          "id": "C",
+          "text": "𝑢 = 0.8𝑣 and 𝑓 𝑠 = 0.5𝑓 0"
+        },
+        {
+          "id": "D",
+          "text": "𝑢 = 0.5𝑣 and 𝑓 𝑠 = 1.5𝑓 0"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q3",
+      "number": 3,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For a prism of prism angle 𝜃 = 60° , the refractive indices of the left half and the\nright half are, respectively, 𝑛 1 and 𝑛 2 ( 𝑛 2 ≥ 𝑛 1 ) as shown in the figure. The angle\nof incidence 𝑖 is chosen such that the incident light ray s will have minimum\ndeviation if 𝑛 1 = 𝑛 2 = 𝑛 = 1 . 5 . For the case of unequal refractive indices , 𝑛 1 = 𝑛\nand 𝑛 2 = 𝑛 + ∆ 𝑛 (where ∆ 𝑛 ≪ 𝑛 ), the angle of emergence 𝑒 = 𝑖 + ∆ 𝑒 . W hich of\nthe following statement(s) is(are) correct?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0547,
+        "yEnd": 0.4774,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The value of ∆𝑒 (in radians) is greater than that of ∆𝑛"
+        },
+        {
+          "id": "B",
+          "text": "∆𝑒 is proportional to Δ𝑛"
+        },
+        {
+          "id": "C",
+          "text": "Δ𝑒 lies between 2.0 and 3.0 milliradians, if ∆𝑛 = 2.8 × 10 −3"
+        },
+        {
+          "id": "D",
+          "text": "Δ𝑒 lies between 1.0 and 1.6 milliradians, if ∆𝑛 = 2.8 × 10 −3"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q4",
+      "number": 4,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A physical quantity 𝑆⃗ is defined as 𝑆⃗ = (𝐸⃗⃗ × 𝐵⃗⃗)/𝜇 0 , where 𝐸⃗⃗ is electric field, 𝐵⃗⃗ is\nmagnetic field and 𝜇 0 is the permeability of free space. The dimensions of 𝑆⃗ are the\nsame as the dimensions of which of the following quantity(ies) ?\n(A) 𝐸𝑛𝑒𝑟𝑔𝑦 (B) 𝐹𝑜𝑟𝑐𝑒\n𝐶ℎ𝑎𝑟𝑔𝑒 × 𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐿𝑒𝑛𝑔𝑡ℎ × 𝑇𝑖𝑚𝑒\n(C) 𝐸𝑛𝑒𝑟𝑔𝑦 (D) 𝑃𝑜𝑤𝑒𝑟\n𝑉𝑜𝑙𝑢𝑚𝑒 𝐴𝑟𝑒𝑎",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5079,
+        "yEnd": 0.7218,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q5",
+      "number": 5,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A heavy nucleus 𝑁 , at rest, undergoes fission 𝑁 → 𝑃 + 𝑄 , where 𝑃 and 𝑄 are two\nlighter nuclei. Let 𝛿 = 𝑀 𝑁 − 𝑀 𝑃 − 𝑀 𝑄 , where 𝑀 𝑃 , 𝑀 𝑄 and 𝑀 𝑁 are the masses of 𝑃 ,\n𝑄 and 𝑁 , respectively. 𝐸 𝑃 and 𝐸 𝑄 are the kinetic energies of 𝑃 and 𝑄, respectively.\nThe speeds of 𝑃 and 𝑄 are 𝑣 𝑃 and 𝑣 𝑄 , respectively. If 𝑐 is the speed of light, which\nof the following statement(s) is(are) correct?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.743,
+        "yEnd": 0.8559,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q6",
+      "number": 6,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Two concentric circular loops, one of radius 𝑅 and the other of radius 2𝑅 , lie in the\nxy -plane with the origin as their common center , as shown in the figure . The smaller\nloop carries current 𝐼 1 in the anti - clockwise direction and the larger loop carries\ncurrent 𝐼 2 in the clockwise direction, with 𝐼 2 > 2 𝐼 1 . 𝐵 ⃗⃗ ( 𝑥 , 𝑦 ) denotes the magnetic\nfield at a point ( 𝑥 , 𝑦 ) in the xy - plane. Which of the following statement(s) is(are)\ncorrect?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2906,
+        "yEnd": 0.7582,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐵⃗⃗(𝑥, 𝑦) is perpendicular to the xy -plane at any point in the plane"
+        },
+        {
+          "id": "B",
+          "text": "|𝐵⃗⃗(𝑥, 𝑦)| depends on x and y only through the radial distance 𝑟 = √𝑥 2 + 𝑦 2"
+        },
+        {
+          "id": "C",
+          "text": "|𝐵⃗⃗ (𝑥, 𝑦)| is non-zero at all points for 𝑟 < 𝑅"
+        },
+        {
+          "id": "D",
+          "text": "𝐵⃗⃗ (𝑥, 𝑦) points normally outward from the xy -plane for all the points between the two loops"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q7",
+      "number": 7,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝑋 is ___ .",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0998,
+        "yEnd": 0.137,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q8",
+      "number": 8,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝑌 is ___.\nQuestion Stem for Question Nos. 9 and 10\nQuestion Stem\nA pendulum consists of a bob of mass 𝑚 = 0.1 kg and a massless inextensible string\nof length 𝐿 = 1.0 m. It is suspended from a fixed point at height 𝐻 = 0.9 m above\na frictionless horizontal floor. Initially, the bob of the pendulum is lying on the floor\nat rest vertically below the point of suspension. A horizontal impulse\n𝑃 = 0 . 2 kg - m/s is imparted to the bob at some instant. After the bob slides for some\ndistance, the string becomes taut and the bob lifts off the floor. The magnitude of\nthe angular momentum of the pendulum about the point of suspension just before\nthe bob lifts o ff is 𝐽 kg - m 2 /s. The kinetic energy of the pendulum just after the lift -\noff is 𝐾 Joules.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1423,
+        "yEnd": 0.4297,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q9",
+      "number": 9,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝐽 is ___ .",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.431,
+        "yEnd": 0.466,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q10",
+      "number": 10,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝐾 is ___.\nQuestion Stem for Question Nos. 11 and 12\nQuestion Stem\nIn a circuit, a metal filament lamp is connected in series with a capacitor of\ncapacitance C 𝜇𝐹 across a 200 V, 50 Hz supply. The power consumed by the lamp\nis 500 W while the voltage drop across it is 100 V. Assume that there is no inductive\nload in the circuit. Take rms values of the voltages. The magnitude of the phase-\nangle (in degrees) between the current and the supply voltage is 𝜑.\nAssume, 𝜋√3 ≈ 5 .",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4624,
+        "yEnd": 0.7654,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q11",
+      "number": 11,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of C is ___.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.775,
+        "yEnd": 0.8127,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q12",
+      "number": 12,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝜑 is ___.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8191,
+        "yEnd": 0.8549,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q13",
+      "number": 13,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "When the dipole 𝑚 is placed at a distance 𝑟 from the center of the loop (as shown\nin the figure), the current induced in the loop will be proportional to\n(A) 𝑚/𝑟 3 (B) 𝑚 2 /𝑟 2 (C) 𝑚/𝑟 2 (D) 𝑚 2 /𝑟",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8231,
+        "yEnd": 0.921,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q14",
+      "number": 14,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The work done in bringing the dipole from infinity to a distance 𝑟 from the center\nof the loop by the given process is proportional to\n(A) 𝑚/𝑟 5 (B) 𝑚 2 /𝑟 5 (C) 𝑚 2 /𝑟 6 (D) 𝑚 2 /𝑟 7\nParagraph\nA thermally insulating cylinder has a thermally insulating and frictionless\nmovable partition in the middle, as shown in the figure below. On each side of the\npartition, there is one mole of an ideal gas, with specific heat at constant volume,\n𝐶 𝑉 = 2𝑅. Here, 𝑅 is the gas constant. Initially, each side has a volume 𝑉 0 and\ntemperature 𝑇 0 . The left side has an electric heater, which is turned on at very low\npower to transfer heat 𝑄 to the gas on the left side. As a result the partition moves\nslowly towards the right reducing the right side volume to 𝑉 0 /2. Consequently,\nthe gas temperatures on the left and the right sides become 𝑇 𝐿 and 𝑇 𝑅 , respectively.\nIgnore the changes in the temperatures of the cylinder, heater and the partition.",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1081,
+        "yEnd": 0.5229,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q15",
+      "number": 15,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝑇 𝑅 is\n𝑇 0\n(A) √ 2 (B) √ 3 (C) 2 (D) 3",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6157,
+        "yEnd": 0.7194,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q16",
+      "number": 16,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝑄 is\n𝑅𝑇 0\n(A) 4(2√2 + 1) (B) 4(2√2 − 1) (C) (5√2 + 1) (D) (5√2 − 1)",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7366,
+        "yEnd": 0.8258,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q17",
+      "number": 17,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In order to measure the internal resistance 𝑟 1 of a cell of emf 𝐸 , a meter bridge of\nwire resistance 𝑅 0 = 50 Ω , a resistance 𝑅 0 /2 , another cell of emf 𝐸/2 ( internal\nresistance 𝑟 ) and a galvanometer G are used in a circuit, as shown in the figure. If\nthe null point is found at 𝑙 = 72 cm, then the value of 𝑟 1 = _ _ _ Ω .",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2873,
+        "yEnd": 0.4802,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q18",
+      "number": 18,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The distance between two stars of masses 3𝑀 𝑆 and 6𝑀 𝑆 is 9 𝑅 . Here 𝑅 is the mean\ndistance between the centers of the Earth and the Sun, and 𝑀 𝑆 is the mass of the\nSun . The two stars orbit around their common center of mass in circular orbits with\nperiod 𝑛𝑇 , where 𝑇 is the period of Earth’s revolution around the Sun.\nThe value of n is ___.",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5681,
+        "yEnd": 0.6869,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q19",
+      "number": 19,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In a photoemission experiment, the maximum kinetic energies of photoelectrons\nfrom metals 𝑃 , 𝑄 and 𝑅 are 𝐸 𝑃 , 𝐸 𝑄 and 𝐸 𝑅 , respectively, and they are related by\n𝐸 𝑃 = 2𝐸 𝑄 = 2𝐸 𝑅 . In this experiment, the same source of monochromatic light is\nused for metals 𝑃 and 𝑄 while a different source of monochromatic light is used for\nthe metal 𝑅 . The work functions for metals 𝑃 , 𝑄 and 𝑅 are 4.0 eV, 4.5 eV and\n5.5 eV, respectively. The energy of the incident photon used for metal 𝑅 , in eV,\nis ___.\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7021,
+        "yEnd": 0.9397,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q20",
+      "number": 20,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The reaction sequence(s) that would lead to o -xylene as the major product is(are)\n(A) (B)\n1. NaNO 2 /HCl 1. Mg, CO , H +\nO\nMe 273 K 2 3\nMe 2. SOCl 2\nNH 2 2. CuCN\n3. DIBAL-H Br 3. H 2 , Pd-BaSO 4\nthen H 3 O + 4. Zn-Hg, HCl\n4. N 2 H 4 , KOH\nheat\n(C) (D)\n1. i. BH 3 1. O\n, Zn/H 2 O\nMe 3\nii. H 2 O 2 , NaOH\n2. PBr 3 2. N 2 H 4 , KOH, heat\n3. Zn, dil. HCl",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.534,
+        "yEnd": 0.8368,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q21",
+      "number": 21,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Correct option(s) for the following sequence of reactions is(are)\nV\nBr 2 1. Q CHCl\nPhCH 3 P R 3 S\ni. KMnO 2. H 2 , Pd/C KOH foul smelling\n4 light\nKOH, heat\nii. H 3 O +\nW\n1. NH\nT 3\nU\n2. heat\n(A) Q = KNO 2 , W = LiAlH 4 (B) R = benzenamine, V = KCN\n(C) Q = AgNO 2 , R = phenylmethanamine (D) W = LiAlH 4 , V = AgCN",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0547,
+        "yEnd": 0.34,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q22",
+      "number": 22,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For the following reaction\n𝑘\n2𝐗 + 𝐘 → 𝐏\nthe rate of reaction is 𝑑[𝐏] = 𝑘[𝐗] . Two moles of X are mixed with one mole of Y to\n𝑑𝑡\nmake 1.0 L of solution. At 50 s, 0.5 mole of Y is left in the reaction mixture. The\ncorrect statement(s) about the reaction is(are)\n(Use: ln 2 = 0.693)",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3579,
+        "yEnd": 0.6635,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The rate constant, k , of the reaction is 13.86 × 10 −4 s –1 ."
+        },
+        {
+          "id": "B",
+          "text": "Half-life of X is 50 s."
+        },
+        {
+          "id": "C",
+          "text": "At 50 s, − 𝑑[𝐗] = 13.86 × 10 −3 mol L –1 s –1 . 𝑑𝑡"
+        },
+        {
+          "id": "D",
+          "text": "At 100 s, − 𝑑[𝐘] = 3.46 × 10 −3 mol L –1 s –1 . 𝑑𝑡"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q23",
+      "number": 23,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Some standard electrode potentials at 298 K are given below:\nPb 2+ /Pb  0.13 V\nNi 2+ /Ni  0.24 V\nCd 2+ /Cd  0.40 V\nFe 2+ /Fe  0.44 V\nTo a solution containing 0.001 M of X 2+ and 0.1 M of Y 2+ , the metal rods X and Y\nare inserted (at 298 K) and connected by a conducting wire. This resulted in\ndissolution of X . The correct combination(s) of X and Y , respectively, is(are)\n(Given: Gas constant, R = 8.314 J K –1 mol –1 ,\nFaraday constant, F = 96500 C mol –1 )",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0547,
+        "yEnd": 0.4502,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cd and Ni"
+        },
+        {
+          "id": "B",
+          "text": "Cd and Fe"
+        },
+        {
+          "id": "C",
+          "text": "Ni and Pb"
+        },
+        {
+          "id": "D",
+          "text": "Ni and Fe"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q24",
+      "number": 24,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The pair(s) of complexes wherein both exhibit tetrahedral geometry is(are)\n(Note: py = pyridine\nGiven: Atomic numbers of Fe, Co, Ni and Cu are 26, 27, 28 and 29, respectively)\n(A) [FeCl 4 ] – and [Fe(CO) 4 ] 2– (B) [Co(CO) 4 ] – and [CoCl 4 ] 2–\n(C) [Ni(CO) 4 ] and [Ni(CN) 4 ] 2– (D) [Cu(py) 4 ] + and [Cu(CN) 4 ] 3–",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4724,
+        "yEnd": 0.6803,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q25",
+      "number": 25,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The correct statement(s) related to oxoacids of phosphorous is(are)",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7228,
+        "yEnd": 0.7582,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q26",
+      "number": 26,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of  is ___.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5584,
+        "yEnd": 0.6057,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q27",
+      "number": 27,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of y is ___.\nQuestion Stem for Question Nos. 9 and 10\nQuestion Stem\nReaction of x g of Sn with HCl quantitatively produced a salt. Entire amount of the\nsalt reacted with y g of nitrobenzene in the presence of required amount of HCl to\nproduce 1.29 g of an organic salt (quantitatively).\n(Use Molar masses (in g mol –1 ) of H, C, N, O, Cl and Sn as 1, 12, 14, 16, 35 and\n119, respectively).",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6205,
+        "yEnd": 0.8945,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q28",
+      "number": 28,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of x is ___.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0547,
+        "yEnd": 0.0897,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q29",
+      "number": 29,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of y is ___.\nQuestion Stem for Question Nos. 11 and 12\nQuestion Stem\nA sample (5.6 g) containing iron is completely dissolved in cold dilute HCl to\nprepare a 250 mL of solution. Titration of 25.0 mL of this solution requires 12.5 mL\nof 0.03 M KMnO 4 solution to reach the end point. Number of moles of Fe 2+ present\nin 250 mL solution is x × 10 −2 (consider complete dissolution of FeCl 2 ). The amount\nof iron present in the sample is y % by weight.\n(Assume: KMnO 4 reacts only with Fe 2+ in the solution\nUse: Molar mass of iron as 56 g mol − 1 )",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0921,
+        "yEnd": 0.4244,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q30",
+      "number": 30,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of x is ___.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4443,
+        "yEnd": 0.4832,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q31",
+      "number": 31,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of y is ___.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4907,
+        "yEnd": 0.5261,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q32",
+      "number": 32,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Correct match of the C–H bonds (shown in bold) in Column J with their BDE in\nColumn K is\nColumn J Column K\nMolecule BDE (kcal mol –1 )\n(P) H–C H(CH 3 ) 2 (i) 132\n(Q) H–C H 2 Ph (ii) 110\n(R) H–C H = CH 2 (iii) 95\n(S) H–C ≡CH (iv) 88\n(A) P – iii, Q – iv, R – ii, S – i (B) P – i, Q – ii, R – iii, S – iv\n(C) P – iii, Q – ii, R – i, S – iv (D) P – ii, Q – i, R – iv, S – iii",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0547,
+        "yEnd": 0.3668,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q33",
+      "number": 33,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For the following reaction\nlight\nCH 4 (g) + Cl 2 (g) CH 3 Cl (g) + HCl (g)\nthe correct statement is",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3866,
+        "yEnd": 0.8811,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Initiation step is exothermic with  H  = –58 kcal mol –1 ."
+        },
+        {
+          "id": "B",
+          "text": "Propagation step involving ∙ CH 3 formation is exothermic with  H  = –2 kcal mol –1 ."
+        },
+        {
+          "id": "C",
+          "text": "Propagation step involving CH 3 Cl formation is endothermic with  H  = +27 kcal mol –1 ."
+        },
+        {
+          "id": "D",
+          "text": "The reaction is exothermic with  H  = –25 kcal mol –1 . Paragraph The reaction of K 3 [Fe(CN) 6 ] with freshly prepared FeSO 4 solution produces a dark blue precipitate called Turnbull’s blue. Reaction of K 4 [Fe(CN) 6 ] with the FeSO 4 solution in complete absence of air produces a white precipitate X , which turns blue in air. Mixing the FeSO 4 solution with NaNO 3 , followed by a slow addition of concentrated H 2 SO 4 through the side of the test tube produces a brown ring."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q34",
+      "number": 34,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Precipitate X is\n(A) Fe 4 [Fe(CN) 6 ] 3 (B) Fe[Fe(CN) 6 ]\n(C) K 2 Fe[Fe(CN) 6 ] (D) KFe[Fe(CN) 6 ]",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0547,
+        "yEnd": 0.1858,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q35",
+      "number": 35,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Among the following, the brown ring is due to the formation of\n(A) [Fe(NO) 2 (SO 4 ) 2 ] 2– (B) [Fe(NO) 2 (H 2 O) 4 ] 3+\n(C) [Fe(NO) 4 (SO 4 ) 2 ] (D) [Fe(NO)(H 2 O) 5 ] 2+\nSECTION 4\n This section contains THREE (03) questions.\n The answer to each question is a NON-NEGATIVE INTEGER.\n For each question, enter the correct integer corresponding to the answer using the mouse and the\non-screen virtual numeric keypad in the place designated to enter the answer.\n Answer to each question will be evaluated according to the following marking scheme:\nFull Marks : +4 If ONLY the correct integer is entered;\nZero Marks : 0 In all other cases.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1962,
+        "yEnd": 0.6025,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q36",
+      "number": 36,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "One mole of an ideal gas at 900 K, undergoes two reversible processes, I followed\nby II , as shown below. If the work done by the gas in the two processes are same,\nthe value of ln 𝑉 3 is ___.\n𝑉 2\n( U : internal energy, S : entropy, p : pressure, V : volume, R : gas constant)\n(Given: molar heat capacity at constant volume, 𝐶 𝑉,𝑚 of the gas is 5 𝑅 )\n2",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0547,
+        "yEnd": 0.3712,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q37",
+      "number": 37,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider a helium (He) atom that absorbs a photon of wavelength 330 nm. The\nchange in the velocity (in cm s –1 ) of He atom after the photon absorption is ___.\n(Assume: Momentum is conserved when photon is absorbed.\nUse: Planck constant = 6.6 ×10 –34 J s, Avogadro number = 6 ×10 23 mol –1 , Molar\nmass of He = 4 g mol –1 )",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3756,
+        "yEnd": 0.5022,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q38",
+      "number": 38,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Ozonolysis of ClO 2 produces an oxide of chlorine. The average oxidation state of\nchlorine in this oxide is ___.\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5085,
+        "yEnd": 0.7274,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q39",
+      "number": 39,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let\n𝑆 1 = {(𝑖, 𝑗, 𝑘) ∶ 𝑖, 𝑗, 𝑘 ∈ {1,2, … ,10}} ,\n𝑆 2 = {(𝑖, 𝑗) ∶ 1 ≤ 𝑖 < 𝑗 + 2 ≤ 10, 𝑖, 𝑗 ∈ {1,2, … , 10}} ,\n𝑆 3 = {(𝑖, 𝑗, 𝑘, 𝑙) ∶ 1 ≤ 𝑖 < 𝑗 < 𝑘 < 𝑙, 𝑖, 𝑗, 𝑘, 𝑙 ∈ {1,2, … ,10}}\nand\n𝑆 4 = {(𝑖, 𝑗, 𝑘, 𝑙) ∶ 𝑖, 𝑗, 𝑘 and 𝑙 are distinct elements in {1,2, … ,10}} .\nIf the total number of elements in the set 𝑆 𝑟 is 𝑛 𝑟 , 𝑟 = 1 , 2 , 3 , 4 , then which of the\nfollowing statement s is (are) TRUE ?\n(A) 𝑛 1 = 1000 (B) 𝑛 2 = 44 (C) 𝑛 3 = 220 (D) 𝑛 4 = 420\n12",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.549,
+        "yEnd": 0.7937,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q40",
+      "number": 40,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider a triangle 𝑃𝑄𝑅 having sides of lengths 𝑝, 𝑞 and 𝑟 opposite to the angles\n𝑃, 𝑄 and 𝑅 , respectively. Then which of the following statements is (are) TRUE ?\n2",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0712,
+        "yEnd": 0.2897,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "cos 𝑃 ≥ 1 − 𝑝 2𝑞𝑟"
+        },
+        {
+          "id": "B",
+          "text": "cos 𝑅 ≥ ( 𝑞−𝑟 ) cos 𝑃 + ( 𝑝−𝑟 ) cos 𝑄 𝑝+𝑞 𝑝+𝑞"
+        },
+        {
+          "id": "C",
+          "text": "𝑞+𝑟 < 2 √sin 𝑄 sin 𝑅 𝑝 sin 𝑃"
+        },
+        {
+          "id": "D",
+          "text": "If 𝑝 < 𝑞 and 𝑝 < 𝑟, then cos 𝑄 > 𝑝 and cos 𝑅 > 𝑝 𝑟 𝑞"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q41",
+      "number": 41,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑓: [− 𝜋 , 𝜋 ] → ℝ be a continuous function such that\n2 2\n𝜋\n𝑓(0) = 1 and ∫ 𝑓(𝑡)𝑑𝑡 = 0 0 3\nThen which of the following statement s is (are) TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.303,
+        "yEnd": 0.6157,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The equation 𝑓(𝑥) − 3 cos 3𝑥 = 0 has at least one solution in (0, 𝜋 ) 3"
+        },
+        {
+          "id": "B",
+          "text": "The equation 𝑓(𝑥) − 3 sin 3𝑥 = − 6 has at least one solution in (0, 𝜋 ) 𝜋 3 𝑥 𝑓(𝑡)𝑑𝑡 𝑥 ∫ 0"
+        },
+        {
+          "id": "C",
+          "text": "lim = −1 𝑥→0 1−𝑒 𝑥 2 sin 𝑥 ∫ 0 𝑥 𝑓(𝑡)𝑑𝑡 = −1"
+        },
+        {
+          "id": "D",
+          "text": "lim 𝑥→0 𝑥 2"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q42",
+      "number": 42,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For any real numbers 𝛼 and 𝛽 , let 𝑦 𝛼,𝛽 (𝑥), 𝑥 ∈ ℝ, be the solution of the differential\nequation\n𝑑𝑦 + 𝛼𝑦 = 𝑥𝑒 𝛽𝑥 , 𝑦(1) = 1 .\n𝑑𝑥\nLet 𝑆 = {𝑦 𝛼,𝛽 (𝑥) ∶ 𝛼, 𝛽 ∈ ℝ} . Then which of the following functions belong(s)\nto the set 𝑆 ?\n2",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0544,
+        "yEnd": 0.4487,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑓(𝑥) = 𝑥 𝑒 −𝑥 + (𝑒 − 1 ) 𝑒 −𝑥 2 2 2"
+        },
+        {
+          "id": "B",
+          "text": "𝑓(𝑥) = − 𝑥 𝑒 −𝑥 + (𝑒 + 1 ) 𝑒 −𝑥 2 2 𝑥 2"
+        },
+        {
+          "id": "C",
+          "text": "𝑓(𝑥) = 𝑒 (𝑥 − 1 ) + (𝑒 − 𝑒 ) 𝑒 −𝑥 2 2 4 𝑥 2"
+        },
+        {
+          "id": "D",
+          "text": "𝑓(𝑥) = 𝑒 ( 1 − 𝑥) + (𝑒 + 𝑒 ) 𝑒 −𝑥 2 2 4"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q43",
+      "number": 43,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝑂 be the origin and 𝑂𝐴⃗⃗⃗⃗⃗ = 2î + 2 ĵ + k̂ , 𝑂𝐵⃗⃗⃗⃗⃗ = î − 2 ĵ + 2k̂ and\n𝑂𝐶⃗⃗⃗⃗⃗ = 1 (𝑂𝐵⃗⃗⃗⃗⃗ −𝜆 𝑂𝐴⃗⃗⃗⃗⃗) for some 𝜆 > 0 . If |𝑂𝐵⃗⃗⃗⃗⃗ × 𝑂𝐶⃗⃗⃗⃗⃗ | = 9 , then which of the\n2 2\nfollowing statements is (are) TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4918,
+        "yEnd": 0.7819,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Projection of 𝑂𝐶⃗⃗⃗⃗⃗ on 𝑂𝐴⃗⃗⃗⃗⃗ is − 3 2"
+        },
+        {
+          "id": "B",
+          "text": "Area of the triangle 𝑂𝐴𝐵 is 9 2"
+        },
+        {
+          "id": "C",
+          "text": "Area of the triangle 𝐴𝐵𝐶 is 9 2"
+        },
+        {
+          "id": "D",
+          "text": "The acute a ngle between the diagonals of the parallelogram with adjacent sides ⃗⃗⃗⃗⃗ 𝑂𝐴 and ⃗⃗⃗⃗⃗ 𝑂𝐶 is 𝜋 3"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q44",
+      "number": 44,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let 𝐸 denote the parabola 𝑦 2 = 8𝑥 . Let 𝑃 = (−2, 4) , and let 𝑄 and 𝑄′ be two distinct\npoints on 𝐸 such that the lines 𝑃𝑄 and 𝑃𝑄′ are tangents to 𝐸 . Let 𝐹 be the focus of\n𝐸 . Then which of the following statements is (are) TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0897,
+        "yEnd": 0.2904,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The triangle 𝑃𝐹𝑄 is a right-angled triangle"
+        },
+        {
+          "id": "B",
+          "text": "The triangle 𝑄𝑃𝑄′ is a right-angled triangle"
+        },
+        {
+          "id": "C",
+          "text": "The distance between 𝑃 and 𝐹 is 5√2"
+        },
+        {
+          "id": "D",
+          "text": "𝐹 lies on the line joining 𝑄 and 𝑄′"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q45",
+      "number": 45,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The radius of the circle 𝐶 is ___ .",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5052,
+        "yEnd": 0.5402,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q46",
+      "number": 46,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 𝛼 is ___ .",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5336,
+        "yEnd": 0.5694,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q47",
+      "number": 47,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 2𝑚 1 + 3𝑛 1 + 𝑚 1 𝑛 1 is ___ .",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3603,
+        "yEnd": 0.4003,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q48",
+      "number": 48,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 6𝑚 2 + 4𝑛 2 + 8𝑚 2 𝑛 2 is ___.\nQuestion Stem for Question Nos. 11 and 12\nQuestion Stem\nLet 𝑔 𝑖 : [ 𝜋 , 3𝜋 ] → ℝ, 𝑖 = 1, 2, and 𝑓: [ 𝜋 , 3𝜋 ] → ℝ be functions such that\n8 8 8 8\n𝑔 1 (𝑥) = 1 , 𝑔 2 (𝑥) = |4𝑥 − 𝜋| and 𝑓(𝑥) = sin 2 𝑥, for all 𝑥 ∈ [ 𝜋 , 3𝜋 ]\n8 8\nDefine\n3𝜋\n8\n𝑆 𝑖 = ∫ 𝑓(𝑥) ⋅ 𝑔 𝑖 (𝑥) 𝑑𝑥, 𝑖 = 1, 2\n𝜋\n8",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4054,
+        "yEnd": 0.7938,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q49",
+      "number": 49,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 16𝑆 1 is ___ .\n𝜋",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7939,
+        "yEnd": 0.8422,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q50",
+      "number": 50,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The value of 48𝑆 2 is ___ .\n𝜋 2",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8469,
+        "yEnd": 0.8945,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q51",
+      "number": 51,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider 𝑀 with 𝑟 = 1025 . Let 𝑘 be the number of all those circles 𝐶\nthat are inside\n513 𝑛\n𝑀 . Let 𝑙 be the maximum possible number of circles among these 𝑘 circles such that\nno two circles intersect. Then\n(A) 𝑘 + 2𝑙 = 22 (B) 2𝑘 + 𝑙 = 26 (C) 2𝑘 + 3𝑙 = 34 (D) 3𝑘 + 2𝑙 = 40",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5969,
+        "yEnd": 0.727,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q52",
+      "number": 52,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Consider 𝑀 with 𝑟 = (2 199 −1)√2\n. The number of all those circles 𝐷 𝑛 that are inside 𝑀\n2 198\nis\n(A) 198 (B) 199 (C) 200 (D) 201",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7365,
+        "yEnd": 0.8275,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q53",
+      "number": 53,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Which of the following statements is TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3435,
+        "yEnd": 0.5656,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑓(√ln 3) + 𝑔(√ln 3) = 1 3"
+        },
+        {
+          "id": "B",
+          "text": "For every 𝑥 > 1 , there exists an 𝛼 ∈ (1, 𝑥) such that 𝜓 1 (𝑥) = 1 + 𝛼𝑥"
+        },
+        {
+          "id": "C",
+          "text": "For every 𝑥 > 0 , there exists a 𝛽 ∈ (0, 𝑥) such that 𝜓 2 (𝑥) = 2𝑥(𝜓 1 (𝛽) − 1)"
+        },
+        {
+          "id": "D",
+          "text": "𝑓 is an increasing function on the interval [0, 3 ] 2"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q54",
+      "number": 54,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Which of the following statements is TRUE ?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5826,
+        "yEnd": 0.7936,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜓 1 (𝑥) ≤ 1, for all 𝑥 > 0"
+        },
+        {
+          "id": "B",
+          "text": "𝜓 2 (𝑥) ≤ 0, for all 𝑥 > 0"
+        },
+        {
+          "id": "C",
+          "text": "𝑓(𝑥) ≥ 1 − 𝑒 −𝑥 2 − 2 𝑥 3 + 2 𝑥 5 , for all 𝑥 ∈ (0, 1 ) 3 5 2"
+        },
+        {
+          "id": "D",
+          "text": "𝑔(𝑥) ≤ 2 𝑥 3 − 2 𝑥 5 + 1 𝑥 7 , for all 𝑥 ∈ (0, 1 ) 3 5 7 2"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q55",
+      "number": 55,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A number is chosen at random from the set {1, 2, 3, … , 2000} . Let 𝑝 be the\nprobability that the chosen number is a multiple of 3 or a multiple of 7. Then the\nvalue of 500𝑝 is ___ .",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2927,
+        "yEnd": 0.3756,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q56",
+      "number": 56,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let E be the ellipse 𝑥 2 + 𝑦 2 = 1. For any three distinct points 𝑃, 𝑄 and 𝑄′ on E , let\n16 9\n𝑀(𝑃, 𝑄) be the mid-point of the line segment joining P and 𝑄, and 𝑀(𝑃, 𝑄′) be the\nmid-point of the line segment joining P and 𝑄′ . Then the maximum possible value\nof the distance between 𝑀(𝑃, 𝑄) and 𝑀(𝑃, 𝑄′), as 𝑃, 𝑄 and 𝑄 ′ vary on 𝐸 , is ___ .",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3907,
+        "yEnd": 0.4937,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2021-p2-q57",
+      "number": 57,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For any real number 𝑥 , let [𝑥] denote the largest integer less than or equal to 𝑥 . If\n10\n10𝑥\n𝐼 = ∫ [√ ] 𝑑𝑥 ,\n𝑥 + 1\n0\nthen the value of 9𝐼 is ___ .\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4999,
+        "yEnd": 0.8352,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    }
+  ],
+  "officialSource": {
+    "authority": "IITs / JAB (JEE Advanced Archive)",
+    "sourceTier": "official",
+    "canonicalKey": "JEE_ADV::2021::P2",
+    "contentHash": "7c0efd42ce0ebc374a49c1de61b65da7aef67ec7e1d229a41519cdbfd96c55d6",
+    "questionPaperUrl": "https://jeeadv.ac.in/past_qps/2021_2_English.pdf",
+    "portalUrl": "https://jeeadv.ac.in/archive.html",
+    "syncedAt": "2026-12-29T17:39:52.537Z"
+  },
+  "metadata": {
+    "year": "2021",
+    "shift": "Paper 2",
+    "language": "English",
+    "totalMarks": 228
+  }
+}

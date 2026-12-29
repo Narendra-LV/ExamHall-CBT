@@ -1,0 +1,2148 @@
+{
+  "id": "pyq-gate-2022-me1",
+  "title": "GATE 2022 — ME1",
+  "subtitle": "Official IIT Kharagpur (GATE Archive) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565683489,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-me1-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "After playing _________ hours of tennis, I am feeling _________ tired to walk\nback.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1911,
+        "yEnd": 0.4974,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "too / too"
+        },
+        {
+          "id": "B",
+          "text": "too / two"
+        },
+        {
+          "id": "C",
+          "text": "two / two"
+        },
+        {
+          "id": "D",
+          "text": "two / too"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The average of the monthly salaries of M, N and S is ₹ 4000. The average of the\nmonthly salaries of N, S and P is ₹ 5000. The monthly salary of P is ₹ 6000.\nWhat is the monthly salary of M as a percentage of the monthly salary of P?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5339,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "50%"
+        },
+        {
+          "id": "B",
+          "text": "75%"
+        },
+        {
+          "id": "C",
+          "text": "100%"
+        },
+        {
+          "id": "D",
+          "text": "125% ME-1 Page 1 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A person travelled 80 km in 6 hours. If the person travelled the first part with a\nuniform speed of 10 kmph and the remaining part with a uniform speed of 18\nkmph.\nWhat percentage of the total distance is travelled at a uniform speed\nof 10 kmph?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1234,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "28.25"
+        },
+        {
+          "id": "B",
+          "text": "37.25"
+        },
+        {
+          "id": "C",
+          "text": "43.75"
+        },
+        {
+          "id": "D",
+          "text": "50.00 ME-1 Page 2 of 46"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Four girls P, Q, R and S are studying languages in a University. P is learning\nFrench and Dutch. Q is learning Chinese and Japanese. R is learning Spanish\nand French. S is learning Dutch and Japanese.\nGiven that: French is easier than Dutch; Chinese is harder than Japanese; Dutch\nis easier than Japanese, and Spanish is easier than French.\nBased on the above information, which girl is learning the most difficult pair of\nlanguages?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1732,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S ME-1 Page 3 of 46"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Humans are naturally compassionate and honest. In a study using strategically\nplaced wallets that appear “lost”, it was found that wallets with money are more\nlikely to be returned than wallets without money. Similarly, wallets that had a key\nand money are more likely to be returned than wallets with the same amount of\nmoney alone. This suggests that the primary reason for this behavior is\ncompassion and empathy.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2203,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Wallets with a key are more likely to be returned because people do not care about money"
+        },
+        {
+          "id": "B",
+          "text": "Wallets with a key are more likely to be returned because people relate to suffering of others"
+        },
+        {
+          "id": "C",
+          "text": "Wallets used in experiments are more likely to be returned than wallets that are really lost"
+        },
+        {
+          "id": "D",
+          "text": "Money is always more important than keys ME-1 Page 5 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An equilateral triangle, a square and a circle have equal areas.\nWhat is the ratio of the perimeters of the equilateral triangle to square to circle?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1562,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3√3 ∶ 2 ∶ √𝜋"
+        },
+        {
+          "id": "B",
+          "text": "ට൫3 √3൯ : 2 ∶ √𝜋"
+        },
+        {
+          "id": "C",
+          "text": "ට൫3 √3൯ : 4 ∶ 2√𝜋"
+        },
+        {
+          "id": "D",
+          "text": "ට൫3 √3൯ : 2 ∶ 2√𝜋 ME-1 Page 7 of 46"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are three conclusions drawn based on the following three\nstatements.\nStatement 1: All teachers are professors.\nStatement 2: No professor is a male.\nStatement 3: Some males are engineers.\nConclusion I: No engineer is a professor.\nConclusion II: Some engineers are professors.\nConclusion III: No male is a teacher.\nWhich one of the following options can be logically inferred?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1562,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only conclusion III is correct"
+        },
+        {
+          "id": "B",
+          "text": "Only conclusion I and conclusion II are correct"
+        },
+        {
+          "id": "C",
+          "text": "Only conclusion II and conclusion III are correct"
+        },
+        {
+          "id": "D",
+          "text": "Only conclusion I and conclusion III are correct ME-1 Page 8 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a 12-hour clock that runs correctly, how many times do the second, minute,\nand hour hands of the clock coincide, in a 12-hour duration from 3 PM in a day\nto 3 AM the next day?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1833,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "144"
+        },
+        {
+          "id": "D",
+          "text": "2 ME-1 Page 9 of 46"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "35 Carry ONE mark each.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1394,
+        "yEnd": 0.1868,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The limit\n𝑥 ଶ + 𝛼𝑥 + 2𝜋 ଶ\n𝑝 = lim ቆ ቇ\n௫→గ 𝑥 − 𝜋 + 2 sin 𝑥\nhas a finite value for a real 𝛼 . The value of 𝛼 and the corresponding limit 𝑝 are",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2039,
+        "yEnd": 0.5538,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝛼 = −3𝜋 , and 𝑝 = 𝜋"
+        },
+        {
+          "id": "B",
+          "text": "𝛼 = −2𝜋 , and 𝑝 = 2𝜋"
+        },
+        {
+          "id": "C",
+          "text": "𝛼 = 𝜋 , and 𝑝 = 𝜋"
+        },
+        {
+          "id": "D",
+          "text": "𝛼 = 2𝜋 , and 𝑝 = 3𝜋"
+        }
+      ],
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Solution of ∇ ଶ 𝑇 = 0 in a square domain ( 0 < 𝑥 < 1 and 0 < 𝑦 < 1 ) with\nboundary conditions:\n𝑇(𝑥, 0) = 𝑥; 𝑇(0, 𝑦) = 𝑦; 𝑇(𝑥, 1) = 1 + 𝑥; 𝑇(1, 𝑦) = 1 + 𝑦\nis\n(A) 𝑇(𝑥, 𝑦) = 𝑥 − 𝑥𝑦 + 𝑦\n(B) 𝑇(𝑥, 𝑦) = 𝑥 + 𝑦\n(C) 𝑇(𝑥, 𝑦) = −𝑥 + 𝑦\nME-1 Page 10 of 46",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6076,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given a function 𝜑 = ଵ (𝑥 ଶ + 𝑦 ଶ + 𝑧 ଶ ) in three-dimensional Cartesian space, the\nଶ\nvalue of the surface integral\n඾ 𝐧 ෝ ∙ ∇𝜑 d𝑆 ,\nௌ\nwhere 𝑆 is the surface of a sphere of unit radius and 𝐧 ෝ is the outward unit normal\nvector on 𝑆 , is",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2302,
+        "yEnd": 0.5916,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4𝜋"
+        },
+        {
+          "id": "B",
+          "text": "3𝜋"
+        },
+        {
+          "id": "C",
+          "text": "4𝜋/3"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Fourier series expansion of 𝑥 ଷ in the interval −1 ≤ 𝑥 < 1 with periodic\ncontinuation has",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6146,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only sine terms"
+        },
+        {
+          "id": "B",
+          "text": "only cosine terms"
+        },
+        {
+          "id": "C",
+          "text": "both sine and cosine terms"
+        },
+        {
+          "id": "D",
+          "text": "only sine terms and a non-zero constant ME-1 Page 11 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If 𝐀 = ቂ 10 2𝑘 + 5 ቃ is a symmetric matrix, the value of\n3𝑘 − 3 𝑘 + 5",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.575,
+        "yStart": 0.1223,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "− 0.4"
+        },
+        {
+          "id": "D",
+          "text": "1 + √1561 12 ME-1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A uniform light slender beam AB of section modulus 𝐸𝐼 is pinned by a frictionless\njoint A to the ground and supported by a light inextensible cable CB to hang a\nweight 𝑊 as shown. If the maximum value of 𝑊 to avoid buckling of the beam AB\nis obtained as 𝛽𝜋 ଶ 𝐸𝐼 , where 𝜋 is the ratio of circumference to diameter of a circle,\nthen the value of 𝛽 is\nC\n𝑔\nA 30° B\n2.5 m\n𝑊",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1541,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.0924 m -2"
+        },
+        {
+          "id": "B",
+          "text": "0.0713 m -2"
+        },
+        {
+          "id": "C",
+          "text": "0.1261 m -2"
+        },
+        {
+          "id": "D",
+          "text": "0.1417 m -2 ME-1 Page 14 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure shows a schematic of a simple Watt governor mechanism with the\nspindle O 1 O 2 rotating at an angular velocity ω about a vertical axis. The balls at P\nand S have equal mass. Assume that there is no friction anywhere and all other\ncomponents are massless and rigid. The vertical distance between the horizontal\nplane of rotation of the balls and the pivot O 1 is denoted by h . The value of\nh = 400 mm at a certain ω. If ω is doubled, the value of h will be _________ mm.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "150"
+        },
+        {
+          "id": "D",
+          "text": "200 ME-1 Page 15 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A square threaded screw is used to lift a load W by applying a force F . Efficiency\nof square threaded screw is expressed as",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.4076,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The ratio of work done by W per revolution to work done by F per revolution"
+        },
+        {
+          "id": "B",
+          "text": "𝑾/𝑭"
+        },
+        {
+          "id": "C",
+          "text": "𝑭/𝑾"
+        },
+        {
+          "id": "D",
+          "text": "The ratio of work done by F per revolution to work done by W per revolution"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A CNC worktable is driven in a linear direction by a lead screw connected\ndirectly to a stepper motor. The pitch of the lead screw is 5 mm. The stepper\nmotor completes one full revolution upon receiving 600 pulses. If the worktable\nspeed is 5 m/minute and there is no missed pulse, then the pulse rate being\nreceived by the stepper motor is",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4319,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20 kHz"
+        },
+        {
+          "id": "B",
+          "text": "10 kHz"
+        },
+        {
+          "id": "C",
+          "text": "3 kHz"
+        },
+        {
+          "id": "D",
+          "text": "15 kHz ME-1 Page 16 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The type of fit between a mating shaft of diameter 25.0 ା ଴.଴ଵ଴ି\n଴ .଴ଵ଴ mm and a hole of\nା ଴.଴ଵହି\ndiameter 25.015 ଴ .଴ଵହ mm is __________.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1392,
+        "yEnd": 0.4619,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Clearance"
+        },
+        {
+          "id": "B",
+          "text": "Transition"
+        },
+        {
+          "id": "C",
+          "text": "Interference"
+        },
+        {
+          "id": "D",
+          "text": "Linear"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a linear programming problem, if a resource is not fully utilized, the shadow\nprice of that resource is",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5003,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "positive"
+        },
+        {
+          "id": "B",
+          "text": "negative"
+        },
+        {
+          "id": "C",
+          "text": "zero"
+        },
+        {
+          "id": "D",
+          "text": "infinity ME-1 Page 17 of 46"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is NOT",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.575,
+        "yStart": 0.2052,
+        "yEnd": 0.4952,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Raw materials"
+        },
+        {
+          "id": "B",
+          "text": "Work-in-process materials"
+        },
+        {
+          "id": "C",
+          "text": "Finished goods"
+        },
+        {
+          "id": "D",
+          "text": "CNC Milling Machines"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Clausius inequality holds good for",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.575,
+        "yStart": 0.5423,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "any process"
+        },
+        {
+          "id": "B",
+          "text": "any cycle"
+        },
+        {
+          "id": "C",
+          "text": "only reversible process"
+        },
+        {
+          "id": "D",
+          "text": "only reversible cycle ME-1"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A tiny temperature probe is fully immersed in a flowing fluid and is moving with\nzero relative velocity with respect to the fluid. The velocity field in the fluid is\n𝑽 ሬሬ⃗ = (2𝑥)ଙ̂ + (𝑦 + 3𝑡)ଚ̂ , and the temperature field in the fluid is\n𝑇 = 2𝑥 ଶ + 𝑥𝑦 + 4𝑡, where x and y are the spatial coordinates, and t is the time. The\ntime rate of change of temperature recorded by the probe at\n(𝑥 = 1, 𝑦 = 1, 𝑡 = 1) is _______.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.4929,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the following two-dimensional momentum equation for natural convection over\na surface immersed in a quiescent fluid at temperature 𝑇 ஶ ( 𝑔 is the gravitational\nacceleration, 𝛽 is the volumetric thermal expansion coefficient, 𝝂 is the kinematic\nviscosity, 𝑢 and 𝑣 are the velocities in 𝑥 and 𝑦 directions, respectively, and T is the\ntemperature)\nమ ௨\n𝑢 డ௨ + 𝑣 డ௨ = 𝑔𝛽(𝑇 − 𝑇 ) + 𝝂 డ\n,\nడ௫ డ௬ ஶ డ௬ మ\nthe term 𝑔𝛽(𝑇 − 𝑇 ஶ ) represents\n(A) Ratio of inertial force to viscous force.\n(B) Ratio of buoyancy force to viscous force.\n(C) Viscous force per unit mass.\nME-1 Page 19 of 46",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5484,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Assuming the material considered in each statement is homogeneous, isotropic, linear\nelastic, and the deformations are in the elastic range, which one or more of the\nfollowing statement(s) is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2022,
+        "yEnd": 0.527,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A body subjected to hydrostatic pressure has no shear stress."
+        },
+        {
+          "id": "B",
+          "text": "If a long solid steel rod is subjected to tensile load, then its volume increases."
+        },
+        {
+          "id": "C",
+          "text": "Maximum shear stress theory is suitable for failure analysis of brittle materials."
+        },
+        {
+          "id": "D",
+          "text": "If a portion of a beam has zero shear force, then the corresponding portion of the elastic curve of the beam is always straight."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-me1-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following heat treatment processes is/are used for surface hardening\nof steels?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5905,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Carburizing"
+        },
+        {
+          "id": "B",
+          "text": "Cyaniding"
+        },
+        {
+          "id": "C",
+          "text": "Annealing"
+        },
+        {
+          "id": "D",
+          "text": "Carbonitriding ME-1 Page 20 of 46"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following additive manufacturing technique(s) can use a wire as a\nfeedstock material?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.58,
+        "yStart": 0.2052,
+        "yEnd": 0.5034,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Stereolithography"
+        },
+        {
+          "id": "B",
+          "text": "Fused deposition modeling"
+        },
+        {
+          "id": "C",
+          "text": "Selective laser sintering"
+        },
+        {
+          "id": "D",
+          "text": "Directed energy deposition processes"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following methods can improve the fatigue strength of a circular mild\nsteel (MS) shaft?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.58,
+        "yStart": 0.5587,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Enhancing surface finish"
+        },
+        {
+          "id": "B",
+          "text": "Shot peening of the shaft"
+        },
+        {
+          "id": "C",
+          "text": "Increasing relative humidity"
+        },
+        {
+          "id": "D",
+          "text": "Reducing relative humidity ME-1"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The figure shows a purely convergent nozzle with a steady, inviscid compressible\nflow of an ideal gas with constant thermophysical properties operating under\nchoked condition. The exit plane shown in the figure is located within the nozzle.\nIf the inlet pressure (P 0 ) is increased while keeping the back pressure (P back )\nunchanged, which of the following statements is/are true?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mass flow rate through the nozzle will remain unchanged."
+        },
+        {
+          "id": "B",
+          "text": "Mach number at the exit plane of the nozzle will remain unchanged at unity."
+        },
+        {
+          "id": "C",
+          "text": "Mass flow rate through the nozzle will increase."
+        },
+        {
+          "id": "D",
+          "text": "Mach number at the exit plane of the nozzle will become more than unity. ME-1 Page 23 of 46"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The plane of the figure represents a horizontal plane. A thin rigid rod at rest is\npivoted without friction about a fixed vertical axis passing through O. Its mass\nmoment of inertia is equal to 0.1 kg∙cm 2 about O. A point mass of 0.001 kg hits it\nnormally at 200 cm/s at the location shown, and sticks to it. Immediately after the\nimpact, the angular velocity of the rod is ___________ rad/s ( in integer ).\nO\n10 cm\n200 cm/s\nME-1 Page 24 of 46",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A rigid uniform annular disc is pivoted on a knife edge A in a uniform gravitational\nfield as shown, such that it can execute small amplitude simple harmonic motion in\nthe plane of the figure without slip at the pivot point. The inner radius 𝑟 and outer\nradius 𝑅 are such that 𝑟 ଶ = 𝑅 ଶ /2 , and the acceleration due to gravity is 𝑔 . If the\ntime period of small amplitude simple harmonic motion is given by 𝑇 = 𝛽𝜋ඥ𝑅/𝑔 ,\nwhere 𝜋 is the ratio of circumference to diameter of a circle, then 𝛽 = ________\n( round off to 2 decimal places ).\nA\n𝑔\n𝑟 G\n𝑅",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.4462,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Electrochemical machining operations are performed with tungsten as the tool, and\ncopper and aluminum as two different workpiece materials. Properties of copper\nand aluminum are given in the table below.\nMaterial Atomic mass Valency Density (g/cm 3 )\n(amu)\nCopper 63 2 9\nAluminum 27 3 2.7\nIgnore overpotentials, and assume that current efficiency is 100% for both the\nworkpiece materials. Under identical conditions, if the material removal rate (MRR)\nof copper is 100 mg/s, the MRR of aluminum will be ________________ mg/s\n( round-off to two decimal places ).\nME-1 Page 25 of 46",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4981,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2.62,
+        "max": 2.7
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A polytropic process is carried out from an initial pressure of 110 kPa and volume\nof 5 m 3 to a final volume of 2.5 m 3 . The polytropic index is given by 𝑛 = 1.2 . The\nabsolute value of the work done during the process is _______ kJ ( round off to 2\ndecimal places ).",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.235,
+        "yEnd": 0.3696,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 27,
+        "max": 30
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A flat plate made of cast iron is exposed to a solar flux of 600 W/m 2 at an ambient\ntemperature of 25  C. Assume that the entire solar flux is absorbed by the plate.\nCast iron has a low temperature absorptivity of 0.21. Use Stefan-Boltzmann\nconstant = 5.669  10 -8 W/m 2 -K 4 . Neglect all other modes of heat transfer except\nradiation.\nUnder the aforementioned conditions, the radiation equilibrium temperature of the\nplate is __________  C ( round off to the nearest integer ) .\nME-1 Page 26 of 46",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4244,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 404,
+        "max": 414
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The value of the integral\n6𝑧\n൰ d𝑧\nර ൬\n2𝑧 ସ − 3𝑧 ଷ + 7𝑧 ଶ\n− 3𝑧 + 5\nevaluated over a counter-clockwise circular contour in the complex plane enclosing\nonly the pole 𝑧 = 𝑖 , where 𝑖 is the imaginary unit, is",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1541,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 210,
+        "max": 225
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An L-shaped elastic member ABC with slender arms AB and BC of uniform cross-\nsection is clamped at end A and connected to a pin at end C. The pin remains in\ncontinuous contact with and is constrained to move in a smooth horizontal slot. The\nsection modulus of the member is same in both the arms. The end C is subjected to\na horizontal force 𝑃 and all the deflections are in the plane of the figure. Given the\nlength AB is 4𝑎 and length BC is 𝑎 , the magnitude and direction of the normal force\non the pin from the slot, respectively, are\nA\n4 a B\na P\nC",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1562,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3𝑃/8 , and downwards"
+        },
+        {
+          "id": "B",
+          "text": "5𝑃/8 , and upwards"
+        },
+        {
+          "id": "C",
+          "text": "𝑃/4 , and downwards"
+        },
+        {
+          "id": "D",
+          "text": "3𝑃/4 , and upwards ME-1 Page 28 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A planar four-bar linkage mechanism with 3 revolute kinematic pairs and 1\nprismatic kinematic pair is shown in the figure, where AB ⊥ CE and FD ⊥ CE. The\nT-shaped link CDEF is constructed such that the slider B can cross the point D, and\nCE is sufficiently long. For the given lengths as shown, the mechanism is\nE\nG 3 cm\nF 1.5 cm D\n5 cm\nB\nA 3 cm\nC",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a Grashof chain with links AG, AB, and CDEF completely rotatable about the ground link FG"
+        },
+        {
+          "id": "B",
+          "text": "a non-Grashof chain with all oscillating links"
+        },
+        {
+          "id": "C",
+          "text": "a Grashof chain with AB completely rotatable about the ground link FG, and oscillatory links AG and CDEF"
+        },
+        {
+          "id": "D",
+          "text": "on the border of Grashof and non-Grashof chains with uncertain configuration(s) ME-1 Page 29 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a forced single degree-of-freedom system governed by\n𝑥̈(𝑡) + 2ζ𝜔 ௡ 𝑥̇(𝑡) + 𝜔 ௡ ଶ 𝑥(𝑡) = 𝜔 ௡ ଶ cos(𝜔𝑡) , where ζ and 𝜔 ௡ are the\ndamping ratio and undamped natural frequency of the system, respectively, while\n𝜔 is the forcing frequency. The amplitude of the forced steady state response of this\nsystem is given by [(1 − 𝑟 ଶ ) ଶ + (2ζ𝑟) ଶ ] ଵ ି /ଶ , where 𝑟 = 𝜔/𝜔 ௡ . The peak\namplitude of this response occurs at a frequency 𝜔 = 𝜔 ௣ . If 𝜔 ௗ denotes the\ndamped natural frequency of this system, which one of the following options is\ntrue?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜔 ௣ < 𝜔 ௗ < 𝜔 ௡"
+        },
+        {
+          "id": "B",
+          "text": "𝜔 ௣ = 𝜔 ௗ < 𝜔 ௡"
+        },
+        {
+          "id": "C",
+          "text": "𝜔 ௗ < 𝜔 ௡ = 𝜔 ௣"
+        },
+        {
+          "id": "D",
+          "text": "𝜔 ௗ < 𝜔 ௡ < 𝜔 ௣ ME-1 Page 30 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A bracket is attached to a vertical column by means of two identical rivets U and V\nseparated by a distance of 2 a = 100 mm, as shown in the figure. The permissible\nshear stress of the rivet material is 50 MPa. If a load P = 10 kN is applied at an\neccentricity 𝑒 = 3√7 𝑎, the minimum cross-sectional area of each of the rivets to\navoid failure is ___________ mm 2 .",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "800"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "100√7"
+        },
+        {
+          "id": "D",
+          "text": "200 ME-1 Page 31 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In Fe-Fe 3 C phase diagram, the eutectoid composition is 0.8 weight % of carbon at\n725 ºC. The maximum solubility of carbon in α-ferrite phase is 0.025 weight % of\ncarbon. A steel sample, having no other alloying element except 0.5 weight % of\ncarbon, is slowly cooled from 1000 ºC to room temperature. The fraction of\npro-eutectoid α-ferrite in the above steel sample at room temperature is",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.387"
+        },
+        {
+          "id": "B",
+          "text": "0.864"
+        },
+        {
+          "id": "C",
+          "text": "0.475"
+        },
+        {
+          "id": "D",
+          "text": "0.775 ME-1 Page 32 of 46"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Activities A to K are required to complete a project. The time estimates and the\nimmediate predecessors of these activities are given in the table. If the project is to\nbe completed in the minimum possible time, the latest finish time for the activity G\nis ____________ hours.\nActivity Time (hours)\nA 2\nB 3\nC 2\nD 4\nE 5\nF 4\nG 3\nH 10\nI 5\nJ 8\nK 3",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.575,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9 ME-1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A solid spherical bead of lead (uniform density = 11000 kg/m 3 ) of diameter\nd = 0.1 mm sinks with a constant velocity V in a large stagnant pool of a liquid\n(dynamic viscosity = 1.1 × 10 ି ଷ kg∙m  ∙s  ). The coefficient of drag is given by\n𝑐 ஽ = ଶସୖୣ , where the Reynolds number (Re) is defined on the basis of the diameter\nof the bead. The drag force acting on the bead is expressed as\nమ\n𝐷 = (𝑐 ஽ )(0.5𝜌𝑉 ଶ ) ቀ గௗ\nቁ, where ρ is the density of the liquid. Neglect the\nସ\nbuoyancy force. Using 𝑔 = 10 m/s 2 , the velocity V is __________ m/s.",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1391,
+        "yEnd": 0.5897,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 24"
+        },
+        {
+          "id": "B",
+          "text": "1 6"
+        },
+        {
+          "id": "C",
+          "text": "1 18"
+        },
+        {
+          "id": "D",
+          "text": "1 12"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider steady, one-dimensional compressible flow of a gas in a pipe of diameter\n1 m. At one location in the pipe, the density and velocity are 1 kg/m 3 and 100 m/s,\nrespectively. At a downstream location in the pipe, the velocity is 170 m/s. If the\npressure drop between these two locations is 10 kPa , the force exerted by the gas\non the pipe between these two locations is ____________ N.\n(A) 350 𝜋 ଶ\n(B) 750π\n(C) 1000π\nME-1 Page 35 of 46",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6352,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a rod of uniform thermal conductivity whose one end (𝑥 = 0) is insulated\nand the other end (𝑥 = 𝐿) is exposed to flow of air at temperature T ∞ with\nconvective heat transfer coefficient h . The cylindrical surface of the rod is insulated\nso that the heat transfer is strictly along the axis of the rod. The rate of internal heat\ngeneration per unit volume inside the rod is given as\n2𝜋𝑥\n𝑞̇ = cos .\n𝐿\nThe steady state temperature at the mid-location of the rod is given as T A . What\nwill be the temperature at the same location, if the convective heat transfer\ncoefficient increases to 2 h ?\n𝑞̇𝐿",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2186,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑇 ஺ + 2ℎ"
+        },
+        {
+          "id": "B",
+          "text": "2𝑇 ஺"
+        },
+        {
+          "id": "C",
+          "text": "𝑇 ஺"
+        },
+        {
+          "id": "D",
+          "text": "𝑞̇𝐿 𝑞̇𝐿 𝑇 ஺ ൬1 − ൰ + 𝑇 4𝜋ℎ 4𝜋ℎ ஶ ME-1 Page 36 of 46"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The system of linear equations in real (𝑥, 𝑦) given by\n2 5 − 2𝛼\n(𝑥 𝑦) ቈ ቉ = (0 0)\n𝛼 1\ninvolves a real parameter 𝛼 and has infinitely many non-trivial solutions for special\nvalue(s) of 𝛼 . Which one or more among the following options is/are non-trivial\nsolution(s) of (𝑥, 𝑦) for such special value(s) of 𝛼 ?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1562,
+        "yEnd": 0.5325,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 = 2, 𝑦 = −2"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 = −1, 𝑦 = 4"
+        },
+        {
+          "id": "C",
+          "text": "𝑥 = 1, 𝑦 = 1"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 = 4, 𝑦 = −2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-me1-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let a random variable X follow Poisson distribution such that\nProb(𝑋 = 1) = Prob(𝑋 = 2) .\nThe value of Prob(𝑋 = 3) is __________ ( round off to 2 decimal places ).\nME-1 Page 37 of 46",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5795,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider two vectors:\n𝑎⃗ = 5 𝐢 + 7 𝐣 + 2 𝐤\n𝑏 ሬ⃗ = 3 𝐢 − 𝐣 + 6 𝐤\nMagnitude of the component of 𝑎⃗ orthogonal to 𝑏 ሬ⃗ in the plane containing the vectors\n𝑎⃗ and 𝑏 ሬ⃗ is __________ ( round off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1726,
+        "yEnd": 0.3692,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.17,
+        "max": 0.19
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A structure, along with the loads applied on it, is shown in the figure. Self-weight\nof all the members is negligible and all the pin joints are friction-less. AE is a single\nmember that contains pin C. Likewise, BE is a single member that contains pin D.\nMembers GI and FH are overlapping rigid members. The magnitude of the force\ncarried by member CI is ________ kN ( in integer ).\nA\n3.5 m 3m\nC I H 2 kN\n3m\nG\nB D E F\n2m 2m 3m 3m\n4 kN\nME-1 Page 38 of 46",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4316,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 7.9,
+        "max": 8.7
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two rigid massless rods PR and RQ are joined at frictionless pin-joint R and are\nresting on ground at P and Q, respectively, as shown in the figure. A vertical force\nF acts on the pin R as shown. When the included angle 𝜃 < 90 °, the rods remain in\nstatic equilibrium due to Coulomb friction between the rods and ground at locations\nP and Q. At 𝜃 = 90 °, impending slip occurs simultaneously at points P and Q. Then\nthe ratio of the coefficient of friction at Q to that at P ( μ Q /μ P ) is _________ ( round\noff to two decimal places ).\nF\nR\n5 m 𝜃 12 m\nP Q\nME-1 Page 39 of 46",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 18,
+        "max": 18
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cylindrical disc of mass 𝑚 = 1 kg and radius 𝑟 = 0.15 m was spinning at\n𝜔 = 5 rad/s when it was placed on a flat horizontal surface and released (refer to\nthe figure). Gravity 𝑔 acts vertically downwards as shown in the figure. The\ncoefficient of friction between the disc and the surface is finite and positive.\nDisregarding any other dissipation except that due to friction between the disc and\nthe surface, the horizontal velocity of the center of the disc, when it starts rolling\nwithout slipping, will be _________ m/s ( round off to 2 decimal places ).\n𝑟\n𝑚 𝜔 𝑔",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1398,
+        "yEnd": 0.4032,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 5.7,
+        "max": 5.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A thin-walled cylindrical pressure vessel has mean wall thickness of 𝑡 and nominal\nradius of 𝑟 . The Poisson’s ratio of the wall material is 1/3 . When it was subjected\nto some internal pressure, its nominal perimeter in the cylindrical portion increased\nby 0.1% and the corresponding wall thickness became 𝑡̅ . The corresponding change\nin the wall thickness of the cylindrical portion, i.e. 100 × (𝑡̅ − 𝑡)/𝑡 , is ________%\n( round off to 3 decimal places ).\nME-1 Page 40 of 46",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4572,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.24,
+        "max": 0.26
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A schematic of an epicyclic gear train is shown in the figure. The sun (gear 1) and\nplanet (gear 2) are external, and the ring gear (gear 3) is internal. Gear 1, gear 3 and\narm OP are pivoted to the ground at O. Gear 2 is carried on the arm OP via the pivot\njoint at P, and is in mesh with the other two gears. Gear 2 has 20 teeth and gear 3\nhas 80 teeth. If gear 1 is kept fixed at 0 rpm and gear 3 rotates at 900 rpm counter\nclockwise (ccw), the magnitude of angular velocity of arm OP is __________rpm\n( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1848,
+        "yEnd": 0.4758,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": -0.062,
+        "max": -0.058
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Under orthogonal cutting condition, a turning operation is carried out on a\nmetallic workpiece at a cutting speed of 4 m/s. The orthogonal rake angle of the\ncutting tool is 5º. The uncut chip thickness and width of cut are 0.2 mm and 3 mm,\nrespectively. In this turning operation, the resulting friction angle and shear angle\nare 45º and 25º, respectively. If the dynamic yield shear strength of the workpiece\nmaterial under this cutting condition is 1000 MPa, then the cutting force is\n______________ N ( round off to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6381,
+        "yEnd": 0.7828,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 600,
+        "max": 600
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 1 mm thick cylindrical tube, 100 mm in diameter, is orthogonally turned such\nthat the entire wall thickness of the tube is cut in a single pass. The axial feed of the\ntool is 1 m/minute and the specific cutting energy ( u ) of the tube material is\nME-1 Page 41 of 46",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7989,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2570,
+        "max": 2576
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 4 mm thick aluminum sheet of width w = 100 mm is rolled in a two-roll mill of\nroll diameter 200 mm each. The workpiece is lubricated with a mineral oil, which\ngives a coefficient of friction, μ = 0. 1. The flow stress ( 𝜎 ) of the material in MPa\nis 𝜎 = 207 + 414 𝜀 , where 𝜀 is the true strain. Assuming rolling to be a plane strain\ndeformation process, the roll separation force ( F ) for maximum permissible draft\n(thickness reduction) is _________ kN ( round off to the nearest integer ).\nUse:\n𝐹 = 1.15 𝜎 ത ቀ1 + μ௅\nቁ 𝑤𝐿, where 𝜎 ത is average flow stress, 𝐿 is roll-workpiece\nଶ௛ ഥ\ncontact length, and ℎ ത is the average sheet thickness.",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.254,
+        "yEnd": 0.4717,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 30,
+        "max": 32
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two mild steel plates of similar thickness, in butt-joint configuration, are welded\nby gas tungsten arc welding process using the following welding parameters.\nWelding voltage 20 V\nWelding current 150 A\nWelding speed 5 mm/s\nA filler wire of the same mild steel material having 3 mm diameter is used in this\nwelding process. The filler wire feed rate is selected such that the final weld bead\nis composed of 60% volume of filler and 40% volume of plate material. The heat\nrequired to melt the mild steel material is 10 J/mm 3 . The heat transfer factor is 0.7\nand melting factor is 0.6. The feed rate of the filler wire is __________ mm/s ( round\noff to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4963,
+        "yEnd": 0.8312,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 340,
+        "max": 360
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An assignment problem is solved to minimize the total processing time of four jobs\n(1, 2, 3 and 4) on four different machines such that each job is processed exactly by\nME-1 Page 42 of 46",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8555,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 10.5,
+        "max": 10.9
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The product structure diagram shows the number of different components required\nat each level to produce one unit of the final product P. If there are 50 units of on-\nhand inventory of component A, the number of additional units of component A\nneeded to produce 10 units of product P is _________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2826,
+        "yEnd": 0.512,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 520,
+        "max": 520
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a one-dimensional steady heat conduction process through a solid slab of\nthickness 0.1 m. The higher temperature side A has a surface temperature of 80  C,\nand the heat transfer rate per unit area to low temperature side B is 4.5 kW/m 2 . The\nthermal conductivity of the slab is 15 W/m.K. The rate of entropy generation per\nunit area during the heat transfer process is ________ W/m 2 .K ( round off to 2\ndecimal places ).\nME-1 Page 43 of 46",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.662,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 110,
+        "max": 110
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a steam power plant based on Rankine cycle, steam is initially expanded in a\nhigh-pressure turbine. The steam is then reheated in a reheater and finally expanded\nin a low-pressure turbine. The expansion work in the high-pressure turbine is\n400 kJ/kg and in the low-pressure turbine is 850 kJ/kg, whereas the pump work\nis 15 kJ/kg. If the cycle efficiency is 32%, the heat rejected in the condenser\nis ________ kJ/kg (r ound off to 2 decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1234,
+        "yEnd": 0.2969,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1.12,
+        "max": 1.24
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An engine running on an air standard Otto cycle has a displacement volume\n250 cm 3 and a clearance volume 35.7 cm 3 . The pressure and temperature at the\nbeginning of the compression process are 100 kPa and 300 K, respectively. Heat\ntransfer during constant-volume heat addition process is 800 kJ/kg. The specific\nheat at constant volume is 0.718 kJ/kg.K and the ratio of specific heats at constant\npressure and constant volume is 1.4. Assume the specific heats to remain constant\nduring the cycle. The maximum pressure in the cycle is ______ kPa ( round off to\nthe nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3583,
+        "yEnd": 0.5493,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2620,
+        "max": 2630
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A steady two-dimensional flow field is specified by the stream function\n𝜓 = 𝑘𝑥 ଷ 𝑦,\nwhere 𝑥 and 𝑦 are in meter and the constant 𝑘 = 1 m  s  . The magnitude of\nacceleration at a point ( x , y ) = (1 m, 1 m) is ________ m/s 2 ( round off to 2 decimal\nplaces ).\nME-1 Page 44 of 46",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5953,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 4780,
+        "max": 4825
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a solid slab (thermal conductivity, k = 10 W∙m  ∙K  ) with thickness\n0.2 m and of infinite extent in the other two directions as shown in the figure.\nSurface 2 , at 300 K, is exposed to a fluid flow at a free stream temperature ( T ∞ ) of\n293 K, with a convective heat transfer coefficient ( h ) of 100 W∙m  ∙K  . Surface 2\nis opaque, diffuse and gray with an emissivity (  ) of 0.5 and exchanges heat by\nradiation with very large surroundings at 0 K. Radiative heat transfer inside the solid\nslab is neglected. The Stefan-Boltzmann constant is 5.67×10  8 W∙m  ∙K  . The\ntemperature T 1 of Surface 1 of the slab, under steady-state conditions,\nis _________ K ( round off to the nearest integer ).\nME-1 Page 45 of 46",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3999,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 4.2,
+        "max": 4.28
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-me1-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "During open-heart surgery, a patient’s blood is cooled down to 25  C from 37  C\nusing a concentric tube counter-flow heat exchanger. Water enters the heat\nexchanger at 4  C and leaves at 18  C. Blood flow rate during the surgery is\n5 L/minute.\nUse the following fluid properties:\nFluid Density (kg/m 3 ) Specific heat (J/kg-K)\nBlood 1050 3740\nWater 1000 4200\nEffectiveness of the heat exchanger is _________ (r ound off to 2 decimal places ).\nME-1 Page 46 of 46",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1234,
+        "yEnd": 0.9288,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 315,
+        "max": 323
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Kharagpur (GATE Archive)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::ME1",
+    "contentHash": "0324ec971416517de8eee2a36cc5c4d19645e80fd01a7066ffa6629342a86dec",
+    "questionPaperUrl": "https://gate.iitkgp.ac.in/documents/MQP/ME1_GATE2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/ME1_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate.iitkgp.ac.in/old_question_papers.html",
+    "syncedAt": "2026-12-29T17:34:43.488Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "shift": "Shift 1",
+    "language": "English",
+    "totalMarks": 98
+  }
+}

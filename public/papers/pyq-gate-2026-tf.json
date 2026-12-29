@@ -1,0 +1,2283 @@
+{
+  "id": "pyq-gate-2026-tf",
+  "title": "GATE 2026 — TF",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565663154,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-tf-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Suresh said, “I did it yesterday.”\nWhich one of the following options is the correct form of this sentence in indirect\nspeech?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4767,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Suresh said that I did it yesterday."
+        },
+        {
+          "id": "B",
+          "text": "Suresh says I did it yesterday."
+        },
+        {
+          "id": "C",
+          "text": "Suresh says that he did it the day before."
+        },
+        {
+          "id": "D",
+          "text": "Suresh said that he had done it the day before."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To continue the sequence of tiles shown, the tile indicated by the question mark\nshould be\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6099,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider an art gallery whose walkways are shown as lines in the diagram. A\nblack dot represents a junction of two walkways. A guard may be placed at a\njunction to watch over the walkways that join at that junction. The minimum\nnumber of guards needed to watch all the walkways is ________.",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5986,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The 2 nd of June is a Thursday in a certain year. Which day of the week is the\n3 rd of July in that year?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1129,
+        "yEnd": 0.3916,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Thursday"
+        },
+        {
+          "id": "B",
+          "text": "Friday"
+        },
+        {
+          "id": "C",
+          "text": "Saturday"
+        },
+        {
+          "id": "D",
+          "text": "Sunday"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A coin with heads facing up is shown as and a coin with tails facing up is\nshown as .\nSix coins are placed in the Starting Arrangement, as shown in the figure below.\nA “step” is defined as interchanging a pair of adjacent coins without flipping\nthem. The minimum number of steps needed to go from the Starting Arrangement\nto the Final Arrangement, as shown in the figure, is ________.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5688,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Exacerbate : Mitigate :: ___________\nChoose the option with the correct pair of words to fill the blank.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4331,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Aggravate : Alleviate"
+        },
+        {
+          "id": "B",
+          "text": "Alleviate : Precipitate"
+        },
+        {
+          "id": "C",
+          "text": "Aggravate : Precipitate"
+        },
+        {
+          "id": "D",
+          "text": "Emancipate : Exonerate"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A paper shown in Panel I is folded along the dashed lines (- - -) to construct a\ncube. The shaded regions shown in Panel I appear on the outer surface of the cube.\nReferring to cubes shown in Panel II, which one of the options is correct?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7134,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only (i) can correspond to the unfolded cube in Panel I."
+        },
+        {
+          "id": "B",
+          "text": "Only (ii) can correspond to the unfolded cube in Panel I."
+        },
+        {
+          "id": "C",
+          "text": "Both (i) and (ii) can correspond to the unfolded cube in Panel I."
+        },
+        {
+          "id": "D",
+          "text": "Neither (i) nor (ii) can correspond to the unfolded cube in Panel I."
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a population, patients who have high cholesterol also have high blood-pressure\n(BP). Some patients with high BP also have diabetes. There are no patients who\nhave both high cholesterol and diabetes. Furthermore,\n1. the total number of patients with at least one of these conditions is 75,\n2. the number of patients with high cholesterol is 10,\n3. the number of patients with high BP is 45, and\n4. the number of patients with only high BP and no other conditions is 20.\nThen the number of patients who have both diabetes and high BP is _______",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5185,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Four people P, Q, R, and S, of different ages, make the following observations.\nP – I am younger than S.\nQ – I am neither the youngest nor the oldest.\nR – P is older than me.\nBased on these observations, the youngest person is ______.",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4978,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Circles 𝐶 1 , 𝐶 2 , and 𝐶 3 , with centers 𝑂 1 , 𝑂 2 , and 𝑂 3 , and radii 𝑟 1 , 𝑟 2 , and 𝑟 3 ,\nrespectively, touch each other as shown in the following figure. Given 𝑟 1 = 2 cm,\n𝑟 2 = 1 cm and the angle ∠𝑂 1 𝑂 3 𝑂 2 is 90° , 𝑟 3 = _____ cm.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7483,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 (−3 + √17 ) 2"
+        },
+        {
+          "id": "B",
+          "text": "1 (3 + √17 ) 2"
+        },
+        {
+          "id": "C",
+          "text": "1 (−2 + √17 ) 2"
+        },
+        {
+          "id": "D",
+          "text": "1 (−3 + 2√17 ) 2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The largest integer value of x\n10 is ______.\n2 1 0\n[ 0 𝑥 2 ]\n0 0 4",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.1407,
+        "yEnd": 0.5048,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The sum of the coefficients of the second degree Taylor polynomial of the function\n𝑓(𝑥) = ln(1 + sin(𝑥)) centred at x = 0 is _____.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.5351,
+        "yEnd": 0.8136,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "1.0"
+        },
+        {
+          "id": "C",
+          "text": "1.5"
+        },
+        {
+          "id": "D",
+          "text": "2.0"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For the linear differential equation 𝑑𝑦 + 2𝑦 = 4𝑥 with the initial condition\n𝑑𝑥\n𝑦(0) = 1 , the value of 𝑦(3) is nearest to ______.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4264,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Amongst the following, the fibre which CANNOT be manufactured using melt\nspinning is ________.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4567,
+        "yEnd": 0.7349,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "nylon 6"
+        },
+        {
+          "id": "B",
+          "text": "poly(ethylene terephthalate)"
+        },
+        {
+          "id": "C",
+          "text": "polynosic"
+        },
+        {
+          "id": "D",
+          "text": "polypropylene"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Amongst the following, the fibre which contains lignin is ______.",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4016,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "cotton"
+        },
+        {
+          "id": "B",
+          "text": "wool"
+        },
+        {
+          "id": "C",
+          "text": "silk"
+        },
+        {
+          "id": "D",
+          "text": "jute"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Amongst the following, the spinning system in which one revolution of the twisting\nelement generates several turns of twist to the strand of fibres is _______.",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4321,
+        "yEnd": 0.7101,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ring"
+        },
+        {
+          "id": "B",
+          "text": "rotor"
+        },
+        {
+          "id": "C",
+          "text": "friction"
+        },
+        {
+          "id": "D",
+          "text": "compact"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A drawframe autoleveller corrects the variation in the linear density of a sliver by\naltering _________.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "draft"
+        },
+        {
+          "id": "B",
+          "text": "doubling"
+        },
+        {
+          "id": "C",
+          "text": "roller setting"
+        },
+        {
+          "id": "D",
+          "text": "roller pressure"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a drum-driven winding machine, if the drum diameter is D and the package\ndiameter is d , then the wind per double traverse (traverse ratio) is directly\nproportional to ______.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7755,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑑 𝐷"
+        },
+        {
+          "id": "B",
+          "text": "𝐷 𝑑"
+        },
+        {
+          "id": "C",
+          "text": "𝐷"
+        },
+        {
+          "id": "D",
+          "text": "𝐷𝑑"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a given cone angle of a sectional warping machine drum, the traverse velocity\nof warp band depends on _______.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "yarn strength"
+        },
+        {
+          "id": "B",
+          "text": "yarn modulus"
+        },
+        {
+          "id": "C",
+          "text": "yarn hairiness"
+        },
+        {
+          "id": "D",
+          "text": "yarn diameter"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a Shirley Fabric Stiffness Tester, the bending length of a fabric is found to be\n3 cm. The overhanging length, which is the length of fabric projecting out, would\nbe _______ cm.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7429,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.5"
+        },
+        {
+          "id": "B",
+          "text": "3.0"
+        },
+        {
+          "id": "C",
+          "text": "6.0"
+        },
+        {
+          "id": "D",
+          "text": "9.0"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following graphs shows the typical Fibrogram for polyester staple\nfibres cut to equal length?\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6814,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Amongst the following, the oxidising agent used for desizing of cotton fabric is\n_________.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "H 2 O 2"
+        },
+        {
+          "id": "B",
+          "text": "Na 2 S 2 O 4"
+        },
+        {
+          "id": "C",
+          "text": "HCl"
+        },
+        {
+          "id": "D",
+          "text": "NaOH"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "NaCl is used as a levelling agent for dyeing of _________________.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7101,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "polyamide fibre with acid dye"
+        },
+        {
+          "id": "B",
+          "text": "cotton fibre with reactive dye"
+        },
+        {
+          "id": "C",
+          "text": "cotton fibre with direct dye"
+        },
+        {
+          "id": "D",
+          "text": "PET fibre with disperse dye"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given the pairs of values of ( X , Y ) as (2, 60), (4, 70) and (6, 90), m is the slope of\nthe linear regression plot of Y on X . The value of m is _______.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6.5"
+        },
+        {
+          "id": "B",
+          "text": "7.0"
+        },
+        {
+          "id": "C",
+          "text": "7.5"
+        },
+        {
+          "id": "D",
+          "text": "8.0"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-tf-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following techniques can provide information on the\nchemical structure of a fibre?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7265,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Differential Scanning Calorimetry (DSC)"
+        },
+        {
+          "id": "B",
+          "text": "Dynamic Mechanical Analysis (DMA)"
+        },
+        {
+          "id": "C",
+          "text": "Infrared (IR) Spectroscopy"
+        },
+        {
+          "id": "D",
+          "text": "Thermo-gravimetric Analysis (TGA)"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following yarn characteristics is/are dimensionless?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4016,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Packing density"
+        },
+        {
+          "id": "B",
+          "text": "Twist multiplier"
+        },
+        {
+          "id": "C",
+          "text": "Twist contraction"
+        },
+        {
+          "id": "D",
+          "text": "Index of irregularity"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "With reference to knitting, which of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4321,
+        "yEnd": 0.6937,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A fabric with tuck loop is thinner than that with knit loop"
+        },
+        {
+          "id": "B",
+          "text": "A fabric with tuck loop is wider than that with knit loop"
+        },
+        {
+          "id": "C",
+          "text": "A fabric with tuck loop is thicker than that with knit loop"
+        },
+        {
+          "id": "D",
+          "text": "A fabric with tuck loop is narrower than that with knit loop"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "With reference to fibres with circular cross-section, which of the following\nstatements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A finer fibre has higher bending rigidity than a coarser fibre"
+        },
+        {
+          "id": "B",
+          "text": "A finer fibre has lower bending rigidity than a coarser fibre"
+        },
+        {
+          "id": "C",
+          "text": "A finer fibre has higher specific surface area than a coarser fibre"
+        },
+        {
+          "id": "D",
+          "text": "A finer fibre has lower specific surface area than a coarser fibre"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following thickening agents is/are used for direct style of printing of\ncotton fabric with a reactive dye?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7265,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Starch"
+        },
+        {
+          "id": "B",
+          "text": "Oil-in-water emulsion"
+        },
+        {
+          "id": "C",
+          "text": "Sodium alginate"
+        },
+        {
+          "id": "D",
+          "text": "British gum"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A fair coin is tossed 6 times. The probability of getting at least 5 heads is\n_________________. (rounded off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.1678,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.1,
+        "max": 0.12
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A PET filament is extended by 100 % in the first stage of drawing, then 50 % in the\nsecond stage of drawing, and subsequently allowed to shrink by 10 % during the\nheat-setting process. The ratio of final length to initial length (overall draw ratio) of\nthe filament is _____________. (rounded off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1755,
+        "yEnd": 0.2625,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.7,
+        "max": 2.7
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A ring spun yarn is prepared from a roving of 450 tex linear density and with a draft\nof 30 in ring frame. The length of yarn wound on each cop is 4 km. Considering no\nwastage, the number of cops needed to wind the yarn prepared from 1.5 kg of roving\nis _________________. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2701,
+        "yEnd": 0.3572,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 25,
+        "max": 25
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a knitted fabric, if the loop shape factor is 1.25 and the wales per cm is 10, then\nthe courses per cm is _______________. (rounded off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3648,
+        "yEnd": 0.419,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 12.5,
+        "max": 12.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A sample of yarn bobbins is tested and the standard deviation of linear density is\nfound to be 3 tex. If the nominal standard deviation of yarn linear density is 1.5 tex,\nthen the calculated ‘ F -value’ would be _____________. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4266,
+        "yEnd": 0.4973,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A PET fabric is dip-padded with 20 % (w/w) concentration of a fire retardant\nchemical. If the wet pick-up is 90 %, then the concentration (w/w) of the chemical\non the fabric after drying (add-on) is _____________ %. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5049,
+        "yEnd": 0.5719,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 18,
+        "max": 18
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For the non-linear differential equation 𝑑𝑦 = 𝑦 2 − 𝑦 with the initial condition\n𝑑𝑥\n𝑦(0) = 0.5 , the value of 𝑦(3) is nearest to _________.",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4536,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.269"
+        },
+        {
+          "id": "B",
+          "text": "0.119"
+        },
+        {
+          "id": "C",
+          "text": "0.047"
+        },
+        {
+          "id": "D",
+          "text": "0.076"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The number of trousers sold per hour by a clothing store follows the Poisson\ndistribution with a mean of 5. The probability of at least 3 trousers being sold per\nhour is nearest to _______.",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.484,
+        "yEnd": 0.7785,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.72"
+        },
+        {
+          "id": "B",
+          "text": "0.78"
+        },
+        {
+          "id": "C",
+          "text": "0.82"
+        },
+        {
+          "id": "D",
+          "text": "0.88"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Amongst the following factors, the one which decreases the glass transition\ntemperature (T g ) of a polymer is _________.",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "presence of bulky side groups"
+        },
+        {
+          "id": "B",
+          "text": "aromatic groups in polymer backbone"
+        },
+        {
+          "id": "C",
+          "text": "aliphatic linear polymer backbone"
+        },
+        {
+          "id": "D",
+          "text": "presence of polar groups"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is the correct combination of monomers used for the\nsynthesis of nylon 66 polymer?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7276,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "NH 2 -(CH 2 ) 2 -NH 2 and HOOC-(CH 2 ) 4 -COOH"
+        },
+        {
+          "id": "B",
+          "text": "NH 2 -(CH 2 ) 6 -NH 2 and HOOC-(CH 2 ) 6 -COOH"
+        },
+        {
+          "id": "C",
+          "text": "NH 2 -(CH 2 ) 6 -NH 2 and HOOC-(CH 2 ) 4 -COOH"
+        },
+        {
+          "id": "D",
+          "text": "NH 2 -(CH 2 ) 6 -NH 2 and HOOC-(CH 2 ) 2 -COOH"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Yarn diameter ( 𝐷 ) is related to yarn linear density ( 𝑇 ) as per the following equation.\n𝐷 = 𝐾√𝑇\nwhere 𝐾 is a coefficient which depends on fibre density (  ) and yarn packing\ndensity (  ) . The value of 𝐾 increases with ___________.",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4875,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "increase in  and increase in "
+        },
+        {
+          "id": "B",
+          "text": "increase in  and decrease in "
+        },
+        {
+          "id": "C",
+          "text": "decrease in  and increase in "
+        },
+        {
+          "id": "D",
+          "text": "decrease in  and decrease in "
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and\nReason [r].\nAssertion: The yarn from a cop can be unwound smoothly at high speeds.\nReason: The cross windings on the cop prevent sloughing off.",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5179,
+        "yEnd": 0.8573,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both [a] and [r] are true and [r] is the correct reason for [a]"
+        },
+        {
+          "id": "B",
+          "text": "Both [a] and [r] are true but [r] is not the correct reason for [a]"
+        },
+        {
+          "id": "C",
+          "text": "Both [a] and [r] are false"
+        },
+        {
+          "id": "D",
+          "text": "[a] is true but [r] is false"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The following figure shows the position of a needle at its lowest position during\nneedlepunching operation. If P, Q and R are barbs on the needle, then which is the\ncorrect order of barbs in terms of workload?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5577,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Q > P > R"
+        },
+        {
+          "id": "B",
+          "text": "P > R > Q"
+        },
+        {
+          "id": "C",
+          "text": "P > Q > R"
+        },
+        {
+          "id": "D",
+          "text": "R > P > Q"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "During air-jet weft insertion, a pick is uniformly accelerated till the middle of reed\nwidth and then its velocity remains constant. If the reed width is 2 m and the uniform\nacceleration of the pick is 18 m/s 2 , then the average pick velocity in the entire\nduration of weft insertion is _________ m/s.",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4508,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and\nReason [r].\nAssertion: Reactive dyes containing dichlorotriazine (DCT) group are considered\nhomo-bifunctional reactive dyes.\nReason: Both the chlorine atoms of DCT group react simultaneously with cotton at\nthe room temperature.",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4813,
+        "yEnd": 0.8533,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both [a] and [r] are true and [r] is the correct reason for [a]"
+        },
+        {
+          "id": "B",
+          "text": "Both [a] and [r] are true but [r] is not the correct reason for [a]"
+        },
+        {
+          "id": "C",
+          "text": "Both [a] and [r] are false"
+        },
+        {
+          "id": "D",
+          "text": "[a] is true but [r] is false"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and\nReason [r].\nAssertion: 1,2,3,4-butanetetracarboxylic acid (BTCA) along with sodium\nhypophosphite is used for anti-crease finishing of cotton fabric.\nReason: Sodium hypophosphite as a catalyst facilitates fast reaction of BTCA with\ncotton at the room temperature.",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5121,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both [a] and [r] are true and [r] is the correct reason for [a]"
+        },
+        {
+          "id": "B",
+          "text": "Both [a] and [r] are true but [r] is not the correct reason for [a]"
+        },
+        {
+          "id": "C",
+          "text": "Both [a] and [r] are false"
+        },
+        {
+          "id": "D",
+          "text": "[a] is true but [r] is false"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-tf-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following features is/are related to a wool fibre?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5425,
+        "yEnd": 0.8042,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuticle"
+        },
+        {
+          "id": "B",
+          "text": "Amide linkages"
+        },
+        {
+          "id": "C",
+          "text": "Cortex"
+        },
+        {
+          "id": "D",
+          "text": "Ester linkages"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "As per the noil theory of Gégauff, which one or more of the following options will\nreduce the noil percent in combing process?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Wider detachment setting in forward feed"
+        },
+        {
+          "id": "B",
+          "text": "Narrower detachment setting in backward feed"
+        },
+        {
+          "id": "C",
+          "text": "Higher feed length per combing cycle in forward feed"
+        },
+        {
+          "id": "D",
+          "text": "Lower feed length per combing cycle in backward feed"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which is/are the characteristic(s) of multiphase weaving?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7101,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Limited choice of weaves"
+        },
+        {
+          "id": "B",
+          "text": "Low beat-up force"
+        },
+        {
+          "id": "C",
+          "text": "Low productivity"
+        },
+        {
+          "id": "D",
+          "text": "High weft tension"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "With reference to the guarded hotplate method for measuring the thermal\ntransmission characteristics of fabrics, which of the following statements is/are\ncorrect?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4344,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The temperatures of test plate, guard ring and bottom plate are kept same"
+        },
+        {
+          "id": "B",
+          "text": "The temperatures of test plate, guard ring and bottom plate are kept different"
+        },
+        {
+          "id": "C",
+          "text": "The heat flow only from the test plate is taken into consideration"
+        },
+        {
+          "id": "D",
+          "text": "The heat flow only from the guard ring is taken into consideration"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In the context of spectrogram, which of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4649,
+        "yEnd": 0.7265,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It helps in identifying imperfections in yarns"
+        },
+        {
+          "id": "B",
+          "text": "It helps in identifying periodic variations in yarns"
+        },
+        {
+          "id": "C",
+          "text": "It helps in identifying random variations in yarns"
+        },
+        {
+          "id": "D",
+          "text": "It helps in locating faulty machine parts in a staple yarn manufacturing line"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Keeping all other parameters constant, which of the following factors is/are\nresponsible for higher tear strength of woven fabrics?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Higher thread density"
+        },
+        {
+          "id": "B",
+          "text": "Lower thread density"
+        },
+        {
+          "id": "C",
+          "text": "Higher yarn to yarn friction"
+        },
+        {
+          "id": "D",
+          "text": "Higher float length of yarn in fabrics"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following conditions can be used for fixation in printing\nof PET fabric with disperse dye in absence of carrier?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4484,
+        "yEnd": 0.7298,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dry heat at about 200  C"
+        },
+        {
+          "id": "B",
+          "text": "High pressure saturated steam at about 130  C"
+        },
+        {
+          "id": "C",
+          "text": "Batching for 24 hour at the room temperature"
+        },
+        {
+          "id": "D",
+          "text": "Steam at 100  C to 105  C"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following fibre-dye combinations can be dyed in acidic\npH?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4177,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Acrylic fibre with basic dye"
+        },
+        {
+          "id": "B",
+          "text": "PET fibre with disperse dye"
+        },
+        {
+          "id": "C",
+          "text": "Wool fibre with acid dye"
+        },
+        {
+          "id": "D",
+          "text": "Cotton fibre with vinylsulphone dye"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A rectangular box with an open top has an outer surface area of 12 m 2 . The length\nof the base is twice the width. If the volume of the box is to be maximised, then the\nratio of length to height should be ____________. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4477,
+        "yEnd": 0.5189,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The value of the integral ∫ 𝑥 2 2 𝑑𝑥 calculated using the trapezoidal rule with n = 2\n0\n(two subintervals) is ____________. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5263,
+        "yEnd": 0.5875,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "High molecular weight PET is synthesised by maintaining two monomers in 1:1\nmolar ratio. If the mass of terephthalic acid (C 8 H 6 O 4 ) is taken as 100 g, then the\nmass of ethylene glycol (C 2 H 6 O 2 ) needed would be _______________ g. (rounded\noff to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5951,
+        "yEnd": 0.6823,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 37,
+        "max": 37.7
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Polyacrylonitrile (PAN) polymer was dissolved in dimethylformamide (DMF) at a\nconcentration of 16 % (w/w) and extruded into a filament of 100 μm diameter. The\nfilament was allowed to coagulate and dry while keeping its length constant.\nAssuming the specific gravities of both PAN and DMF as 1, the diameter of the\nfinal dried filament would be ________________ μm. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.69,
+        "yEnd": 0.7934,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 40,
+        "max": 40
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "On applying a constant force by an opening roller on a tuft of 16 g mass, the velocity\nof the tuft changes from 0.25 m/s to 27 m/s in 0.002 s. The magnitude of the force\napplied on the tuft is ______________ N. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.801,
+        "yEnd": 0.868,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 214,
+        "max": 214
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the first drawframe passage, 4 cotton slivers and 4 polyester slivers of same linear\ndensity are blended to produce cotton-polyester blended sliver. In the second\ndrawframe passage, 3 cotton-polyester blended slivers taken from the first passage\nare blended with 2 viscose slivers to produce cotton-polyester-viscose blended\nsliver. Considering all slivers fed to the second passage are of same linear density,\nthe content of cotton fibres in the cotton-polyester-viscose blended sliver is\n____________ %. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2497,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 30,
+        "max": 30
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a jammed square plain woven fabric with yarns of circular cross-section, the\nfractional fabric cover is _______________. (rounded off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2574,
+        "yEnd": 0.3114,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.78,
+        "max": 0.86
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The acceleration of the sley is given as 𝐾𝑟𝜔 2 , where K is a function of angular\nposition of crank, r is the radius of crank and ω is the angular velocity of crank\nshaft. When the angular position of crank is 45°, the value of K is\n________________. (rounded off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3187,
+        "yEnd": 0.4074,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.7,
+        "max": 0.72
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a textile material, if the numerical value of the moisture regain (%) is double\nthe numerical value of the moisture content (%), then the moisture content is\n__________ %. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4151,
+        "yEnd": 0.4857,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 50,
+        "max": 50
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A 20 tex cotton yarn is tested on a tensile tester keeping a gauge length of 100 mm.\nThe load-elongation behaviour of the yarn follows the relationship: L = 2.5× E ,\nwhere L is load (cN) and E is elongation (mm). The tensile modulus of the yarn is\n_____________ cN/tex. (answer up to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4934,
+        "yEnd": 0.5804,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 12.5,
+        "max": 12.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "During cotton fibre maturity test using caustic soda and microscope, all the fibres\nare found to be dead. The maturity ratio of the cotton fibre sample would be\n____________. (answer up to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.588,
+        "yEnd": 0.6587,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.2,
+        "max": 0.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-tf-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cotton fabric is dyed by continuous method using 20 g/L solution of a reactive\ndye. The final shade of 1.5 % on the weight of the fabric is achieved after removal\nof all the unreacted and hydrolysed dye. Considering 100 % wet expression and\nspecific gravity of the solution to be 1, the percentage of dye fixed on the fabric is\n_______________. (answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6663,
+        "yEnd": 0.7661,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 75,
+        "max": 75
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::TF",
+    "contentHash": "d492c054c153dc5f7a8c59f012e7dd2744f67f400974255be9639d3e43c3afbe",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/TF.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/TF_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:23.154Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 100
+  }
+}

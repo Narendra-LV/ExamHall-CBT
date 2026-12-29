@@ -1,0 +1,1963 @@
+{
+  "id": "pyq-gate-2022-ag",
+  "title": "GATE 2022 — AG",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565679254,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-ag-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Inhaling the smoke from a burning _________ could _________ you quickly.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1592,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tire / tier"
+        },
+        {
+          "id": "B",
+          "text": "tire / tyre"
+        },
+        {
+          "id": "C",
+          "text": "tyre / tire"
+        },
+        {
+          "id": "D",
+          "text": "tyre / tier"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A sphere of radius 𝑟 cm is packed in a box of cubical shape.\nWhat should be the minimum volume (in cm 3 ) of the box that can enclose the\nsphere?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4773,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑟 ଷ 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑟 ଷ"
+        },
+        {
+          "id": "C",
+          "text": "2𝑟 ଷ"
+        },
+        {
+          "id": "D",
+          "text": "8𝑟 ଷ Page 1"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes,\nrespectively. Pipe R draws the water out from the storage tank at a rate of 34\nlitres per minute. P, Q and R operate at a constant rate.\nIf it takes one hour to completely empty a full storage tank with all the pipes\noperating simultaneously, what is the capacity of the storage tank (in litres)?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26.8"
+        },
+        {
+          "id": "B",
+          "text": "60.0"
+        },
+        {
+          "id": "C",
+          "text": "120.0"
+        },
+        {
+          "id": "D",
+          "text": "127.5 Page 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Six persons P, Q, R, S, T and U are sitting around a circular table facing the\ncenter not necessarily in the same order. Consider the following statements:\n P sits next to S and T.\n Q sits diametrically opposite to P.\n The shortest distance between S and R is equal to the shortest distance\nbetween T and U.\nBased on the above statements, Q is a neighbor of",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1411,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "U and S"
+        },
+        {
+          "id": "B",
+          "text": "R and T"
+        },
+        {
+          "id": "C",
+          "text": "R and U"
+        },
+        {
+          "id": "D",
+          "text": "P and S Page 3"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A building has several rooms and doors as shown in the top view of the building\ngiven below. The doors are closed initially.\nWhat is the minimum number of doors that need to be opened in order to go\nfrom the point P to the point Q?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1 Page 4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Rice, a versatile and inexpensive source of carbohydrate, is a critical component\nof diet worldwide. Climate change, causing extreme weather, poses a threat to\nsustained availability of rice. Scientists are working on developing Green Super\nRice (GSR), which is resilient under extreme weather conditions yet gives higher\nyields sustainably.\nWhich one of the following is the CORRECT logical inference based on the\ninformation given in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1883,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "GSR is an alternative to regular rice, but it grows only in an extreme weather"
+        },
+        {
+          "id": "B",
+          "text": "GSR may be used in future in response to adverse effects of climate change"
+        },
+        {
+          "id": "C",
+          "text": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice"
+        },
+        {
+          "id": "D",
+          "text": "Regular rice will continue to provide good yields even in extreme weather Page 5"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following inequalities.\n(i) 3𝑝 − 𝑞 < 4\n(ii) 3𝑞 − 𝑝 < 12\nWhich one of the following expressions below satisfies the above two\ninequalities?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1662,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑝 + 𝑞 < 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑝 + 𝑞 = 8"
+        },
+        {
+          "id": "C",
+          "text": "8 ≤ 𝑝 + 𝑞 < 16"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 + 𝑞 ≥ 16 Page 7"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are three statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some engineers are writers.\nStatement 2: No writer is an actor.\nStatement 3: All actors are engineers.\nConclusion I: Some writers are engineers.\nConclusion II: All engineers are actors.\nConclusion III: No actor is a writer.\nConclusion IV: Some actors are writers.\nWhich one of the following options can be logically inferred?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only conclusion I is correct"
+        },
+        {
+          "id": "B",
+          "text": "Only conclusion II and conclusion III are correct"
+        },
+        {
+          "id": "C",
+          "text": "Only conclusion I and conclusion III are correct"
+        },
+        {
+          "id": "D",
+          "text": "Either conclusion III or conclusion IV is correct Page 8"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following sets of pieces can be assembled to form a square\nwith a single round hole near the center? Pieces cannot overlap.\n(A)\n(B)\n(C)\n(D)\nPage 9",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Determinant of a matrix remains unaltered if ______.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.3883,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "its columns and rows are interchanged"
+        },
+        {
+          "id": "B",
+          "text": "two parallel lines are identical"
+        },
+        {
+          "id": "C",
+          "text": "two parallel lines intersect"
+        },
+        {
+          "id": "D",
+          "text": "each element of a line is multiplied by the same factor"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The probability of having 53 Sundays in a randomly selected leap year is ______.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4187,
+        "yEnd": 0.6349,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/7"
+        },
+        {
+          "id": "B",
+          "text": "1/4"
+        },
+        {
+          "id": "C",
+          "text": "2/7"
+        },
+        {
+          "id": "D",
+          "text": "4/7"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Function f ( x ) by Maclaurin’s series (as an infinite series) can be expressed as",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4064,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 ଶ ଷ 𝑥 𝑓(𝑥) = 𝑓(1) + 𝑥 𝑓 ᇱ (1) + 𝑓 ᇱᇱ (1) + 𝑓 ᇱᇱᇱ (1) + ⋯ + ∞ 2! 3!"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 ଶ 𝑥 ଷ 𝑓(𝑥) = 𝑓(0) + 𝑥 𝑓 ᇱ (0) + 𝑓 ᇱᇱ (0) + 𝑓 ᇱᇱᇱ (0) + ⋯ + ∞ 2! 3! 𝑥 ଶ 𝑥 ଷ"
+        },
+        {
+          "id": "C",
+          "text": "𝑓(𝑥) = 𝑓(1) − 𝑥 𝑓 ᇱ (1) + 𝑓 ᇱᇱ (1) − 𝑓 ᇱᇱᇱ (1) + ⋯ + ∞ 2! 3!"
+        },
+        {
+          "id": "D",
+          "text": "ଷ 𝑥 ଶ 𝑥 𝑓(𝑥) = 𝑓(0) − 𝑥 𝑓 ᇱ (0) + 𝑓 ᇱᇱ (0) − 𝑓 ᇱᇱᇱ (0) + ⋯ + ∞ 2! 3!"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The lowest temperature at which the fuel ceases to flow is known as ______.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4353,
+        "yEnd": 0.6514,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pour point"
+        },
+        {
+          "id": "B",
+          "text": "Cloud point"
+        },
+        {
+          "id": "C",
+          "text": "Flash point"
+        },
+        {
+          "id": "D",
+          "text": "Boiling point"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Complement of the Solar Altitude angle is ______.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.334,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Zenith angle"
+        },
+        {
+          "id": "B",
+          "text": "Azimuth angle"
+        },
+        {
+          "id": "C",
+          "text": "Hour angle"
+        },
+        {
+          "id": "D",
+          "text": "Profile angle"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Annual cost of owning (fixed cost) a particular combine harvester is Rs. 3,00,000\nwhereas, operating it would cost additional Rs. 6,000 per hectare. If an entrepreneur\nwishes to offer the machine for custom hiring, the combination of annual use (ha)\nand custom rate (Rs. ha -1 ), respectively, that would fetch him the break-even\ncondition is ______.",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3643,
+        "yEnd": 0.6461,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "200 and 7,500"
+        },
+        {
+          "id": "B",
+          "text": "210 and 6,300"
+        },
+        {
+          "id": "C",
+          "text": "180 and 9,200"
+        },
+        {
+          "id": "D",
+          "text": "250 and 6,100"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In construction of gravel packed wells, the pack-aquifer ratio is generally defined\nas ______.",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4266,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "50% of the size of gravel pack 50% of the size of aquifer"
+        },
+        {
+          "id": "B",
+          "text": "60% of the size of gravel pack 10% of the size of aquifer"
+        },
+        {
+          "id": "C",
+          "text": "50% of the size of aquifer 50% of the size of gravel pack"
+        },
+        {
+          "id": "D",
+          "text": "60% of the size of aquifer 10% of the size of gravel pack"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The shape of falling limb of a hydrograph is dependent on ______.",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4569,
+        "yEnd": 0.6732,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "basin and storm characteristics"
+        },
+        {
+          "id": "B",
+          "text": "storm characteristics only"
+        },
+        {
+          "id": "C",
+          "text": "basin characteristics only"
+        },
+        {
+          "id": "D",
+          "text": "direction of the rainfall only"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Energy requirement ( E ) to produce a change ( dX ) in dimension X of a particular size\ncan be expressed as ௗா = − ஼ , where, c is constant and n\naccording to Rittinger’s\nௗ௑ ௑ ೙\nlaw is _______.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4088,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 2"
+        },
+        {
+          "id": "B",
+          "text": "√2"
+        },
+        {
+          "id": "C",
+          "text": "3 2"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The ratio of inertial forces to viscous forces is knows as ___________.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4391,
+        "yEnd": 0.6817,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Froude number"
+        },
+        {
+          "id": "B",
+          "text": "Reynolds number"
+        },
+        {
+          "id": "C",
+          "text": "Power number"
+        },
+        {
+          "id": "D",
+          "text": "Biot number"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ag-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The root of the equation sin 𝑥 − 4𝑥 + 1 = 0 after its first iteration, using\nNewton-Raphson method with an initial guess of 𝑥 ଴ = 0.2, is __________.\n[ round off to three decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7121,
+        "yEnd": 0.8057,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.25,
+        "max": 0.35
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The slope of the function 𝑓(𝑥) = 2𝑥 ସ − 3𝑥 ଶ + 5𝑥 at x = 2 is __________.\n[ Answer in integer ]",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8358,
+        "yEnd": 0.8876,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 57,
+        "max": 57
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A single cylinder four-stroke diesel engine has an engine displacement volume of\n9 L, the engine rotates at 2400 rpm and its volumetric efficiency is 88%. The actual\nair inducted into the cylinder in m 3 s -1 is _________. [ round off to three decimal\nplaces ]",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.2467,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.157,
+        "max": 0.159
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A two-wheel drive tractor is fitted with driving wheels having rolling radius of\n860 mm. The effective gear ratio between the engine to the drive wheels is 98:1 and\nthe power transmission efficiency at that gear ratio is 86%. If the engine torque is\n520 N m, the ground thrust developed by the drive wheels in kN is __________.\n[ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2771,
+        "yEnd": 0.4032,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 50.95,
+        "max": 50.97
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A double acting hydraulic cylinder has bore and rod diameter of 76 mm and 25 mm,\nrespectively. In extension as well as retraction strokes of the cylinder, the oil flow\nrate to the cylinder from the pump is 40 L min -1 . The velocity of the piston during\nretraction stroke in m s -1 is__________. [ round off to two decimal places ]\n(Take π = 3.14)",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4336,
+        "yEnd": 0.574,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.14,
+        "max": 0.18
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An open V-belt is wrapped around V-pulleys having effective diameters of 0.25 m\nand 0.65 m, and their centres are 1 m apart. Assuming ideal conditions, the wrap\nangle in degree for the smaller pulley is __________. [ round off to two decimal\nplaces ]\n(Take π = 3.14)",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6043,
+        "yEnd": 0.7444,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 156,
+        "max": 158
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Water from a confined aquifer having transmissivity of 1000 m 2 day -1 is pumped\nthrough a fully penetrating well of 300 mm diameter at a rate of 1200 m 3 day -1 . If\nthe radius of influence is 400 m, the drawdown in the well under steady-state flow\ncondition in meter is ________. [ round off to two decimal places ]\n(Take π = 3.14)",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7744,
+        "yEnd": 0.8891,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1.48,
+        "max": 1.53
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A stream of 200 L s -1 is diverted from a canal to irrigate a wheat field in 8 hours. If\nthe runoff from the field is 500 m 3 and the conveyance efficiency is 75%, the\napplication efficiency in per cent is ________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1361,
+        "yEnd": 0.2303,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 88.4,
+        "max": 88.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The flow rate per unit width of a wide rectangular clean-earth channel is\n20 m 3 s -1 m -1 . The calculated critical flow depth in meter will be __________.\n[ round off to two decimal places ]\n(Take g = 9.81 m s -2 )",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2607,
+        "yEnd": 0.3847,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 3.42,
+        "max": 3.46
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The ratio of soil loss from the field plot length to that from the unit plot with a slope\nlength of 22.13 m is 0.5. If the slope length from the watershed divide is 600 m and\nthe slope gradient is 8%, the topographic factor in the Universal Soil Loss Equation\nis __________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.415,
+        "yEnd": 0.5248,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 4.35,
+        "max": 4.45
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The area of a rectangular field was measured using a 30 m survey chain, which was\nlater found to be 5 cm short. If the length and width of the field measured using this\nchain were 542 m and 554 m, respectively, the true area of the field in ha\nis________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5551,
+        "yEnd": 0.6649,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 29.9,
+        "max": 29.95
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a triple effect feed forward evaporator, pineapple juice is entering at the rate of\n6.3 kg s -1 and leaving the last effect as 50% concentrate. The system is using\nsaturated steam of 2.48 kg s -1 at 121.1 ºC. If vapour transferred from the first to the\nsecond effect, second to third effect and third to ambient are 5675, 6053 and\n6416 kg h -1 , respectively, the steam economy of the evaporator is __________.\n[ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6952,
+        "yEnd": 0.8115,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2.04
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If an osmo-dehydrated fruit slice has 72% moisture content on wet basis, the\nmoisture content of the same fruit slice on dry basis in per cent is ___________.\n[ round off to one decimal place ]",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.1844,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 256.5,
+        "max": 257.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If the specific heat capacity (c p ) of solids in potato is 837.36 J kg -1 K -1 , then the\nspecific heat capacity of potatoes in J kg -1 K -1 with 85% moisture content (wet basis)\nis ________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2143,
+        "yEnd": 0.3082,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 3678,
+        "max": 3698
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A milk sample contains 4×10 5 spores of C. botulinum (D value of 1.2 min at\n121.1 °C) and 7×10 6 spores of L. monocytogenes (D value of 0.9 min at 121.1 °C)\nper mL. If the milk is heated at a uniform temperature of 121.1 °C to obtain a\nprobability of spoilage of 1 in 1000 cans, the minimum heating duration in minutes\nis ___________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3382,
+        "yEnd": 0.4387,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 10.2,
+        "max": 10.4
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The function (𝑥 − 2) ଶ (𝑥 + 2) ଶ has",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1179,
+        "yEnd": 0.3616,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "minima at +2 and maxima at -2"
+        },
+        {
+          "id": "B",
+          "text": "minima at -2 and maxima at +2"
+        },
+        {
+          "id": "C",
+          "text": "minima at -2 and +2"
+        },
+        {
+          "id": "D",
+          "text": "maxima at -2 and +2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "(3 − 𝑥) 2 2\nThe matrix ቎ 2 (4 − 𝑥) 1 ቏ is singular for the following values\n−2 −4 (−1 − 𝑥)\nof x",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3919,
+        "yEnd": 0.6631,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 0 and x = 3"
+        },
+        {
+          "id": "B",
+          "text": "x = 0 and x = − 3"
+        },
+        {
+          "id": "C",
+          "text": "x = 0 and x = 6"
+        },
+        {
+          "id": "D",
+          "text": "x = 0 and x = − 6"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A 5 × 20 cm seed drill has a ground drive wheel of rolling diameter 0.5 m. While\ntesting under laboratory condition, 320 g of seeds were collected in 20 revolutions\nof the ground drive wheel. The same seed drill when operated in a 2 ha field, amount\nof seeds dropped was found to be 185 kg. The variation in the seed dropped between\nlaboratory and field conditions due to skid of ground drive wheel is ________\n(Take π = 3.14)",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4302,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6.38%"
+        },
+        {
+          "id": "B",
+          "text": "9.23%"
+        },
+        {
+          "id": "C",
+          "text": "10.17%"
+        },
+        {
+          "id": "D",
+          "text": "12.26%"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A 3.6 m combine harvester was tested over a crop strip of 20 m length and the\nfollowing data were obtained while testing:\nTotal material left over walker = 8.5 kg\nFree seed over walker = 100 g\nUnthreshed seed over walker = 50 g\nTotal material left over shoe = 5.5 kg\nFree seed over shoe = 250 g\nUnthreshed seed over shoe = 80 g\nTotal seed collected in the grain tank = 16.5 kg\nThe grain yield (tonne ha -1 ) and cylinder loss (%), respectively, are",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4605,
+        "yEnd": 0.8956,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.36 and 0.77"
+        },
+        {
+          "id": "B",
+          "text": "4.24 and 0.29"
+        },
+        {
+          "id": "C",
+          "text": "6.28 and 0.47"
+        },
+        {
+          "id": "D",
+          "text": "8.05 and 2.82"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An ideal gas is compressed adiabatically (Adiabatic exponent γ =1.4) from 98 kPa\nto 480 kPa and the specific volume of the gas at the beginning of the compression\nstroke is 0.45 m 3 kg -1 . The specific work done on the gas in kJ kg -1 is _________.",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.4122,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12.6"
+        },
+        {
+          "id": "B",
+          "text": "18.5"
+        },
+        {
+          "id": "C",
+          "text": "25.4"
+        },
+        {
+          "id": "D",
+          "text": "63.3"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A sample of 90% saturated clay soil has void ratio and specific gravity of 0.8 and\n2.7, respectively. The bulk unit weight of soil in N m -3 is ____________.\n(Take unit weight of water = 9.81×10 3 N m -3 )",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4425,
+        "yEnd": 0.7058,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10594.80"
+        },
+        {
+          "id": "B",
+          "text": "18639.00"
+        },
+        {
+          "id": "C",
+          "text": "18.64"
+        },
+        {
+          "id": "D",
+          "text": "10.60"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A parabolic shaped grass-waterway is to be designed to carry a flow of 2.85 m 3 s -1\ndown the slope of 3%. The permissible velocity of water in the waterway is\n1.78 m s -1 . If the freeboard depth is excluded, the most appropriate top width in m\nand depth in m, respectively are\n(Take Manning’s roughness coefficient = 0.04)",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0906,
+        "yEnd": 0.4138,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 and 0.6"
+        },
+        {
+          "id": "B",
+          "text": "6 and 0.4"
+        },
+        {
+          "id": "C",
+          "text": "7 and 0.5"
+        },
+        {
+          "id": "D",
+          "text": "5.5 and 0.6"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The pressure drop through a well-designed constriction is to be used for measuring\nthe velocity of flow through a circular pipe. If the pressure drop from a 0.1 m\ndiameter section to a 0.05 m diameter section of the pipe is 7.5 kPa, the velocity in\nm s -1 in the 0.1 m diameter section of the pipe is ____________.\n(Take density of liquid = 1000 kg m -3 )",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4441,
+        "yEnd": 0.7402,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "1.0"
+        },
+        {
+          "id": "C",
+          "text": "1.5"
+        },
+        {
+          "id": "D",
+          "text": "2.0"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The water activity of potato is 0.942. As per Raoult’s law, the most efficient solution\nfor osmotic dehydration of potato is ________.\n(Molar mass of sucrose = 342 g mole -1 , and NaCl = 58.5 g mole -1 )",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3799,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20% sucrose solution"
+        },
+        {
+          "id": "B",
+          "text": "20% NaCl solution"
+        },
+        {
+          "id": "C",
+          "text": "10% sucrose solution + 10% NaCl solution"
+        },
+        {
+          "id": "D",
+          "text": "15% sucrose solution + 5% NaCl solution"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The mass fraction retained on the i th sieve is x i and 𝐷 തതതത ௣ప is the average opening size\nof i th and (i-1) th sieves. The volume surface mean diameter ( 𝐷 ௦ ) of particles retained\non n number of sieves is _________.",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4092,
+        "yEnd": 0.8886,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 𝐷 തതത = ௦ ∑ ௡ ௜ୀଵ ቆ 𝑥 ௜ ቇ 𝐷 തതതത ௣ప"
+        },
+        {
+          "id": "B",
+          "text": "௡ 𝐷 തതത = ෍ 𝑥 ௦ ௜ 𝐷 തതതത ௣ప ௜ୀଵ"
+        },
+        {
+          "id": "C",
+          "text": "ଵ/ଷ ⎡ ⎤ ⎢ 1 ⎥ 𝐷 തതത = ௦ ⎢ ⎥ ⎢ 𝑥 ⎥ ⎢ ∑ ௡ ௜ୀଵ ൭ ௜ ൱ ⎥ ⎣ 𝐷 തതതത ଷ ௣ప ⎦"
+        },
+        {
+          "id": "D",
+          "text": "ଶ/ଷ ⎡ ⎤ ⎢ 1 ⎥ 𝐷 തതത = ௦ ⎢ ⎥ ⎢ ⎥ ⎢ ∑ ௡ ௜ୀଵ ൭ 𝑥 ௜ ൱ ⎥ ⎣ 𝐷 തതതത ଷ ௣ప ⎦"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following reactants in Column I with the most appropriate purpose used\nin processing as mentioned in Column II\nColumn I Column II\nI Vitamin E P fumigant for insect killing\nII Calcium salts Q reduces shrinkage losses\nIII Edible waxes R antioxidant with vitamin A in oils\nIV Methyl Bromide S firming agent in fruits",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.5753,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I-P, II-S, III-Q, IV-R"
+        },
+        {
+          "id": "B",
+          "text": "I-R, II-Q, III-S, IV-P"
+        },
+        {
+          "id": "C",
+          "text": "I-P, II-Q, III-S, IV-R"
+        },
+        {
+          "id": "D",
+          "text": "I-R, II-S, III-Q, IV-P"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ag-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Work done by a moving particle in the force field 𝑭 ഥ = 6𝑥 ଶ ଙ̂ + (3𝑥𝑧 + 𝑦)ଚ̂ + 4𝑧𝒌 ෡ ,\nmoving along the straight line from (0,0,0) to (1,2,3) is __________. [ Answer in\ninteger ]",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6049,
+        "yEnd": 0.7015,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 28,
+        "max": 28
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The power consumption readings (in watt) by an instrument at fixed intervals of\ntime (in seconds) are tabulated below:\nTime (s) 0.0 0.6 1.2 1.8 2.4 3.0 3.6\nPower consumption (W) 8.6 9.2 7.8 6.4 7.2 8.6 11.2\nUsing Simpson’s 1/3 rd rule, the energy expenditure of the instrument in joule is\n__________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7319,
+        "yEnd": 0.8833,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 29.2,
+        "max": 29.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The root mean square acceleration for mechanical vibration of a tractor is\n3.15 m s -2 and its frequency is 80 Hz. The root mean square amplitude of the\nvibration in μm is ___________. [ round off to two decimal places ]\n(Take π = 3.14)",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.2609,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 12.2,
+        "max": 12.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The static weight on front and rear axles of a two-wheel drive tractor are 3 kN and\n9 kN, respectively. The wheel-base of the tractor is 2.1 m and the tractor pulls a\nload of 7.5 kN. The perpendicular distance from the front wheel ground contact\npoint to the line of pull is 680 mm. Neglecting the wheel contact off-set on the\nground, the weight transfer onto the rear axle in kN is _________. [ round off to\ntwo decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2913,
+        "yEnd": 0.4339,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2.3,
+        "max": 2.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The crank radius and connecting rod length of an IC engine are 250 mm and 1000\nmm, respectively. If the crank turns 100º from the head dead centre and the net force\nacting on the piston along its direction of motion is 35 kN, the turning moment of\nthe crank shaft at that instant in kN m is ___________. [ round off to two decimal\nplaces ]",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4642,
+        "yEnd": 0.5904,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 8.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An engine develops 42 kW brake power when it runs with B20 fuel (80% biodiesel\nand 20% diesel by volume) with a brake thermal efficiency of 24%. The heating\nvalue of the fuel is 46.15 MJ kg -1 and its density is 0.845 kg L -1 . The fuel\nconsumption of the engine in L h -1 will be ___________. [ round off to two decimal\nplaces ]",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6207,
+        "yEnd": 0.7469,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 14,
+        "max": 18
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A tractor operated 12 × 60 cm boom sprayer had an overlap of 30 cm between the\nsuccessive passes during field operation at an average speed of 4.2 km h -1 . A total\ntime loss of 7.5 min ha -1 was observed during turnings. Assuming no overlap of\nspray material between adjacent nozzles, the field efficiency of the sprayer in per\ncent is __________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7772,
+        "yEnd": 0.877,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 69,
+        "max": 71
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A mild steel flange-mounted single shear pin (Ultimate shear strength = 42 MPa)\nof 10 mm diameter is used in a flange. The perpendicular distance between the axis\nof driving shaft and the shear pin axis is 100 mm. If the speed of the driving shaft\nis 300 rpm, the maximum power the shaft could transmit in kW before the failure\nof the pin is ___________. [ round off to two decimal places ]\n[Take π = 3.14]",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2481,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 10.2,
+        "max": 10.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a subsurface drainage network, 12 lateral drains each of 100 m long are laid at a\nspacing of 50 m. These lateral drains are connected to a collector drain. When the\nwater table dropped 50 cm below the soil surface in 4 days, the average discharge\nat the outlet of the collector drain was found to be 12 L s -1 . The average drainable\nporosity of soil in per cent is ________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2785,
+        "yEnd": 0.4047,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 13.75,
+        "max": 13.85
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A watershed with various land uses (as specified in the table below) receives a\nrainfall of 152.4 mm. If an initial abstraction (I a ) is 0.2 times the potential maximum\nretention (S), and the antecedent moisture content (AMC) of averaged condition is\nassumed, the depth of runoff volume in mm is ____________. [ round off to two\ndecimal places ]\nLand use (%) Soil group Curve number\nResidential, 40% C 83\nOpen space- good condition, 25% D 80\nCommercial and business, 20% C 94\nIndustrial, 15% D 93",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4351,
+        "yEnd": 0.7219,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 111.8,
+        "max": 112
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A trapezoidal weir has a side slope of 1 horizontal unit to 4 vertical units. The length\nof the weir is less than the width of the channel. If the head over the weir is 70 cm\nand the discharge is 0.85 m 3 s -1 , the length of the weir in m is _______. [ round off\nto two decimal places ]\n(Take coefficient of discharge = 0.62 and g = 9.81 m s -2 )",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.749,
+        "yEnd": 0.8631,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.78,
+        "max": 0.81
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The ordinates of an inflow hydrograph are provided in the table below. If the routing\ninterval (Δt) is one hour, weighting factor in Muskingham equation (X) is 0.2, and\nthe storage-time constant (time of travel of flood wave through the channel reach)\n(K) is 0.7 hour, using the Muskingham method of flood routing, the ordinate of the\noutflow (routed) hydrograph for 2 nd hour in m 3 s -1 is _______. [ round off to two\ndecimal places ]\nTime 0 1 2 3 4 5 6 7 8 9\n(hour)\nInflow 0 23 57 119 98 71 57 28 11 0\n(m 3 s -1 )",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.3791,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 33.6,
+        "max": 33.7
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A sprinkler irrigation system with an irrigation efficiency of 70% is used to irrigate\n16 ha of maize crop. The crop evapotranspiration of 6 mm day -1 is used for\nestimating the irrigation depth. If the irrigation system is operated 20 hours per day\nfor 10 days, the system capacity in L s -1 is _______. [ round off to two decimal\nplaces ]",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4062,
+        "yEnd": 0.5324,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 18.9,
+        "max": 19.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A falling ball viscometer is used to determine the dynamic viscosity of sunflower\noil. The viscometer has a tube length of 10 cm with the ball diameter of 0.68 mm.\nThe densities of oil and the ball are 921 kg m -3 and 2420 kg m -3 , respectively. If the\nball takes 44.5 s to fall from top of the tube, the viscosity of the oil in Pa s is\n________. [ round off to three decimal places ].\n(Take g = 9.81 m s -2 )",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5628,
+        "yEnd": 0.7196,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.165,
+        "max": 0.172
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cylindrical metallic silo of 3 m internal diameter and 10 m depth is loaded with\nmaize grain having bulk density of 720 kg m -3 . The angle of internal friction\nbetween the maize grains is 24°, and that between the grain and wall is 22°. Using\nAiry’s theory, the calculated lateral pressure in kPa at the bottom of the silo is\n_________. [ round off to two decimal place ]\n(Take g = 9.81 m s -2 )",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.75,
+        "yEnd": 0.8804,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 23.8,
+        "max": 24.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Parboiled paddy is to be dried in a tray dryer under steady state conditions from an\ninitial free moisture content of 0.40 kg H 2 O (kg dry solid) -1 to final free moisture\ncontent of 0.02 kg H 2 O (kg dry solid) -1 . The dry solid mass is 99.8 kg and the top\nsurface area for drying is 4.654 m 2 . The drying is occurring in both constant and\nfalling rate periods. If constant drying rate of 1.51 kg H 2 O m -2 h -1 is followed up to\na critical moisture content of 0.195 kg H 2 O (kg dry solid) -1 , then the total drying\ntime in hour will be __________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2503,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 9.2,
+        "max": 9.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Sweet sorghum with an initial average particle size of 4.0 mm was pulverized using\na burr mill at two different gap settings between stones. The average feed rate of the\nmaterial is 200 kg h -1 . The resultant flour was analyzed by IS sieves for particle size\ndetermination and was found to be 0.336 mm and 0.306 mm for the first and second\ngap settings, respectively. Using Kick’s law, if the power required to grind the\nsorghum at first setting is 7.2 kW, the power requirement in kW with the second\nsetting is ___________. [ round off to two decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2806,
+        "yEnd": 0.4396,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 7.4,
+        "max": 7.55
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A walk-in deep freezer wall is made of 120 mm thick brick layer on the outside\nfollowed by 75 mm thick concrete and 50 mm thick cork layers inside. The mean\ntemperatures measured over inside and outside wall surfaces are − 18 °C and 24 °C,\nrespectively. The thermal conductivity of brick, concrete and cork are 0.69, 0.76\nand 0.043 W m -1 K -1 , respectively. Considering one square meter wall surface area,\nthe heat transfer rate in W is ____________. [ round off to one decimal place ]",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.47,
+        "yEnd": 0.6129,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 29,
+        "max": 30
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ag-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In an effort to conserve energy, a grain dryer is being modified to reuse a part\n(10 m 3 s -1 ) of the exhaust airflow at 70 ºC and 30% relative humidity. This part of\nexhaust is mixed with 20 m 3 s -1 of ambient air at 30 ºC and 60 % relative humidity.\nThe details of the two air-stream conditions are given below.\nTemperature Relative humidity Absolute humidity\n(°C) (%) (kg H 2 O (kg dry air) -1 )\n70 30 63.35 × 10 -3\n30 60 16 × 10 -3\nThe absolute humidity of the mixed air will be __________. [ round off to three\ndecimal places ]",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6432,
+        "yEnd": 0.8559,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.028,
+        "max": 0.032
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::AG",
+    "contentHash": "21177cbc3bb34e46d292a952c7bb6f19a9b3e4bb7ab759421b6136aa72223218",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ag_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/AG_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:39.254Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 98
+  }
+}

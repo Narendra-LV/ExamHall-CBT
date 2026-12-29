@@ -1,0 +1,2455 @@
+{
+  "id": "pyq-gate-2022-ey",
+  "title": "GATE 2022 — EY",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565682966,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-ey-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "You should _________ when to say _________.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1592,
+        "yEnd": 0.4406,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "no / no"
+        },
+        {
+          "id": "B",
+          "text": "no / know"
+        },
+        {
+          "id": "C",
+          "text": "know / know"
+        },
+        {
+          "id": "D",
+          "text": "know / no"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Two straight lines pass through the origin (𝑥 ଴ , 𝑦 ଴ ) = (0,0) . One of them passes\nthrough the point (𝑥 ଵ , 𝑦 ଵ ) = (1,3) and the other passes through the point\n(𝑥 ଶ , 𝑦 ଶ ) = (1,2) .\nWhat is the area enclosed between the straight lines in the interval [0, 1] on\nthe 𝑥 -axis?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.477,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "1.0"
+        },
+        {
+          "id": "C",
+          "text": "1.5"
+        },
+        {
+          "id": "D",
+          "text": "2.0 Page 1 of 43"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "If\n𝑝 ∶ 𝑞 = 1 ∶ 2\n𝑞 ∶ 𝑟 = 4 ∶ 3\n𝑟 ∶ 𝑠 = 4 ∶ 5\nand 𝑢 is 50% more than 𝑠 , what is the ratio 𝑝 ∶ 𝑢?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 ∶ 15"
+        },
+        {
+          "id": "B",
+          "text": "16 ∶ 15"
+        },
+        {
+          "id": "C",
+          "text": "1: 5"
+        },
+        {
+          "id": "D",
+          "text": "16: 45 Page 2 of 43"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given the statements:\n P is the sister of Q.\n Q is the husband of R.\n R is the mother of S.\n T is the husband of P.\nBased on the above information, T is ______ of S.",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1411,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "the grandfather"
+        },
+        {
+          "id": "B",
+          "text": "an uncle"
+        },
+        {
+          "id": "C",
+          "text": "the father"
+        },
+        {
+          "id": "D",
+          "text": "a brother Page 3 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the following diagram, the point R is the center of the circle. The lines PQ\nand ZV are tangential to the circle. The relation among the areas of the squares,\nPXWR, RUVZ and SPQT is",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Area of SPQT = Area of RUVZ = Area of PXWR"
+        },
+        {
+          "id": "B",
+          "text": "Area of SPQT = Area of PXWR  Area of RUVZ"
+        },
+        {
+          "id": "C",
+          "text": "Area of PXWR = Area of SPQT  Area of RUVZ"
+        },
+        {
+          "id": "D",
+          "text": "Area of PXWR = Area of RUVZ  Area of SPQT Page 4 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Healthy eating is a critical component of healthy aging. When should one start\neating healthy? It turns out that it is never too early. For example, babies who\nstart eating healthy in the first year are more likely to have better overall health\nas they get older.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1883,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Healthy eating is important for those with good health conditions, but not for others"
+        },
+        {
+          "id": "B",
+          "text": "Eating healthy can be started at any age, earlier the better"
+        },
+        {
+          "id": "C",
+          "text": "Eating healthy and better overall health are more correlated at a young age, but not older age"
+        },
+        {
+          "id": "D",
+          "text": "Healthy eating is more important for adults than kids Page 5 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "P invested ₹ 5000 per month for 6 months of a year and Q invested ₹ 𝑥 per\nmonth for 8 months of the year in a partnership business. The profit is shared in\nproportion to the total investment made in that year.\nସ\nIf at the end of that investment year, Q receives of the total profit, what is the\nଽ\nvalue of 𝑥 (in ₹ )?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2500"
+        },
+        {
+          "id": "B",
+          "text": "3000"
+        },
+        {
+          "id": "C",
+          "text": "4687"
+        },
+        {
+          "id": "D",
+          "text": "8437 Page 6 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "16\n14\n14\n12 11\n10 9\n8 7\nFrequency 6 4\n4 3\n2\n2\n0\n3 4 5 6 7 8 9\nMarks\nThe above frequency chart shows the frequency distribution of marks obtained\nby a set of students in an exam.\nFrom the data presented above, which one of the following is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1077,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "mean > mode > median"
+        },
+        {
+          "id": "B",
+          "text": "mode > median > mean"
+        },
+        {
+          "id": "C",
+          "text": "mode > mean > median"
+        },
+        {
+          "id": "D",
+          "text": "median > mode > mean Page 7 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the square grid shown on the left, a person standing at P2 position is required\nto move to P5 position.\nThe only movement allowed for a step involves, “two moves along one\ndirection followed by one move in a perpendicular direction”. The permissible\ndirections for movement are shown as dotted arrows in the right.\nFor example, a person at a given position Y can move only to the positions\nmarked X on the right.\nWithout occupying any of the shaded squares at the end of each step, the\nminimum number of steps required to go from P2 to P5 is\n1 2 3 4 5\nP\nQ\nR\nS\nT\nExample: Allowed steps for a person at Y",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7 Page 8 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options denotes the time when the majority of animal\nphyla first appeared in the fossil record? (MYA = Million Years Ago)",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1468,
+        "yEnd": 0.4513,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "65 MYA"
+        },
+        {
+          "id": "B",
+          "text": "250 MYA"
+        },
+        {
+          "id": "C",
+          "text": "550 MYA"
+        },
+        {
+          "id": "D",
+          "text": "700 MYA"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following strains of an influenza virus and their basic reproduction\nnumbers (R 0 ). Assuming that they are all equally virulent, which one of the\nfollowing strains would be most concerning for a completely vulnerable\npopulation of humans?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4816,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "α-strain with R 0 = 4.0"
+        },
+        {
+          "id": "B",
+          "text": "β-strain with R 0 = 1.0"
+        },
+        {
+          "id": "C",
+          "text": "γ-strain with R 0 = 0.5"
+        },
+        {
+          "id": "D",
+          "text": "δ-strain with R 0 = 0.2 Page 10 of 43"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements is true with respect to energy requirements\nof photosynthesis in C3 and C4 biochemical cycles?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "C3 > C4"
+        },
+        {
+          "id": "B",
+          "text": "C4 > C3"
+        },
+        {
+          "id": "C",
+          "text": "C3 = C4"
+        },
+        {
+          "id": "D",
+          "text": "Energy requirement is unrelated to C3 or C4 cycle"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is a proximate explanation for grouping in animals?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Animals in groups face a lower risk of predation."
+        },
+        {
+          "id": "B",
+          "text": "Animals form groups to forage efficiently."
+        },
+        {
+          "id": "C",
+          "text": "Groups can navigate their environment better."
+        },
+        {
+          "id": "D",
+          "text": "Groups form when individuals show attraction to others. Page 11 of 43"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The ethologist Konrad Lorenz is known for his discovery of which one of the\nfollowing processes?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Habituation"
+        },
+        {
+          "id": "B",
+          "text": "Sensitization"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "D",
+          "text": "Imprinting"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Male stickleback fish develop red colour on their ventral side in the breeding\nseason and maintain territories. When a conspecific male intruder enters their\nterritory, resident males perform an aggressive display. The ethologist Niko\nTinbergen presented models of different shapes to territorial male stickleback fish.\nHe found that models of any shape elicited aggressive displays, provided the\nventral part of the models was coloured red. This observation led to the\ndevelopment of which one of the following concepts?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Supernormal stimuli"
+        },
+        {
+          "id": "B",
+          "text": "Sign stimuli"
+        },
+        {
+          "id": "C",
+          "text": "Gestalt stimuli"
+        },
+        {
+          "id": "D",
+          "text": "Internal stimuli Page 12 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Neuronal circuits that mediate escape responses in animals would perform best if\nthey had which one of the following combination of properties?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Large diameter axons and electrical synapses"
+        },
+        {
+          "id": "B",
+          "text": "Small diameter axons and electrical synapses"
+        },
+        {
+          "id": "C",
+          "text": "Large diameter axons and chemical synapses"
+        },
+        {
+          "id": "D",
+          "text": "Small diameter axons and chemical synapses"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Moth caterpillars that mimic bird droppings are an example of which one of the\nfollowing phenomena?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Aposematism"
+        },
+        {
+          "id": "B",
+          "text": "Batesian mimicry"
+        },
+        {
+          "id": "C",
+          "text": "Masquerade"
+        },
+        {
+          "id": "D",
+          "text": "Müllerian mimicry Page 13 of 43"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following processes is not likely to lead to the stable\ncoexistence of two species at the same trophic level within an ecological\ncommunity?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4122,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Density-dependent predation"
+        },
+        {
+          "id": "B",
+          "text": "Facilitation"
+        },
+        {
+          "id": "C",
+          "text": "Intense interspecific competition"
+        },
+        {
+          "id": "D",
+          "text": "Niche differentiation"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following organisms is a cytoplasmically inherited symbiotic\nbacterium that can cause extreme female-biased sex ratios in many insects?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4425,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Clostridium"
+        },
+        {
+          "id": "B",
+          "text": "Escherichia"
+        },
+        {
+          "id": "C",
+          "text": "Mycobacterium"
+        },
+        {
+          "id": "D",
+          "text": "Wolbachia Page 14 of 43"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A cross between a pure-bred plant with red flowers and a pure-bred plant with\nwhite flowers produced F1 generation with pink flowers. If the plants with pink\nflowers are selfed, what is the proportion of white : pink : red flowers expected in\nthe next generation?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4286,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 : 1 : 1"
+        },
+        {
+          "id": "B",
+          "text": "1 : 2 : 1"
+        },
+        {
+          "id": "C",
+          "text": "2 : 1 : 2"
+        },
+        {
+          "id": "D",
+          "text": "2 : 2 : 1"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A gene coding for a particular protein exhibits 2% DNA sequence divergence\nbetween humans and chimpanzees. However, protein sequences encoded by them\nare identical. Which one of the following processes explains this?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4589,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nonsynonymous changes in the gene sequences"
+        },
+        {
+          "id": "B",
+          "text": "Synonymous changes in the gene sequences"
+        },
+        {
+          "id": "C",
+          "text": "Nonsense mutations in the gene sequences"
+        },
+        {
+          "id": "D",
+          "text": "Frameshift mutations in the gene sequences Page 15 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following sets of characteristics is most likely to cause\npopulation extinction via demographic stochasticity?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Small geographical range and low population density"
+        },
+        {
+          "id": "B",
+          "text": "Large geographical range and low population density"
+        },
+        {
+          "id": "C",
+          "text": "Small geographical range and high population density"
+        },
+        {
+          "id": "D",
+          "text": "Large geographical range and high population density"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is not an expected impact of global warming?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Birds shifting their distributions to higher elevations"
+        },
+        {
+          "id": "B",
+          "text": "Fish shifting their distributions to deeper waters"
+        },
+        {
+          "id": "C",
+          "text": "Lizards shifting their distributions towards the equator"
+        },
+        {
+          "id": "D",
+          "text": "Mammals shifting their distributions towards higher latitudes Page 16 of 43"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following represents the chemical energy available to herbivores\nin an ecosystem?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Net Secondary Productivity"
+        },
+        {
+          "id": "B",
+          "text": "Gross Primary Productivity"
+        },
+        {
+          "id": "C",
+          "text": "Net Ecosystem Productivity"
+        },
+        {
+          "id": "D",
+          "text": "Net Primary Productivity"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following major mass extinctions is the most recent?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cretaceous-Paleogene"
+        },
+        {
+          "id": "B",
+          "text": "Late Devonian"
+        },
+        {
+          "id": "C",
+          "text": "Permian-Triassic"
+        },
+        {
+          "id": "D",
+          "text": "Triassic-Jurassic Page 17 of 43"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following does not help maintain genetic diversity at a given\nlocus?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Heterozygote advantage"
+        },
+        {
+          "id": "B",
+          "text": "Genetic drift"
+        },
+        {
+          "id": "C",
+          "text": "Negative frequency dependent selection"
+        },
+        {
+          "id": "D",
+          "text": "Mutation-Selection balance"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following is potentially explained by the mid-domain effect?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase in body size of mammals at high latitudes"
+        },
+        {
+          "id": "B",
+          "text": "Species richness along an elevational gradient"
+        },
+        {
+          "id": "C",
+          "text": "Cumulative species richness with increasing area"
+        },
+        {
+          "id": "D",
+          "text": "Species richness along a disturbance gradient Page 18 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The graph shows the yield of coffee plantations located at different distances from\na patch of primary forest.\nWhich one of the following options best explains this pattern?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Carbon sequestration"
+        },
+        {
+          "id": "B",
+          "text": "Seed predation by forest-dwelling insects"
+        },
+        {
+          "id": "C",
+          "text": "Pollination by forest-dwelling insects"
+        },
+        {
+          "id": "D",
+          "text": "Seed dispersal by forest-dwelling birds and mammals Page 19 of 43"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ey-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following bird species is/are the focus of\nconservation-oriented captive breeding efforts in India?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Great Indian Bustard"
+        },
+        {
+          "id": "B",
+          "text": "Himalayan Quail"
+        },
+        {
+          "id": "C",
+          "text": "Jerdon’s Courser"
+        },
+        {
+          "id": "D",
+          "text": "White-winged Wood Duck"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following is/are not an example of a zoonotic\ndisease(s)?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ebola"
+        },
+        {
+          "id": "B",
+          "text": "HIV-AIDS"
+        },
+        {
+          "id": "C",
+          "text": "Lyme disease"
+        },
+        {
+          "id": "D",
+          "text": "Poliomyelitis Page 20 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Small islands tend to have fewer species than nearby large islands. Which one or\nmore of the following reasons explain(s) this outcome?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Smaller areas have higher extinction rates."
+        },
+        {
+          "id": "B",
+          "text": "Smaller areas have low environmental heterogeneity."
+        },
+        {
+          "id": "C",
+          "text": "Smaller areas support smaller populations."
+        },
+        {
+          "id": "D",
+          "text": "Smaller areas have higher speciation rates."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The term “living fossil” applies to which one or more of the following organisms?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Coelacanth"
+        },
+        {
+          "id": "B",
+          "text": "Echidna"
+        },
+        {
+          "id": "C",
+          "text": "Horseshoe crab"
+        },
+        {
+          "id": "D",
+          "text": "Rhinoceros viper Page 21 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following reasons has/have been invoked to explain\nisland gigantism?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Absence of interspecific competitors"
+        },
+        {
+          "id": "B",
+          "text": "Absence of predators"
+        },
+        {
+          "id": "C",
+          "text": "Limited habitat"
+        },
+        {
+          "id": "D",
+          "text": "Limited prey base"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following options represent(s) life history trade-offs?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Egg size versus clutch size"
+        },
+        {
+          "id": "B",
+          "text": "Growth versus age at sexual maturation"
+        },
+        {
+          "id": "C",
+          "text": "Mate choice versus offspring quality"
+        },
+        {
+          "id": "D",
+          "text": "Survival versus reproduction Page 22 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Certain plants and animals rely on toxins such as cardiac glycosides for self-defense.\nDigitoxin and bufalin, structurally similar toxins produced by foxglove plants and\nbufonid toads, respectively, are one such example. Which one of the following\nstatements about these toxins is correct?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4558,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "They are structural and functional analogs."
+        },
+        {
+          "id": "B",
+          "text": "They are structural and functional homologs."
+        },
+        {
+          "id": "C",
+          "text": "They are structural analogs and functional homologs."
+        },
+        {
+          "id": "D",
+          "text": "They are structural homologs and functional analogs."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A behavioural ecologist records the number of times a kingfisher succeeds in catching\nfish over multiple five-minute intervals. Which one of the following distributions best\ndescribes these data?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4862,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Chi-squared"
+        },
+        {
+          "id": "B",
+          "text": "Normal"
+        },
+        {
+          "id": "C",
+          "text": "Poisson"
+        },
+        {
+          "id": "D",
+          "text": "Student’s-t Page 23 of 43"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Excess fertilizers used in agriculture commonly end up as runoff and cause\nphytoplankton blooms in rivers. To figure out whether these blooms were driven by\nammonium or phosphate fertilizers, researchers cultured a phytoplankton species in\nmultiple samples of unpolluted river water. The samples were divided equally among\nthree treatments: ammonium fertilizer added, phosphate fertilizer added and no\nfertilizer added. They then measured phytoplankton density in each of the samples\nafter a week. Phytoplankton densities (in thousands of cells/ml) are reported in the\ntable shown.\nPhytoplankton densities (mean ± SD) in treatments with\nNo fertilizer Phosphate Ammonium\nadded fertilizer added fertilizer added\n6 ± 1 7 ± 1.5 27 ± 2\nWhich one of the following inferences is correct?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nitrogen is the limiting nutrient for phytoplankton growth."
+        },
+        {
+          "id": "B",
+          "text": "Phosphorus is the limiting nutrient for phytoplankton growth."
+        },
+        {
+          "id": "C",
+          "text": "Both nitrogen and phosphorus limit phytoplankton growth."
+        },
+        {
+          "id": "D",
+          "text": "Neither nitrogen nor phosphorus limits phytoplankton growth. Page 24 of 43"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "S1 and S2 are two strains of bacteria. The results of a bacterial growth experiment\non these strains measured after 24 hours are shown. Black and white bars represent\nS1 and S2, respectively.\nWhich one of the following best describes the interaction between S1 and S2?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Amensalism"
+        },
+        {
+          "id": "B",
+          "text": "Commensalism"
+        },
+        {
+          "id": "C",
+          "text": "Cooperator-cheater"
+        },
+        {
+          "id": "D",
+          "text": "Mutualism Page 25 of 43"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Habitat P has twice the density of resources as habitat Q. Assume that individuals are\nidentical, can move freely, have perfect information about the environment, and\ncompete for resources when they are in a habitat. At equilibrium, which one of the\nfollowing represents the predicted outcome?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The number of individuals present and the profitability per individual will be higher in P than in Q."
+        },
+        {
+          "id": "B",
+          "text": "The number of individuals present and the profitability per individual will be the same in P and in Q."
+        },
+        {
+          "id": "C",
+          "text": "The number of individuals present will be higher in P than in Q and the profitability per individual will be the same in P and in Q."
+        },
+        {
+          "id": "D",
+          "text": "The number of individuals present will be higher in Q than in P and the profitability per individual will be higher in P than in Q. Page 26 of 43"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider Holling’s Type-III functional response, as shown.\nWhich one of the marked points has the highest rate-of-change of prey-capture-rate?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S Page 27 of 43"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a population of birds on an island, the average beak size reduced over one\ngeneration. A researcher estimated the association between beak size and relative\nfitness, shown in the graph. The estimated slope was − 0.05 with a 95% confidence\ninterval of − 0.15 to 0.09.\nWhich one of the following evolutionary processes acting on beak size is the most\nlikely reason for the observed reduction in beak size?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Genetic drift"
+        },
+        {
+          "id": "B",
+          "text": "Group selection"
+        },
+        {
+          "id": "C",
+          "text": "Kin selection"
+        },
+        {
+          "id": "D",
+          "text": "Natural selection Page 28 of 43"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Bateman gradient is a popular explanation for why the strength of sexual selection\nis typically stronger on males than on females. Which one of the following figures is\nthe correct representation of the Bateman gradient? In all figures, the dotted line\nrepresents males and the solid line females.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "D Page 29 of 43"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Sparrows use two foraging tactics to obtain food. They either search for grains\nthemselves (Producer tactic P) or follow other individuals and steal grains from them\n(Scrounger tactic S). The following graphs show how the fitness of each tactic\n(P : dashed line and S : solid line) varies as a function of the relative frequency of S.\nWhich one of the graphs shows the correct representation of these tactics if they were\nmaintained through negative frequency dependence?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "D Page 30 of 43"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Some lizard species show positive allometry in head width, with larger individuals\ninvesting disproportionately more in musculature leading to wider heads. To test for\npositive allometry in a study population, a researcher measures body size and head\nwidth for 100 individuals and fits a straight line to a log-log plot of these two traits.\nWhich one of the following estimated values of the slope indicates support for\npositive allometry?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4614,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "0.5"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "1.5"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A team of ecologists laid 100 plots of 50 m × 50 m in a forest and counted the number\nof individuals of a tree species in each plot. They then calculated the mean and\nvariance of the number of individuals per plot. If trees are randomly distributed, then\nwhich one of the following relationships between the variance and mean is expected?",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4917,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Variance > mean"
+        },
+        {
+          "id": "B",
+          "text": "Variance < mean"
+        },
+        {
+          "id": "C",
+          "text": "Variance = mean"
+        },
+        {
+          "id": "D",
+          "text": "Variance is independent of the mean Page 31 of 43"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The following graphs show rank abundance data for species in three different\ncommunities P, Q and R. Based on both species richness and relative abundance,\nwhich one of the following options correctly represents the ordering of communities\naccording to their species diversity?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P > Q > R"
+        },
+        {
+          "id": "B",
+          "text": "Q > P > R"
+        },
+        {
+          "id": "C",
+          "text": "R > P > Q"
+        },
+        {
+          "id": "D",
+          "text": "R > Q > P Page 32 of 43"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following cladograms represents the correct phylogenetic\nrelationships in the Kingdom Animalia?\n(A)\n(B)\n(C)\n(D)\nPage 33 of 43",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "β-diversity quantifies the difference in species composition between two ecological\ncommunities. Which one of the following statements is correct about β-diversity?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only nestedness affects β-diversity."
+        },
+        {
+          "id": "B",
+          "text": "Only species turnover affects β-diversity."
+        },
+        {
+          "id": "C",
+          "text": "Both nestedness and species turnover affect β-diversity."
+        },
+        {
+          "id": "D",
+          "text": "Neither nestedness nor species turnover affects β-diversity."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ey-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the logistic population growth model, given by\n𝑑𝑛 𝑛\n= 𝑟 𝑛 ቀ1 − ቁ\n𝑑𝑡 𝑘\nwhere r is the intrinsic growth rate, n is the population size and k is the carrying\ncapacity. Which one or more of the following is/are assumption(s) of the model?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Carrying capacity is constant"
+        },
+        {
+          "id": "B",
+          "text": "Density dependence is quadratic"
+        },
+        {
+          "id": "C",
+          "text": "Continuous growth with no time-lags"
+        },
+        {
+          "id": "D",
+          "text": "No genetic, age or size structure Page 34 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following genes/markers is/are typically used for species\nidentification?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16S rRNA"
+        },
+        {
+          "id": "B",
+          "text": "Cytochrome Oxidase I"
+        },
+        {
+          "id": "C",
+          "text": "IgG"
+        },
+        {
+          "id": "D",
+          "text": "Microsatellites Page 35 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A bee species forages for nectar on a plant species which has yellow flowers. To find\nout what cues the bees use to recognize the flowers, researchers performed the\nfollowing experiment. They presented individual bees with the stimuli given below\nand examined the proportion of bees that approached and landed on the stimuli.\nThe results are shown below.\nStimulus Response (%)\n1 Uncovered yellow flowers 90\n2 Yellow flowers in a black porous cloth bag 0\n3 Yellow flowers in a transparent plastic bag 90\n4 Yellow flowers in a black plastic bag 0\nWhich one or more of the following interpretation(s) of the experiment is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All flower colours other than yellow are ineffective at eliciting approach responses."
+        },
+        {
+          "id": "B",
+          "text": "Olfactory cues are sufficient to elicit approach responses."
+        },
+        {
+          "id": "C",
+          "text": "Visual cues are necessary to elicit approach responses."
+        },
+        {
+          "id": "D",
+          "text": "Visual cues are sufficient to elicit approach responses. Page 36 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following reason(s) explain(s) why whales use low\nfrequencies (infrasound) for mate-finding and high frequencies (ultrasound)\nfor hunting prey?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "High frequencies transmit further without distortion than low frequencies."
+        },
+        {
+          "id": "B",
+          "text": "High frequencies scatter more and allow for high-resolution information."
+        },
+        {
+          "id": "C",
+          "text": "Low frequencies transmit further without distortion than high frequencies."
+        },
+        {
+          "id": "D",
+          "text": "Low frequencies scatter more and allow for high-resolution information. Page 37 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The table shows the relative abundance of three potential prey species in the\nenvironment and in the diet of a bat predator.\nPrey Relative abundance Relative abundance\nspecies in diet (%) in environment (%)\nX 0 40\nY 30 40\nZ 70 20\nWhich one or more of the following is/are possible interpretations based on the data?",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The predator shows a preference for prey species Z."
+        },
+        {
+          "id": "B",
+          "text": "The predator shows no preference for any of the three prey species."
+        },
+        {
+          "id": "C",
+          "text": "Species X is avoided by the predator."
+        },
+        {
+          "id": "D",
+          "text": "The predator shows a preference for prey species Y. Page 38 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following options represent(s) an evolutionary arms race?",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Snake venom toxin specificity and prey receptor modification"
+        },
+        {
+          "id": "B",
+          "text": "Egg discrimination by hosts and brood parasite egg colouration"
+        },
+        {
+          "id": "C",
+          "text": "Cooperative breeding and offspring survival rate"
+        },
+        {
+          "id": "D",
+          "text": "Crypsis in prey and visual acuity in predator Page 39 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The figure shows an F probability density function. The two dotted lines represent\ncritical values corresponding to a two-tailed F -test at a level of significance of 0.05.\nThe observed F -statistic for two samples is indicated by the solid line.\nWhich one or more of the following inferences is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The null hypothesis cannot be rejected."
+        },
+        {
+          "id": "B",
+          "text": "The null hypothesis is true."
+        },
+        {
+          "id": "C",
+          "text": "The ratio of the variances of the two samples is not statistically significantly different from 1."
+        },
+        {
+          "id": "D",
+          "text": "The ratio of the skewness of the two samples is not statistically significantly different from 1. Page 40 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following conditions can lead to an increase in tree densities\nin tropical savannas?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3964,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Fire suppression"
+        },
+        {
+          "id": "B",
+          "text": "Increase in mean annual rainfall"
+        },
+        {
+          "id": "C",
+          "text": "Increased levels of browsing by herbivores"
+        },
+        {
+          "id": "D",
+          "text": "Increased atmospheric CO 2"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Gene conversion can lead to which one or more of the following evolutionary\noutcomes?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Concerted evolution"
+        },
+        {
+          "id": "B",
+          "text": "Increased expression"
+        },
+        {
+          "id": "C",
+          "text": "Increased sequence divergence"
+        },
+        {
+          "id": "D",
+          "text": "Increased sequence similarity Page 41 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "If the observed heterozygosity at a locus is 0.6, which one or more of the following\ncould produce this outcome?",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3958,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A neutral locus with three alleles"
+        },
+        {
+          "id": "B",
+          "text": "A locus under selection with two alleles"
+        },
+        {
+          "id": "C",
+          "text": "A neutral locus with two alleles"
+        },
+        {
+          "id": "D",
+          "text": "A locus under selection with one allele"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following reasons has/have been invoked to explain high\nspecies diversity in the tropics?",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4261,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Greater area in the tropics"
+        },
+        {
+          "id": "B",
+          "text": "Higher speciation rates in the tropics"
+        },
+        {
+          "id": "C",
+          "text": "Lower extinction rates in the tropics"
+        },
+        {
+          "id": "D",
+          "text": "The tropics are closer to the sun Page 42 of 43"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a linear regression with a single continuous predictor and 100 data points, the\nresidual degrees of freedom are _______. (Answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.1683,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 98,
+        "max": 98
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The genome of an organism has 60% GC (Guanine-Cytosine) content.\nThe Adenine in this genome is________%. (Answer in integer)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1987,
+        "yEnd": 0.2757,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 20,
+        "max": 20
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The prevalence of flu in a population is 1%. A diagnostic test has a false positive rate\nof 10% and a false negative rate of 10%. The probability that a randomly chosen\nperson tests positive is ______. (Round off to three decimal places)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3061,
+        "yEnd": 0.3995,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.107,
+        "max": 0.109
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a deer population, the male-to-female ratio is 1 : 2. The probability that a randomly\nformed group of size three has 2 males and 1 female is _________.\n(Round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4299,
+        "yEnd": 0.5232,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.21,
+        "max": 0.23
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ey-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The fitness 𝑓(𝑛) of an individual in a group of size 𝑛 is given by\n𝑓(𝑛) = 𝑛 (10 − 𝑛)\nAt evolutionary equilibrium, groups are found in two different sizes. If one group size\nis 6, the other group size must be _______. (Answer in integer)\nPage 43 of 43",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5536,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::EY",
+    "contentHash": "c21c8b12f7b4a4e6e7951262f4e944b2997dfffab3c023617eeab0c0f6d1fc09",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ey_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/EY_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:42.966Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 98
+  }
+}

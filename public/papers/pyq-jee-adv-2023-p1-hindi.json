@@ -1,0 +1,1935 @@
+{
+  "id": "pyq-jee-adv-2023-p1-hindi",
+  "title": "JEE Advanced 2023 — P1 (Hindi)",
+  "subtitle": "Official IITs / JAB (JEE Advanced Archive) Paper",
+  "examType": "JEE_ADV",
+  "defaultSkin": "nta",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798568292952,
+  "sections": [
+    {
+      "id": "phy",
+      "name": "Physics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q1",
+      "number": 1,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "माना िक S  (0,1)  (1, 2)  (3, 4) एवं T  {0,1, 2,3} है | तब िनɻ मŐ से कौन सा(से) कथन सȑ\nहै(हœ)?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5955,
+        "yEnd": 0.7467,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "S से T तक अनंततः अनेक (infinitely many) फलन हœ"
+        },
+        {
+          "id": "B",
+          "text": "S से T तक अनंततः अनेक (infinitely many) िनरंतर वधŊमान (strictly increasing) फलन हœ"
+        },
+        {
+          "id": "C",
+          "text": "S से T तक संतत (continuous) फलनों की संƥा 120 या उससे कम है"
+        },
+        {
+          "id": "D",
+          "text": "S से T तक Ůȑेक संतत फलन अवकलनीय (differentiable) है"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q2",
+      "number": 2,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "x 2 y 2\nमाना िक T 1 एवं T 2 दीघŊवृत (ellipse) E :   1 एवं परवलय (parabola) P : y 2  12 x की दो\n6 3\nिभɄ उभयिनʿ ˙शŊ रेखाएं (distinct common tangents) हœ | माना िक ˙शŊ रेखा T 1 , P एवं E को\nŢमशः िब̢दु ओं A 1 एवं A 2 पर ˙शŊ करती है और ˙शŊ रेखा T 2 , P एवं E को Ţमशः िब̢दु ओं A 4 एवं\nA 3 पर ˙शŊ करती है | तब िनɻ मŐ से कौन सा(से) कथन सȑ है(हœ)?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0746,
+        "yEnd": 0.3235,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "चतुभुŊज A A A A 1 2 3 4 का Ɨेũफल 35 वगŊ इकाई है"
+        },
+        {
+          "id": "B",
+          "text": "चतुभुŊज A A A A 1 2 3 4 का Ɨेũफल 36 वगŊ इकाई है"
+        },
+        {
+          "id": "C",
+          "text": "˙शŊ रेखाएं T 1 एवं T 2 , x -अƗ को िबंदु ( 3,0)  पर िमलती हœ"
+        },
+        {
+          "id": "D",
+          "text": "˙शŊ रेखाएं T 1 एवं T 2 , x -अƗ को िबंदु ( 6, 0)  पर िमलती हœ"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q3",
+      "number": 3,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "x 3 5 17\nमाना िक फलन f :[0,1]  [0,1] , f ( ) x   x 2  x  से पįरभािषत है | वगाŊकार Ɨेũ (square\n3 9 36\nregion) S  [0,1]  [0,1] पर िवचार कीिजए | माना िक G  {( , x y )  S : y  f ( )} x हįरत Ɨेũ\n(green region) एवं R  {( , x y )  S : y  f ( )} x लाल Ɨेũ (red region) कहलाता है | मान लीिजये\nकी h  [0,1] की ऊंचाई (height) पर खींची गई Ɨैितज रेखा (horizontal line)\nL h  {( , x h )  S : x  [0,1]} है | तब िनɻ मŐ से कौन सा (से) कथन सȑ है(हœ)?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3439,
+        "yEnd": 0.7187,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "एक ऐसा h   1 2    4 , 3   है िक रेखा L h के ऊपर के हįरत Ɨेũ का Ɨेũफल रेखा L h के नीचे के हįरत Ɨेũ के Ɨेũफल के बराबर है"
+        },
+        {
+          "id": "B",
+          "text": "एक ऐसा h   1 2    4 , 3   है िक रेखा L h के ऊपर के लाल Ɨेũ का Ɨेũफल रेखा L h के नीचे के लाल Ɨेũ के Ɨेũफल के बराबर है"
+        },
+        {
+          "id": "C",
+          "text": "एक ऐसा h   1 2    4 , 3   है िक रेखा L h के ऊपर के हįरत Ɨेũ का Ɨेũफल रेखा L h के नीचे के लाल Ɨेũ के Ɨेũफल के बराबर है"
+        },
+        {
+          "id": "D",
+          "text": "एक ऐसा h   1 2    4 , 3   है िक रेखा L h के ऊपर के लाल Ɨेũ का Ɨेũफल रेखा L h के नीचे के हįरत Ɨेũ के Ɨेũफल के बराबर है"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q4",
+      "number": 4,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "1 1\nमाना िक फलन f : (0,1)   इस तरह से पįरभािषत है िक f ( ) x  n यिद x    , \n\n n  1 n\n\nजहाँ n   है | माना िक फलन g : (0,1)   इस Ůकार है िक सभी x  (0,1) के िलए\nx\n 1  t t dt  g x ( )  2 x है | तब lim x  0 f ( ) x g x ( )\nx 2",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3359,
+        "yEnd": 0.5593,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "का अİˑȕ नहीं है"
+        },
+        {
+          "id": "B",
+          "text": "1 के बराबर है"
+        },
+        {
+          "id": "C",
+          "text": "2 के बराबर है"
+        },
+        {
+          "id": "D",
+          "text": "3 के बराबर है"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q5",
+      "number": 5,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "माना िक Q वह घन (cube) है िजसके शीषŊ िब̢दु ओं (vertices) का समुǄय\n ( x 1 , x 2 , x 3 )   3 : x 1 , x 2 , x 3  {0,1}  है | माना िक F उन सभी बारह रेखाओं का समुǄय है जो िक\nघन Q के छः फलकों (faces) पर बने िवकणŘ (diagonals) को अंतिवŊʼ करती हœ | माना िक S उन सभी\nचार रेखाओं का समुǄय है जो िक घन Q के मुƥ िवकणŘ (main diagonals) को अंतिवŊʼ करती हœ ;\nउदाहरण के िलए शीषŘ (0, 0, 0) और (1,1,1) से गुजरने वाली रेखा S मŐ है | माना िक रेखाओं  1 एवं  2\nके िलए, d (  1 ,  2 ) उनके बीच िक Ɋूनतम दूरी (shortest distance) को िनŝिपत करता है | तब\nd (  1 ,  2 ) का अिधकतम मान, जब  1 , F पर िवचįरत (varies) होता है एवं  2 , S पर िवचįरत होता है,\nहै\n1 1 1 1\n(A) (B) (C) (D)\n6 8 3 12",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5874,
+        "yEnd": 0.8376,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q6",
+      "number": 6,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "{ x 2 y 2\nमाना िक X  ( , x y )     :   1 एवं y 2  5 } x है | समुǄय X मŐ से तीन िभɄ िबंदु\n8 20\nP Q , एवं R या̊İǅक ŝप से (randomly) चुने जाते हœ | तब P Q , एवं R एक ऐसा िũभुज बनाते हœ\nिजसका Ɨेũफल एक धनाȏक पूणाōक (positive integer) है, की Ůाियकता है\n71 73 79 83\n(A) (B) (C) (D)\n220 220 220 220",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0746,
+        "yEnd": 0.2203,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q7",
+      "number": 7,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "माना िक परवलय (parabola) y 2  4 ax , जहाँ a  0 है, पर P एक िबंदु है | िबंदु P पर परवलय का\nअिभलɾ (normal) x -अƗ से िबंदु Q पर िमलता है | िũभुज PFQ , जहाँ F इस परवलय िक नािभ\n(focus) है, का Ɨेũफल 120 है | यिद अिभलɾ की ढाल (slope) m एवं a दोनो धनाȏक पूणाōक\n(positive integer) हœ, तब युƵ (pair) ( , a m ) है\n(A) (2,3) (B) (1,3) (C) (2, 4) (D) (3, 4)",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2317,
+        "yEnd": 0.3704,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q8",
+      "number": 8,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "   \nमाना िक x   के िलए tan  1 ( ) x    ,\n है | तब समुǄय\n 2 2\n\n 3          3  \n  2 ,  2     2 , 2    2 , 2  मŐ समीकरण 1  cos(2 ) x  2 tan  1 (tan x ) के\n     \nवाˑिवक हलों की संƥा है",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.352,
+        "yEnd": 0.4869,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q9",
+      "number": 9,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "माना िक n  2 एक Ůाकृत संƥा (natural number) है एवं फलन f :[0,1]   इस Ůकार\nपįरभािषत है\n 1\n n (1  2 nx ) if 0  x  2 n\n\n 2 (2 n nx  1) if 1  x  3\n\nf ( ) x   2 n 4 n\n 4 (1 n  nx ) if 3  x  1\n 4 n n\n\n n  nx  1  if 1  x  1\n n  1 n\nयिद n इस Ůकार है िक वŢों x  0 , x  1 , y  0 एवं y  f ( ) x से िघरे Ɨेũ का Ɨेũफल 4 है\nतब फलन f का महȅम मान (maximum value) है",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5109,
+        "yEnd": 0.7748,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q10",
+      "number": 10,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": " r\nमाना िक 75  57 वह ( r  2) अंको वाली संƥा है िजसका पहला एवं अंितम अंक 7 है तथा\n 98\nबाकी के r अंक 5 हœ | योगफल S  77  757  7557    7 5  57 पर िवचार कीिजए |\n 99\n7 5  57  m\nयिद S  , जहाँ m एवं n , 3000 से छोटी Ůाकृत संƥाएं (natural numbers) हœ,\nn\nतब m  n का मान है",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0722,
+        "yEnd": 0.2521,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q11",
+      "number": 11,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": " 1967  1686 i sin  \nमाना िक A   :     है | यिद A मŐ केवल एक धनाȏक पूणाōक (positive\n 7  3 cos i  \ninteger) n है, तब n का मान है",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2847,
+        "yEnd": 0.3803,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q12",
+      "number": 12,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "माना िक P समतल (plane) 3 x  2 y  3 z  16 है, एवं माना िक\n7\nS { i ˆ ˆ ˆ : 2 2 2\n    j   k       1 एवं (    , , ) की समतल P से दूरी है } है | माना िक S\n     2 \n  \nएवं w इस Ůकार हœ िक | u  v | = | v  w | = | w  u | है |\nमŐ तीन िभɄ सिदश (distinct vectors) u v ,\n \nमाना िक V , उस समांतर षट्फलक (parallelepiped) का आयतन है िजसकी भुजाएं (sides) सिदशों u v ,\n 80\nएवं w Ȫारा िनŜिपत है | तब V का मान है\n3",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4049,
+        "yEnd": 0.5622,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q13",
+      "number": 13,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": " 70  4\nमाना िक a एवं b दो शूɊेतर (nonzero) वाˑिवक संƥाएं (real numbers) हœ | यिद  ax 2 \n\n 27 bx\n\n1 7\nके Ůसार (expansion) मŐ x 5 का गुणांक (coefficient),   ax   x  5\n के Ůसार मŐ के गुणांक के\n bx 2\n\nबराबर है, तब 2 b का मान है",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5699,
+        "yEnd": 0.6908,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q14",
+      "number": 14,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "माना िक   , एवं  वाˑिवक संƥाएं (real numbers) हœ | िनɻ रैİखक समीकरण िनकाय (system\nof linear equations) पर िवचार कीिजए |\nx  2 y  z  7\nx   z  11\n2 x  3 y   z  \nList-I की Ůȑेक Ůिविʼ (entry) का List-II की सही Ůिविʼयों (entries) से िमलान कीिजये |\nList-I List-II\n1\n(P) यिद   (7   3) एवं   28 , तब\n2 (1) एक अिȪतीय हल (unique solution) है\nिनकाय का(के)\n1\n(Q) यिद   (7   3) एवं   28 , तब\n2 (2) कोई हल नहीं है\nिनकाय का(के)\n1\n(R) यिद   (7   3) जहाँ   1 एवं\n2 (3) अनंत हल हœ\n  28 , तब िनकाय का(के)\n1\n(S) यिद   (7   3) जहाँ   1 एवं\n2 (4) x  11 , y   2 एवं z  0 एक हल है\n  28 , तब िनकाय का(के)\n(5) x   15 , y  4 एवं z  0 एक हल है\nसही िवकʙ है:",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3741,
+        "yEnd": 0.927,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( P )  (3) ( Q )  (2) ( R )  (1) ( S )  (4)"
+        },
+        {
+          "id": "B",
+          "text": "( P )  (3) ( Q )  (2) ( R )  (5) ( S )  (4)"
+        },
+        {
+          "id": "C",
+          "text": "( P )  (2) ( Q )  (1) ( R )  (4) ( S )  (5)"
+        },
+        {
+          "id": "D",
+          "text": "( P )  (2) ( Q )  (1) ( R )  (1) ( S )  (3)"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q15",
+      "number": 15,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "िदए गए िनɻ आँकड़ों पर बारंबारता बंटन के साथ (data with frequency distribution) िवचार करŐ |\nx i 3 8 11 10 5 4\nf i 5 2 3 2 4 4\nList-I की Ůȑेक Ůिविʼ (entry) का List-II\nList-I List-II\n(P) उपरोƅ आँकड़ों का माȯ (mean) है (1) 2.5\n(Q) उपरोƅ आँकड़ों की माİȯका (median) है (2) 5\n(R) उपरोƅ आँकड़ों का माȯ के सापेƗ माȯ (3) 6\nिवचलन (mean deviation about the mean) है\n(S) उपरोƅ आँकड़ों का माİȯका के सापेƗ माȯ (4) 2.7\nिवचलन (mean deviation about the median)\nहै\n(5) 2.4\nसही िवकʙ है:",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.1094,
+        "yEnd": 0.6197,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( P )  (3) ( Q )  (2) ( R )  (4) ( S )  (5)"
+        },
+        {
+          "id": "B",
+          "text": "( P )  (3) ( Q )  (2) ( R )  (1) ( S )  (5)"
+        },
+        {
+          "id": "C",
+          "text": "( P )  (2) ( Q )  (3) ( R )  (4) ( S )  (1)"
+        },
+        {
+          "id": "D",
+          "text": "( P )  (3) ( Q )  (3) ( R )  (5) ( S )  (5)"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q16",
+      "number": 16,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "माना िक   \nˆ  ˆ  k ˆ\nˆ  k ˆ\n1 एवं  2 Ţमशः r   ( i\n1 j ) एवं r  (\n2 j ) \nसभी समतलों (planes) H का समुǄय है जो रेखा  1\nमाना िक d H ( ) , रेखा  2 के िब̢दु ओं और H\nमान लीिजये िक d H ( ) का महȅम संभव मान (maximum possible value), जब\nसभी समतलों पर िवचरण (vary) करता है, d H ( 0 ) है, जहाँ समतल\nList-I की Ůȑेक Ůिविʼ (entry) का List-II\nList-I List-II\n(P) d H ( 0 ) का मान है (1) 3\n(Q) िबंदु (0,1, 2) की H 0 से दूरी है 1\n(2)\n3\n(R) मूल िबंदु की H 0 से दूरी है (3) 0\n(S) मूल िबंदु की समतल y  z , x  1 एवं H 0 के (4) 2\nŮितǅेदन से दूरी है\n1\n(5)\n2\nसही िवकʙ है:",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.62,
+        "yStart": 0.0496,
+        "yEnd": 0.6378,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( P )  (2) ( Q )  (4) ( R )  (5) ( S )  (1)"
+        },
+        {
+          "id": "B",
+          "text": "( P )  (5) ( Q )  (4) ( R )  (3) ( S )  (1)"
+        },
+        {
+          "id": "C",
+          "text": "( P )  (2) ( Q )  (1) ( R )  (3) ( S )  (2)"
+        },
+        {
+          "id": "D",
+          "text": "( P )  (5) ( Q )  (1) ( R )  (4) ( S )  (2)"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q17",
+      "number": 17,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "माना िक | z | 3  2 z 2  4 z  8  0 को संतुʼ करने वाली एक सİʃŵ संƥा (complex number) z है,\nजहाँ z सİʃŵ संƥा z का संयुƵी (conjugate) है | माना िक z का काʙिनक भाग (imaginary part)\nअशूɊ (nonzero) है |\nList-I की Ůȑेक Ůिविʼ (entry) का List-II की सही Ůिविʼयों (entries) से िमलान कीिजये |\nList-I List-II\n(P) | z | 2 (1) 12 के बराबर है\n(Q) | z  z | 2 (2) 4 के बराबर है\n(R) | z | 2  | z  z | 2 (3) 8 के बराबर है\n(S) | z  1| 2 (4) 10 के बराबर है\n(5) 7 के बराबर है\nसही िवकʙ है:",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0569,
+        "yEnd": 0.9305,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( P )  (1) ( Q )  (3) ( R )  (5) ( S )  (4)"
+        },
+        {
+          "id": "B",
+          "text": "( P )  (2) ( Q )  (1) ( R )  (3) ( S )  (5)"
+        },
+        {
+          "id": "C",
+          "text": "( P )  (2) ( Q )  (4) ( R )  (5) ( S )  (1)"
+        },
+        {
+          "id": "D",
+          "text": "( P )  (2) ( Q )  (3) ( R )  (5) ( S )  (4) END OF THE QUESTION PAPER"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q18",
+      "number": 18,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "घर्णर्हीन िक्र सतह िािी एक स्ल ाइड ( slide ), जप लक अपने लनचिे लसरे पर क्षै लतज हप जाती है, जमीन से 3ℎ ऊँचे एक\nभिन की छत पर स् थर्त है (लचत्र िेखें) | 𝑚 द्रव्य मान की एक गपिाकार गेंि कप स्ल ाइड पर तर्ा छत की सतह से ℎ\nऊँचाई पर स् थर्त एक लबन्िु से लिरामािथर्ा से छपड़ा जाता है| स्ल ाइड कप गेंि 𝑢⃗0 = 𝑢0𝑥̂ िेग से छपड़ती है और जमीन\nपर भिन से 𝑑 िूरी पर क्षै लतज से 𝜃 कपर् बनाते हु ए टकराती है| िह जमीन से v⃗ िेग से उछिकर अलिकतम ऊँचाई ℎ1\nतक जाती है| गुरुत्वीय त्व रर् 𝑔 है तर्ा जमीन का प्रत्य िथर्ान गुर्ांक ( coefficient of restitution ) 1/√3 है| लनम्न में\nसे कौन सा(से) कर्न सही है(हैं)?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.5402,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "u⃗0 = √2𝑔ℎ𝑥̂"
+        },
+        {
+          "id": "B",
+          "text": "v⃗ = √2𝑔ℎ(𝑥̂ − 𝑧̂)"
+        },
+        {
+          "id": "C",
+          "text": "𝜃 = 60 °"
+        },
+        {
+          "id": "D",
+          "text": "𝑑/ℎ1 = 2√3"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q19",
+      "number": 19,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "समति ध्रु लित ( plane polarized ) नीिे प्र काि की एक लकरर् एक लप्रज्म पर इस प्र कार आपलतत है लक लप्रज्म की\nसतह से उसका पराितणन नहीं हपता है| इस अिथर्ा में लनगणत लकरर् का लिचिन कपर् 𝛿 = 60° है ( Figure-1 िेखें)|\nइसी लप्रज्म से िाि प्र काि का न्यू नतम लिचिन कपर् 𝛿min = 30° है ( Figure-2 िेखें)| नीिे प्र काि के लिए लप्रज्म का\nअपितणनांक ( refractive index ) √3 है| लनम्न में से कौन सा(से) कर्न सही है(हैं)?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5708,
+        "yEnd": 0.9149,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "नीिा प्र काि आपतन ति में ध्रु लित ( polarized ) है|"
+        },
+        {
+          "id": "B",
+          "text": "लप्रज्म का कपर् 45° है|"
+        },
+        {
+          "id": "C",
+          "text": "िाि प्र काि के लिए लप्रज्म का अपितणनांक ( refractive index ) √2 है|"
+        },
+        {
+          "id": "D",
+          "text": "िायु में लप्रज्म के लनगणत ति (exit plane) पर नीिे प्र काि का अपितणन कपर् 60° है|"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q20",
+      "number": 20,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "लचत्र में लिए गए पररपर् में प्र ारंभ में संिाररत्र 𝐶 अनािेलित है तर्ा कुंजी 𝐾 खुिी है| इस अिथर्ा में 1 Ω प्र लतरपि क में\n1 A की िारा प्र िा लहत हपती है| समय 𝑡 = 𝑡0 पर कुंजी बंि कर िी जाती है| लनम्न में से कौन सा(से) कर्न सही है(हैं)?\n[लिया है : 𝑒 −1 = 0.36 ]\n( A) प्र लतरपि 𝑅 का मान 3 Ω है|\n(B) 𝑡 < 𝑡0 के लिए िारा 𝐼1 का मान 2 A है|\n(C) 𝑡 = 𝑡0 + 7.2 𝜇s पर संिाररत्र में िारा का मान 0.6 A है|\n(D) 𝑡 → ∞ के लिए संिाररत्र का आिेि 12 𝜇C है|",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0701,
+        "yEnd": 0.4403,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q21",
+      "number": 21,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "𝑀 = 1 .00 kg द्रव्य मान तर्ा 𝐿 = 0.20 m िम्बाई की एक पट्टी एक घर्णर्हीन क्षै लतज सतह पर रखी है | पट्टी का एक\nलसरा कीिलकत है लजसके पररत: िह स्व तन्त्र घूर्णन कर सकती है | 𝑚 = 0.10 kg का एक छपटा द्रव्य मान उसी क्षै लतज\nसतह पर पट्टी के िम्बित एक पर् पर 5.00 m s −1 की चाि से चि रहा है| िह पट्टी के कीिलकत लसरे से 𝐿/2 िूरी पर\nटकराकर उसी पर् पर चाि v से िापस िौट जाता है| इस प्रत्य ाथर् ( elastic ) टक्कर के बाि पट्टी कपर्ीय िेग 𝜔 से\nघूमती है| लनम्न में से कौन सा कर्न सही है ?\n(A) 𝜔 = 6.98 rad s −1 तर्ा v = 4.30 m s −1 (B) 𝜔 = 3.75 rad s −1 तर्ा v = 4.30 m s −1\n(C) 𝜔 = 3.75 rad s −1 तर्ा v = 10.0 m s −1 (D) 𝜔 = 6.80 rad s −1 तर्ा v = 4.10 m s −1",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2787,
+        "yEnd": 0.4355,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q22",
+      "number": 22,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "लचत्र में लिए गए पात्र का आिार 50 cm × 5 cm तर्ा ऊँचाई 50 cm है | पात्र की िप समानान्तर िीिारें , लजनका क्षेत्रर् ि\n50 cm × 50 cm है, लिि्युत् की चािक ( electrically conducting ) हैं| िेर् सभी िीिारें पतिी तर्ा अचािक हैं | एक\nपरािैि्युतांक 3 िािे द्र ि कप खािी पात्र में 250 cm 3 s −1 की एकसमान िर से भरा जाता है| 10 सेकंड समय के\nउपरान्त पात्र की िाररता का pF में मान क्य ा है?\n[लिया है : मुक्त आकाि की लिि्युतिीिता 𝜖0 = 9 × 10 −12 C 2 N −1 m −2 , अचािक िीिारपं के िाररता पर प्र भाि\nनगण्य है]\n(A) 27 pF (B) 63 pF (C) 81 pF (D) 135 pF",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4433,
+        "yEnd": 0.7951,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q23",
+      "number": 23,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक मपि आििण गैस प्र ारंलभक अिथर्ा (𝑇A, 𝑉0) से रुद्ध पष्म प्रक्र म ( adiabatic process ) के द्व ारा प्र साररत हपकर\nअंलतम अिथर्ा (𝑇f, 5𝑉0) में जाती है | उसी गैस का एक अन्य मपि एक समतापीय प्रक्र म ( isothermal process ) से प्र\nसाररत हपकर एक अन्य प्र ारंलभक अिथर्ा (𝑇B, 𝑉0) से उसी अंलतम अिथर्ा (𝑇f, 5𝑉0) में जाती है| स् थर्र िाब तर्ा स् थर्र\nआयतन पर गैस की लिलिष्ट ऊष्माओं का अनुपात 𝛾 है | अनुपात 𝑇A/𝑇B का मान क्य ा है ?\n(A) 5 𝛾−1 (B) 5 1−𝛾 (C) 5 𝛾 (D) 5 1+𝛾",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.1828,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q24",
+      "number": 24,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "िप उपग्रह P एिं Q पृथ्वी (लत्रज्या 𝑅 ) की अिग - अिग िृत्ताकार कक्षाओं में घूम रहे हैं | P एिं Q पृथ्वी की सतह से क्र मिः\nℎP तर्ा ℎQ ऊँचाई पर हैं, जहाँ ℎP = 𝑅/3 है | पृथ्वी के गुरुत्व के कारर् P तर्ा Q के त्व रर् क्र मिः 𝑔P तर्ा 𝑔Q हैं |\nयलि 𝑔P/𝑔Q = 36/25 है, तप ℎQ का मान क्य ा है?\n(A) 3𝑅/5 (B) 𝑅/6 (C) 6𝑅/5 (D) 5𝑅/6",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1908,
+        "yEnd": 0.3003,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q25",
+      "number": 25,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक हाइड र पजन - सदृि परमार्ु की परमास्िक संख्या 𝑍 है| इन परमार्ुओं के स्त र 𝑛 = 4 से स्त र 𝑛 = 3 पर हपने िािे\nइिेक्ट्रपलनक संक्रमर् से उत्पन्न र् पटानपं का उपयपग एक टारगेट िातु पर प्र काि - लिि्युत् प्र भाि ( photoelectric\neffect ) के प्र यपग के लिए लकया जाता है | उत्पन्न र् पटपइिेक्ट्रानपं की अलिकतम गलतज ऊजाण 1 . 95 eV है | यलि टारगेट\nिातु की प्र काि - लिि्युत् प्र भाि के लिए िेहिी तरंग िैर्घ्ण ( threshold wavelength) 310 nm है, तब 𝑍 का मान\n________ है|\n[ लिया है: ℎ𝑐 = 1240 eV-nm तर्ा 𝑅ℎ𝑐 = 13.6 eV , जहाँ 𝑅 ररडबगण ( Rydberg ) लनयतांक , ℎ प् ांक ( Planck )\nलनयतांक तर्ा 𝑐 लनिाणत में प्र काि की चाि है ]",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3131,
+        "yEnd": 0.4651,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q26",
+      "number": 26,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "लचत्र में ििाणयी गयी प्र कािीय सरंचना िप अिति िपणर्पं M1 तर्ा M2 एिं एक उत्ति िेंस L से बनी है एिं उनकी मुख्य\nअक्ष एक है | िेंस L की र् पकस िूरी 10 cm है | M1 तर्ा M2 की िक्रता लत्रज्याएँ क्र मिः 20 cm एिं 24 cm हैं | L तर्ा\nM2 के बीच की िूरी 20 cm है | मुख्य अक्ष पर, L तर्ा M2 के मध्य - लबन्िु पर एक लबन्िु लबंब ( point object ) S स् थर्त है |\nजब L तर्ा M1 के बीच की िूरी 𝑛/7 cm है तप एक प्र लतलबम्ब S पर ही बनता है | 𝑛 का मान ________ है|",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4774,
+        "yEnd": 0.5587,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q27",
+      "number": 27,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक पतिे उत्ति िेंस की र् पकस िूरी के लनिाणरर् के प्र यपग में िेंस से िस्तु की िूरी 10.0 ± 0.1 cm है तर्ा उसके\nिास्तलिक प्र लतलबम्ब की िेंस से िूरी 20.0 ± 0.2 cm है| िेंस की र् पकस िूरी के लनिाणरर् में त्रु लट n % है| n का मान\n______ है|",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.1515,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q28",
+      "number": 28,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक बंि पात्र में 2 मपि एकपरमास्िक (𝛾 = 5/3) तर्ा 1 मपि लद्वपरमास्िक (𝛾 = 7/5) आििण गैसपं का\nएकसमान (homogeneous) लमश्रर् है| यहाँ, 𝛾 स् थर्र िाब तर्ा स् थर्र आयतन पर एक आििण गैस की लिलिष्ट ऊष्माओं\nका अनुपात है | स् थर्र िाब पर गैस के लमश्रर् कप गमण करने पर गैस के द्व ारा 66 Joule कायण लकया जाता है | उसकी\nआंतररक ऊजाण में पररितणन का मान _________ Joule है|",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1863,
+        "yEnd": 0.2778,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q29",
+      "number": 29,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "1 . 6 m ऊँचाई का एक व्यस्क्त समति भूलम पर एक सीिे पर् पर चिते हु ए 4 m ऊंची एक िैंप पपस्ट से िूर जा रहा है |\nिैंप पपस्ट और व्यस्क्त भूलम से सिा िम्बित रहते हैं | यलि व्यस्क्त की चाि 60 cm s −1 है तब जमीन पर बनी व्यस्क्त की\nछाया के िीर्ण ( tip ) की चाि का व्यस्क्त के सापेक्ष मान ___________ cm s −1 है|",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2904,
+        "yEnd": 0.3643,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q30",
+      "number": 30,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "20 g m एिं 30 g m के िप लबन्िु सम ( point-like ) द्रव्य मानपं कप 10 cm िम्बी द्रव्य मान रलहत एक दृ ढ़ छड़ के लसरपं से\nजपड़ा गया है | इस लनकाय कप उसके द्रव्य मान केंद्र से एक पतिे तार द्व ारा जपड़ कर एक दृ ढ़ छत से ऊर्ध्ाणिर िटकाया\nजाता है (लचत्र िेखें) | इस तरह बना यह मरपड़ी िपिक ( torsional pendulum ) िघु िपिन करता है | तार का मरपड़ स्\nथर्रांक 1.2 × 10 −8 N m rad −1 है | िपिनपं की कपर्ीय आिृलत्त ( angular frequency ) 𝑛 × 10 −3 rad s −1 है| 𝑛\nका मान _________ है|",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3766,
+        "yEnd": 0.4736,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q31",
+      "number": 31,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "List-I में लिलभन्न रेलडयपिमी क्ष य प्रक्र मपं कप ििाणया गया है तर्ा List-II में संभालित उत्सलजणत कर्पं कप लिया गया है |\nList-I की प्रत्ये क प्र लिलष्ट का List-II की उलचत प्र लिलष्ट से मेि कर सही लिकल्प चुनें |\nList-I List-II\n(P) 238 92 𝑈 → 234 91 𝑃𝑎 (1) एक 𝛼 कर् तर्ा एक 𝛽 + कर्\n(Q) 214 82 𝑃𝑏 → 210 82 𝑃𝑏 (2) तीन 𝛽 − कर् तर्ा एक 𝛼 कर्\n(R) 210 81 𝑇𝑙 → 206 82 𝑃𝑏 (3) िप 𝛽 − कर् तर्ा एक 𝛼 कर्\n(S) 228 91 𝑃𝑎 → 224 88 𝑅𝑎 (4) एक 𝛼 कर् तर्ा एक 𝛽 − कर्\n(5) एक 𝛼 कर् तर्ा िप 𝛽 + कर्\n(A) 𝑃 → 4, 𝑄 → 3, 𝑅 → 2, 𝑆 → 1 (B) 𝑃 → 4, 𝑄 → 1, 𝑅 → 2, 𝑆 → 5\n(C) 𝑃 → 5, 𝑄 → 3, 𝑅 → 1, 𝑆 → 4 (D) 𝑃 → 5, 𝑄 → 1, 𝑅 → 3, 𝑆 → 2",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4436,
+        "yEnd": 0.7195,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q32",
+      "number": 32,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "List-I में लिए गए एक कृस्िका के प्रत्ये क तापमान का List-II में लिए गए उलचत कर्न के सार् मेि कर सही लिकल्प\nचुनें|\n[ लिया है: िीन लनयतांक ( Wien ’ s constant ) = 2.9 × 10 −3 m - K तर्ा ℎ𝑐 = 1.24 × 10 −6 V - m ]\n𝑒\nList-I List-II\n(P) 2000 K (1) िीर्ण तरंग िैर्घ्ण का लि लकरर् 4 eV के कायण र् िन िािी िातु से र्\nपटपइिेक्ट्रान उत्सलजणत कर सकता है|\n(Q) 3000 K (2) िीर्ण उत्सलजणत तरंग िैर्घ्ण का लिलकरर् मानि नेत्र द्व ारा िेखा जा सकता है|\n(R) 5000 K (3) िीर्ण उत्सलजणत तरंग िैर्घ्ण का लिलकरर् एकि लिरी लिितणन का सबसे चौड़ा\nकेंद्रीय उस्िष्ठ बनाता है|\n(S) 10000 K (4) प्र लत इकाई क्षेत्रर् ि उत्सलजणत िस्क्त , 6000 K तापमान की एक कृस्िका\nकी तुिना में 1/16 है|\n(5) िीर्ण उत्सलजणत तरंग िैर्घ्ण के लिलकरर् से मानि हलियपं का प्र लतलबम्बन\n( imaging ) लकया जा सकता है|\n(A) 𝑃 → 3, 𝑄 → 5, 𝑅 → 2, 𝑆 → 3 (B) 𝑃 → 3, 𝑄 → 2, 𝑅 → 4, 𝑆 → 1\n(C) 𝑃 → 3, 𝑄 → 4, 𝑅 → 2, 𝑆 → 1 (D) 𝑃 → 1, 𝑄 → 2, 𝑅 → 5, 𝑆 → 3",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.4161,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q33",
+      "number": 33,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक श्रेर् ी बद्ध LCR पररपर् में 45 sin(𝜔𝑡) Volt का एक स्र पत िगा है| इस पररपर् की अनुनािी कपर्ीय आिृलत्त\n10 5 rad s −1 है तर्ा अनुनाि पर िारा आयाम 𝐼0 है| जब स्र पत की कपर्ीय आिृलत्त 𝜔 = 8 × 10 4 rad s −1 है तब\nिारा आयाम 0.05 𝐼0 है| यलि 𝐿 = 50 mH तब List - I में िी गयी प्रत्ये क प्र लिलष्ट का List - II में लिए गए उलचत मान के\nसार् मेि कर सही लिकल्प चुनें |\nList-I List-II\n(P) 𝐼0 का मान mA में (1) 44.4\n(Q) पररपर् का गुर्ता कारक ( quality factor ) (2) 18\n(R) पररपर् का बैंड - लिस्तार ( bandwidth ) rad s −1 में (3) 400\n(S) अनुनाि पर िीर्ण िस्क्त क्ष य Watt में (4) 2250\n(5) 500\n(A) 𝑃 → 2, 𝑄 → 3, 𝑅 → 5, 𝑆 → 1 (B) 𝑃 → 3, 𝑄 → 1, 𝑅 → 4, 𝑆 → 2\n(C) 𝑃 → 4, 𝑄 → 5, 𝑅 → 3, 𝑆 → 1 (D) 𝑃 → 4, 𝑄 → 2, 𝑅 → 1, 𝑆 → 5",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4248,
+        "yEnd": 0.7412,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q34",
+      "number": 34,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "द्रव्य मान 20 gm , िम्बाई 25 cm तर्ा प्र लतरपि 10 Ω की एक पतिी चािक छड़ MN कप िम्बी , घर्णर्हीन , पूर्ण चािक,\nऊर्ध्ाणिर रेिपं पर पकड़ कर रखा है (लचत्र िेखें) | 𝐵0 = 4 T का एकसमान चुम्बकीय क्षेत्र इस छड़ - रेि समायपजन के\nिम्बित लिद्यमान है| छड़ कप समय 𝑡 = 0 पर लिरामािथर्ा से छपड़ने पर यह नीचे की ओर चिती है| िायु कर्णर् ( air\ndrag ) कप नगण्य मानें| List - I में लिए गए प्रत्ये क रालि ( quantity ) का List - II में लिए गए उलचत मान के सार् मेि कर\nसही लिकल्प चुनें |\n[लिया है : गुरुत्वीय त्व रर् 𝑔 = 10 m s −2 तर्ा e −1 = 0.4 ]\nList-I List-II\n(P) 𝑡 = 0.2 s पर प्रे ररत लिि्युत िाहक बि का Volt में पररमार् (1) 0.07\n(Q) 𝑡 = 0.2 s पर चुम्बकीय बि का Newton में पररमार् (2) 0.14\n(R) 𝑡 = 0.2 s पर ऊष्मा के रू प में िस्क्त क्ष य का Watt में पररमार् (3) 1.20\n(S) छड़ के सीमांत िेग ( terminal velocity ) का m s −1 में पररमार् (4) 0.12\n(5) 2.00\n(A) 𝑃 → 5, 𝑄 → 2, 𝑅 → 3, 𝑆 → 1 (B) 𝑃 → 3, 𝑄 → 1, 𝑅 → 4, 𝑆 → 5\n(C) 𝑃 → 4, 𝑄 → 3, 𝑅 → 1, 𝑆 → 2 (D) 𝑃 → 3, 𝑄 → 4, 𝑅 → 2, 𝑆 → 5\nE N D OF THE QUESTIO N PAPER",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.68,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q35",
+      "number": 35,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "िातुओं के लनष्कर्णर् (extraction) में िालमि प्र लिया ओं के संिभण में सही कर्न है ( हैं )",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5799,
+        "yEnd": 0.7437,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "मेिाका इट ( M alachit e ) के भ जणन से क्यू ा प्र इट ( C upri te ) का उत्पाि न हपता है |"
+        },
+        {
+          "id": "B",
+          "text": "कैिामाइन ( C alamin e ) के लनस्तापन से लजंका इट ( Z incite ) का उत्पाि न हपता है |"
+        },
+        {
+          "id": "C",
+          "text": "आयरन कप लनष्कालर्त करने के लि ये, कॉपर पाइराइट ( C opper pyrites ) कप लसलिका के सार् प राितण नी भट्टी ( reverberatory furnace ) में गरम करते हैं |"
+        },
+        {
+          "id": "D",
+          "text": "ऑक्सीजन की उपस्थर्ती में अिु द्ध चााँिी कप जिीय KCN के सार् लििेचन के तत्पश्चात ज़ींक िातु से अपचयन करते है |"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q36",
+      "number": 36,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "लनम्नलिस्खत अलभलिया ओं में P , Q , R , तर्ा S मुख उत्पाि प्र हैं |\nP , Q , R , तर्ा S के संिभण में स ही कर्न है ( हैं )",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.4727,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P और Q िपनपं में असमलमत ( asymmetric ) काबणन है ( हैं ) |"
+        },
+        {
+          "id": "B",
+          "text": "Q और R िपनपं में असमलमत काबणन है ( हैं ) |"
+        },
+        {
+          "id": "C",
+          "text": "P और R िपनपं में असमलमत काबणन है ( हैं ) |"
+        },
+        {
+          "id": "D",
+          "text": "P में असमलमत काबणन है (हैं), S में कपई असमलमत काबणन नह ं है |"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q37",
+      "number": 37,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "लनम्नलिस्खत अलभलिया ओं की अलि यपजना\nसही लिकल्प ( पपं ) का चयन करें |\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.47,
+        "yStart": 0.0554,
+        "yEnd": 0.7069,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q38",
+      "number": 38,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "नीचे लिए गये अलियपजना (Scheme) में , X तर्ा Y िमिः हैं",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.605,
+        "yStart": 0.2845,
+        "yEnd": 0.6179,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CrO4 2  और Br 2"
+        },
+        {
+          "id": "B",
+          "text": "MnO4 2  और Cl 2"
+        },
+        {
+          "id": "C",
+          "text": "MnO4  और Cl 2"
+        },
+        {
+          "id": "D",
+          "text": "MnSO4 और HOCl"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q39",
+      "number": 39,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक िुबणि एकक्षारकी अम्ल ( HX ) के जिीय लिियन के लिए 1/ Λ m\nसीिी रेखा िेता है लजसका y - अक्ष पर अंतः खंड ( intercept ) P है और\n[Λ𝑚 = मपिर चािकता ( molar conductivity )\n  𝑚 = सीमान्त मपिर चािकता ( limiting molar conductivity )\n𝑐 = मपिर सांद्रता\n𝐾𝑎 = HX का लि यपजन स् थर्रांक ]",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.0549,
+        "yEnd": 0.3383,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "K a   m"
+        },
+        {
+          "id": "B",
+          "text": "K a   m / 2"
+        },
+        {
+          "id": "C",
+          "text": "2 K a   m"
+        },
+        {
+          "id": "D",
+          "text": "1 / ( K a   m )"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q40",
+      "number": 40,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "𝑝H कप 7 से 2 तक घटाने पर, िुबणि अम्ल (HX) के अल्पलििेय ििर्\nबढ़कर 10 − 3 mol L − 1 हप जाती है | HX का 𝑝 K a है",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.3655,
+        "yEnd": 0.5409,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q41",
+      "number": 41,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "लिए गये अलभलिया ओं के अलियपजना ( S cheme ) में, P एक फ़ेलन ि\nयौलगक है; R तर्ा S मुख उत्पाि प्र हैं |\nS के लिर् य में सही कर्न है",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.5696,
+        "yEnd": 0.8276,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "यह मुख्यतः नॉरएड र ीनेलिन का लनम्नीकरर् करने िािे एंजाइम"
+        },
+        {
+          "id": "B",
+          "text": "यह पस्टाग्लैंलडन के संश्लेर्र् कप संिलमत करता प्र है |"
+        },
+        {
+          "id": "C",
+          "text": "यह एक नारकपलटक और् िी है |"
+        },
+        {
+          "id": "D",
+          "text": "यह ऑर्ो - ऐसीलटिबेन्ज़प इक अम्ल है |"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q42",
+      "number": 42,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "पानी के सार् 516 g डाइमेलर्ि डाइक्लपरपलसिेन की रससमीकरर् लमतीय ( stoichiometric ) अलभलिया से\n75% उत्पाि में चतुष्ट य चिीय (tetrameric cyclic) X लमिता है | ाप्त प्र ए हु X का िजन ( ाम ग्र में ) है ___\n[ उपयपग करें , मपिर मान द्रव्य ( g mol − 1 ) : H = 1, C = 12, O = 16 , Si = 28, Cl = 35.5 ]",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3348,
+        "yEnd": 0.4393,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q43",
+      "number": 43,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "800 K ताप और x atm िाब पर, एक गैस का संपीड यता - गुर्ांक (compressibility factor) 0.5 और मपिर\nआयतन 0.4 dm 3 mol − 1 है | समान ताप और िाब पर यलि िह आििण गैस का व्य िहार ििाणये तप उसका\nमपिर आयतन y dm 3 mol − 1 हपगा | 𝐱 / 𝐲 का मान है ___\n[उपयपग करें : गैस लनयतांक = 8 × 10 − 2 L atm K − 1 mol − 1 ]",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4552,
+        "yEnd": 0.5677,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q44",
+      "number": 44,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक उत्क्रमर् ीय (reversible) अलभलिया A ( g ) ⇌ P ( g ) के लिए log 𝑘 𝑓 तर्ा 1 ⁄\n𝑇 के मध्य का प्ल ाट ( plot )\nिलिणत प्र है |\nअग्र तर्ा प्र तीप अलभलिया ओं का पूिण चरघातांकी गुर्क ( Pre - exponential factor ) िमिः 10 15 s − 1 तर्ा\n10 11 s − 1 है | यलि 500 K पर अलभलिया के log 𝐾 का मान 6 है तप 250 K पर | log 𝑘 𝑏 | का मान है ____\n[ K = अलभलिया का साम्य स् थर्रांक\n𝑘𝑓 = अग्र अलभलिया का िेग लनयतांक\n𝑘𝑏 = तीप प्र अलभलिया का िेग लनयतांक ]",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0712,
+        "yEnd": 0.476,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q45",
+      "number": 45,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक मपि आििण एकपरमार्ुक ( monoatomic ) गैस िप उत्क्रम र् ीय (reversible) िमपं प्र (A  B और B \nC) से हपकर जाता है जैसा लक लचत्र में ििाणया गया है |\nA  B एक पर्म रुद्ध (adiabatic) िम है प्र | यलि पू रे िम ( प्र A  B और B  C) में कुि R 𝑇 2 ln 10 ऊष्मा\nअििपलर्त हप ती है तप 2 log 𝑉 3 का मान हपगा ___\n[ उपयपग करे , समान िाब पर गैस की मपिर ऊष्मा िाररता , 𝐶 p , m = 5 R ]\n2",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5019,
+        "yEnd": 0.8306,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q46",
+      "number": 46,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "एक िीटर फ्ल ास्क में, A के 6 मपि A ( g ) ⇌ P ( g ) अलभलिया करते हैं | िप तापमान (केस्िन में ) , T 1 तर्ा T 2 ,\nपर उत्पाि बनने की गलत प्र कप लचत्र में लिखाया गया है |\nयलि T 1 = 2T 2 और ( ∆ G 2 Θ − ∆ G 1 Θ ) = R T 2 ln x हैं , तप x का मान हपगा ___\n[ T 1 तर्ा T 2 पर अलभलिया का मानक लगब्ज़ मुक्त ऊजाण ( Gibb ’ s free energy ) पररितणन िमिः ∆ G 1 Θ और\n∆ G 2 Θ हैं | ]",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.3983,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q47",
+      "number": 47,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "लनम्नलिस्खत अलभलिया के मुख्य उत्पाि P ( जप लिर्मचिीय यौलगक नहीं है, a non - heterocyclic compound )\nमें sp 2 संकरलर्त ( hybridi s ed ) काबणन परमार्ुओं की कुि संख्या है ___",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4213,
+        "yEnd": 0.4766,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q48",
+      "number": 48,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "सूची – I की अलभलियाओं (लिए गए अलभकारकपं की रससमीकरर् लमती ( stoichiometry ) में) कप सूची - II में\nलिए गए उनके उत्पा िप में से एक, के सार् मेि करे तर्ा सही लिकल्प का चयन करें |\nसूच – I सूच – II\n(P) P2O3 + 3 H 2 O (1) P(O)(OCH3)Cl2\n(Q) P4 + 3NaOH + 3H2O (2) H3PO3\n(R) PCl5 + CH3COOH (3) PH3\n(S) H3PO2 + 2H2O + 4AgNO3 (4) POCl3\n(5) H3PO4",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.36,
+        "yEnd": 0.6216,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P  2; Q  3; R  1; S  5"
+        },
+        {
+          "id": "B",
+          "text": "P  3; Q  5; R  4; S  2"
+        },
+        {
+          "id": "C",
+          "text": "P  5; Q  2; R  1; S  3"
+        },
+        {
+          "id": "D",
+          "text": "P  2; Q  3; R  4; S  5"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q49",
+      "number": 49,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "सूची - I के इिेक्ट्रॉलनक लिन्यासपं का सूची - II\nसही लिकल्प का चयन क रें |\n[ परमार्ु िमांक : Fe = 26, Mn = 25, Co = 27]\nसूच – I\n(P) t2g 6 eg 0\n(Q) t2g 3 eg 2\n(R) e 2 t2 3\n(S) t2g 4 eg 2",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.47,
+        "yStart": 0.0721,
+        "yEnd": 0.4327,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P  1; Q  4; R  2; S  3"
+        },
+        {
+          "id": "B",
+          "text": "P  1; Q  2; R  4; S  5"
+        },
+        {
+          "id": "C",
+          "text": "P  3 ; Q  2; R  5; S  1"
+        },
+        {
+          "id": "D",
+          "text": "P  3 ; Q  2; R  4; S  1"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q50",
+      "number": 50,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "सूची - I के अलभलियाओं कप सूची - II में उनके उत्पािपं\nक रें |\nसूच – I\n(P)\n(Q)\n(R)\n(S)",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.47,
+        "yStart": 0.4701,
+        "yEnd": 0.889,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P  1; Q  2; R  5; S  3"
+        },
+        {
+          "id": "B",
+          "text": "P  2; Q  1; R  3; S  5"
+        },
+        {
+          "id": "C",
+          "text": "P  1 ; Q  2; R  5; S  4"
+        },
+        {
+          "id": "D",
+          "text": "P  2 ; Q  4; R  3 ; S  5"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2023-p1-hindi-q51",
+      "number": 51,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "सूची - II में लिये गये अलभलियाओं के मुख प्र उत्पाि , सूची - I में लिये गये नाम - अलभलियाओं के अलभकारक\n( reactants ) हैं | सूची - I का सूची - II से मेि करें तर्ा सही लिकल्प का चयन क रें |\nसूच – I सूच – II\n(P) ई टाडण अलभलिया (1)\n(Q) गाटर मान अलभलिया (2)\n(R) गाटर मान - कॉख अलभलिया (3)\n(S) रपज़े नमुंड अपचयन (4)\n(5)",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0721,
+        "yEnd": 0.5215,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P  2; Q  4; R  1; S  3"
+        },
+        {
+          "id": "B",
+          "text": "P  1; Q  3; R  5; S  2"
+        },
+        {
+          "id": "C",
+          "text": "P  3 ; Q  2; R  1; S  4"
+        },
+        {
+          "id": "D",
+          "text": "P  3 ; Q  4; R  5; S  2 E N D OF THE QUESTIO N PAPER"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    }
+  ],
+  "officialSource": {
+    "authority": "IITs / JAB (JEE Advanced Archive)",
+    "sourceTier": "official",
+    "canonicalKey": "JEE_ADV::2023::P1::HI",
+    "contentHash": "ac5916f05cc768c8065bf54d4b1cbb07688881a5734303c68b7639796c21c963",
+    "questionPaperUrl": "https://jeeadv.ac.in/past_qps/2023_1_Hindi.pdf",
+    "portalUrl": "https://jeeadv.ac.in/archive.html",
+    "syncedAt": "2026-12-29T18:18:12.952Z"
+  },
+  "metadata": {
+    "year": "2023",
+    "shift": "Paper 1",
+    "region": "National",
+    "language": "Hindi",
+    "totalMarks": 204
+  }
+}

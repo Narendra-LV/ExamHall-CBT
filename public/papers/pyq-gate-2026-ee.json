@@ -1,0 +1,2329 @@
+{
+  "id": "pyq-gate-2026-ee",
+  "title": "GATE 2026 — EE",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565372880,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-ee-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘The shopkeeper sells lemons.’\nIn this sentence, the word ‘lemons’ is the ________.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4603,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "object"
+        },
+        {
+          "id": "B",
+          "text": "subject"
+        },
+        {
+          "id": "C",
+          "text": "predicate"
+        },
+        {
+          "id": "D",
+          "text": "verb"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The figure below is supposed to show three non-overlapping shapes – one oval\nand two triangles. Which one of the following figures P, Q, R, or S fits the\nmissing portion indicated by ‘?’ and completes the oval and the two triangles?\nP Q\nR S",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8285,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "At how many points will the curves\nthe real ( 𝑥, 𝑦) plane?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.46,
+        "yStart": 0.1136,
+        "yEnd": 0.3925,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘If Anish had scored hundred runs in today’s match, he would have been made the\ncaptain of his team. He would have then become the youngest captain in his\nteam’s history. Unfortunately, he got out without scoring any runs. Hence, there\nwon’t be any change in the captaincy for now.’\nBased on the paragraph above, which one of the following statements is true?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.455,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Anish made hundred runs but was denied captaincy."
+        },
+        {
+          "id": "B",
+          "text": "Anish was the captain of his team before the game today."
+        },
+        {
+          "id": "C",
+          "text": "The current captain is older than Anish."
+        },
+        {
+          "id": "D",
+          "text": "Anish is the youngest player in his team."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following figures P, Q, R, or S, correctly shows the\nclockwise-rotated version of figure (I)?\n(I)\nP\nR",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.59,
+        "yStart": 0.1136,
+        "yEnd": 0.8241,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the words in Column I with their synonyms in Column II.\nColumn I\n(i) Lonely\n(ii) Literal\n(iii) Lousy\n(iv) Lethal",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.515,
+        "yStart": 0.1679,
+        "yEnd": 0.5908,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)"
+        },
+        {
+          "id": "B",
+          "text": "(i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)"
+        },
+        {
+          "id": "C",
+          "text": "(i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)"
+        },
+        {
+          "id": "D",
+          "text": "(i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, 𝑃𝑄̅̅̅̅ is the diameter of a circle with center 𝑂 . Two points 𝑅\nand 𝑆 are chosen on the circle such that ∠𝑅𝑂𝑆 = 80° . When 𝑃𝑅̅̅̅̅ and 𝑄𝑆̅̅̅̅ are\nextended, they meet at 𝑇 . The value of ∠𝑅𝑇𝑆 is _________________",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7101,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "40°"
+        },
+        {
+          "id": "B",
+          "text": "50°"
+        },
+        {
+          "id": "C",
+          "text": "60°"
+        },
+        {
+          "id": "D",
+          "text": "80°"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Based on the relationship between each polygon and the number inside it, the\nvalue of ‘ X ’ is ______",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.5769,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "720"
+        },
+        {
+          "id": "B",
+          "text": "596"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider a linear arrangement of seven bulbs, each of which can be in the ON or\nOFF states. The initial configuration of the bulbs is shown in the figure. In every\nStep, the states of the bulbs are changed based on the following rules:\n Any OFF bulb with exactly one ON neighbor at the end of the\nprevious Step is turned ON.\n Any ON bulb with both neighbors ON at the end of the previous\nStep is turned OFF.\n The state of any bulb not meeting the conditions above is left\nunchanged.\nThe state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.\nThe number of bulbs which are ON at the end of Step 8 is ______",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7903,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑃 and 𝑄 are two positive integers such that 𝑃 2 = 𝑄 2 + 13.\nThe product of the numbers 𝑃 and 𝑄 is _________",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.113,
+        "yEnd": 0.4067,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "39"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the infinite-length, discrete-time sequence 𝑥[𝑛] = 0.9 |𝑛| , where\n𝑛 is an integer. The region of convergence of its Z-transform 𝑋( 𝑧 ) is given by:\n(Note: 𝑧 is a complex variable)",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.4798,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "|𝑧| > 0.9"
+        },
+        {
+          "id": "B",
+          "text": "|𝑧| < 0.9"
+        },
+        {
+          "id": "C",
+          "text": "0.9 < |𝑧| < 1/0.9"
+        },
+        {
+          "id": "D",
+          "text": "{ 𝑧 such that |𝑧| < 0.9 } ∪ { 𝑧 such that |𝑧| > 1/0.9 }"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let 𝑥\nuniformly with a sampling period 𝑇 𝑠 where 𝑇 𝑠 ≠ 𝑇 , resulting in the discrete\nsequence\n𝑥[𝑛] = 𝑥 𝑐 (𝑛𝑇 𝑠 ) , where 𝑛 is an integer.\nWhich one of the following statements is correct about 𝑥[𝑛] ?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5196,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥[𝑛] will always be periodic with period 𝑇/𝑇 𝑠 for all values of 𝑇/𝑇 𝑠"
+        },
+        {
+          "id": "B",
+          "text": "𝑥[𝑛] will always be periodic with period 1 for all values of 𝑇/𝑇 𝑠"
+        },
+        {
+          "id": "C",
+          "text": "𝑥[𝑛] will never be periodic"
+        },
+        {
+          "id": "D",
+          "text": "𝑥[𝑛] will be periodic if and only if 𝑇/𝑇 𝑠 is a rational number"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Laplace transform of the step response of a system is given by\n100\n𝑌(𝑠) =\n𝑠(𝑠 + 100)\nThe rise time is defined as the time taken for the response to go from 0.1 to 0.9\nof its final value. The settling time is defined as the time taken for the response\nto reach 0.98 of its final value.\nFor this system, the rise time (T r ) , settling time (T s ) , and time constant (T c ) ,\nall expressed in seconds, are",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5742,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T r = 0.022, T s = 0.04, T c = 0.01"
+        },
+        {
+          "id": "B",
+          "text": "T r = 0.22, T s = 0.404, T c = 0.01"
+        },
+        {
+          "id": "C",
+          "text": "T r = 2.2, T s = 4.04, T c = 1.01"
+        },
+        {
+          "id": "D",
+          "text": "T r = 22, T s = 40.4, T c = 10.1"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following differential equation:\nd 2 y dy\nt 2\n+ 7t + 8ty = 10 sin(t)\ndt 2\ndt\nWhich one of the following options is correct?",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4543,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It is a linear differential equation"
+        },
+        {
+          "id": "B",
+          "text": "It is a nonlinear differential equation"
+        },
+        {
+          "id": "C",
+          "text": "It is a time-invariant differential equation"
+        },
+        {
+          "id": "D",
+          "text": "It is a second-order partial differential equation"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A uniform ring charge of radius R carries a total charge 𝑄 . Which one of the\nfollowing options correctly quantifies the magnitude of the force on a point\ncharge of strength 𝑞 kept at the center of the ring?\n( 𝜖 is the permittivity of the medium)",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4924,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑄𝑞 4𝜋𝜖𝑅"
+        },
+        {
+          "id": "B",
+          "text": "𝑄𝑞 4𝜋𝜖𝑅 2"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "𝑞 𝑄 × 4𝜋𝜖𝑅 2𝜋𝑅"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A positive point charge with velocity 𝑣⃗ = 5 𝑥̂ enters a region having electric\nfield 𝐸⃗⃗ = 4 𝑦̂ and magnetic field 𝐵⃗⃗ = − 6 𝑧̂ . Which one of the following\nstatements is correct for the force on the charge as it enters the region?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4375,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The force will be along the magnetic field but perpendicular to the electric field"
+        },
+        {
+          "id": "B",
+          "text": "The force will be along the electric field but perpendicular to the magnetic field"
+        },
+        {
+          "id": "C",
+          "text": "The force will be perpendicular to both electric and magnetic field"
+        },
+        {
+          "id": "D",
+          "text": "The magnetic field does not exert any force on the charge"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A 15 kVA, 1100 V/220 V, single-phase two-winding transformer is configured as\na 1.32 kV/1.1 kV autotransformer.\nWhat will be the rating of the autotransformer?",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4679,
+        "yEnd": 0.7767,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "60 kVA"
+        },
+        {
+          "id": "B",
+          "text": "75 kVA"
+        },
+        {
+          "id": "C",
+          "text": "90 kVA"
+        },
+        {
+          "id": "D",
+          "text": "100 kVA"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a power system with N buses, of which P are generator buses and the\nremaining Q are load buses (where there is no generation).\nAssume that there are no reactive power-limit violations at the generator buses.\nWhat is the size of the Jacobian matrix in the Newton-Raphson load flow\nmethod?",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.471,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2𝑁 × 2𝑁"
+        },
+        {
+          "id": "B",
+          "text": "(2𝑁 − 1 − 𝑃) × (2𝑁 − 1 − 𝑃)"
+        },
+        {
+          "id": "C",
+          "text": "(2𝑁 − 𝑄) × (2𝑁 − 𝑄)"
+        },
+        {
+          "id": "D",
+          "text": "(𝑃 + 𝑄) × (𝑃 + 𝑄)"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The initial three-phase voltage phasors ( 𝑉̅ 𝐴 , 𝑉̅ 𝐵 , and 𝑉̅ 𝐶 ) at a bus of a power\nnetwork are as shown in Case-1. Due to a disturbance, the bus voltage phasors\nchanged in phase by a small angle 𝛥𝜃 , and the magnitudes remained the same as\ndepicted in Case-2.\nWhich one of the following statements is correct about the zero sequence\ncomponents?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7393,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The zero sequence components in Case-1 and Case-2 have the same phase angle and magnitude"
+        },
+        {
+          "id": "B",
+          "text": "The magnitude of the zero sequence component in Case-1 is greater than that in Case-2"
+        },
+        {
+          "id": "C",
+          "text": "The magnitude of the zero sequence component in Case-2 is greater than that in Case-1"
+        },
+        {
+          "id": "D",
+          "text": "The zero sequence components in Case-1 and Case-2 have the same magnitude but different phase angles"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A certain application requires power at a frequency of 16.67 Hz, while the\navailable grid frequency is 50 Hz. A 3-phase synchronous motor connected to the\n50 Hz, 3-phase grid, driving a synchronous generator, is used for this application.\nWhich one of the following combinations is a suitable choice for the number of\npoles in the motor and generator, respectively?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4815,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2, 6"
+        },
+        {
+          "id": "B",
+          "text": "6, 2"
+        },
+        {
+          "id": "C",
+          "text": "4, 6"
+        },
+        {
+          "id": "D",
+          "text": "6, 4"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following options is correct regarding the typical\ndouble-squirrel-cage structure used in induction motors?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5119,
+        "yEnd": 0.8206,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "At starting, a larger portion of the rotor current flows in the outer cage"
+        },
+        {
+          "id": "B",
+          "text": "At starting, a larger portion of the rotor current flows in the inner cage"
+        },
+        {
+          "id": "C",
+          "text": "At rated speed, most of the rotor current flows in the outer cage"
+        },
+        {
+          "id": "D",
+          "text": "The purpose of the double-squirrel-cage structure is to lower the effective rotor resistance at starting"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure shows the single-line diagram of a synchronous generator delivering P\n= 50 MW of power at unity power factor to an infinite bus.\n𝐼 𝑠 denotes the stator current phasor. If the field excitation is increased, which one\nof the following options correctly describes its effect on the stator current, power\nfactor, and load angle of the machine?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.622,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Stator current increases, power factor becomes lagging, load angle remains the same"
+        },
+        {
+          "id": "B",
+          "text": "Stator current decreases, power factor becomes leading, load angle remains the same"
+        },
+        {
+          "id": "C",
+          "text": "Stator current increases, power factor becomes lagging, load angle decreases"
+        },
+        {
+          "id": "D",
+          "text": "Stator current increases, power factor becomes leading, load angle increases"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A circuit with ideal elements is shown.\nWhich one of the following options correctly identifies all the linear elements in\nthe circuit?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5506,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "R only"
+        },
+        {
+          "id": "B",
+          "text": "R, L, and C only"
+        },
+        {
+          "id": "C",
+          "text": "D only"
+        },
+        {
+          "id": "D",
+          "text": "L, C, and D only"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For the circuit shown, which one of the following options correctly identifies the\nThevenin’s equivalent parameters between nodes Y and Z?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6177,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "V TH = 100 V, R TH = 10 kΩ"
+        },
+        {
+          "id": "B",
+          "text": "V TH = 140 V, R TH = 0 Ω"
+        },
+        {
+          "id": "C",
+          "text": "V TH = 100 V, R TH = 0 Ω"
+        },
+        {
+          "id": "D",
+          "text": "V TH = 140 V, R TH = 10 kΩ"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Refer to the four circuits shown.\nWhich one of the following options for k 1 , k 2 , k 3\nrealizable?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.1136,
+        "yEnd": 0.6479,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "k 1 = 1, k 4 = –1/3, for all values of k 2 and k 3"
+        },
+        {
+          "id": "B",
+          "text": "k 2 = –2, k 3 = +1/3, for all values of k 1 and k 4"
+        },
+        {
+          "id": "C",
+          "text": "k 1 = 2, k 2 = 0.5, k 3 = –2/3, k 4 = –3"
+        },
+        {
+          "id": "D",
+          "text": "k 1 = 2, k 2 = –0.5, k 3 = –2/3, k 4 = +3"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A single-phase voltage source v s = 325 sin(2𝜋50𝑡) V delivers a current,\n𝑖 = 12 sin(2𝜋50𝑡) + 9 sin(2𝜋150𝑡) A to a load.\nThe load power factor, correct up to two decimal places, is:",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1135,
+        "yEnd": 0.4254,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.00"
+        },
+        {
+          "id": "B",
+          "text": "0.80"
+        },
+        {
+          "id": "C",
+          "text": "0.65"
+        },
+        {
+          "id": "D",
+          "text": "0.57"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure shows a straight-line approximation for the forward characteristics of\na power diode. A continuous on-state current of 15 A is flowing through the\ndiode.\nWhat is the power loss in the diode?",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6086,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "32.8 W"
+        },
+        {
+          "id": "B",
+          "text": "21.2 W"
+        },
+        {
+          "id": "C",
+          "text": "18.6 W"
+        },
+        {
+          "id": "D",
+          "text": "23.1 W"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the circuit shown in Figure (a). A gate pulse v g is applied between time\ninstants t 0 and t 1 . After t 1 , during the MOSFET turn OFF process, it experiences a\nvoltage overshoot.\n(a) (b)\nBased on the v ds waveforms shown in Figure (b), which one of the following\noptions is correct?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.6704,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑅 1 > 𝑅 2 > 𝑅 3"
+        },
+        {
+          "id": "B",
+          "text": "𝑅 1 > 𝑅 3 > 𝑅 2"
+        },
+        {
+          "id": "C",
+          "text": "𝑅 3 > 𝑅 2 > 𝑅 1"
+        },
+        {
+          "id": "D",
+          "text": "𝑅 2 > 𝑅 3 > 𝑅 1"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The asymptotic Bode magnitude plot of a system is shown.\nWhich one of the following options best represents the transfer function of the\nsystem?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7643,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 + 𝑠 𝜔 𝐺(𝑠) = 𝑠 0 𝜔 0"
+        },
+        {
+          "id": "B",
+          "text": "𝑠 𝜔 𝐺(𝑠) = 0 𝑠 1 + 𝜔 0"
+        },
+        {
+          "id": "C",
+          "text": "1 + 𝑠 𝜔 𝐺(𝑠) = 𝑠 0 1 − 𝜔 0"
+        },
+        {
+          "id": "D",
+          "text": "1 − 𝑠 𝜔 𝐺(𝑠) = 𝑠 0 1 + 𝜔 0"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ee-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Two n × n matrices A and B have a common eigenvalue 2 , and the same\ncorresponding nonzero eigenvector.\nWhich of the following options is/are correct?\n(Note: I is the n × n identity matrix .)",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.4851,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Determinant ( A − 2I ) = 0"
+        },
+        {
+          "id": "B",
+          "text": "Determinant ( B − 2I ) = 0"
+        },
+        {
+          "id": "C",
+          "text": "Determinant ( A + B − 2I ) = 0"
+        },
+        {
+          "id": "D",
+          "text": "Determinant ( A + B − 4I ) = 0"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A 220V/12V single-phase transformer is designed for use in India and rated\n100 VA at 50 Hz. Later, this unit is shipped to the USA where it is used as a\n110V/6V transformer at 60 Hz.\nWhich of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5042,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "No-load current drawn would be smaller for operation in the USA compared to that in India"
+        },
+        {
+          "id": "B",
+          "text": "For the same load current, the losses would be higher in the USA compared to that in India"
+        },
+        {
+          "id": "C",
+          "text": "The peak magnetic flux density in the core would be higher while operating in the USA compared to that in India"
+        },
+        {
+          "id": "D",
+          "text": "The eddy current losses in the core would be approximately 44% higher while operating in the USA compared to that in India"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Given that 𝐹⃗(𝑥, 𝑦, 𝑧) = sin(𝑦) 𝑥̂ + cos(𝑥) 𝑦̂ + 5 𝑧̂ , the integral\n∯ 𝐹⃗(𝑥, 𝑦, 𝑧) ∙ 𝑑𝑠⃗⃗⃗⃗⃗ 𝑆 over the unit sphere S centered at the origin evaluates\nto ________\n( Round off to one decimal place )",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2376,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the linear regulator circuit shown, the base to emitter voltage V BE of the BJT\nis 0.6 V. The Zener diode clamps the base voltage to 5.4 V. Ignore the biasing\ncurrent of the Zener diode and BJT.\nThe maximum possible efficiency of the regulator circuit is ___________ %\n( Round off to one decimal place )",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2452,
+        "yEnd": 0.4955,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 47.5,
+        "max": 48
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the circuit shown. Assume that the diode D is ideal. The supply voltage\nv s = 325 sin(2𝜋50𝑡) V, 𝐿 = 500 μH, and 𝑅 = 10 Ω. The peak diode current (in\namperes) is ______________\n( Round off to one decimal place )",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6215,
+        "yEnd": 0.7219,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 32.3,
+        "max": 32.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A is an m×m skew-symmetric matrix with real-valued entries, and x is an\nm- dimensional column vector with real-valued entries such that x T x = 1.\nThe quantity x T A x evaluates to _________\n( Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2111,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A time-limited waveform g ( 𝑥 ) is specified as follows:\n− 𝑘 , − 𝜋 < 𝑥 ≤ 0\ng ( 𝑥 ) = { + 𝑘 , 0 < 𝑥 ≤ 𝜋\n0 , otherwise\nA new waveform f(𝑥) is constructed from g ( 𝑥 ) as follows:\n∞\nf ( 𝑥 ) = ∑ g ( 𝑥 + 2 𝜋 𝑚 ) , for all 𝑥 ∈ 𝑅\n𝑚 = − ∞\nThe sum of the coefficients of the third harmonics of the sine and cosine\n2\nterms in the trigonometric Fourier series expansion of f(𝑥) is .\n3𝜋\nWhat is the value of 𝑘 ?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1405,
+        "yEnd": 0.7409,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1 2"
+        },
+        {
+          "id": "C",
+          "text": "1 3"
+        },
+        {
+          "id": "D",
+          "text": "1 4"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the circuit shown, the open loop gain of the operational amplifier is A 0 = 105.\nWhat is the voltage gain of the circuit?\n( Round off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.61,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "–16.67"
+        },
+        {
+          "id": "B",
+          "text": "–20.00"
+        },
+        {
+          "id": "C",
+          "text": "–21.00"
+        },
+        {
+          "id": "D",
+          "text": "–12.67"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Three single-phase 11kV/3.3kV transformers are connected to form a\nthree-phase transformer bank with connections as shown.\nConsidering ABC phase sequence, the vector group of the transformer is:",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5975,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dd0"
+        },
+        {
+          "id": "B",
+          "text": "Dd4"
+        },
+        {
+          "id": "C",
+          "text": "Dd6"
+        },
+        {
+          "id": "D",
+          "text": "Dd10"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the circuit shown, the phase currents are\nI A  572.812  j 50.115 A\nI B   254.525  j 459.175 A\nI C   207.083  j 444.091 A\nGiven that the CTs are ideal with no saturation, and the turns ratio of the Main CT\nis 300:5 and that of the Auxiliary Trans former (ΥnΔ) is 2:1 on every phase, the\nvalue of I AR , rounded off to three decimal places, is:",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7533,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0 A"
+        },
+        {
+          "id": "B",
+          "text": "0.653  17.556 o A"
+        },
+        {
+          "id": "C",
+          "text": "537.240  4.105 o A"
+        },
+        {
+          "id": "D",
+          "text": "8.954  4.105 o A"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The operating characteristic of a reactance relay is given by X  1  ,\nwhere X is the reactance calculated by the relay. Its operating characteristic\nin the admittance plane ( G - B plane, where G and B denote conductance and\nsusceptance, respectively, expressed in Ʊ) is given by:",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4886,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 1  0.5) 2 G ( B   4"
+        },
+        {
+          "id": "B",
+          "text": "B  1"
+        },
+        {
+          "id": "C",
+          "text": "1 ( G  1) 2 2  B  2"
+        },
+        {
+          "id": "D",
+          "text": "2 1   1) 2 G ( B  2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A three-phase two-winding transformer has a voltage transformation ratio\nV P\n 0.866  j 0.5 , where V is the primary side voltage in p.u., and\nV S P\nsecondary side voltage in p.u. I P and I S\nprimary and secondary sides of the transformer, respectively. The admittance\ncorresponding to the leakage impedance of the transformer referred to the\nsecondary is y t p.u. Neglect the magnetizing branch.\nThe Y bus representation of this transformer is:",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.605,
+        "yStart": 0.1136,
+        "yEnd": 0.8587,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " y t y t    I   V P  0.866  j 0.5 0.866  j 0.5       P I   V  S   y t y t    S      0.866  j 0.5 0.866  j 0.5 "
+        },
+        {
+          "id": "B",
+          "text": " I  P    y t  y t   V P   I S      y t y t     V S  "
+        },
+        {
+          "id": "C",
+          "text": " y y t    I   t P  0.866  j 0.5    V P   I       V S y    y  S   t   0.866  j 0.5 t "
+        },
+        {
+          "id": "D",
+          "text": " y y t    I  t   V P  0.866  j 0.5       P  I S   y    y   V   S  t  0.866  j 0.5 t "
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An electrical component has voltage drop v  V\nm sin (  t ) , when the current\nthrough it is i  I m sin (  t   ) .\nWhat is the average power dissipated over a half cycle corresponding to  ?",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.485,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "V I m m cos "
+        },
+        {
+          "id": "C",
+          "text": "V I m m cos  2"
+        },
+        {
+          "id": "D",
+          "text": "V I m m cos  4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The electrical network shown has an independent voltage source (10 V) and\na current source (1 u(t) mA).\nThe voltage across the capacitor at time instants (in seconds)\nt = 0 + , t = 0.50, and t = ∞, respectively, is:",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5671,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8.00 V, 28.00 V, 26.36 V"
+        },
+        {
+          "id": "B",
+          "text": "8.00 V, 26.36 V, 28.00 V"
+        },
+        {
+          "id": "C",
+          "text": "10.00 V, 26.36 V, 28.00 V"
+        },
+        {
+          "id": "D",
+          "text": "10.00 V, 28.00 V, 26.36 V"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The terminal voltage and current of a linear electrical network shown in\nFigure (a) are given in the table.\nTerminal voltage ( v t ) Terminal current ( i t )\n18 V – 0.5 A\n30 V 0.5 A\n36 V 1.0 A\nThe correct choice for the parameters (I N , R N ) of the Norton equivalent circuit\nshown in Figure (b) is:",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6632,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I N = 3.0 A, R N = 24.0 Ω"
+        },
+        {
+          "id": "B",
+          "text": "I N = 12.0 A, R N = 2.0 Ω"
+        },
+        {
+          "id": "C",
+          "text": "I N = 2.0 A, R N = 12.0 Ω"
+        },
+        {
+          "id": "D",
+          "text": "I N = 2.0 A, R N = 24.0 Ω"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The digital circuit shown has 3 inputs ( x, y, and z ).\nThe simplified logical expression for the output (OUT) is:",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.62,
+        "yStart": 0.1407,
+        "yEnd": 0.6459,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥̅ 𝑦𝑧̅̅̅"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "𝑥̅( 𝑦 + 𝑧 )"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The MOSFET switches shown in the circuit are ideal.\nWhich of the following is the correct option for Boolean logical expression of the\noutput (OUT), and the maximum possible power (P) consumed by the circuit?",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6767,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "OUT = AB + C̅ ̅̅̅̅̅̅̅̅̅̅ , P = 5 mW"
+        },
+        {
+          "id": "B",
+          "text": "OUT = (A + B)C̅̅̅̅̅̅̅̅̅̅̅̅̅ , P = 5 mW"
+        },
+        {
+          "id": "C",
+          "text": "OUT = ABC̅̅̅̅̅̅̅ + C̅ , P = 7.5 mW"
+        },
+        {
+          "id": "D",
+          "text": "OUT = AB̅̅̅̅C , P = 7.5 mW"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the single-phase voltage source inverter circuit feeding an inductive\nload ( L ). Assume that the power MOSFET switches are ideal. S 1 and S 2 are\nswitched on during the first 10 μs, and S 3 and S 4 are switched on during the next\n10 μs in a switching cycle. The switches in the same leg are thus switched in a\ncomplementary fashion. Neglect the dead time. The waveform of the inductor\ncurrent ( i L ) in the steady state is triangular with a peak value of 5 A as shown.\nThe rms value of the current through the switch S 1 is:",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6243,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.88 A"
+        },
+        {
+          "id": "B",
+          "text": "2.04 A"
+        },
+        {
+          "id": "C",
+          "text": "3.54 A"
+        },
+        {
+          "id": "D",
+          "text": "2.50 A"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the boost converter circuit shown. Assume that the semiconductor\ndevices are ideal. In steady state, the inductor current rises linearly from 0 A\nto 6 A in the first 10 μs and then falls linearly from 6 A to 0 A in the next\n10 μs of every switching cycle as shown. The load resistance R is 10 Ω and\nthe capacitance C is 500 μF.\nNeglect the ripple in the output voltage. What is the input voltage V dc ?",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5835,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10.0 V"
+        },
+        {
+          "id": "B",
+          "text": "15.0 V"
+        },
+        {
+          "id": "C",
+          "text": "7.5 V"
+        },
+        {
+          "id": "D",
+          "text": "12.5 V"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements is ALWAYS correct about a collection of\n𝑝 column vectors, each having n real-valued entries?",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4284,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "If 𝑝 > n , then the column vectors must be linearly dependent"
+        },
+        {
+          "id": "B",
+          "text": "If 𝑝 > n , then the column vectors must be linearly independent"
+        },
+        {
+          "id": "C",
+          "text": "If 𝑝 = n , then the column vectors must be orthogonal"
+        },
+        {
+          "id": "D",
+          "text": "If 𝑝 < n , then the column vectors must be linearly independent"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the second-order differential equation\n𝑑 2 𝑦 𝑑𝑦\n+ + 𝑦 = 0\n𝑑𝑥 2\n𝑑𝑥\nwith initial conditions\n𝑑𝑦\n𝑦(0) = 1, | = 1\n𝑑𝑥 𝑥=0\nThe solution is given by",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6771,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "√3𝑥 √3𝑥 𝑦(𝑥) = exp(−𝑥/2) (cos ( ) + √3sin ( )) 2 2"
+        },
+        {
+          "id": "B",
+          "text": "√3𝑥 1 √3𝑥 𝑦(𝑥) = exp(−𝑥/2) (cos ( ) + sin ( )) 2 √3 2"
+        },
+        {
+          "id": "C",
+          "text": "√3𝑥 1 √3𝑥 𝑦(𝑥) = exp(−𝑥/2) (cos ( ) − sin ( )) 2 √3 2"
+        },
+        {
+          "id": "D",
+          "text": "√3𝑥 √3𝑥 𝑦(𝑥) = exp(−𝑥/2) (cos ( ) − √3sin ( )) 2 2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure shows an arbitrarily shaped planar conducting loop A in the XY plane.\nTwo nonintersecting regions with areas 𝑎 1 and 𝑎 2 within the loop are subjected to\nmagnetic fields 𝐵⃗⃗ 1 = 𝑚 sin(𝜔𝑡) (1 𝑥̂ + 0 𝑦̂ + 1 𝑧̂ ) , and\n√2\n𝐵⃗⃗ 2 = − 𝑛 cos(2𝜔𝑡 + 𝜋/4) (0 𝑥̂ + 1 𝑦̂ + 1 𝑧̂ ) , respectively.\n√2\nWhat is the expression for the induced rms voltage in loop A?",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7893,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "√ 𝑎 1 2 𝜔 2 𝑚 2 + 4𝑎 2 2 𝜔 2 𝑛 2 4"
+        },
+        {
+          "id": "B",
+          "text": "√ 𝑎 1 2 𝜔 2 𝑚 2 + 4𝑎 2 2 𝜔 2 𝑛 2 2"
+        },
+        {
+          "id": "C",
+          "text": "√ 𝑎 1 2 𝜔 2 𝑚 2 − 2𝑎 2 2 𝜔 2 𝑛 2 2"
+        },
+        {
+          "id": "D",
+          "text": "√𝑎 1 2 𝜔 2 𝑚 2 + 2𝑎 2 2 𝜔 2 𝑛 2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A system is characterized by the following state equation and output equation ( 𝑢 :\ninput, 𝐱 : state vector, 𝑦 : output)\n𝐱̇ = [ 𝑎 𝑏 ] 𝐱 + [ 1 ] 𝑢\n−𝑎 0 0\n𝑦 = [1 2] 𝐱\nWhat are the values of 𝑎 and 𝑏 for which the poles of the transfer function are at\n–2 + j3 and –2 – j3 ?",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5737,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑎 = 4, 𝑏 = 3.25"
+        },
+        {
+          "id": "B",
+          "text": "𝑎 = – 4, 𝑏 = 3.25"
+        },
+        {
+          "id": "C",
+          "text": "𝑎 = 4, 𝑏 = – 3.25"
+        },
+        {
+          "id": "D",
+          "text": "𝑎 = – 4, 𝑏 = – 3.25"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A system is represented in state-space form as follows:\n( 𝑢 : input, 𝐱 : state vector, 𝑦 : output)\n𝐱̇ = [ 1 2 ] 𝐱 + [ 1 ] 𝑢\n−3 0 2\n𝑦 = [1 2] 𝐱\nConsider the new state vector 𝐳 = [ 2 1 ] 𝐱\n−1 0\nWhat is the state-space representation of the system in terms of the new state\nvector 𝐳 ?",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7789,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐳̇ = [ −1 4 ] 𝐳 + [ 4 ] 𝑢 −1 −2 −1 𝑦 = [2 3] 𝐳"
+        },
+        {
+          "id": "B",
+          "text": "𝐳̇ = [ 2 3 ] 𝐳 + [ 3 ] 𝑢 0 3 5 𝑦 = [2 3] 𝐳"
+        },
+        {
+          "id": "C",
+          "text": "𝐳̇ = [ 4 9 ] 𝐳 + [ 4 ] 𝑢 −2 −3 −1 𝑦 = [2 3] 𝐳"
+        },
+        {
+          "id": "D",
+          "text": "𝐳̇ = [ 2 1 ] 𝐳 + [ 4 ] 𝑢 −4 1 −1 𝑦 = [4 −1] 𝐳"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ee-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For the balanced 3-phase transmission line shown, consider the following cases:\nCase-1: |𝑉 1 | = 1.1 p. u. , |𝑉 2 | = 0.9 p. 𝑢. , 𝑍 = 0.75∠0 𝑜 𝑝. 𝑢. and\n𝜃 12 = 𝜃 1 − 𝜃 2 = 0 𝑜\nCase-2: |𝑉 1 | = 1.1 p. u. , |𝑉 2 | = 0.9 p. u. , 𝑍 = 0.75∠90 𝑜 𝑝. 𝑢. and\n𝜃 12 = 𝜃 1 − 𝜃 2 = 90 𝑜\nWhich of the following statements is/are correct about real power loss and\nreactive power loss in the line?",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6032,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Real power loss in Case-1 is more than that in Case-2"
+        },
+        {
+          "id": "B",
+          "text": "Real power loss in Case-2 is more than that in Case-1"
+        },
+        {
+          "id": "C",
+          "text": "Reactive power loss in Case-1 is more than that in Case-2"
+        },
+        {
+          "id": "D",
+          "text": "Reactive power loss in Case-2 is more than that in Case-1"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider an n × n orthogonal matrix 𝐴 with real entries and each column\nhaving unit Euclidean norm.\nWhich of the following statements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4744,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The value of the determinant of 𝐴 is either +1 or –1"
+        },
+        {
+          "id": "B",
+          "text": "The eigenvalues of 𝐴 have modulus 1"
+        },
+        {
+          "id": "C",
+          "text": "∥ 𝐴𝒙 ∥ = ∥ 𝒙 ∥ , for all x ∈ 𝑅 𝑛 , where ∥ 𝒙 ∥ denotes the Euclidean norm of 𝒙 , and (𝐴𝒙) 𝑇 (𝐴𝒚) ≠ 𝒙 𝑇 𝒚 , for all distinct x , y ∈ 𝑅 𝑛"
+        },
+        {
+          "id": "D",
+          "text": "∥ 𝐴𝒙 ∥ = ∥ 𝒙 ∥ , for all x ∈ 𝑅 𝑛 , where ∥ 𝒙 ∥ denotes the Euclidean norm of 𝒙 , and (𝐴𝒙) 𝑇 (𝐴𝒚) = 𝒙 𝑇 𝒚 , for all x , y ∈ 𝑅 𝑛"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider the system of linear equations: A x = b , where A is an n × n matrix,\nand x and b are n - dimensional column vectors.\nSuppose this system of equations has a unique solution. Which of the following\nstatements is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 52,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.4895,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A -1 exists"
+        },
+        {
+          "id": "B",
+          "text": "The system of equations A m x = b also has a unique solution for m = 1, 2, 3 ,…"
+        },
+        {
+          "id": "C",
+          "text": "rank ( A ) = rank ( A m ), for m = 1, 2, 3 ,…"
+        },
+        {
+          "id": "D",
+          "text": "rank ( A ) < rank ([ A | b ]) , where [ A | b ] denotes the augmented matrix."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The resistance values of the Wheatstone bridge shown are:\nP = 2000 Ω, Q = 500 Ω,R = 3000 Ω . The battery voltage E = 50V .\nThe battery has an internal resistance of 1  and the Galvanometer (G)\nhas a resistance of 50  .\nThe value of the resistance S for balanced condition is _____________ Ω\n( Answer in integer )",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.446,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 750,
+        "max": 750
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A system with two generators G1 and G2 (without generator limits) is shown.\nThe total load on the system is 1184 MW. The expressions for the cost of\ngeneration ( 𝐶 1 and 𝐶 2 ) and real power loss ( 𝑃 𝐿𝑜𝑠𝑠 ) are as follows:\n𝐶 1 (𝑃 𝐺1 ) = 1000 + 50𝑃 𝐺1 + 0.01(𝑃 𝐺1 ) 2 Rs/MWh\n𝐶 2 (𝑃 𝐺2 ) = 2000 + 50𝑃 𝐺2 + 0.001(𝑃 𝐺2 ) 2 Rs/MWh\n𝑃 𝐿𝑜𝑠𝑠 = 0.001(𝑃 𝐺2 − 50) 2 MW\nWhen the generators are operating at their optimal generation, meeting the total\nload requirement, the real power loss in the system is ________ MW ( Round off\nto one decimal place )\nConsider the Lagrange multiplier 𝜆 = 70.25 for optimal generation.",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4536,
+        "yEnd": 0.8515,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A balanced three-phase supply is given to a 30 kW, 4-pole, 400 V, 50 Hz, wound\nrotor induction motor with Y-connected stator and rotor windings. The motor is\ndriving a constant torque load. With shorted sliprings, the machine runs at 1476\nrpm.\nWhen an external non-inductive resistance of 0.27 Ω per phase is connected in\nseries in the rotor circuit, the steady-state speed drops to 1404 rpm.\nNeglecting rotational losses, the actual per phase rotor winding resistance\nis ____ Ω\n( Round off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.09,
+        "max": 0.09
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the two-port network shown. For maximum power transfer to the\nresistive load (R L ), the value of R L should be__________ Ω\n( Round off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3587,
+        "yEnd": 0.5234,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.81,
+        "max": 2.91
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the circuit shown. Assume that the diode ( D ) is ideal.\nGiven v s = 100 sin(2𝜋50𝑡) V, 𝑉 𝑑𝑐 = 50 V, and 𝑅 = 10 Ω , the average value\nof the current through the diode is ___________ A\n( Round off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6252,
+        "yEnd": 0.886,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.04,
+        "max": 1.14
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The magnitude of the contour integral\n2\n∮ ( (𝑧+1)\n𝐶 ) 𝑑𝑧\n(𝑧−𝑖)(𝑧−2)\nover the contour 𝐶: |𝑧 − 2 − 𝑖| = 3/2 is ______\n( Round off to two decimal places )\nNote: 𝑧 is a complex variable and 𝑖 = √−1",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.298,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 25,
+        "max": 25.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A uniform spherical volume charge distribution of radius 2 m, centered at\nthe origin, has a strength of 3 × 10 −6 C/m 3 . A point charge of strength 𝜋 ×\n𝜋\n8.854 × 10 −12 C is moved from (– 3, 0, – 4) to (0, 0, 4) in Cartesian coordinate\nsystem. The relative permittivity of the medium is 1 and the coordinate values are\nin meters.\nThe work done during the process is ______ μJ\n( Round off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3056,
+        "yEnd": 0.4828,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.38,
+        "max": 0.42
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let X and Y be two real-valued random variables with\nE(X) = 1, E(Y) = 2, E(X 2 ) = 4, E(Y 2 ) = 9 , and E(XY) = 0.9 ,\nwhere E denotes the expectation operator.\nThe value of α that minimizes E( (X − αY) 2 ) is __________\n( Round off to one decimal place )",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4905,
+        "yEnd": 0.6508,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.1,
+        "max": 0.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ee-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The integral\n1 ∞ 𝑥 2026\n∫\nd𝑥\nπ 0 (1 + 𝑥 2026 )(1 + 𝑥 2\n)\nevaluates to _________\n( Round off to two decimal places )",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6737,
+        "yEnd": 0.8365,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.25,
+        "max": 0.25
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::EE",
+    "contentHash": "4b6702632024b9e7fdd35f5eff68315b4c41bea3ea90132654cfce87bf58412f",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:29:32.880Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 100
+  }
+}

@@ -1,0 +1,2409 @@
+{
+  "id": "pyq-gate-2022-gg2",
+  "title": "GATE 2022 — GG2",
+  "subtitle": "Official IIT Kharagpur (GATE Archive) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565682855,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-gg2-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Inhaling the smoke from a burning _________ could _________ you quickly.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1592,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tire / tier"
+        },
+        {
+          "id": "B",
+          "text": "tire / tyre"
+        },
+        {
+          "id": "C",
+          "text": "tyre / tire"
+        },
+        {
+          "id": "D",
+          "text": "tyre / tier"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A sphere of radius 𝑟 cm is packed in a box of cubical shape.\nWhat should be the minimum volume (in cm 3 ) of the box that can enclose the\nsphere?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4773,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑟 ଷ 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑟 ଷ"
+        },
+        {
+          "id": "C",
+          "text": "2𝑟 ଷ"
+        },
+        {
+          "id": "D",
+          "text": "8𝑟 ଷ Page 1"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes,\nrespectively. Pipe R draws the water out from the storage tank at a rate of 34\nlitres per minute. P, Q and R operate at a constant rate.\nIf it takes one hour to completely empty a full storage tank with all the pipes\noperating simultaneously, what is the capacity of the storage tank (in litres)?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26.8"
+        },
+        {
+          "id": "B",
+          "text": "60.0"
+        },
+        {
+          "id": "C",
+          "text": "120.0"
+        },
+        {
+          "id": "D",
+          "text": "127.5 Page 2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Six persons P, Q, R, S, T and U are sitting around a circular table facing the\ncenter not necessarily in the same order. Consider the following statements:\n P sits next to S and T.\n Q sits diametrically opposite to P.\n The shortest distance between S and R is equal to the shortest distance\nbetween T and U.\nBased on the above statements, Q is a neighbor of",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1411,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "U and S"
+        },
+        {
+          "id": "B",
+          "text": "R and T"
+        },
+        {
+          "id": "C",
+          "text": "R and U"
+        },
+        {
+          "id": "D",
+          "text": "P and S Page 3"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A building has several rooms and doors as shown in the top view of the building\ngiven below. The doors are closed initially.\nWhat is the minimum number of doors that need to be opened in order to go\nfrom the point P to the point Q?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1 Page 4"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Rice, a versatile and inexpensive source of carbohydrate, is a critical component\nof diet worldwide. Climate change, causing extreme weather, poses a threat to\nsustained availability of rice. Scientists are working on developing Green Super\nRice (GSR), which is resilient under extreme weather conditions yet gives higher\nyields sustainably.\nWhich one of the following is the CORRECT logical inference based on the\ninformation given in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1883,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "GSR is an alternative to regular rice, but it grows only in an extreme weather"
+        },
+        {
+          "id": "B",
+          "text": "GSR may be used in future in response to adverse effects of climate change"
+        },
+        {
+          "id": "C",
+          "text": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice"
+        },
+        {
+          "id": "D",
+          "text": "Regular rice will continue to provide good yields even in extreme weather Page 5"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following inequalities.\n(i) 3𝑝 − 𝑞 < 4\n(ii) 3𝑞 − 𝑝 < 12\nWhich one of the following expressions below satisfies the above two\ninequalities?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1662,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑝 + 𝑞 < 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑝 + 𝑞 = 8"
+        },
+        {
+          "id": "C",
+          "text": "8 ≤ 𝑝 + 𝑞 < 16"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 + 𝑞 ≥ 16 Page 7"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are three statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some engineers are writers.\nStatement 2: No writer is an actor.\nStatement 3: All actors are engineers.\nConclusion I: Some writers are engineers.\nConclusion II: All engineers are actors.\nConclusion III: No actor is a writer.\nConclusion IV: Some actors are writers.\nWhich one of the following options can be logically inferred?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only conclusion I is correct"
+        },
+        {
+          "id": "B",
+          "text": "Only conclusion II and conclusion III are correct"
+        },
+        {
+          "id": "C",
+          "text": "Only conclusion I and conclusion III are correct"
+        },
+        {
+          "id": "D",
+          "text": "Either conclusion III or conclusion IV is correct Page 8"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following sets of pieces can be assembled to form a square\nwith a single round hole near the center? Pieces cannot overlap.\n(A)\n(B)\n(C)\n(D)\nPage 9",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Q .17 Carry ONE mark each",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0942,
+        "yEnd": 0.1349,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q11",
+      "number": 11,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is the typical product of ductile deformation?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1454,
+        "yEnd": 0.3879,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gouge"
+        },
+        {
+          "id": "B",
+          "text": "Breccia"
+        },
+        {
+          "id": "C",
+          "text": "Cataclasite"
+        },
+        {
+          "id": "D",
+          "text": "Mylonite"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q12",
+      "number": 12,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one among the following coastal erosional landforms is caused by the action\nof sea waves?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4183,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ventifact"
+        },
+        {
+          "id": "B",
+          "text": "Kettle"
+        },
+        {
+          "id": "C",
+          "text": "Cirque"
+        },
+        {
+          "id": "D",
+          "text": "Cliff Page 10"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q13",
+      "number": 13,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In which one of the following regions of the electromagnetic spectrum does the\nmaximum atmospheric scattering occur?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3503,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "UV"
+        },
+        {
+          "id": "B",
+          "text": "IR"
+        },
+        {
+          "id": "C",
+          "text": "Radiowave"
+        },
+        {
+          "id": "D",
+          "text": "Microwave"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q14",
+      "number": 14,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is the Poisson’s ratio for an incompressible fluid?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.6233,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "0.25"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "0.5"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q15",
+      "number": 15,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which among the following Period(s) belong(s) to the Paleozoic Era?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6536,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Carboniferous"
+        },
+        {
+          "id": "B",
+          "text": "Paleogene"
+        },
+        {
+          "id": "C",
+          "text": "Silurian"
+        },
+        {
+          "id": "D",
+          "text": "Cretaceous Page 11"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q16",
+      "number": 16,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The average bulk density of a fully saturated sandstone reservoir with a fractional\nporosity of 0.23 is ______ g/cc. [ round off to 2 decimal places ]\n[Assume matrix density for sandstone = 2.63 g/cc and fluid density = 1.05 g/cc]",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.2445,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q17",
+      "number": 17,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "For a productive alluvial aquifer with hydraulic conductivity = 105 m/day and\nhydraulic gradient = 0.01, the flow rate is _________ m/day. [ round off to 2 decimal\nplaces ]",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2749,
+        "yEnd": 0.356,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q18",
+      "number": 18,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Q .26 Carry TWO marks each",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3741,
+        "yEnd": 0.4091,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q19",
+      "number": 19,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The relationship between conjugate shear fractures and the principal stresses in a\nhomogenous, isotropic, deformed body is shown in the stereoplot given below\n(  1 ,  2 and  3 are compressive stresses). Which one of the given fault regimes is\nindicated according to the Anderson’s theory of faulting for the formation of\nconjugate shear fractures under plane strain?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4066,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dextral strike-slip"
+        },
+        {
+          "id": "B",
+          "text": "Sinistral strike-slip"
+        },
+        {
+          "id": "C",
+          "text": "Reverse"
+        },
+        {
+          "id": "D",
+          "text": "Normal Page 12"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q20",
+      "number": 20,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "How many independent elastic parameters are needed to describe a homogenous\nisotropic material?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3503,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q21",
+      "number": 21,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following is a mafic volcanic rock?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3807,
+        "yEnd": 0.6233,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dacite"
+        },
+        {
+          "id": "B",
+          "text": "Trachyte"
+        },
+        {
+          "id": "C",
+          "text": "Rhyolite"
+        },
+        {
+          "id": "D",
+          "text": "Basalt"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q22",
+      "number": 22,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The intercepts of a crystal face on the crystallographic axes are ∞a, 2b, 3c. Which\none of the following is its Miller Index?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6536,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(032)"
+        },
+        {
+          "id": "B",
+          "text": "(023)"
+        },
+        {
+          "id": "C",
+          "text": "(203)"
+        },
+        {
+          "id": "D",
+          "text": "(320) Page 13"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q23",
+      "number": 23,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Match the locations in Group I with the corresponding economic deposits in\nGroup II.\nGroup I Group II\nP. Wajrakarur 1. Chromite\nQ. Sukinda 2. Diamond\nR. Malanjkhand 3. Barite\nS. Mangampeta 4. Copper",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.5798,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-3; Q-4; R-1; S-2"
+        },
+        {
+          "id": "B",
+          "text": "P-3; Q-1; R-4; S-2"
+        },
+        {
+          "id": "C",
+          "text": "P-2; Q-1; R-4; S-3"
+        },
+        {
+          "id": "D",
+          "text": "P-2; Q-4; R-1; S-3"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q24",
+      "number": 24,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Choose the CORRECT statement(s) on seismic wave propagation in an elastic\nisotropic medium.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6102,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-waves are polarized in the direction of propagation."
+        },
+        {
+          "id": "B",
+          "text": "S-waves are polarized in the direction of propagation."
+        },
+        {
+          "id": "C",
+          "text": "Rayleigh waves are elliptically polarized."
+        },
+        {
+          "id": "D",
+          "text": "Love waves are elliptically polarized. Page 14"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q25",
+      "number": 25,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The difference in arrival times of P- and S-waves generated by an earthquake and\nrecorded at a seismological station is one second. Assuming a homogeneous and\nisotropic Earth, a P-wave velocity (V P ) of 3 km/s, the ratio of P- to S-wave\nvelocities (V P /V S ) of 2.0, the distance between the station and the hypocenter is\n__________km. [ round off to 1 decimal place ]",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2175,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q26",
+      "number": 26,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Assuming the rate of rotation of the Earth is 7.27  10 -5 radians/s and the radius of\nEarth is 6371 km, the centrifugal acceleration at 60 o latitude for a spherically\nrotating Earth is ______  10 -3 m/s 2 . [ round off to 1 decimal place ]",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2478,
+        "yEnd": 0.3435,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q27",
+      "number": 27,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The angle of inclination of the remanent magnetization of a volcanic rock measured\nat a location is 45 ° . The magnetic latitude of the location of the volcanic rock at the\ntime of its magnetization is _________ ° N. [ round off to 1 decimal place ]\nPage 15",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3738,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q28",
+      "number": 28,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In 2D stacked seismic sections, the vertical axis corresponds to two-way travel time\nand the horizontal axis corresponds to __________.",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1267,
+        "yEnd": 0.3855,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "receiver locations"
+        },
+        {
+          "id": "B",
+          "text": "source locations"
+        },
+        {
+          "id": "C",
+          "text": "Offsets"
+        },
+        {
+          "id": "D",
+          "text": "common midpoint (CMP) locations"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q29",
+      "number": 29,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a 2D seismic survey acquired on land, head waves were recorded at the surface.\nAssuming that the subsurface consisted of horizontal, isotropic and homogeneous\nlayers, the moveout of the head wave event(s) would be _________.",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4159,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "linear"
+        },
+        {
+          "id": "B",
+          "text": "parabolic"
+        },
+        {
+          "id": "C",
+          "text": "hyperbolic"
+        },
+        {
+          "id": "D",
+          "text": "elliptical Page 16"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q30",
+      "number": 30,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An accurate depth migration of seismic data requires the knowledge of ________.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.334,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "interval velocities"
+        },
+        {
+          "id": "B",
+          "text": "root mean squared (RMS) velocities"
+        },
+        {
+          "id": "C",
+          "text": "stacking velocities"
+        },
+        {
+          "id": "D",
+          "text": "normal moveout (NMO) velocities"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q31",
+      "number": 31,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The dimension of bulk modulus is _________.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3643,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[𝑀𝐿 ି ଵ 𝑇 ି ଶ ]"
+        },
+        {
+          "id": "B",
+          "text": "[𝑀𝐿𝑇 ି ଵ ]"
+        },
+        {
+          "id": "C",
+          "text": "[𝑀𝐿 ି ଶ 𝑇 ି ଵ ]"
+        },
+        {
+          "id": "D",
+          "text": "[𝑀𝐿 ଶ 𝑇 ି ଶ ] Page 17"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q32",
+      "number": 32,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A current flows from a medium with resistivity  1 to a medium with resistivity  2 .\nA planar interface separates the two media. The angle of incidence and refraction\nwith respect to the normal to the interface are θ 1 and θ 2 , respectively. If the\ncomponents of the current density perpendicular to the interface and the\ncomponents of the electric field horizontal to the interface are continuous, the\nelectrical law of refraction can be expressed as ___________.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4219,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " 1 tan θ 1 =  2 tan θ 2"
+        },
+        {
+          "id": "B",
+          "text": " 1 sin θ 1 =  2 sin θ 2"
+        },
+        {
+          "id": "C",
+          "text": " 2 cos θ 1 =  1 cos θ 2"
+        },
+        {
+          "id": "D",
+          "text": " 1 tan θ 2 =  2 tan θ 1"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q33",
+      "number": 33,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The convolution of two box-car pulses of positive amplitudes, with unequal and\nfinite durations yields a ________ pulse.",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4517,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "triangular"
+        },
+        {
+          "id": "B",
+          "text": "trapezoidal"
+        },
+        {
+          "id": "C",
+          "text": "rectangular"
+        },
+        {
+          "id": "D",
+          "text": "sinusoidal Page 18"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q34",
+      "number": 34,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which ONE of the following P-phases represents a reflection from the Moho?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.334,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pn"
+        },
+        {
+          "id": "B",
+          "text": "Pg"
+        },
+        {
+          "id": "C",
+          "text": "P*"
+        },
+        {
+          "id": "D",
+          "text": "PmP"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q35",
+      "number": 35,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The remanent, induced and total magnetizations of a rock sample are denoted by\n𝑀 ሬሬሬሬሬ⃗ ோ , 𝑀 ሬሬሬሬ⃗ ூ and 𝑀 ሬሬሬሬሬ⃗ , ் respectively. The Königsberger ratio is",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3643,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ห𝑀 ሬሬሬሬ⃗ ห ห𝑀 ூ ൗ ሬሬሬሬሬ⃗ ห ோ"
+        },
+        {
+          "id": "B",
+          "text": "ห𝑀 ሬሬሬሬሬ⃗ ห ห𝑀 ோ ൗ ሬሬሬሬሬ⃗ ห ்"
+        },
+        {
+          "id": "C",
+          "text": "ห𝑀 ሬሬሬሬሬ⃗ ห ห𝑀 ோ ൗ ሬሬሬሬ⃗ ห ூ"
+        },
+        {
+          "id": "D",
+          "text": "ห𝑀 ሬሬሬሬ⃗ ห ห𝑀 ூ ൗ ሬሬሬሬሬ⃗ ห ் Page 19"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q36",
+      "number": 36,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which among the following is/are CORRECT statement(s) about the Van Allen\nradiation belts?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4159,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The inner belt consists mainly of protons and the belt extends to about 1000-3000 km from the Earth’s surface."
+        },
+        {
+          "id": "B",
+          "text": "The belts are doughnut-shaped regions coaxial with the geomagnetic field lines of the Earth."
+        },
+        {
+          "id": "C",
+          "text": "The pitch of the helical motion of the charged particles increases as the particles approach the surface of the Earth."
+        },
+        {
+          "id": "D",
+          "text": "The outer belt occupies regions between 3 to 4 Earth radii and consists primarily of electrons."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q37",
+      "number": 37,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following logging methods can be used to measure the resistivity of\nthe flushed zone?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4462,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lateral log"
+        },
+        {
+          "id": "B",
+          "text": "Long normal log"
+        },
+        {
+          "id": "C",
+          "text": "Microlaterolog"
+        },
+        {
+          "id": "D",
+          "text": "Microspherically focused log Page 20"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q38",
+      "number": 38,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which of the following statement(s) is/are CORRECT about the continuation of the\ngravity field?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3922,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Continuation of the gravity field from one surface to another is permissible only when there are no masses present between the two surfaces."
+        },
+        {
+          "id": "B",
+          "text": "In upward continuation, the longer wavelength anomalies are attenuated more than the shorter wavelength anomalies."
+        },
+        {
+          "id": "C",
+          "text": "Downward continuation may enhance noise and uncertainties."
+        },
+        {
+          "id": "D",
+          "text": "Upward continuation is a smoothing process."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q39",
+      "number": 39,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An oceanic plate formed at a mid-oceanic ridge 27 million years ago. The plate has\nbeen moving with a uniform half-spreading rate of 4 cm/year ever since its\nformation. The current distance between the edge of this plate and the centre of the\nridge is __________ km. [ round off to 1 decimal place ]",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4317,
+        "yEnd": 0.5415,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q40",
+      "number": 40,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "An artificial neural network (ANN) is trained to classify between shale and sand\nformations. The final layer of the ANN consists of a single neuron with a sigmoid\nactivation function given by  (𝑥) = ଵ . If the input to the final neuron is 0,\nଵା ୣ ష౮\nthen the output is __________. [ round off to 1 decimal place ]",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5718,
+        "yEnd": 0.6893,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q41",
+      "number": 41,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A current electrode introduces a 2 Ampere current at a point (P) on the surface of a\nuniform half space. If the resistivity of the half space is 5  -m, the magnitude of\nthe electric field (due to the current) in the half space at a distance of 1 m from P\nis ________ V/m. [ round off to 2 decimal places ]\nPage 21",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7196,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q42",
+      "number": 42,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The relative dielectric permittivity of a homogeneous isotropic medium is 10 and\nthe relative magnetic permeability of the same medium is 1. If the velocity of the\nelectromagnetic wave propagating through this medium is v and the velocity of\nlight in vacuum is c , then the ratio v/c is ________. [ round off to 2 decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2018,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q43",
+      "number": 43,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A mountain of height 8 km above mean sea level is in isostatic equilibrium with a\n42 km thick continental crust. As predicted by Airy’s hypothesis, the root beneath\nthis mountain is ________ km. [ round off to 1 decimal place ]\n[Assume, density of mantle = 3.7 ×10 3 kg m -3 and density of crust = 2.7 ×10 3 kg\nm -3 ]",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2322,
+        "yEnd": 0.3726,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q44",
+      "number": 44,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In wet soil of resistivity 100  m, the skin depth of a GPR signal of 100 MHz is\n_________ m. [ round off to 2 decimal places ]\n[Assume: 𝜇 ଴ = 4𝜋 × 10 ି ଻ 𝐻/𝑚]",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4029,
+        "yEnd": 0.5135,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q45",
+      "number": 45,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A Wadati diagram was prepared for a local earthquake occurring in a homogeneous\ncrust. If the crust is assumed to be a Poisson solid, the slope of the straight line in\nthe Wadati diagram is ________. [round off to 2 decimal places]\nPage 22",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5425,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q46",
+      "number": 46,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The gravitational potential of the spheroidal Earth can be expressed as\nଶ\n𝑈 ீ = −𝐺 ா ൤1 − ∑ ௡ୀஶ ௡ୀଶ ቀ ோ ቁ 𝐽 𝑃 ൨ , where G is the gravitation\n(cos 𝜃)\n௥ ௥ ௡ ௡\nconstant, 𝐸 is the mass of the Earth, 𝑟 is the radial distance from the centre of the\nEarth, R is the radius of Earth, 𝐽 ௡ are the coefficients obtained from satellite\ngeodesy, 𝑃 ௡ represents the Legendre polynomial of order 𝑛 , and 𝜃 is the colatitude.\nWhich among the following is described by the term corresponding to 𝑛 = 2 ?\n[Given: 𝑃 ଶ (cos 𝜃) = ଵ (3 cos ଶ 𝜃 − 1) ]\nଶ",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1442,
+        "yEnd": 0.5284,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gravitational potential due to a spherical Earth"
+        },
+        {
+          "id": "B",
+          "text": "Deviations from the ellipsoid that correspond to a pear-shaped Earth"
+        },
+        {
+          "id": "C",
+          "text": "The effect of the polar flattening on the Earth’s gravitational potential"
+        },
+        {
+          "id": "D",
+          "text": "The gravitational potential of the Earth-Moon system"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q47",
+      "number": 47,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The magnetic potential of a dipole at any external point (P) can be expressed as\n𝑉 = 𝐶 ௠ ௠ ሬሬሬ⃗ ∙௥̂ , 𝑟 ≠ 0 , where 𝑚 ሬሬ⃗ 𝑟̂ is a unit normal along\nis the dipole moment,\n௥ మ\nthe vector directed from the centre of the dipole to the external point (P) and 𝐶 ௠ is\na constant. If θ is the angle between 𝑚 ሬሬ⃗ and 𝑟̂ , the radial component of 𝐵 ሬ⃗ is:",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5587,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐵 ௠ ୡ୭ୱ ఏ ௥ = 2𝐶 ௠ ௥ య"
+        },
+        {
+          "id": "B",
+          "text": "𝐵 ௠ ୡ୭ୱ ఏ ௥ = 𝐶 ௠ ௥ య"
+        },
+        {
+          "id": "C",
+          "text": "𝐵 ௠ ୱ୧୬ ఏ ௥ = 𝐶 ௠ ௥ య"
+        },
+        {
+          "id": "D",
+          "text": "𝐵 ௠ ୱ୧୬ ఏ ௥ = 2𝐶 ௠ ௥ య Page 23"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q48",
+      "number": 48,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The functions 𝑔(𝑡) and 𝐺(𝜔) constitute a Fourier Transform pair [𝑔(𝑡) ↔ 𝐺(𝜔)]\nas per the convention:\n𝑔(𝑡) = ଵ ∫ ାஶି 𝐺(𝜔)𝑒 ௝ఠ௧ 𝑑𝜔 and 𝐺(𝜔) = ∫ ାஶି 𝑔(𝑡)𝑒 ି ௝ఠ௧ 𝑑𝑡\nଶగ ஶ ஶ\nWhich ONE among the following is the correct Fourier transform pair?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4406,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ௗ௚(௧) ↔ 𝐺(𝜔) ௗ௧"
+        },
+        {
+          "id": "B",
+          "text": "ௗ௚(௧) ↔ 𝑗𝜔𝐺(𝜔) ௗ௧"
+        },
+        {
+          "id": "C",
+          "text": "ௗ௚(௧) ↔ −𝑗𝜔𝐺(𝜔) ௗ௧"
+        },
+        {
+          "id": "D",
+          "text": "ௗ௚(௧) ↔ 𝜔𝐺(𝜔) ௗ௧"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q49",
+      "number": 49,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Gauss’ divergence theorem is given by\nන  ሬሬ⃗  𝑎 ሬሬሬ⃗ 𝑑𝑉 = න 𝑎 ሬሬሬ⃗  𝑑𝑆 ሬሬሬሬ⃗\n௏ ௌ\nwhere 𝑎 ሬሬሬ⃗ is a vector field and V is the volume enclosed by the surface S . If\n𝑎 ሬሬሬ⃗ =  +  ሬሬ⃗ × 𝜓 ሬ⃗ , then the application of divergence theorem to 𝑎 ሬሬሬ⃗ yields:",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4695,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∫  ଶ  𝑑𝑉 = ∫   𝑑𝑆 ሬሬሬሬ⃗ ௏ ௌ"
+        },
+        {
+          "id": "B",
+          "text": "∫  ሬሬ⃗  𝜓 ሬ⃗ 𝑑𝑉 = ∫ 𝜓 ሬ⃗  𝑑𝑆 ሬሬሬሬ⃗ ௏ ௌ"
+        },
+        {
+          "id": "C",
+          "text": "∫  ଶ  𝑑𝑉 = ∫ ൫  ሬሬ⃗ × 𝜓 ሬ⃗ ൯  𝑑𝑆 ሬሬሬሬ⃗ ௏ ௌ"
+        },
+        {
+          "id": "D",
+          "text": "∫  𝑑𝑉 = ∫ 𝜓 ሬ⃗  𝑑𝑆 ሬሬሬሬ⃗ ௏ ௌ Page 24"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q50",
+      "number": 50,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The angular frequency ( 𝜔 ) and wavenumber ( 𝑘 ) for an electromagnetic wave is\nrelated by the expression 𝜔 ଶ = 𝛼𝑘 + 𝛽𝑘 ଷ , where 𝛼 and 𝛽 are constants. The\nwavenumber 𝑘 ଴ for which the group velocity equals the phase velocity is ______.",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3ට ఈ ఉ"
+        },
+        {
+          "id": "B",
+          "text": "ଵ ఈ ଷ ට ఉ"
+        },
+        {
+          "id": "C",
+          "text": "ఈ ට ఉ"
+        },
+        {
+          "id": "D",
+          "text": "ଵ ఈ ଶ ට ఉ Page 25"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q51",
+      "number": 51,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The transfer function of a linear system is given as (𝑠) = ଶ௦ାଵ . The poles of\n௦ మ ାହ௦ା଺\nthis function are __________.",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0903,
+        "yEnd": 0.3621,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "–3 and –2"
+        },
+        {
+          "id": "B",
+          "text": "–3 and 2"
+        },
+        {
+          "id": "C",
+          "text": "3 and –2"
+        },
+        {
+          "id": "D",
+          "text": "3 and 2"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q52",
+      "number": 52,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The eigenvalues of the given matrix 𝑨 are _________.\n2 −1 1\n𝑨 = ൥ −1 0 1 ൩\n1 1 2",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3925,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "–1, 2 and 3"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "0, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "0, 2 and 2 Page 27"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q53",
+      "number": 53,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Choose the CORRECT statement(s) from the following on the solution of systems\nof linear equations without the application of regularization.",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4159,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "An under-determined system of linearly independent equations has either a trivial solution or an infinite number of solutions."
+        },
+        {
+          "id": "B",
+          "text": "An ill-conditioned system of linear equations can yield stable solutions in the presence of noise."
+        },
+        {
+          "id": "C",
+          "text": "An over-determined system of linearly independent equations does not have an exact solution."
+        },
+        {
+          "id": "D",
+          "text": "A system of linearly independent equations with the number of equations equal to the number of unknowns is a mixed-determined system."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q54",
+      "number": 54,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In seismic spiking deconvolution with an unknown source wavelet, the wavelet can\nbe deconvolved most effectively under which of the following condition(s)?",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4462,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The source wavelet is minimum phase."
+        },
+        {
+          "id": "B",
+          "text": "The source wavelet is zero phase."
+        },
+        {
+          "id": "C",
+          "text": "The autocorrelation of the reflectivity series in time domain can be approximated by a delta function."
+        },
+        {
+          "id": "D",
+          "text": "The autocorrelation of the reflectivity series in time domain can be approximated to be identically zero. Page 29"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q55",
+      "number": 55,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The stacking chart for an end-on 2D seismic survey is shown in the figure. The\nshot, receiver, mid-point and offset coordinate axes are as indicated in the figure,\nwhile each star represents a unique seismic trace. With reference to the stacking\nchart, which of the following is/are CORRECT statement(s)?",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.6453,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The traces along LL constitute a common mid-point (CMP) gather."
+        },
+        {
+          "id": "B",
+          "text": "The traces along LL constitute a common shot gather."
+        },
+        {
+          "id": "C",
+          "text": "The traces along NN constitute a common offset gather."
+        },
+        {
+          "id": "D",
+          "text": "The traces along NN constitute a common receiver gather."
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q56",
+      "number": 56,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Suppose 𝑥 ଵ ହ ⁄ defines the half-width at 1/5 th of the maximum gravity value measured\nover a buried sphere of uniform density. If 𝑑 is the distance from the surface to the\n௫\ncentre of the sphere, the value of భ ఱ ⁄ is _______. [ round off to 2 decimal places ]\nௗ\nPage 30",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6754,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q57",
+      "number": 57,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a reservoir zone, the deep induction log reads 3  m for a formation whose\nporosity is 19%. The hydrocarbon saturation of that formation as estimated from\nArchie’s equation is ______%. [ round off to 1 decimal place ]\n[Assume: a=1, n=2, m=1.5, formation water resistivity = 0.04  m]",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2175,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q58",
+      "number": 58,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The heat flow q (mW/ m 2 ) is related to the age t (My) of the ocean floor as\nt = (510/ q ) 2 . Assuming the temperature gradient and the thermal conductivity at a\nsite in the Indian ocean to be 55  C/km and 2.3 W/m  C, respectively, the age of the\nsite is_______ My. [ round off to 2 decimal places ]\n[Use the magnitude of the calculated value of q ]",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2477,
+        "yEnd": 0.3945,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q59",
+      "number": 59,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The radioactive isotopes A X and B X of an element X at the time of formation of a\nrock sample were in equal proportions. Subsequently, in a closed system, it was\nfound that the abundances of the isotopes were in the ratio B X / A X = 128.55. The\nelapsed time since the formation of the sample is ______ years. [ round off to 1\ndecimal place ]\n[Assume: decay rate of  A = 9.85 × 10 -3 y -1 ,  B = 1.55 × 10 -3 y -1 ].",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4246,
+        "yEnd": 0.5837,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q60",
+      "number": 60,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A two-layered planet consists of a core and a mantle of uniform but unequal\ndensities. The density of the core is 7150 kg m -3 and the mean density of the planet\nis 5620 kg m -3 . If the mantle enclosing the core occupies 2/3 rd of the radius of the\nplanet from the surface, then the density of the mantle is ______ kg m -3 . [ round off\nto 1 decimal place ]\nPage 31",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6134,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q61",
+      "number": 61,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A reflection seismic survey is conducted over a two-layered medium with a single\nhorizontal, homogeneous, isotropic layer underlain by a homogenous, isotropic\nhalf-space. The Shuey two-term approximation for the P-wave reflection coefficient\nfor the interface separating the media is given by:\n𝑅(𝜃) = 0.025 − 0.1 sin ଶ 𝜃 ,\nwhere 𝜃 is the angle of incidence of the P-wave with respect to the normal to the\ninterface. Assuming the validity of the approximation, the offset-to-depth ratio\n(offset/depth) at which a polarity reversal can be observed in a CMP gather from\nthe survey is _________. [round off to two decimal places]\n[Hint: A change in the sign of the reflection coefficient leads to polarity reversal]",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3431,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q62",
+      "number": 62,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The given figure shows the rupture of a unilateral fault with the rupture velocity\n(V r ) of 2 km/s. According to the simple Haskell source model, the rupture time\nassociated with the entire length of the fault as estimated at the station is ________\nsec. [ round off to 2 decimal places ]\n[Assume: Shear wave speed = 3.5 km/s]\nPage 32",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3734,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q63",
+      "number": 63,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The given figure shows ray paths for direct P and P-to-S converted phases recorded\nat a station on the surface (R) for a teleseismic event. Given that the ray parameter\n(p) is 0.1 s/km, the arrival time difference between the P-to-S converted phase and\nthe direct P-phase at the receiver R is _____sec. [ round off to 2 decimal places ]",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.3785,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    },
+    {
+      "id": "pyq-gate-2022-gg2-q64",
+      "number": 64,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A land seismic survey is conducted over a horizontally layered and isotropic Earth.\nThe thickness and the P-wave velocity of the homogeneous weathered layer are\n5 m and 800 m/s, respectively. The shots are fired at a depth of 5 m below the\nsurface and the receivers are placed on the surface at mean sea level (MSL). If the\ndatum plane is defined to be 5 m below the MSL, the magnitude of the P-wave static\ncorrection to be applied to the data is ________ milliseconds. [ round off to 2\ndecimal places ]\nPage 33",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5407,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.33
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Kharagpur (GATE Archive)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::GG2",
+    "contentHash": "3189b2f05dc83953e830acd6873300268952dafc07a6711e807323f44453bc90",
+    "questionPaperUrl": "https://gate.iitkgp.ac.in/documents/MQP/GG2_GATE2022.pdf",
+    "portalUrl": "https://gate.iitkgp.ac.in/old_question_papers.html",
+    "syncedAt": "2026-12-29T17:34:42.855Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "shift": "Shift 2",
+    "language": "English",
+    "totalMarks": 64
+  }
+}

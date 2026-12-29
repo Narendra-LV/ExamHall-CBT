@@ -1,0 +1,2185 @@
+{
+  "id": "pyq-gate-2022-cy",
+  "title": "GATE 2022 — CY",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565682444,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-cy-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Inhaling the smoke from a burning _________ could _________ you quickly.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1592,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tire / tier"
+        },
+        {
+          "id": "B",
+          "text": "tire / tyre"
+        },
+        {
+          "id": "C",
+          "text": "tyre / tire"
+        },
+        {
+          "id": "D",
+          "text": "tyre / tier"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A sphere of radius 𝑟 cm is packed in a box of cubical shape.\nWhat should be the minimum volume (in cm 3 ) of the box that can enclose the\nsphere?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4773,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑟 ଷ 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑟 ଷ"
+        },
+        {
+          "id": "C",
+          "text": "2𝑟 ଷ"
+        },
+        {
+          "id": "D",
+          "text": "8𝑟 ଷ Page 1"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes,\nrespectively. Pipe R draws the water out from the storage tank at a rate of 34\nlitres per minute. P, Q and R operate at a constant rate.\nIf it takes one hour to completely empty a full storage tank with all the pipes\noperating simultaneously, what is the capacity of the storage tank (in litres)?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26.8"
+        },
+        {
+          "id": "B",
+          "text": "60.0"
+        },
+        {
+          "id": "C",
+          "text": "120.0"
+        },
+        {
+          "id": "D",
+          "text": "127.5 Page 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Six persons P, Q, R, S, T and U are sitting around a circular table facing the\ncenter not necessarily in the same order. Consider the following statements:\n P sits next to S and T.\n Q sits diametrically opposite to P.\n The shortest distance between S and R is equal to the shortest distance\nbetween T and U.\nBased on the above statements, Q is a neighbor of",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1411,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "U and S"
+        },
+        {
+          "id": "B",
+          "text": "R and T"
+        },
+        {
+          "id": "C",
+          "text": "R and U"
+        },
+        {
+          "id": "D",
+          "text": "P and S Page 3"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A building has several rooms and doors as shown in the top view of the building\ngiven below. The doors are closed initially.\nWhat is the minimum number of doors that need to be opened in order to go\nfrom the point P to the point Q?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1 Page 4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Rice, a versatile and inexpensive source of carbohydrate, is a critical component\nof diet worldwide. Climate change, causing extreme weather, poses a threat to\nsustained availability of rice. Scientists are working on developing Green Super\nRice (GSR), which is resilient under extreme weather conditions yet gives higher\nyields sustainably.\nWhich one of the following is the CORRECT logical inference based on the\ninformation given in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1883,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "GSR is an alternative to regular rice, but it grows only in an extreme weather"
+        },
+        {
+          "id": "B",
+          "text": "GSR may be used in future in response to adverse effects of climate change"
+        },
+        {
+          "id": "C",
+          "text": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice"
+        },
+        {
+          "id": "D",
+          "text": "Regular rice will continue to provide good yields even in extreme weather Page 5"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following inequalities.\n(i) 3𝑝 − 𝑞 < 4\n(ii) 3𝑞 − 𝑝 < 12\nWhich one of the following expressions below satisfies the above two\ninequalities?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1662,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑝 + 𝑞 < 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑝 + 𝑞 = 8"
+        },
+        {
+          "id": "C",
+          "text": "8 ≤ 𝑝 + 𝑞 < 16"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 + 𝑞 ≥ 16 Page 7"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are three statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some engineers are writers.\nStatement 2: No writer is an actor.\nStatement 3: All actors are engineers.\nConclusion I: Some writers are engineers.\nConclusion II: All engineers are actors.\nConclusion III: No actor is a writer.\nConclusion IV: Some actors are writers.\nWhich one of the following options can be logically inferred?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only conclusion I is correct"
+        },
+        {
+          "id": "B",
+          "text": "Only conclusion II and conclusion III are correct"
+        },
+        {
+          "id": "C",
+          "text": "Only conclusion I and conclusion III are correct"
+        },
+        {
+          "id": "D",
+          "text": "Either conclusion III or conclusion IV is correct Page 8"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following sets of pieces can be assembled to form a square\nwith a single round hole near the center? Pieces cannot overlap.\n(A)\n(B)\n(C)\n(D)\nPage 9",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The major product M formed in the following reaction is\n(A)\n(B)\n(C)\n(D)\nPage 10",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The major product in the given reaction is Q . The mass spectrum of Q shows\n{[M] = molecular ion peak}",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1181,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "[M], [M+2] and [M+4] with relative intensity of 1:2:1"
+        },
+        {
+          "id": "B",
+          "text": "[M] and [M+2] with relative intensity of 1:1"
+        },
+        {
+          "id": "C",
+          "text": "[M], [M+2] and [M+4] with relative intensity of 1:3:1"
+        },
+        {
+          "id": "D",
+          "text": "[M] and [M+2] with relative intensity of 2:1 Page 12"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A tripeptide on treatment with PhNCS (pH = 8.0) followed by heating with dilute\nHCl afforded a cyclic compound M and a dipeptide. The dipeptide on treatment\nwith PhNCS (pH = 8.0) followed by heating with dilute HCl afforded a cyclic\ncompound N and an acyclic compound O . The CORRECT sequence (from N- to\nC-terminus) of the tripeptide is",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1181,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "glycine-phenylalanine-valine"
+        },
+        {
+          "id": "B",
+          "text": "valine-phenylalanine-glycine"
+        },
+        {
+          "id": "C",
+          "text": "glycine-tyrosine-valine"
+        },
+        {
+          "id": "D",
+          "text": "glycine-phenylalanine-alanine Page 13"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The major product M in the following reaction is\n(A)\n(B)\n(C)\n(D)\nPage 14",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0973,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In differential thermal analysis (DTA)",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.451,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "the temperature differences between the sample and reference are measured as a function of temperature"
+        },
+        {
+          "id": "B",
+          "text": "the differences in heat flow into the reference and sample are measured as a function of temperature"
+        },
+        {
+          "id": "C",
+          "text": "the change in the mass of the sample is measured as a function of temperature"
+        },
+        {
+          "id": "D",
+          "text": "the glass transition is observed as a sharp peak"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The 𝜈 ୓ି ୓ resonance Raman stretching frequency (cm -1 ) of the coordinated\ndioxygen in oxy-hemoglobin and oxy-hemocyanin appears, respectively, nearly at",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4822,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1136 and 744"
+        },
+        {
+          "id": "B",
+          "text": "1550 and 744"
+        },
+        {
+          "id": "C",
+          "text": "744 and 1136"
+        },
+        {
+          "id": "D",
+          "text": "744 and 1550 Page 16"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The number of metal-metal bond(s), with 𝜎, 𝜋, and 𝛿 character, present in\n[Mo 2 (CH 3 CO 2 ) 4 ] complex is(are), respectively,",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, 1"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, 0"
+        },
+        {
+          "id": "C",
+          "text": "1, 1, 0"
+        },
+        {
+          "id": "D",
+          "text": "1, 1, 1 Page 17"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "1𝑠 ୅ and 1s ୆ are the normalized eigenfunctions of two hydrogen atoms H A and H B ,\nrespectively. If 𝑆 = ⟨1𝑠 ୅ |1𝑠 ୆ ⟩ , the option that is ALWAYS CORRECT is",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4513,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "S = 1"
+        },
+        {
+          "id": "B",
+          "text": "S = 0"
+        },
+        {
+          "id": "C",
+          "text": "S = imaginary constant"
+        },
+        {
+          "id": "D",
+          "text": "0 ≤ S ≤ 1 The pure vibrational spectrum of a hypothetical diatomic molecule shows three"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "peaks with the following intensity at three different temperatures.\nPeak Intensity (arbitrary unit)\n300 K 600 K 900 K\nI 1.0 1.0 1.0\nII 0.1 0.1 0.1\nIII 0.02 0.04 0.06\nThe CORRECT statement is",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4433,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Peak I appears at the lowest energy"
+        },
+        {
+          "id": "B",
+          "text": "Peak II appears at the lowest energy"
+        },
+        {
+          "id": "C",
+          "text": "Peak III appears at the lowest energy"
+        },
+        {
+          "id": "D",
+          "text": "Peak I appears at the highest energy Page 18"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The point group of SF 6 is",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3793,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "D 6 h"
+        },
+        {
+          "id": "B",
+          "text": "O h"
+        },
+        {
+          "id": "C",
+          "text": "D 6 d"
+        },
+        {
+          "id": "D",
+          "text": "C 6 v"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A point originally at (1, 3, 5) was subjected to a symmetry operation ( 𝑂 ෠ ଵ ) that\nshifted the point to (−1, −3, 5) . Subsequently, the point at (−1, −3, 5) was\nsubjected to another symmetry operation ( 𝑂 ෠ ଶ ) that shifted this point to\n(−1, −3, −5) . The symmetry operators 𝑂 ෠ ଵ and 𝑂 ෠ ଶ are, respectively,",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4083,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐶 መ ଶ (𝑥) and 𝜎 ො(𝑥𝑦)"
+        },
+        {
+          "id": "B",
+          "text": "𝐶 መ ଶ (𝑧) and 𝜎 ො(𝑥𝑦)"
+        },
+        {
+          "id": "C",
+          "text": "𝜎 ො(𝑥𝑦) and 𝐶 መ ଶ (𝑧)"
+        },
+        {
+          "id": "D",
+          "text": "𝑆 መ ଵ and 𝑆 መ ଶ Page 19"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Adsorption of a gas with pressure P on a solid obeys the Langmuir adsorption\nisotherm. For a fixed fractional coverage, the correct relation between K and P at a\nfixed temperature is\n[ 𝐾 = 𝑘 ௔ /𝑘 ௕ , 𝑘 ௔ and 𝑘 ௕ are the rate constants for adsorption and desorption,\nrespectively. Assume non-dissociative adsorption.]",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5021,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐾  P ି ଵ/ଶ"
+        },
+        {
+          "id": "B",
+          "text": "𝐾  P"
+        },
+        {
+          "id": "C",
+          "text": "𝐾  P ି ଵ"
+        },
+        {
+          "id": "D",
+          "text": "𝐾  P ଵ/ଶ"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The temperature dependence of the rate constant for a second-order chemical\nreaction obeys the Arrhenius equation. The SI unit of the ‘pre-exponential factor’\nis",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5335,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "s -1"
+        },
+        {
+          "id": "B",
+          "text": "m 3 mol -1 s -1"
+        },
+        {
+          "id": "C",
+          "text": "mol m -3 s -1"
+        },
+        {
+          "id": "D",
+          "text": "(m 3 mol -1 ) 2 s -1 Page 20"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-cy-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The CORRECT reagent(s) for the given reaction is(are)\n(A) H 2 O 2 , NaOH\n(B)\n(C) DIBAL-H, then m CPBA\n(D) SO 3 ·pyridine, Me 2 SO\nPage 21",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The CORRECT statement(s) about the 1 H NMR spectra of compounds P and Q\nis(are)",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.5052,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P shows a sharp singlet at δ = 3.70 ppm (for H a and H b )"
+        },
+        {
+          "id": "B",
+          "text": "Q shows a sharp singlet at δ = 3.70 ppm (for H a and H b )"
+        },
+        {
+          "id": "C",
+          "text": "P shows a AB-quartet centered at δ = 3.63 ppm (for H a and H b )"
+        },
+        {
+          "id": "D",
+          "text": "Q shows a AB-quartet centered at δ = 3.63 ppm (for H a and H b )"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The CORRECT statement(s) about thallium halides is(are)",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.536,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "TlF is highly soluble in water whereas other Tl-halides are sparingly soluble"
+        },
+        {
+          "id": "B",
+          "text": "TlF adopts a distorted NaCl structure"
+        },
+        {
+          "id": "C",
+          "text": "TlI 3 is isomorphic with CsI 3 and the oxidation state of Tl is +3"
+        },
+        {
+          "id": "D",
+          "text": "Both TlBr and TlCl have CsCl structure Page 22"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The CORRECT statement(s) about the spectral line broadening in atomic spectra\nis(are)",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The collision between atoms causes broadening of the spectral line"
+        },
+        {
+          "id": "B",
+          "text": "Shorter the lifetime of the excited state, the broader is the line width"
+        },
+        {
+          "id": "C",
+          "text": "Doppler broadening is more pronounced as the flame temperature increases"
+        },
+        {
+          "id": "D",
+          "text": "In flame and plasma, the natural line broadening exceeds the collisional line broadening Page 23"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Match the CORRECT option(s) from column A with column B according to the\nmetal centre present in the active site of metalloenzyme.\nA B\nP Cu I B 12 -coenzyme\nQ Mo II Carboxypeptidase\nR Co III Nitrate reductase\nS Zn IV Cytochrome P-450\nV Tyrosinase",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P - V , Q - III , R - I , S - II"
+        },
+        {
+          "id": "B",
+          "text": "P - IV , Q - II , R - I , S - III"
+        },
+        {
+          "id": "C",
+          "text": "P - II , Q - IV , R - V , S - III"
+        },
+        {
+          "id": "D",
+          "text": "P - V , Q - III , R - II , S - IV Page 24"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The CORRECT statement(s) about the following phase diagram for a hypothetical\npure substance X is(are)",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5954,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The molar volume of solid X is less than the molar volume of liquid X"
+        },
+        {
+          "id": "B",
+          "text": "X does not have a normal boiling point"
+        },
+        {
+          "id": "C",
+          "text": "The melting point of X decreases with increase in pressure"
+        },
+        {
+          "id": "D",
+          "text": "On increasing the pressure of the gas isothermally, it is impossible to reach solid phase before reaching liquid phase"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The parameter(s) fixed for each system in a canonical ensemble is(are)",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6268,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "temperature"
+        },
+        {
+          "id": "B",
+          "text": "pressure"
+        },
+        {
+          "id": "C",
+          "text": "volume"
+        },
+        {
+          "id": "D",
+          "text": "composition Page 25"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The number of peaks exhibited by T in its broadband proton decoupled 13 C NMR\nspectrum recorded at 25  C in CDCl 3 is",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1368,
+        "yEnd": 0.2942,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 8
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The diffraction angle (in degree , rounded off to one decimal place) of (321) sets of\nplane of a metal with atomic radius 0.125 nm, and adopting BCC structure is\n(Given: the order of reflection is 1 and the wavelength of X-ray is 0.0771 nm)",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4005,
+        "yEnd": 0.5309,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 59,
+        "max": 61
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For the angular momentum operator 𝐿 ෡ and the spherical harmonics 𝑌 ௟௠ (𝜃, 𝜙) ,\n൫𝐿 ෠ ଶ ௫ + 𝐿 ෠ ଶ ௬ ൯ 𝑌 ଶଵ (𝜃, 𝜙) = 𝑛 ℏ ଶ 𝑌 ଶଵ (𝜃, 𝜙) .\nThe value of 𝑛 is\nPage 26",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5839,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 5,
+        "max": 5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The major product P obtained in the following reaction sequence is\n(A)\n(B)\n(C)\n(D)\nPage 27",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1535,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The major product P in the following reaction is\n(A)\n(B)\n(C)\n(D)\nPage 29",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The major product P in the reaction sequence is\n(A)\n(B)\n(C)\n(D)\nPage 30",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1263,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The major products P and Q in the following reaction sequence are\n(A)\n(B)\n(C)\n(D)\nPage 31",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.099,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The major products M and N in the given reaction sequence are\n(A)\n(B)\n(C)\n(D)\nPage 32",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.099,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Three different crystallographic planes of a unit cell of a metal are given below\n(solid circles represent atom). The crystal system of the unit cell is",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.508,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "triclinic"
+        },
+        {
+          "id": "B",
+          "text": "monoclinic"
+        },
+        {
+          "id": "C",
+          "text": "tetragonal"
+        },
+        {
+          "id": "D",
+          "text": "orthorhombic"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The number of equivalents of H 2 S gas released from the active site of rubredoxin ,\n2-iron ferredoxin, and 4-iron ferredoxin when treated with mineral acid,\nrespectively, are",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5383,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4, 6, 8"
+        },
+        {
+          "id": "B",
+          "text": "0, 2, 4"
+        },
+        {
+          "id": "C",
+          "text": "1, 2, 4"
+        },
+        {
+          "id": "D",
+          "text": "0, 2, 3 Page 33"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The number of 𝜈 ୗୀ୓ stretching vibration band(s) observed in the IR spectrum of\nthe high-spin [Mn(dmso) 6 ] 3+ complex (dmso: dimethylsulfoxide) is",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only one"
+        },
+        {
+          "id": "B",
+          "text": "two with intensity ratio 1:2"
+        },
+        {
+          "id": "C",
+          "text": "two with intensity ratio 1:1"
+        },
+        {
+          "id": "D",
+          "text": "six with intensity ratio 1:1:1:1:1:1 Page 34"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The CORRECT distribution of the products in the following reaction is\n(A)\n(B)\n(C)\n(D)\nPage 36",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The addition of K 4 [Fe(CN) 6 ] to a neutral aqueous solution of the cationic species of\na metal produces a brown precipitate that is insoluble in dilute acid. The cationic\nspecies is",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4122,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Fe 3+"
+        },
+        {
+          "id": "B",
+          "text": "UO 2 2+"
+        },
+        {
+          "id": "C",
+          "text": "Th 4+"
+        },
+        {
+          "id": "D",
+          "text": "Cu 2+"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The electronic spectrum of a Ni(II) octahedral complex shows four d-d bands,\nlabelled as P , Q , R , and S . Match the bands corresponding to the transitions.\nλ max , nm (ε, M -1 cm -1 ) Transitions\nP 1000 (50) I 3 A 2 g (F) → 3 T 1 g (P)\nQ 770 (8) II 3 A 2 g (F) → 3 T 1 g (F)\nR 630 (55) III 3 A 2 g (F) → 3 T 2 g (F)\nS 375 (110) IV 3 A 2 g (F) → 1 E g (D)",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4425,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-IV , Q-III , R-II , S-I"
+        },
+        {
+          "id": "B",
+          "text": "P-III , Q-IV , R-II , S-I"
+        },
+        {
+          "id": "C",
+          "text": "P-II , Q-IV , R-I , S-III"
+        },
+        {
+          "id": "D",
+          "text": "P-I , Q-IV , R-II , S-III Page 37"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the following table, the left column represents the rigid-rotor type and the right\ncolumn shows a set of molecules.\nP. Symmetric rotor (oblate)\nQ. Symmetric rotor (prolate)\nR. Spherical rotor\nS. Asymmetric rotor\nThe CORRECT match is",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.565,
+        "yStart": 0.0842,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-1, Q-2, R-3, S-4"
+        },
+        {
+          "id": "B",
+          "text": "P-3, Q-2, R-1, S-4"
+        },
+        {
+          "id": "C",
+          "text": "P-3, Q-5, R-1, S-2"
+        },
+        {
+          "id": "D",
+          "text": "P-5, Q-4, R-3, S-2 Page 38"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The CORRECT statement regarding the following three normal modes of\nvibration of SO 3 is\n(I) (II) (III)\n‘ + ’ and ‘ − ’ indicate\nout-of-plane motion",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(I) and (II) are infrared active while (III) is infrared inactive"
+        },
+        {
+          "id": "B",
+          "text": "(I) is infrared inactive while (II) and (III) are infrared active"
+        },
+        {
+          "id": "C",
+          "text": "(I) and (III) are infrared inactive while (II) is infrared active"
+        },
+        {
+          "id": "D",
+          "text": "None of the modes are infrared active since SO 3 has zero dipole moment Page 39"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-cy-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The reaction(s) that yield(s) 3-phenylcyclopentanone as the major product is(are)\n(A)\n(B)\n(C)\n(D)\nPage 40",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0982,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The reaction(s) that yield(s) M as the major product is(are)\n(A)\n(B)\n(C)\n(D)\nPage 41",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.099,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The CORRECT statement(s) regarding B 10 H 14 is(are)",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3803,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Brønsted acidity of B 10 H 14 is higher than that of B 5 H 9"
+        },
+        {
+          "id": "B",
+          "text": "Structurally B 10 H 14 is a closo -borane"
+        },
+        {
+          "id": "C",
+          "text": "The metal-promoted fusion of B ହ H ଼ି produces B 10 H 14"
+        },
+        {
+          "id": "D",
+          "text": "Both B 10 H 14 and B 10 H 12 (SEt 2 ) 2 have the same number of valence electrons"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The CORRECT statement(s) about the Group- I metals is(are)",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4102,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Reactivity of Group- I metals with water decreases down the group"
+        },
+        {
+          "id": "B",
+          "text": "Among the Group- I metals, Li spontaneously reacts with N 2 to give a red-brown layer-structured material"
+        },
+        {
+          "id": "C",
+          "text": "Thermal stability of Group- I metal peroxides increases down the group"
+        },
+        {
+          "id": "D",
+          "text": "All the Group- I metal halide are high-melting colorless crystalline solids Page 42"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The compound(s) that satisfies/satisfy the 18-electron rule is(are)\n(Atomic number of Os = 76, Rh = 45, Mo = 42, and Fe = 26)\n(A)\n(B)\n(C)\n(D)\nPage 43",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For three operators 𝐴 መ , 𝐵 ෠ , and 𝐶 መ, ቂ𝐴 መ,ൣ 𝐵 ෠ , 𝐶 መ൧ቃ + ቂ𝐵 ෠ ,ൣ 𝐶 መ, 𝐴 መ൧ቃ =",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4166,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ቂ𝐶 መ,ൣ 𝐴 መ, 𝐵 ෠ ൧ቃ"
+        },
+        {
+          "id": "B",
+          "text": "ቂ𝐶 መ,ൣ 𝐵 ෠ , 𝐴 መ൧ቃ"
+        },
+        {
+          "id": "C",
+          "text": "ൣ ൣ 𝐵 ෠ , 𝐴 መ൧, 𝐶 መ൧"
+        },
+        {
+          "id": "D",
+          "text": "ቂൣ 𝐴 መ, 𝐵 ෠ ൧, 𝐶 መቃ"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The difference between the number of Gauche-butane interactions present in P\nand Q is",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4537,
+        "yEnd": 0.6094,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The calculated magnetic moment (in BM, rounded off to two decimal places) of a\nCe 3+ complex is\nPage 44",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7183,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2.52,
+        "max": 2.56
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The state of the electron in a He + ion is described by the following normalized\nwavefunction,\n3 7\nΨ(𝑟, 𝜃. 𝜙) = ඨ 𝑅 (𝑟)𝑌 (𝜃, 𝜙) + 𝑥𝑅 (𝑟)𝑌 (𝜃, 𝜙).\n(𝑟)𝑌 ଵ଴ (𝜃, 𝜙) − 𝑖ඨ 𝑅\n8 ଶଵ\n16 ଵ଴ ଴଴ ଷଶ ଶ଴\nHere, 𝑅 ௡௟ and 𝑌 ௟௠ represent the radial and angular components of the\neigenfunctions of He + ion, respectively, and 𝑥 is an unknown constant. If the energy\nof the ion is measured in the above state, the probability (rounded off to two decimal\nplaces) of obtaining the energy of − ଶ atomic unit is\nଽ",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3528,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.18,
+        "max": 0.2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A certain wavefunction for the hydrogen-like atom is given by\nభ\nହ/ଶ\nΨ(𝑟, 𝜃, 𝜙) = ଶ మ ௓\n௓௥ ቁ 𝑟 𝑒 ି ௓௥ /ଷ௔ బ cos 𝜃 .\nభ ቀ ቁ ቀ6 −\n଼ ଵ గ మ ௔ బ ௔ బ\nThe number of node(s) in this wavefunction is\nPage 45",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4053,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "EMF of the following cell\nCu│CuSO 4 (aq, 1.0 mol/kg)│Hg 2 SO 4 (s)│Hg(l)│Pt\nat 25  C and 1 bar is 0.36 V. The value of the mean activity coefficient (rounded\noff to three decimal places) of CuSO 4 at 25  C and 1 bar is\n[Given: Standard electrode potential values at 25  C for\nCu ଶା + 2e ି  Cu and\nHg ଶ SO ସ + 2e ି  2Hg + SO ଶି ସ\nare 0.34 V and 0.62 V, respectively.\nConsider: RT/F at 25  C = 0.0256 V]\nPage 46",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.042,
+        "max": 0.046
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The radius of gyration (in nm, rounded off to one decimal place), for three\ndimensional random coil linear polyethylene of molecular weight 8,40,000 is\n[Given: C  C bond length = 0.154 nm]",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2281,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 15.2,
+        "max": 15.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The activation energy of the elementary gas-phase reaction O 3 + NO  NO 2 + O 2\nis 10.5 kJ mol -1 . The value of the standard enthalpy of activation (rounded off to\ntwo decimal places in kJ mol -1 ) at 25  C is\n[Given: R is 8.314 J mol -1 K -1 ]",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2833,
+        "yEnd": 0.4386,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 5.5,
+        "max": 5.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a collection of molecules, each molecule has two non-degenerate energy levels\nthat are separated by 5000 cm -1 . On measuring the population at a particular\ntemperature, it was found that the ground state population is 10 times that of the\nupper state. The temperature (in K, rounded off to the nearest integer) of\nmeasurement is\n[Given: Value of the Boltzmann constant = 0.695 cm -1 K -1 ]",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4937,
+        "yEnd": 0.6797,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 3100,
+        "max": 3150
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-cy-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The change in entropy of the surroundings (in J K -1 , rounded off to two decimal\nplaces) to convert 1 mol of supercooled water at 263 K to ice at 263 K at 1 bar is\n[Consider: Δ fus H  at 273 K = 6.0 kJ mol -1 , and the molar heat capacity of water is\nhigher than that of ice by 37.0 J K -1 mol -1 in the temperature range of 263 K to\n273 K]\nPage 47",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7349,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 21.2,
+        "max": 21.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::CY",
+    "contentHash": "579e1949817e926e4ca7025729e35ddb6fc8ce9020c6f3ce8cac8f69b106365f",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/cy_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/CY_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:42.444Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 92
+  }
+}

@@ -1,0 +1,2094 @@
+{
+  "id": "pyq-gate-2022-bm",
+  "title": "GATE 2022 — BM",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565680128,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-bm-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The _________ is too high for it to be considered _________.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.56,
+        "yStart": 0.1591,
+        "yEnd": 0.4079,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "fair / fare"
+        },
+        {
+          "id": "B",
+          "text": "faer / fair"
+        },
+        {
+          "id": "C",
+          "text": "fare / fare"
+        },
+        {
+          "id": "D",
+          "text": "fare / fair"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A function y ( x ) is defined in the interval [0, 1] on the 𝑥 -axis as\n1\n⎧ 2 if 0 ≤ 𝑥 <\n⎪ 1 3 3\n𝑦(𝑥) = 3 if ≤ 𝑥 <\n⎨ 3 4\n⎪ 3\n⎩ 1 if 4 ≤ 𝑥 ≤ 1\nWhich one of the following is the area under the curve for the interval [0, 1] on\nthe 𝑥 -axis?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.141,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5 6"
+        },
+        {
+          "id": "B",
+          "text": "6 5"
+        },
+        {
+          "id": "C",
+          "text": "13 6"
+        },
+        {
+          "id": "D",
+          "text": "6 13 Page 2 of 47"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Let r be a root of the equation 𝑥 ଶ + 2𝑥 + 6 = 0.\nThen the value of the expression (𝑟 + 2)(𝑟 + 3)(𝑟 + 4)(𝑟 + 5)",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.62,
+        "yStart": 0.0905,
+        "yEnd": 0.3817,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "text": "−51"
+        },
+        {
+          "id": "C",
+          "text": "126"
+        },
+        {
+          "id": "D",
+          "text": "−126"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are four statements.\nStatement 1: All students are inquisitive.\nStatement 2: Some students are inquisitive.\nStatement 3: No student is inquisitive.\nStatement 4: Some students are not inquisitive.\nFrom the given four statements, find the two statements that CANNOT BE\nTRUE simultaneously, assuming that there is at least one student in the class.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.141,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement 1 and Statement 3"
+        },
+        {
+          "id": "B",
+          "text": "Statement 1 and Statement 2"
+        },
+        {
+          "id": "C",
+          "text": "Statement 2 and Statement 4"
+        },
+        {
+          "id": "D",
+          "text": "Statement 3 and Statement 4 Page 4 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A palindrome is a word that reads the same forwards and backwards. In a game\nof words, a player has the following two plates painted with letters.\nFrom the additional plates given in the options, which one of the combinations\nof additional plates would allow the player to construct a five-letter palindrome.\nThe player should use all the five plates exactly once. The plates can be rotated\nin their plane.\n(A)\n(B)\n(C)\n(D)\nPage 5 of 47",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9273,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Some people believe that “what gets measured, improves”. Some others believe\nthat “what gets measured, gets gamed”. One possible reason for the difference in\nthe beliefs is the work culture in organizations. In organizations with good work\nculture, metrics help improve outcomes. However, the same metrics are\ncounterproductive in organizations with poor work culture.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1881,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Metrics are useful in organizations with poor work culture"
+        },
+        {
+          "id": "B",
+          "text": "Metrics are useful in organizations with good work culture"
+        },
+        {
+          "id": "C",
+          "text": "Metrics are always counterproductive in organizations with good work culture"
+        },
+        {
+          "id": "D",
+          "text": "Metrics are never useful in organizations with good work culture Page 6 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In a recently conducted national entrance test, boys constituted 65% of those who\nappeared for the test. Girls constituted the remaining candidates and they\naccounted for 60% of the qualified candidates.\nWhich one of the following is the correct logical inference based on the\ninformation provided in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1076,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Equal number of boys and girls qualified"
+        },
+        {
+          "id": "B",
+          "text": "Equal number of boys and girls appeared for the test"
+        },
+        {
+          "id": "C",
+          "text": "The number of boys who appeared for the test is less than the number of girls who appeared"
+        },
+        {
+          "id": "D",
+          "text": "The number of boys who qualified the test is less than the number of girls who qualified Page 7 of 47"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The corners and mid-points of the sides of a triangle are named using the distinct\nletters P, Q, R, S, T and U, but not necessarily in the same order. Consider the\nfollowing statements:\n The line joining P and R is parallel to the line joining Q and S.\n P is placed on the side opposite to the corner T.\n S and U cannot be placed on the same side.\nWhich one of the following statements is correct based on the above\ninformation?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.124,
+        "yEnd": 0.9272,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P cannot be placed at a corner"
+        },
+        {
+          "id": "B",
+          "text": "S cannot be placed at a corner"
+        },
+        {
+          "id": "C",
+          "text": "U cannot be placed at a mid-point"
+        },
+        {
+          "id": "D",
+          "text": "R cannot be placed at a corner Page 9 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A plot of land must be divided between four families. They want their\nindividual plots to be similar in shape, not necessarily equal in area. The land\nhas equally spaced poles, marked as dots in the below figure. Two ropes, R1 and\nR2 , are already present and cannot be moved.\nWhat is the least number of additional straight ropes needed to create the\ndesired plots? A single rope can pass through three poles that are aligned in a\nstraight line.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1078,
+        "yEnd": 0.9273,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "3 Page 10 of 47"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": " 3  2   1 0 \nIf the given matrices A   I \nand \n4  \n\n 2\n  0 1 \nvalue of coefficient k is ________.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.615,
+        "yStart": 0.1738,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "4 Page 11 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If V   a i ˆ  b ˆ j  c k ˆ , identify the INVALID operation on 𝑉 ሬ⃗ .",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5048,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "     V  "
+        },
+        {
+          "id": "B",
+          "text": "      V "
+        },
+        {
+          "id": "C",
+          "text": "      V  "
+        },
+        {
+          "id": "D",
+          "text": "    V   Page 12 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝑥(𝑡) is a real continuous-time signal whose magnitude frequency response\n(|𝑋(𝑗𝜔)|) is shown below. After sampling 𝑥(𝑡) at 100 rad.s -1 , the spectral point P\nis down-converted to ________ rad.s -1 in the spectrum of the sampled signal.",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12.5"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "6.25"
+        },
+        {
+          "id": "D",
+          "text": "37.5 Page 13 of 47"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Discrete signals 𝑥[𝑛] and 𝑦[𝑛]\n_____________.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.56,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2√2"
+        },
+        {
+          "id": "B",
+          "text": "1 2√2"
+        },
+        {
+          "id": "C",
+          "text": "1 2"
+        },
+        {
+          "id": "D",
+          "text": "1 √2 Page 14 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the circuit diagram shown below, the logic gates operate with a supply voltage\nof 1 V. NAND and XNOR have 200 ps and 400 ps input-to-output delay,\nrespectively.\nAt time 𝑡 = 𝑇 , 𝐴(𝑡) = 0 , 𝐵(𝑡) = 1 and 𝑍(𝑡) = 0 . When the inputs are changed to\n𝐴(𝑡) = 1 , 𝐵(𝑡) = 0 at 𝑡 = 2𝑇 , a 1 V pulse is observed at 𝑍 . The pulse width of\nthe 1 V pulse is _________ ps.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "200"
+        },
+        {
+          "id": "C",
+          "text": "400"
+        },
+        {
+          "id": "D",
+          "text": "600 Page 15 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Input bits X and Y are added by using the combinational logic as shown below. 𝑆\nrepresents the sum of the two bits. For a correct implementation of the sum, the\nsignals 𝐷 ଴ , 𝐷 ଵ , 𝐷 ଶ , 𝐷 ଷ are _____________, respectively.",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 0, 0, 1"
+        },
+        {
+          "id": "B",
+          "text": "0, 1, 0, 1"
+        },
+        {
+          "id": "C",
+          "text": "1, 0, 1, 1"
+        },
+        {
+          "id": "D",
+          "text": "0, 1, 1, 0 Page 16 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The time delay between the peaks of the voltage signals 𝑣 ଵ (𝑡) = 2cos(6𝑡 + 60°)\nand 𝑣 ଶ (𝑡) = −3 sin(6𝑡) is _______ s.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1176,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "300π/360"
+        },
+        {
+          "id": "B",
+          "text": "10π/360"
+        },
+        {
+          "id": "C",
+          "text": "50π/360"
+        },
+        {
+          "id": "D",
+          "text": "200π/360 Page 17 of 47"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For the balanced Owen-bridge circuit shown in the figure, the values of 𝐿௫ and 𝑅௫\nare:",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1182,
+        "yEnd": 0.9496,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑅ଶ𝑅ଷ 𝑅ଶ𝐶ଵ 𝐿௫ = , 𝑅௫ = 𝐶ଷ 𝐶ଷ"
+        },
+        {
+          "id": "B",
+          "text": "𝑅ଶ𝐶ଵ 𝐿௫ = 𝑅ଶ𝑅ଷ𝐶ଵ, 𝑅௫ = 𝐶ଷ"
+        },
+        {
+          "id": "C",
+          "text": "𝑅ଶ𝐶ଷ 𝐿௫ = 𝑅ଶ𝑅ଷ𝐶ଵ, 𝑅௫ = 𝐶ଵ"
+        },
+        {
+          "id": "D",
+          "text": "𝐿௫ = 𝑅ଶ𝑅ଷ𝐶ଷ, 𝑅௫ = 𝑅ଶ𝐶ଵ𝐶ଷ Page 18 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Myopia occurs when the focal point falls __________ the retina. This can be\ncorrected using a __________ lens.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3955,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "in front of, convex"
+        },
+        {
+          "id": "B",
+          "text": "behind, convex"
+        },
+        {
+          "id": "C",
+          "text": "in front of, concave"
+        },
+        {
+          "id": "D",
+          "text": "behind, concave"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the correct sequence for the direction of blood flow in a healthy human\nbeing starting and ending with the left ventricle.",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4258,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Left ventricle → Aorta → Systemic arteries → Systemic veins → Vena cavae → Pulmonary vein → Pulmonary artery → Right ventricle → Left ventricle"
+        },
+        {
+          "id": "B",
+          "text": "Left ventricle → Aorta → Systemic arteries → Systemic veins → Vena cavae → Right ventricle → Pulmonary artery → Pulmonary vein → Left ventricle"
+        },
+        {
+          "id": "C",
+          "text": "Left ventricle → Systemic arteries → Aorta → Systemic veins → Right ventricle → Pulmonary artery → Pulmonary vein → Left ventricle"
+        },
+        {
+          "id": "D",
+          "text": "Left ventricle → Aorta → Systemic arteries → Vena cavae → Systemic veins → Right ventricle → Pulmonary artery → Pulmonary vein → Left ventricle Page 19 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a healthy adult, which one of the following regions of the brain contains\nprimarily white matter?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3955,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cerebral cortex"
+        },
+        {
+          "id": "B",
+          "text": "Basal ganglia"
+        },
+        {
+          "id": "C",
+          "text": "Limbic system"
+        },
+        {
+          "id": "D",
+          "text": "Corpus callosum"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Skeletal muscles are recruited to lift loads. If the force generated in the muscle due\nto contraction is not sufficient to lift the load, it is known as _____ contraction.",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4258,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Isometric"
+        },
+        {
+          "id": "B",
+          "text": "Isotonic"
+        },
+        {
+          "id": "C",
+          "text": "Isokinetic"
+        },
+        {
+          "id": "D",
+          "text": "Isoinertial Page 20 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Backscattered electron detector of a scanning electron microscope is used to",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3791,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "study surface topography of the sample"
+        },
+        {
+          "id": "B",
+          "text": "quantify surface roughness"
+        },
+        {
+          "id": "C",
+          "text": "measure atomic number"
+        },
+        {
+          "id": "D",
+          "text": "contrast areas with different chemical compositions"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In the process of obtaining a Magnetic Resonance Image (MRI), the terms T1 and\nT2 time constants of the material are very crucial to decide on getting suitable\nweighted images. Choose the correct explanation relating to these two constants\nfrom the following options.",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4095,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T1 is the spin-lattice or longitudinal relaxation time, and T2 is the spin-spin or transverse relaxation time"
+        },
+        {
+          "id": "B",
+          "text": "T1 and T2 indicate the durations that Free Induction Decay (FID) signal to be recorded in x and y axes directions, respectively"
+        },
+        {
+          "id": "C",
+          "text": "T1 and T2 refer to the durations of flipping pulses used to tilt the resultant magnetic vector into x-y plane and inverse z-direction, respectively"
+        },
+        {
+          "id": "D",
+          "text": "T1 is the spin-spin or transverse relaxation time, and T2 is the spin-lattice or longitudinal relaxation time Page 21 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-bm-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Given 𝑥 is real, identify all the even-functions among the following:",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.415,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "x x"
+        },
+        {
+          "id": "B",
+          "text": "cos( x ) x"
+        },
+        {
+          "id": "C",
+          "text": "sin x 2"
+        },
+        {
+          "id": "D",
+          "text": "e  x"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "An ideal coronary stent should",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4458,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "be thromboresistant"
+        },
+        {
+          "id": "B",
+          "text": "promote accumulation of smooth muscle cells"
+        },
+        {
+          "id": "C",
+          "text": "be fatigue resistant"
+        },
+        {
+          "id": "D",
+          "text": "support deposition of extracellular matrix Page 22 of 47"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements related to the safety of biomedical instruments\nare TRUE?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4447,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "When a person is exposed to an electrical hazard, let-go current is defined as the maximum current at which the subject can withdraw voluntarily"
+        },
+        {
+          "id": "B",
+          "text": "Microshock is a physiological response resulting from an electrical current passing through heart"
+        },
+        {
+          "id": "C",
+          "text": "The patient in an intensive care unit is being exposed to the danger of microshock because of using internal conductive electrodes in the vicinity of the heart"
+        },
+        {
+          "id": "D",
+          "text": "The 50 Hz safe current limit for a microshock is greater than 50 mA"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements related to the operating principle of pulse\noximetry are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4751,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pulse oximeter can non-invasively determine arterial oxygen saturation (SpO 2 ) by analyzing the light transmitted through the skin during the systolic phase of the blood flow through the tissue"
+        },
+        {
+          "id": "B",
+          "text": "In a pulse oximeter, isosbestic wavelength is the wavelength at which Hb and HbO 2 have same optical absorbance"
+        },
+        {
+          "id": "C",
+          "text": "Pulse oximeter can accurately determine the SpO 2 of blood by computing the ratio of absorbances at 660 nm and 905 nm wavelengths"
+        },
+        {
+          "id": "D",
+          "text": "Pulse oximeter can accurately determine the SpO 2 of blood by computing the ratio of absorbances at 850 nm and 950 nm wavelengths Page 23 of 47"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements related to biomedical measurements are\nTRUE?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.4447,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Electrical activity of neurons in the peripheral nervous system can be measured by ENG"
+        },
+        {
+          "id": "B",
+          "text": "Electrical activity of the retina in response to light stimulus can be measured using EOG"
+        },
+        {
+          "id": "C",
+          "text": "In a human EEG, Gamma waves are high frequency waves compared to Beta, Delta, and Theta waves"
+        },
+        {
+          "id": "D",
+          "text": "P wave in ECG manifests ventricular repolarization"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following mechanical prosthetic valves were invented as a\nreplacement for diseased heart valves?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4751,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Globe valve"
+        },
+        {
+          "id": "B",
+          "text": "Ball and cage valve"
+        },
+        {
+          "id": "C",
+          "text": "Bi-leaflet valve"
+        },
+        {
+          "id": "D",
+          "text": "Swing check valve Page 24 of 47"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Due to the current COVID pandemic conditions, assume that positive or negative\nstatus of any individual are equally likely. There are 3 members in a family. If\none of the members has tested COVID positive, the conditional probability that at\nleast 2 members are COVID positive is _____ (rounded off to three decimal\nplaces).",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2402,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0.57,
+        "max": 0.572
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A series RLC circuit with R = 10 Ω, L = 50 mH and C = 100 μF connected to\n200 V, 50 Hz supply consumes power P. The value of L is changed such that this\ncircuit consumes same power P but operates with lagging power factor. The new\nvalue of L is _____ mH (rounded off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2932,
+        "yEnd": 0.4256,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 152.01,
+        "max": 152.99
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The thickness of piezoelectric crystal (PZT5A) used in ultrasound applications\nwill determine the resonant frequency of the transducer. To work at a resonance\nfrequency of 5 MHz, the thickness of a PZT5A transducer must be\n_______ mm (rounded off to three decimal places).\nGiven: The velocity of sound in PZT5A is 4350 m.s -1 .\nPage 25 of 47",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4787,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0.434,
+        "max": 0.436
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Power consumed by the 3 Ω resistor is 12 W in the given circuit. The value of the\nresistor R in the circuit is ________ Ω.\n2 Ω\n1 Ω\n+ -\n10 V\nPage 26 of 47",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 6,
+        "max": 6
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "dy\nSolution of the differential equation dx  y  cos x is",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "sin x  cos x y   ce x 2"
+        },
+        {
+          "id": "B",
+          "text": "sin x  cos x y   ce x 2"
+        },
+        {
+          "id": "C",
+          "text": "sin x  cos x y   ce  x 2"
+        },
+        {
+          "id": "D",
+          "text": "sin x  cos x y   ce  x 2 Page 28 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An input 𝑥(𝑡) is applied to a system with a frequency transfer function given by\nH(jω) as shown below. The magnitude and phase response of the transfer function\nare shown below. If 𝑦(𝑡 ௗ ) = 0 for 𝑥(𝑡) = 𝑢(𝑡) , the time 𝑡 ௗ (> 0) is ______ μs.\nX H(jω) Y\nPhase(H(jω)) |H(jω)|\n10 3 10 4 10 5 10 6\nω 1\n0\n-45 o\n-90 o\n-135 o\n-180 o\nω\n0 10 3 10 4 10 5 10 6",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "100 ln(2)"
+        },
+        {
+          "id": "B",
+          "text": "10 ln(2)"
+        },
+        {
+          "id": "C",
+          "text": "1000 ln(2)"
+        },
+        {
+          "id": "D",
+          "text": "ln(2) Page 29 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The block diagram of a two-tap high-pass FIR filter is shown below. The filter\ntransfer function is given by 𝐻(𝑧) = 𝑌(𝑧)/𝑋(𝑧) .\nIf ratio of the maximum to minimum value of 𝐻(𝑧) is 2 and |𝐻(𝑧)| ௠௔௫ = 1 , the\ncoefficients 𝛽 ଴ and 𝛽 ଵ are _________ and ________, respectively.",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.75, − 0.25"
+        },
+        {
+          "id": "B",
+          "text": "0.67, 0.33"
+        },
+        {
+          "id": "C",
+          "text": "0.60, − 0.40"
+        },
+        {
+          "id": "D",
+          "text": "− 0.64, 0.36 Page 30 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The block diagrams of an ideal system and a real system with their impulse\nresponses are shown below. An auxiliary path is added to the delayed impulse\nresponse in the real system.\nFor a unit impulse input (𝑥(𝑡) = 𝛿(𝑡)) to both systems, gain 𝛽 is chosen such that\n𝑦(4𝑇) is same for both systems. The value of 𝛽 is __________.",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑒 ି ଷఈ் (1 − 𝑒 ି ଶఈ் )"
+        },
+        {
+          "id": "B",
+          "text": "−𝑒 ି ఈ் (1 − 𝑒 ି ଷఈ் )"
+        },
+        {
+          "id": "C",
+          "text": "−𝑒 ି ଷఈ் (1 − 𝑒 ି ఈ் )"
+        },
+        {
+          "id": "D",
+          "text": "𝑒 ି ଶఈ் (1 − 𝑒 ି ଶఈ் ) Page 31 of 47"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A filter is designed using opamps, resistors, and capacitors as shown below.\nOpamps are ideal with infinite gain and infinite bandwidth. If 𝑉 ௢ (𝑠)/𝑉 ௜ (𝑠) is an\nall-pass transfer function, the value of resistor R2 is ______________ kΩ.",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "2 Page 32 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝑑𝑓(𝑡) 1 + 𝑠\nIf 𝑔(𝑡) = , and 𝐹(𝑠) =\n𝑑𝑡 𝑠 ଶ + 12𝑠 + 32\nwhere 𝐹(𝑠) is the Laplace transform of the function\n𝑡 = 0 is _______.",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.6,
+        "yStart": 0.0907,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "-11"
+        },
+        {
+          "id": "B",
+          "text": "-5"
+        },
+        {
+          "id": "C",
+          "text": "-17"
+        },
+        {
+          "id": "D",
+          "text": "∞ Page 33 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the Einthoven’s triangle of frontal ECG for the 3 electrodes RA, LA and\nLL shown in the figure. The augmented lead vectors bisect the bipolar lead\nvectors. At the peak of R wave, the cardiac vector M points vertically downwards\nwith |𝑀| = 5 𝑚𝑉 .\nThe voltages on leads I and II are ______ mV and ______ mV, respectively.",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9496,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0, 4.33"
+        },
+        {
+          "id": "B",
+          "text": "2.17, 0"
+        },
+        {
+          "id": "C",
+          "text": "0, 2.17"
+        },
+        {
+          "id": "D",
+          "text": "4.33, 0 Page 34 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A myelinated axon has a greater ATP requirement than an unmyelinated axon of the same diameter and length"
+        },
+        {
+          "id": "B",
+          "text": "An unmyelinated axon has a greater ATP requirement than a myelinated axon of the same diameter and length"
+        },
+        {
+          "id": "C",
+          "text": "An unmyelinated axon has the same ATP requirement as a myelinated axon of the same diameter and length"
+        },
+        {
+          "id": "D",
+          "text": "An unmyelinated axon always has a greater ATP requirement than a myelinated axon irrespective of their diameter and length Page 35 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The deltoid muscle connects the humerus to the shoulder blade and facilitates out\nstretching of the arm as shown in the figure. The humerus is connected to the\nshoulder blade with a ball and socket joint.\nAssume the equivalent weight (W) of the arm to be 30 N and acts vertically down\nat a horizontal distance of 30 cm.\nAssume that the deltoid muscle is connected to the humerus at a distance of 15 cm\nand makes an average angle of 20º with the horizontal. The magnitude of tension\nin the deltoid muscle is ________ N.",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9496,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "31.9"
+        },
+        {
+          "id": "B",
+          "text": "63.8"
+        },
+        {
+          "id": "C",
+          "text": "87.7"
+        },
+        {
+          "id": "D",
+          "text": "175.4 Page 36 of 47"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For blood flow through arteries, which one of the following relations\napproximates the pulse wave propagation speed (𝐶) as a function of the inner\ndiameter (𝐷) of the artery, wall thickness (𝑡) , modulus of elasticity (𝐸) , and fluid\ndensity (𝜌) ?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "E t C   D"
+        },
+        {
+          "id": "B",
+          "text": " D C  E t"
+        },
+        {
+          "id": "C",
+          "text": " D 3 t 3 C  E"
+        },
+        {
+          "id": "D",
+          "text": "E  C  D t Page 37 of 47"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A person has a total blood volume of 5 L. Out of this total, assume that 4 L is\ncontained in the systemic circulation and 1 L in pulmonary circulation. The\ncardiac output of the person is 5 L.min -1 . Time taken for a drop of blood to go\nfrom right ventricle to left ventricle is _________ s.",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "12 Page 38 of 47"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Based on the stress-strain curves of three different materials (X, Y, and Z) shown\nin the figure, which one of the following choices is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "X – Titanium, Y – Hydroxyapatite, Z – Polyethylene"
+        },
+        {
+          "id": "B",
+          "text": "X – Hydroxyapatite, Y – Titanium, Z – Polyethylene"
+        },
+        {
+          "id": "C",
+          "text": "X – Hydroxyapatite, Y – Polyethylene, Z – Titanium"
+        },
+        {
+          "id": "D",
+          "text": "X – Polyethylene, Y – Titanium, Z – Hydroxyapatite Page 39 of 47"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider two radionuclides P and Q. Suppose the half-life of P (𝑡 ଵ/ଶ ௉ ) is four times\nthat of Q (𝑡 ଵ/ଶ ொ ) . At time t = 0, there are N 0 atoms of both radionuclides. When\nwill the radioactivity of the two radionuclides be equal?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.4349,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑡 = 𝑡 ଵ/ଶ ௉"
+        },
+        {
+          "id": "B",
+          "text": "𝑡 = 0.66𝑡 ଵ/ଶ ௉"
+        },
+        {
+          "id": "C",
+          "text": "𝑡 = 0.75𝑡 ଵ/ଶ ௉"
+        },
+        {
+          "id": "D",
+          "text": "𝑡 = 1.5𝑡 ଵ/ଶ ௉"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-bm-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a biological study, the experimental values measured from 6 subjects are given\nin the table below. Using this data, the linear regression coefficient for estimating\nthe weight of the heart based on the systolic pressure is _______ (rounded off to\ntwo decimal places).\nSystolic pressure 120 90 100 110 140 130\n(in mm Hg)\nWeight of the 500 300 420 390 490 450\nheart (in g)\nPage 40 of 47",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4648,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 3.27,
+        "max": 3.31
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "୍\nThe magnitude of the current gain ౥౗ౚ ౢ in the circuit below is ______ (rounded\n୍ ౟౤\noff to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3191,
+        "yEnd": 0.543,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 75.49,
+        "max": 76.01
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The linear temperature coefficient of the material of a wire is 𝑥 × 10 ି ସ ℃ ି ଵ . The\nresistance of this wire increased from 50 Ω at 25 ℃ to 60 Ω at 75 ℃ . The value of\n𝑥 is _________ (rounded off to two decimal places).\nPage 41 of 47",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7001,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 44.35,
+        "max": 44.55
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A series RLC circuit is connected to 220 V, 50 Hz supply. For a fixed value of R\nand C, the inductor L is varied to deliver the maximum current. This value is\n0.4 A and the corresponding potential drop across the capacitor is 330 V. The\nvalue of the inductor L is _________ H (rounded off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2238,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 2.59,
+        "max": 2.7
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the circuit diagram shown below, the MOSFET is biased in saturation region.\nThe MOSFET has a threshold voltage 𝑉 ௧௛ = 0.5 𝑉 , width 𝑊 = 100 μ𝑚 , length\n𝐿 = 0.1 μ𝑚 , and μ ௡ 𝐶 ௢௫ = 100 μ𝐴. 𝑉 ି ଶ .\nAssuming 𝑣 ௜ = 1 𝑚𝑉 as a small-signal input to MOSFET, the magnitude of the\noutput voltage 𝑉 ௢ is ______ mV (accurate to two decimal places). Ignore channel-\nlength modulation for the MOSFET.\nPage 42 of 47",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2769,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 6.25,
+        "max": 6.25
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In the circuit diagram shown below, BJTs are biased with 𝑉 ா஻ = 0.7 𝑉 . Neglect\nthe base current for operating point calculations. Assume infinite input and output\nimpedance for the BJTs.\nThe output voltage 𝑉 ௢ with small input voltage 𝑣 ௜ = 10 𝑚𝑉 is ________ 𝑚𝑉\n(rounded off to one decimal place). The thermal voltage 𝑉 ் = 25 𝑚𝑉 at room\ntemperature.\nPage 43 of 47",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 6.2,
+        "max": 6.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An ideal opamp with an infinite gain and infinite bandwidth is connected in\nfeedback as shown below. The output voltage 𝑉 ௢ for the given input voltages in\nthe circuit is _______ V (accurate to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3016,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 4.6,
+        "max": 4.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Independent voltage measurements ( 𝜇 ± 𝜎 ) of three sensors where 𝜇 and 𝜎 are\nthe mean and standard deviation of the measurements, respectively are as follows:\n𝑣 ଵ = 4.52 ± 0.02 𝑉 , 𝑣 ଶ = 4.21 ± 0.20 𝑉 , 𝑣 ଷ = 3.96 ± 0.15 𝑉 .\nThe measurement uncertainty in 𝑣 ଵ + 𝑣 ଶ + 𝑣 ଷ is ____ V (rounded off to two\ndecimal places).",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4487,
+        "yEnd": 0.6126,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0.25,
+        "max": 0.26
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A moving coil voltmeter has an internal resistance of 50 Ω. The scale of the meter\nis divided into 100 equal divisions. When a potential of 1 V is applied to terminals\nof voltmeter, a deflection of 100 divisions is obtained. However, it is desired that\nwhen a potential of 500 V is applied to the terminals, a deflection of 100 divisions\nshould be obtained.\nThe value of resistance that needs to be connected in series to achieve this is\n________ Ω.\nPage 44 of 47",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6657,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 24950,
+        "max": 24950
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A Hall effect flow meter is used to measure the volumetric flow through a blood\nvessel. The flow meter induces a magnetic field across the vessel and uses a\nvoltmeter to measure the voltage across the vessel which is normal to both\nmagnetic field and blood flow. A caliper is used to measure the vessel diameter.\nThe system calculated the flow rate to be 100 cm 3 .s -1 using the known magnetic\nfield, and measured values of voltage and vessel diameter.\nAfter the measurement, a calibration is performed, and it is discovered that the\nvoltmeter was measuring 40% larger than the actual value and the caliper was\nmeasuring the diameter 10% smaller than the actual value.\nAssuming a uniform flow profile along the vessel and ignoring viscosity, the\nactual blood flow is ________ cm 3 .s -1 (rounded off to two decimal places).\nPage 45 of 47",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 78.71,
+        "max": 79.91
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A catheter based arterial blood pressure measurement device uses a flexible\ndiaphragm mounted with four identical strain gauges in a Wheatstone bridge\nconfiguration as shown in the figure. Assume that the strain gauges have a\nnominal resistance value of RG = 10 kΩ, Gauge Factor G = 40 and Young’s\nModulus E = 10 MPa. Blood pressure variations results in small finite change in\nstrain 𝜖 (𝜖 > 0) .\nIf Vo is the output voltage of the Wheatstone bridge and 𝜎 is the stress in MPa, the\n𝑽𝒐\nsensitivity is _______ V.MPa -1 .\n𝝈",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4776,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A patient has a breathing rate of 18 breaths per minute, with a tidal volume of 500\nmL, having an anatomical dead space of 150 mL. If the person has a heart rate of\n120 beats per minute and a stroke volume of 50 mL, the alveolar ventilation to\nperfusion ratio is _____________ (accurate to two decimal places).\nPage 46 of 47",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6779,
+        "yEnd": 0.9496,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 1.05,
+        "max": 1.05
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Assume that the ratio of total blood volume in liters to total body weight in kg is\n0.07 and the blood consists of plasma and RBCs only. The plasma volume of a\n70-kg man with 52% hematocrit is ______ L (rounded off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2074,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 2.29,
+        "max": 2.41
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The 1 st generation (1G) CT scanner uses a point X-ray source and a detector. The\nsource detector assembly can move linearly at a speed of 0.5 m.s -1 and that it takes\n0.5 s for source-detector assembly to rotate one angular increment, regardless of\nthe angle.\nThis scanner is expected to collect 360 projections over 180° of span. The field of\nview used for data collection has a diameter of 0.5 m. The scan time required is\n______ s.",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2605,
+        "yEnd": 0.4563,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 538,
+        "max": 542
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-bm-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The inverse square law has a very practical use in radiography. While taking an\nacceptable chest radiograph of a subject at a distance of 0.75 m from the X-ray\ngenerator, X-ray source settings were kept at 50 kVp, 50 mA.s.\nIf the subject is moved to a distance of 1 m, and the kVp is kept the same, the new\nvalue of mA.s to obtain the same exposure will be _____ mA.s (rounded off to\ntwo decimal places).\nPage 47 of 47",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5093,
+        "yEnd": 0.9494,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 88.86,
+        "max": 88.92
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::BM",
+    "contentHash": "99948fe3f4f4929c0e21ca9929bf8e1c637d6b7fffffe475fd20f909c4bf05da",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/bm_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/BM_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:40.128Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 93
+  }
+}

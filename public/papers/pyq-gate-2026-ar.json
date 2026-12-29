@@ -1,0 +1,2826 @@
+{
+  "id": "pyq-gate-2026-ar",
+  "title": "GATE 2026 — AR",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565362679,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2026-ar-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Verbosity : Brevity :: Insolence :___________\nChoose the word that best fills the blank.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4867,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Innocence"
+        },
+        {
+          "id": "B",
+          "text": "Respect"
+        },
+        {
+          "id": "C",
+          "text": "Solace"
+        },
+        {
+          "id": "D",
+          "text": "Wealth"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The product of the digits of a three-digit number is 70. The sum of the digits of\nthis three-digit number is _____",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.517,
+        "yEnd": 0.7969,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The four pieces of a puzzle are shown in the figure below.\nWhich one of the figures labelled as P, Q, R, and S can be constructed by using\neach of the four pieces only once without overlaps?\nP Q\nR S",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8465,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider two distinct positive real numbers 𝑚, 𝑛, with 𝑚 > 𝑛 .\nLet 𝑥 = 𝑛 log 10 (𝑚) and 𝑦 = 𝑚 log 10 (𝑛) . The relation between 𝑥 and 𝑦 is _______.",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4367,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑥 > 𝑦"
+        },
+        {
+          "id": "B",
+          "text": "𝑥 < 𝑦"
+        },
+        {
+          "id": "C",
+          "text": "𝑥 = 𝑦"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 = log 10 (𝑦)"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘If his latest movie had been a commercial success, the actor would have made\nenough money to sponsor his next movie.’\nBased only on the above sentence, which one of the following statements is true?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4794,
+        "yEnd": 0.7882,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The actor will certainly sponsor his next movie."
+        },
+        {
+          "id": "B",
+          "text": "His latest movie was a commercial success."
+        },
+        {
+          "id": "C",
+          "text": "The actor made enough money from his latest movie."
+        },
+        {
+          "id": "D",
+          "text": "His latest movie was not commercially successful."
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "‘My friend and I parted __ the door __ the cabin that I had rented __ the night.’\nChoose the option with the correct sequence of words to fill the blanks.",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4867,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "at; of; for"
+        },
+        {
+          "id": "B",
+          "text": "for; at; of"
+        },
+        {
+          "id": "C",
+          "text": "of; for; in"
+        },
+        {
+          "id": "D",
+          "text": "in; of; for"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Five integers are picked from 0 to 20, with possible repetitions, such that their\nmean is 12, median is 18, and they have a single mode of 20.\nIgnoring permutations, the number of ways to pick these five integers is _____",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.517,
+        "yEnd": 0.8258,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Rishi and Swathi are students of Class 5. Pavan and Tanvi are students of Class 4.\nRishi and Pavan are boys. Swathi and Tanvi are girls. The four students played a\ntotal of three games of chess. The games were played one after another. A player\nwho lost a game did not participate in any more games. It was observed that:\n(i) the first game was the only game where two students of the same class\nplayed against each other,\n(ii) the students of Class 5 won more games than the students of Class 4,\nand\n(iii) the boys won two games and the girls won one game.\nThe student who did not lose any game is __________.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5513,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pavan"
+        },
+        {
+          "id": "B",
+          "text": "Rishi"
+        },
+        {
+          "id": "C",
+          "text": "Swathi"
+        },
+        {
+          "id": "D",
+          "text": "Tanvi"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "𝑃 , 𝑄 , 𝑅 , 𝑆 , 𝑋 , and 𝑌 are distinct single-digit whole numbers taking values from\n0 to 9 .\n𝑃𝑄 is a two-digit number with 𝑄 being in the units place and 𝑃 in the tens place.\nSimilarly, 𝑅𝑆 is a two-digit number.\nIt is known that 𝑃𝑄 and 𝑅𝑆 are consecutive numbers and\n(𝑃𝑄) 2 + (𝑅𝑆) 2 = 𝑋𝑌𝑃 , with 𝑋𝑌𝑃 being a three-digit number.\nThe value of 𝑌 is __________",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.5188,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, 𝑃 , 𝑄 , and 𝑅 are three points on a circle of radius 10 cm\nwith 𝑂 as its center, 𝑃𝑄̅̅̅̅ = 𝑅𝑄̅̅̅̅ , and ∠𝑃𝑄𝑅 = 45° . The figure is representative.\nThe area of the shaded region 𝑃𝑄𝑅𝑂 is ______________ cm 2 .",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.6932,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "25√2"
+        },
+        {
+          "id": "C",
+          "text": "50√2"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The five elements of Ekistics as defined by C.A. Doxiadis are\n_____________, and Networks .",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.6,
+        "yStart": 0.1679,
+        "yEnd": 0.4952,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Shells"
+        },
+        {
+          "id": "B",
+          "text": "Livestock"
+        },
+        {
+          "id": "C",
+          "text": "Wealth"
+        },
+        {
+          "id": "D",
+          "text": "Land"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An earthquake originates at _____________.",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.6,
+        "yStart": 0.5482,
+        "yEnd": 0.81,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Epicenter"
+        },
+        {
+          "id": "B",
+          "text": "Hypocenter"
+        },
+        {
+          "id": "C",
+          "text": "Gyrocenter"
+        },
+        {
+          "id": "D",
+          "text": "Ground Zero"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure below shows road accessibility on the X -axis and hierarchy of roads on\nthe Y -axis. The line which represents their correct relationship is _____________.",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7091,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "As per the National Building Code of India 2016, the minimum fire resistance of\nservice ducts and shafts is _____________ minutes.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "45"
+        },
+        {
+          "id": "B",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "text": "120"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "On a topographic map, increasing spacing between successive contour lines uphill\nrepresents a _____________ slope.",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4939,
+        "yEnd": 0.7721,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "concave"
+        },
+        {
+          "id": "B",
+          "text": "convex"
+        },
+        {
+          "id": "C",
+          "text": "uniform"
+        },
+        {
+          "id": "D",
+          "text": "waning"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "As per the UN’s Sustainable Development Goals (SDGs), _____________ aims to\nend hunger, achieve food security, improve nutrition, and promote sustainable\nagriculture.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4572,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "SDG 2"
+        },
+        {
+          "id": "B",
+          "text": "SDG 3"
+        },
+        {
+          "id": "C",
+          "text": "SDG 6"
+        },
+        {
+          "id": "D",
+          "text": "SDG 11"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "According to the Neighbourhood Unit concept proposed by Clarence A. Perry, the\nmaximum radius for walking to the nearest elementary school is _____________\nmiles.",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5103,
+        "yEnd": 0.8049,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.25"
+        },
+        {
+          "id": "B",
+          "text": "0.5"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "1.5"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are the correct order of processes in the water cycle?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4244,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaporation – Condensation – Precipitation"
+        },
+        {
+          "id": "B",
+          "text": "Precipitation – Infiltration – Interception"
+        },
+        {
+          "id": "C",
+          "text": "Condensation – Percolation – Infiltration"
+        },
+        {
+          "id": "D",
+          "text": "Infiltration – Percolation – Aquifer Recharge"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "As per the Municipal Solid Waste Management Manual by the Central Public\nHealth and Environmental Engineering Organisation (CPHEEO) published in 2016,\nwhich of the following is/are listed in the 3R principles?",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4775,
+        "yEnd": 0.7721,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Recover"
+        },
+        {
+          "id": "B",
+          "text": "Recycle"
+        },
+        {
+          "id": "C",
+          "text": "Reduce"
+        },
+        {
+          "id": "D",
+          "text": "Repair"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are vertical(s) in the Pradhan Mantri Awas Yojana\nUrban 2.0 (PMAY- U 2.0)?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "In-situ Slum Redevelopment (ISSR)"
+        },
+        {
+          "id": "B",
+          "text": "Affordable Housing in Partnership (AHP)"
+        },
+        {
+          "id": "C",
+          "text": "Affordable Rental Housing (ARH)"
+        },
+        {
+          "id": "D",
+          "text": "Beneficiary-led Construction (BLC)"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are mandatory requirement(s) of an area to be declared\nas ODF++ under the Swachh Bharat Mission of Government of India?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4939,
+        "yEnd": 0.7885,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All households have piped water connection."
+        },
+        {
+          "id": "B",
+          "text": "All households have rainwater harvesting systems."
+        },
+        {
+          "id": "C",
+          "text": "All sludge and sewage are safely managed and treated, with no discharge into the open environment."
+        },
+        {
+          "id": "D",
+          "text": "All households have dry and wet waste segregation systems."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In India, as per the Rights of Persons with Disabilities Act, 2016, which of the\nfollowing plans represent(s) tactile tile(s) for assisting mobility of visually impaired\npersons?\n(A)\n(B)\n(C)\n(D)",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6797,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are Eco-system Service(s) offered by forests?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4936,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Regulating"
+        },
+        {
+          "id": "B",
+          "text": "Provisioning"
+        },
+        {
+          "id": "C",
+          "text": "Cultural"
+        },
+        {
+          "id": "D",
+          "text": "Geo-political"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The minimum number of masonry units of size 200 mm × 100 mm × 100 mm each,\nrequired to construct a solid dry wall of length 3 m, height 2 m, and thickness\n0.20 m, is _____________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6159,
+        "yEnd": 0.6865,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 600,
+        "max": 660
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A commercial property has a total floor space of 15,000 m 2 , consisting of\n2/3 rd office space and 1/3 rd retail space. The parking standards considered in this\nproperty for office and retail spaces are 6 and 4.5 Equivalent Car Space (ECS)\nper 100 m 2 , respectively. The total number of ECS required for the retail space in\nthis property is _____________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6938,
+        "yEnd": 0.7979,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 225,
+        "max": 225
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a computer lab, a set of furniture has just been purchased at the cost of\nRs. 8,50,000. The useful life of this furniture is 8 years. If the annual depreciation\nrate is 15%, then the salvage value of this furniture (in Rs.) is _____________\n( rounded off to the nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8055,
+        "yEnd": 0.889,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 231600,
+        "max": 231700
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The geometric construction of a golden mean rectangle is shown in the figure below.\nIt starts with a square ABCD of 1 cm side. Continuing the development of the\ngolden mean rectangles, the derived length of IJ (in cm) is _____________\n( rounded off to three decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3716,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.6,
+        "max": 2.65
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If a site of 1,00,000 m 2 accommodates 500 dwelling units (DU), then the residential\ndensity (in DU/acre) is _____________ ( rounded off to nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5504,
+        "yEnd": 0.6017,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 18,
+        "max": 22
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following cities in Group – I with their corresponding sun path diagrams\nin Group – II .\nGroup – I Group – II\nP New Delhi 1\nQ Singapore 2\nR Sydney 3\nS Helsinki 4\n5",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1407,
+        "yEnd": 0.8515,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 1, Q – 5, R – 3, S – 2"
+        },
+        {
+          "id": "B",
+          "text": "P – 2, Q – 4 , R – 5 , S – 1"
+        },
+        {
+          "id": "C",
+          "text": "P – 3, Q – 5, R – 1, S – 2"
+        },
+        {
+          "id": "D",
+          "text": "P – 3 , Q – 4 , R – 1 , S – 5"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following\nterms in Group – II .\nGroup – I\nP\nQ\nR\nS",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.47,
+        "yStart": 0.1136,
+        "yEnd": 0.8609,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 5, Q – 2, R – 3, S – 1"
+        },
+        {
+          "id": "B",
+          "text": "P – 4, Q – 5, R – 3, S – 2"
+        },
+        {
+          "id": "C",
+          "text": "P – 4, Q – 3, R – 2, S – 1"
+        },
+        {
+          "id": "D",
+          "text": "P – 5, Q – 3, R – 2, S – 4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following city planning concepts\nin Group – II .\nGroup – I\nP City Beautiful\nQ Conservative Surgery\nR Happy City\nS Garden City",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.485,
+        "yStart": 0.1136,
+        "yEnd": 0.6925,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 2, Q – 5, R – 1, S – 4"
+        },
+        {
+          "id": "B",
+          "text": "P – 2, Q – 3, R – 4, S – 5"
+        },
+        {
+          "id": "C",
+          "text": "P – 4, Q – 3, R – 2, S – 5"
+        },
+        {
+          "id": "D",
+          "text": "P – 1, Q – 2, R – 4, S – 3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following tree species\nin Group – II .\nGroup – I\nP Cassia fistula\nQ Jacaranda mimosifolia\nR Erythrina indica\nS Plumeria alba",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.49,
+        "yStart": 0.1136,
+        "yEnd": 0.6925,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 1, Q – 4, R – 5, S – 2"
+        },
+        {
+          "id": "B",
+          "text": "P – 5, Q – 2, R – 4, S – 3"
+        },
+        {
+          "id": "C",
+          "text": "P – 5, Q – 4, R – 1, S – 3"
+        },
+        {
+          "id": "D",
+          "text": "P – 2, Q – 3, R – 1, S – 4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following Books in Group\nin Group – II .\nGroup – I\nP Silent Spring\nQ Handbook of the Birds of India\nand Pakistan\nR Small is Beautiful\nS The Unquiet Woods",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.52,
+        "yStart": 0.1136,
+        "yEnd": 0.7088,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 5, Q – 1, R – 4, S – 2"
+        },
+        {
+          "id": "B",
+          "text": "P – 2, Q – 4, R – 5, S – 3"
+        },
+        {
+          "id": "C",
+          "text": "P – 1, Q – 3, R – 2, S – 5"
+        },
+        {
+          "id": "D",
+          "text": "P – 1, Q – 4, R – 5, S – 3"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following terms in Group – I with their corresponding descriptions\nin Group – II .\nGroup – I Group – II\nP VAV 1 Continent-ocean heat balance system\nQ DEWAT 2 Public transportation system\nR El-Nino 3 Intelligent air conditioning system of building\nS BRTS 4 Water supply monitoring system\n5 Waste water treatment system",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6925,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 3, Q – 5, R – 1, S – 2"
+        },
+        {
+          "id": "B",
+          "text": "P – 2, Q – 5, R – 1, S – 3"
+        },
+        {
+          "id": "C",
+          "text": "P – 3, Q – 4, R – 2, S – 5"
+        },
+        {
+          "id": "D",
+          "text": "P – 1, Q – 3, R – 5, S – 2"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following concepts proposed by Kevin Lynch in Group – I with their\ncorresponding descriptions in Group – II .\nGroup – I Group – II\nP Legibility 1 Perception of a complex reality as an\ninterrelated but single identity\nQ Imageability 2 Recognition of an object in a cityscape as a\nseparate entity that is distinct from other objects\nR Structure 3 Quality in a physical object in a cityscape which\ngives it a high probability of evoking a strong\nimage\nS Identity 4 Apparent clarity of the cityscape\n5 Pattern relation of the object to the observer and\nto other objects in a cityscape",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8006,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 1, Q – 4, R – 5, S – 2"
+        },
+        {
+          "id": "B",
+          "text": "P – 4, Q – 1, R – 2, S – 3"
+        },
+        {
+          "id": "C",
+          "text": "P – 4, Q – 3, R – 5, S – 2"
+        },
+        {
+          "id": "D",
+          "text": "P – 2, Q – 3, R – 4, S – 1"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are correct labelling of P , Q , R , S, T with respect to the\nillustration of a suspension bridge as shown below?",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6297,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Q – Stay Cable, R – Pylon, T – Sag"
+        },
+        {
+          "id": "B",
+          "text": "P – Anchorage, S – Pylon, T – Primary Suspended Cable"
+        },
+        {
+          "id": "C",
+          "text": "Q – Stay Cable, R – Stiffening Deck, S – Pylon"
+        },
+        {
+          "id": "D",
+          "text": "P – Stiffening Deck, R – Pylon, T – Primary Suspended Cable"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The figure below shows the generic sequence of spaces and direction of movement\nof users to and from an operation theatre after entering from a common corridor.\nThe spaces are marked as P , Q , R , S . Choose the correct option(s).",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.701,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Q – Pre-operative, R – Dirty utility, S – Dress change"
+        },
+        {
+          "id": "B",
+          "text": "P – Dress change, Q – Pre-operative, R – Dirty utility"
+        },
+        {
+          "id": "C",
+          "text": "P – Dirty utility, R – Dress change, S – Pre-operative"
+        },
+        {
+          "id": "D",
+          "text": "P – Dress change, R – Dirty utility, S – Post-operative"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Identify from the following, the correct short command key(s) and their respective\napplication(s) in AutoCAD ® software.",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "AR: Creates multiple copies in rectangular, polar, or path pattern"
+        },
+        {
+          "id": "B",
+          "text": "BRK: Breaks a block or polyline into individual objects"
+        },
+        {
+          "id": "C",
+          "text": "CHA: Bevels the edges of two straight line segments"
+        },
+        {
+          "id": "D",
+          "text": "SXL: Breaks a single object into parts"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Who among the following is/are the recipient(s) of the Pritzker Architecture Prize\ntill 2025?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4939,
+        "yEnd": 0.7721,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Liu Jiakun"
+        },
+        {
+          "id": "B",
+          "text": "Santiago Calatrava"
+        },
+        {
+          "id": "C",
+          "text": "B. V. Doshi"
+        },
+        {
+          "id": "D",
+          "text": "Charles Correa"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following relationships is/are correct with respect to disaster risk in a\ngeographical location?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4421,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Risk = Hazard × Vulnerability × Exposure × Capacity"
+        },
+        {
+          "id": "B",
+          "text": "Hazard = Risk × Capacity × Exposure"
+        },
+        {
+          "id": "C",
+          "text": "Risk = (Hazard × Vulnerability × Exposure) / Capacity"
+        },
+        {
+          "id": "D",
+          "text": "Exposure = (Hazard × Vulnerability) / Risk"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are listed within the responsibilities of Council of\nArchitecture (CoA) as per the Architect’s Act 1972?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4952,
+        "yEnd": 0.7734,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Maintaining minimum standards of architectural education in India."
+        },
+        {
+          "id": "B",
+          "text": "Maintaining standards for professional conduct of registered architects."
+        },
+        {
+          "id": "C",
+          "text": "Maintaining minimum standards for master plan preparation."
+        },
+        {
+          "id": "D",
+          "text": "Regulating building material standards for construction projects in India."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are correct labelling of P , Q , R , S, T with respect to the\nillustration of a section through a given city?",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6748,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "R – Footpath, S – Promenade, T – Mass Rapid Transit Corridor"
+        },
+        {
+          "id": "B",
+          "text": "P – Skywalk, R – Multi - level car parking, S – Promenade"
+        },
+        {
+          "id": "C",
+          "text": "Q – Footpath, R – Mass Rapid Transit Corridor, T – Multi - level car parking"
+        },
+        {
+          "id": "D",
+          "text": "P – Skywalk, Q – Footpath, T – Mass Rapid Transit Corridor"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A city’s population in 2025 is 1,75,000 and is expected to increase in the next three\ndecades at a growth rate of 8.5% per decade. In 2055, the estimated per capita\ndomestic water demand will be 175 litres per day. The total daily domestic water\ndemand for the city in 2055 (in million litres per day) will be _____________\n( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7512,
+        "yEnd": 0.8511,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 36,
+        "max": 40
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The section of a R.C.C. staircase flight is shown in the figure below. Each riser and\ntread of the staircase is 150 mm and 300 mm, respectively. The steps are supported\nby a 75 mm thick waist slab.\nThe width of the staircase is 1500 mm. The flight consists of 10 steps. Consider\nreinforcement to be 0.75% by volume of the total R.C.C. The density of steel is 7800\nkg/m 3 . The amount of reinforcement required to construct the staircase flight (in kg)\nis _____________ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4529,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 38,
+        "max": 44
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A rectangular open concrete drainage channel has base width of 3 m and flow depth\nof 1.5 m. The channel bed slope is 0.001. If the Manning’s roughness coefficient of\nconcrete used in this channel is 0.018, then the average flow velocity of this channel\n(in m/s) is _____________ ( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6494,
+        "yEnd": 0.7328,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.3,
+        "max": 1.6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A construction project consists of 7 activities. These activities, their connecting\nevents, and the three PERT times (optimistic, likely, and pessimistic), in days, are\nlisted in the table below. The project starts on 27 th July 2026. Assuming no holidays\nfor the entire duration of the project except 15 th August 2026, the expected date of\ncompletion of the project will be _____________ August 2026 ( mention the date in\ninteger ).\nActivity Connecting Events Three PERT Times\n(in Days)\nP 1 → 2 4 – 6 – 8",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.3466,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 30,
+        "max": 30
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "→ 3 5 – 6 – 13\nR 2 → 5 6 – 8 – 22\nS 2 → 3 8 – 11 – 14\nT 3 → 5 2 – 4 – 12\nU 3 → 4 4 – 8 – 18\nV 4 → 5 5 – 7 – 15",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3542,
+        "yEnd": 0.616,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 305,
+        "max": 307
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A socio-economic survey of a city is planned with a sample size of 1250 persons,\nhaving the same proportion of age and sex distribution of the city population, as given\nin the table below. The required number of representative female respondents of the\nage group 19 to 40 years, is _____________ ( rounded off to nearest integer ).\nCity Population Distribution (in %)\nAge group (in years)\nMale Female\n0 to 6 2 1.5\n7 to 18 8.5 6\n19 to 25 14.5 13.5\n26 to 40 14.5 11\n41 to 50 12 8\n51 to 60 2.5 2.5\n60 + 1.5 2",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.6119,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 375,
+        "max": 375
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An existing four storey building of identical floor plans was built by utilizing the\nmaximum allowable F.A.R. and maximum ground coverage of 50% in a\nplot of 500 m 2 . Due to incentive zoning, the F.A.R. of the plot has been increased\nto 2.75. The maximum floor area (in m 2 ) that can now be added to the building\nis _____________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7719,
+        "yEnd": 0.8717,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 144,
+        "max": 144
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The figure below represents the plan and elevation of a square based prism of base\n4 cm × 4 cm and height 20 cm. The prism is standing on the horizontal plane (HP)\nwith its faces making an angle of 45° with the vertical plane (VP). A cutting plane,\nperpendicular to VP, divides the prism as shown in the figure below. The surface area\n(in cm 2 ) of the vertical faces of the prism below the cutting plane is _____________\n( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2301,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The circular opening at the top of a dome is termed as",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.4788,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Oculus"
+        },
+        {
+          "id": "B",
+          "text": "Lantern"
+        },
+        {
+          "id": "C",
+          "text": "Rose window"
+        },
+        {
+          "id": "D",
+          "text": "Clerestory"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Albedo is the ratio between",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5318,
+        "yEnd": 0.7936,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sensible Heat and Latent Heat"
+        },
+        {
+          "id": "B",
+          "text": "Reflected Radiation and Insolation"
+        },
+        {
+          "id": "C",
+          "text": "Absolute Humidity and Saturation Point Humidity"
+        },
+        {
+          "id": "D",
+          "text": "Indoor Illumination and Outdoor Illumination"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Setting out of the foundation is a process executed",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4244,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "after the foundation excavation"
+        },
+        {
+          "id": "B",
+          "text": "after the foundation concreting"
+        },
+        {
+          "id": "C",
+          "text": "before the foundation excavation"
+        },
+        {
+          "id": "D",
+          "text": "before the placing of plinth beam reinforcement"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements about the elements of Islamic Architecture is/are\ncorrect?",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4775,
+        "yEnd": 0.7885,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mimar is a tower-like structure usually associated with mosques or other religious buildings."
+        },
+        {
+          "id": "B",
+          "text": "Mashrabiyya is a wooden grille or grate used to cover windows or balconies."
+        },
+        {
+          "id": "C",
+          "text": "Mulqaf is a wind-catcher."
+        },
+        {
+          "id": "D",
+          "text": "Minbar is a type of pulpit usually found in mosques from which prayers and speeches are given."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Which of the following statements is/are correct with respect to temporary\nstructures during construction?",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.95,
+        "max": 0.97
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The outdoor and indoor temperature of a room are 18 °C and 22 °C, respectively.\nThere is also an internal heat gain of 5 kW. Consider the volumetric heat capacity\nof air is 1300 J/m 3 degC. Using the ventilation heat flow equation, the estimated rate\nof ventilation (in m 3 /s) is _____________ ( rounded off to two decimal places ).\nAssume no other heat gains or losses and no net heat storage in the space.",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4939,
+        "yEnd": 0.6116,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.5,
+        "max": 1.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A column transmits a load of 225 kN to a square footing. The safe bearing capacity\nof the soil is 100 kN/m 2 . The minimum length (in m) of the side of this safe square\nfooting is _____________ ( rounded off to one decimal place ).",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6192,
+        "yEnd": 0.6863,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following Architectural Styles\nexamples in Group – II .\nGroup – I\nP Baroque\nQ Byzantine\nR Art Deco\nS Art Nouveau",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.495,
+        "yStart": 0.1679,
+        "yEnd": 0.752,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 1, Q – 3, R – 4, S – 5"
+        },
+        {
+          "id": "B",
+          "text": "P – 4, Q –1, R – 2, S – 5"
+        },
+        {
+          "id": "C",
+          "text": "P – 4, Q – 5, R – 2, S – 1"
+        },
+        {
+          "id": "D",
+          "text": "P – 2, Q – 1, R – 5, S – 3"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the names of the following\ncorresponding locations in Group – II .\nGroup – I\nP Ujjyanta\nQ Umaid Bhawan\nR Jehangir Mahal\nS Hari Niwas",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.525,
+        "yStart": 0.1136,
+        "yEnd": 0.6998,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 2, Q – 3, R – 1, S – 4"
+        },
+        {
+          "id": "B",
+          "text": "P – 3, Q – 5, R – 4, S – 2"
+        },
+        {
+          "id": "C",
+          "text": "P – 4, Q – 3, R – 2, S – 1"
+        },
+        {
+          "id": "D",
+          "text": "P – 4, Q – 5, R – 1, S – 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "As per the National Building Code of India 2016, match the\nGroup – I with their corresponding\nGroup – I\nP Reflective glass\nQ Tempered fire-resistant glass\nR Insulating glass units\nS Wired glass",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.51,
+        "yStart": 0.1136,
+        "yEnd": 0.8605,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 5, Q – 4, R – 3, S – 2"
+        },
+        {
+          "id": "B",
+          "text": "P – 4, Q – 2, R – 1, S – 3"
+        },
+        {
+          "id": "C",
+          "text": "P – 4, Q – 5, R – 1, S – 2"
+        },
+        {
+          "id": "D",
+          "text": "P – 1, Q – 5, R – 4, S – 3"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements is/are correct in the context of steel construction?",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.408,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Weathered steel forms a rust-like layer when exposed to weathering."
+        },
+        {
+          "id": "B",
+          "text": "Intumescent paints on steel sections improve passive fire protection."
+        },
+        {
+          "id": "C",
+          "text": "For the same weight, steel I-beam has more flexure-bearing capacity in comparison to Castellated steel beam."
+        },
+        {
+          "id": "D",
+          "text": "Outrigger systems provide additional torsional rigidity against lateral loads in tall structures."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The different parts of a parapet wall and terrace section are labelled as\nP , Q , R , S , T . Which of the following is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.7511,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 13
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A building facade has 48 m 2 of glazing area. The properties of glass used in the\nglazing are as follows:\nU-value: 5.2 W/m 2 °C\nLight to Solar Gain (LSG) Ratio: 1.5\nVisual Light Transmittance (VLT): 0.6\nThe average solar radiation on the glazing is 400 W/m 2 . If the outdoor and indoor\nset point temperatures are 35 °C and 20 °C, respectively, then the total heat gain\n(in kW) through the glazing by conduction and radiation is _____________\n( rounded off to two decimal places ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1129,
+        "yEnd": 0.3528,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 5.1,
+        "max": 5.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An overhang beam ABC is loaded with uniformly distributed load (UDL)\nthroughout its entire span as per the figure below. The intensity of UDL is 12 kN/m.\nThe bending moment at an intermediate point P (between A and B ) is found to be\nzero. The length (in m) of the portion AP is _____________ ( rounded off to two\ndecimal places ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3736,
+        "yEnd": 0.5975,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 288,
+        "max": 288
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A conference room of size 25 m × 12 m is illuminated by CFL having efficacy of\n60 lumen/W. The lighting power density (LPD) of the room is 12 W/m 2 . If the\nutilization and maintenance factors are 0.8 and 0.5, respectively, then the estimated\nillumination level (in lux) of the conference room is _____________\n( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7256,
+        "yEnd": 0.8257,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 115,
+        "max": 125
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q66",
+      "number": 66,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The built-up area of a shopping mall is 12,000 m 2 and the percentage share of annual\nenergy consumption from various sources is shown in the table below. The\nestimated average monthly solar energy consumption of the building is 10 MW-hr.\nThe Building Energy Index (BEI) of the shopping mall (in kW-hr/m 2 /year) is\n_____________ ( in integer ).\nEnergy source Percentage share of annual energy\nconsumption\nElectricity from grid 52\nDiesel for additional power 30\nLPG for food court 10\nSolar energy 8",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1129,
+        "yEnd": 0.4617,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q67",
+      "number": 67,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "As per India’s National Transit Oriented Development (TOD) Policy, 2017, radius\nof the influence zone around transit stations for developing compact growth centers,\nis in the range of _____________ m.",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1679,
+        "yEnd": 0.5115,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "300 to 400"
+        },
+        {
+          "id": "B",
+          "text": "500 to 800"
+        },
+        {
+          "id": "C",
+          "text": "600 to 800"
+        },
+        {
+          "id": "D",
+          "text": "400 to 600"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q68",
+      "number": 68,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The data type used in Digital Elevation Model (DEM) is _____________.",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5646,
+        "yEnd": 0.8264,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Raster"
+        },
+        {
+          "id": "B",
+          "text": "Vector"
+        },
+        {
+          "id": "C",
+          "text": "Tabular"
+        },
+        {
+          "id": "D",
+          "text": "Rating"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2026-ar-q69",
+      "number": 69,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The graph below shows cumulative population (in %) on the X -axis and cumulative\nincome (in %) on the Y -axis. If A and B are areas as shown in the graph, then the\nGini coefficient is measured as _____________.",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8717,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A A + B"
+        },
+        {
+          "id": "B",
+          "text": "A B"
+        },
+        {
+          "id": "C",
+          "text": "A B − A"
+        },
+        {
+          "id": "D",
+          "text": "B A"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q70",
+      "number": 70,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "In India, which of the following missions is/are part of the National Action Plan on\nClimate Change (NAPCC), 2008?",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1591,
+        "yEnd": 0.4862,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "National Mission for Sustaining the Himalayan Eco-system"
+        },
+        {
+          "id": "B",
+          "text": "National Urban Livelihoods Mission"
+        },
+        {
+          "id": "C",
+          "text": "National Water Mission"
+        },
+        {
+          "id": "D",
+          "text": "Swachh Bharat Mission"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q71",
+      "number": 71,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Which of the following options is/are means of first and last mile connectivity with\nrespect to urban transit systems?",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5394,
+        "yEnd": 0.8176,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2500,
+        "max": 2500
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q72",
+      "number": 72,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Based on Greenshield’s model, a speed-density relationship is developed on the data\nof a traffic stream. This relationship is represented as v = 75 − 0.03 k , where\nv (in km/hr) is the mean speed at density k (in vehicle/km). The jam density\n(in vehicle/km) of this traffic stream is _____________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2009,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 155833,
+        "max": 155833
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q73",
+      "number": 73,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a particular year, the status of Consolidated Funds of India is shown in the table\nbelow. For the given data, the fiscal deficit of that year (Rupees in crores)\nis _____________ ( in integer ).\nConsolidated Funds of India\nAmount Amount\nReceipt (Rupees in Expenditure (Rupees in\nCrores) Crores)\nRevenue 2,65,279 Revenue 3,75,582\nNon-debt capital receipt 3,646 Capital 31,295\nRecovery of loans and 20,733 Disbursement of 38,614\nadvances loans and advances\nPublic debt 4,36,689 Public debt 3,21,725\nrepayment",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2085,
+        "yEnd": 0.566,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q74",
+      "number": 74,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following zoning in Group\nGroup – I\nP Form based zoning 1\nQ Euclidean zoning 2\nR Inclusionary zoning 3\nS Performance zoning 4\n5",
+      "pdfMeta": {
+        "pageNumber": 47,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.49,
+        "yStart": 0.1407,
+        "yEnd": 0.8184,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 5, Q – 1, R – 2, S – 3"
+        },
+        {
+          "id": "B",
+          "text": "P – 5, Q – 2, R – 4, S – 3"
+        },
+        {
+          "id": "C",
+          "text": "P – 2, Q – 1, R – 4, S – 5"
+        },
+        {
+          "id": "D",
+          "text": "P – 3, Q – 4, R – 2, S – 5"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q75",
+      "number": 75,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the following strategies in Group – I\nin Group – II .\nGroup – I\nP Transfer of Development Rights 1\nQ Betterment Levy 2\nR Viability Gap Funding 3\nS Vacant Land Tax 4\n5",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.57,
+        "yStart": 0.1136,
+        "yEnd": 0.8352,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 3, Q – 2, R – 1, S – 5"
+        },
+        {
+          "id": "B",
+          "text": "P – 1, Q – 3, R – 4, S – 2"
+        },
+        {
+          "id": "C",
+          "text": "P – 3, Q – 1, R – 5, S – 2"
+        },
+        {
+          "id": "D",
+          "text": "P – 3, Q – 4, R – 1, S – 2"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2026-ar-q76",
+      "number": 76,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Match the following types of plans in Group – I with their corresponding scope\nin Group – II, in accordance with the URDPFI Guidelines, 2015.\nGroup – I Group – II\nP Perspective Plan 1 To identify resources for development\nand plan for settlements, prepared and\nregulated by District Planning\nCommittee\nQ Regional Plan 2 To detail sub-city land use plan and\nintegrate with urban infrastructure\nR Development Plan 3 To develop vision and provide policy\nframework for urban and regional\ndevelopment\nS Local Area Plan 4 To prepare special area plan for towns\nwith special development needs\n5 To prepare plan for urban areas and\nperi-urban areas under the control of\nMetropolitan Planning Committee",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.8521,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – 1, Q – 3, R – 4, S – 2"
+        },
+        {
+          "id": "B",
+          "text": "P – 3, Q – 1, R – 5, S – 2"
+        },
+        {
+          "id": "C",
+          "text": "P – 3, Q – 1, R – 2, S – 4"
+        },
+        {
+          "id": "D",
+          "text": "P – 2, Q – 4, R – 5, S – 3"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q77",
+      "number": 77,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following is/are correct labelling of\npatterns shown below?",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.495,
+        "yStart": 0.1136,
+        "yEnd": 0.7576,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P – Organic, R – Linear"
+        },
+        {
+          "id": "B",
+          "text": "P – Organic, Q – Linear"
+        },
+        {
+          "id": "C",
+          "text": "Q – Grid Iron, S – Radial"
+        },
+        {
+          "id": "D",
+          "text": "Q – Organic, R – Radial"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q78",
+      "number": 78,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Which of the following is/ are passive remote sensing technique(s)?",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.4091,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 26400,
+        "max": 26700
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q79",
+      "number": 79,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A capital investment of Rs. 60,000 has been made at present, expecting an annual\nreturn of Rs. 20,000 at the end of each year for a period of 5 years. If the annual\ndiscount rate is 5%, then the Net Present Value (in Rs.) is _____________ ( rounded\noff to the nearest integer ).",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4469,
+        "yEnd": 0.5339,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 24,
+        "max": 25
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q80",
+      "number": 80,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The demand function of a light rail transit system (LRTS) of a city is represented as\nQ = 43000 – 850 P , where Q is the ridership/day and P is the fare/ride. If the existing\nfare of Rs. 30 per ride is reduced to Rs. 25 per ride, then the consequent increased\nridership of the LRTS (in percentage) is _____________ ( rounded off to two decimal\nplaces ).",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5415,
+        "yEnd": 0.6418,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 29,
+        "max": 29
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2026-ar-q81",
+      "number": 81,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a transport network, all the nodes (represented by A, B, C, D, E, F, G, H ) and\ntheir connecting links are shown in the figure below. The values mentioned\nalongside the links represent the travel time (in minutes) between nodes. Following\nthe shortest path, the minimum time required to commute from node A to node G\n(in minutes) is _____________ ( in integer ).",
+      "pdfMeta": {
+        "pageNumber": 52,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1136,
+        "yEnd": 0.2133,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.72,
+        "max": 0.85
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2026::AR",
+    "contentHash": "b9a019ca7752874f1bbf431b879b74c82386f89705dc71a79bc7332a9180509d",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/AR.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/AR_Keys.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:29:22.679Z"
+  },
+  "metadata": {
+    "year": "2026",
+    "language": "English",
+    "totalMarks": 125
+  }
+}

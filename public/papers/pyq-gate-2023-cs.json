@@ -1,0 +1,2217 @@
+{
+  "id": "pyq-gate-2023-cs",
+  "title": "GATE 2023 — CS",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565675912,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2023-cs-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "We reached the station late, and _______ missed the train.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4368,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "near"
+        },
+        {
+          "id": "B",
+          "text": "nearly"
+        },
+        {
+          "id": "C",
+          "text": "utterly"
+        },
+        {
+          "id": "D",
+          "text": "mostly"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Kind : _______ : : Often : Frequently\n(By word meaning)",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4671,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mean"
+        },
+        {
+          "id": "B",
+          "text": "Type"
+        },
+        {
+          "id": "C",
+          "text": "Cruel"
+        },
+        {
+          "id": "D",
+          "text": "Kindly Page 1 of 7"
+        }
+      ],
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A series of natural numbers 𝐹 1 , 𝐹 2 , 𝐹 3 , 𝐹 4 , 𝐹 5\nfor all integers 𝑛 ≥ 2 .\nIf 𝐹 6 = 37, and 𝐹 7 = 60, then what is 𝐹 1 ?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.59,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9 Page 2 of 7"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A survey for a certain year found that 90% of pregnant women received medical\ncare at least once before giving birth. Of these women, 60% received medical care\nfrom doctors, while 40% received medical care from other healthcare providers.\nGiven this information, which one of the following statements can be inferred with\ncertainty ?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5249,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "More than half of the pregnant women received medical care at least once from a doctor."
+        },
+        {
+          "id": "B",
+          "text": "Less than half of the pregnant women received medical care at least once from a doctor."
+        },
+        {
+          "id": "C",
+          "text": "More than half of the pregnant women received medical care at most once from a doctor."
+        },
+        {
+          "id": "D",
+          "text": "Less than half of the pregnant women received medical care at most once from a doctor."
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Looking at the surface of a smooth 3-dimensional object from the outside, which\none of the following options is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5552,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The surface of the object must be concave everywhere."
+        },
+        {
+          "id": "B",
+          "text": "The surface of the object must be convex everywhere."
+        },
+        {
+          "id": "C",
+          "text": "The surface of the object may be concave in some places and convex in other places."
+        },
+        {
+          "id": "D",
+          "text": "The object can have edges, but no corners. Page 3 of 7"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The country of Zombieland is in distress since more than 75% of its working\npopulation is suffering from serious health issues. Studies conducted by competent\nhealth experts concluded that a complete lack of physical exercise among its\nworking population was one of the leading causes of their health issues. As one of\nthe measures to address the problem, the Government of Zombieland has decided\nto provide monetary incentives to those who ride bicycles to work.\nBased only on the information provided above, which one of the following\nstatements can be logically inferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All the working population of Zombieland will henceforth ride bicycles to work."
+        },
+        {
+          "id": "B",
+          "text": "Riding bicycles will ensure that all of the working population of Zombieland is free of health issues."
+        },
+        {
+          "id": "C",
+          "text": "The health experts suggested to the Government of Zombieland to declare riding bicycles as mandatory."
+        },
+        {
+          "id": "D",
+          "text": "The Government of Zombieland believes that riding bicycles is a form of physical exercise. Page 4 of 7"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider two functions of time ( 𝑡 ),\n𝑓(𝑡) = 0.01 𝑡 2\n𝑔(𝑡) = 4 𝑡\nwhere 0 < 𝑡 < ∞ .\nNow consider the following two statements:\n(i) For some 𝑡 > 0 , 𝑔(𝑡) > 𝑓(𝑡) .\n(ii) There exists a 𝑇 , such that 𝑓(𝑡) > 𝑔(𝑡) for all 𝑡 > 𝑇 .\nWhich one of the following options is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only (i) is correct"
+        },
+        {
+          "id": "B",
+          "text": "only (ii) is correct"
+        },
+        {
+          "id": "C",
+          "text": "both (i) and (ii) are correct"
+        },
+        {
+          "id": "D",
+          "text": "neither (i) nor (ii) is correct Page 5 of 7"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following sentence sequences creates a coherent narrative?\n(i) Once on the terrace, on her way to her small room in the corner, she\nnotices the man right away.\n(ii) She begins to pant by the time she has climbed all the stairs.\n(iii) Mina has bought vegetables and rice at the market, so her bags are\nheavy.\n(iv) He was leaning against the parapet, watching the traffic below.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4914,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(i), (ii), (iv), (iii)"
+        },
+        {
+          "id": "B",
+          "text": "(ii), (iii), (i), (iv)"
+        },
+        {
+          "id": "C",
+          "text": "(iv), (ii), (i), (iii)"
+        },
+        {
+          "id": "D",
+          "text": "(iii), (ii), (i), (iv)"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "f ( x ) and g ( y ) are functions of x and y , respectively, and f ( x ) = g ( y ) for all real\nvalues of 𝑥 and 𝑦 . Which one of the following options is necessarily TRUE for all\nx and y ?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5212,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "f ( x ) = 0 and g ( y ) = 0"
+        },
+        {
+          "id": "B",
+          "text": "f ( x ) = g ( y ) = constant"
+        },
+        {
+          "id": "C",
+          "text": "f ( x )  constant and g ( y )  constant"
+        },
+        {
+          "id": "D",
+          "text": "f ( x ) + g ( y ) = f ( x ) − g ( y ) Page 6 of 7"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the options best describes the transformation of the 2-dimensional\nfigure P to Q , and then to R , as shown?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Operation 1 : A clockwise rotation by 90º about an axis perpendicular to the plane of the figure Operation 2 : A reflection along a horizontal line"
+        },
+        {
+          "id": "B",
+          "text": "Operation 1 : A counter clockwise rotation by 90º about an axis perpendicular to the plane of the figure Operation 2 : A reflection along a horizontal line"
+        },
+        {
+          "id": "C",
+          "text": "Operation 1 : A clockwise rotation by 90º about an axis perpendicular to the plane of the figure Operation 2 : A reflection along a vertical line"
+        },
+        {
+          "id": "D",
+          "text": "Operation 1 : A counter clockwise rotation by 180º about an axis perpendicular to the plane of the figure Operation 2 : A reflection along a vertical line Page 7 of 7"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following statements regarding the front-end and back-end of a\ncompiler.\nS1 : The front-end includes phases that are independent of the target hardware.\nS2 : The back-end includes phases that are specific to the target hardware.\nS3 : The back-end includes phases that are specific to the programming language\nused in the source code.\nIdentify the CORRECT option.",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1998,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only S1 is TRUE."
+        },
+        {
+          "id": "B",
+          "text": "Only S1 and S2 are TRUE."
+        },
+        {
+          "id": "C",
+          "text": "S1 , S2 , and S3 are all TRUE."
+        },
+        {
+          "id": "D",
+          "text": "Only S1 and S3 are TRUE. CS Page 1 of 83"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the following sequences when stored in an array at locations\nA [1] , . . . , A [10] forms a max-heap?",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "23, 17, 10, 6, 13, 14, 1, 5, 7, 12"
+        },
+        {
+          "id": "B",
+          "text": "23, 17, 14, 7, 13, 10, 1, 5, 6, 12"
+        },
+        {
+          "id": "C",
+          "text": "23, 17, 14, 6, 13, 10, 1, 5, 7, 15"
+        },
+        {
+          "id": "D",
+          "text": "23, 14, 17, 1, 10, 13, 16, 12, 7, 5 CS Page 2 of 83"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let SLLdel be a function that deletes a node in a singly-linked list given a pointer\nto the node and a pointer to the head of the list. Similarly, let DLLdel be another\nfunction that deletes a node in a doubly-linked list given a pointer to the node and\na pointer to the head of the list.\nLet n denote the number of nodes in each of the linked lists. Which one of the\nfollowing choices is TRUE about the worst-case time complexity of SLLdel and\nDLLdel ?",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "SLLdel is O (1) and DLLdel is O ( n )"
+        },
+        {
+          "id": "B",
+          "text": "Both SLLdel and DLLdel are O (log( n ))"
+        },
+        {
+          "id": "C",
+          "text": "Both SLLdel and DLLdel are O (1)"
+        },
+        {
+          "id": "D",
+          "text": "SLLdel is O ( n ) and DLLdel is O (1) CS Page 3 of 83"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the Deterministic Finite-state Automaton (DFA) A shown below. The\nDFA runs on the alphabet { 0 , 1 } , and has the set of states { s, p, q, r } , with s being\nthe start state and p being the only final state.\n0\n1\ns 1 p q\n1\n0 0\nr\n0,1\nWhich one of the following regular expressions correctly describes the language\naccepted by A ?",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1(0 ∗ 11) ∗"
+        },
+        {
+          "id": "B",
+          "text": "0(0 + 1) ∗"
+        },
+        {
+          "id": "C",
+          "text": "1(0 + 11) ∗"
+        },
+        {
+          "id": "D",
+          "text": "1(110 ∗ ) ∗ CS Page 4 of 83"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The Lucas sequence L n is defined by the recurrence relation:\nL n = L n − 1 + L n − 2 , for n ≥ 3 ,\nwith L 1 = 1 and L 2 = 3.\nWhich one of the options given is TRUE?\n( √ ) n ( √ ) n\n1 + 5 1 − 5",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "L n = + 2 2 ( √ ) n ( √ ) n 1 + 5 1 − 5"
+        },
+        {
+          "id": "B",
+          "text": "L n = − 2 3 ( √ ) n ( √ ) n 1 + 5 1 − 5"
+        },
+        {
+          "id": "C",
+          "text": "L n = + 2 3 ( √ ) n ( √ ) n 1 + 5 1 − 5"
+        },
+        {
+          "id": "D",
+          "text": "L n = − 2 2 CS Page 5 of 83"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which one of the options given below refers to the degree (or arity) of a relation in\nrelational database systems?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Number of attributes of its relation schema."
+        },
+        {
+          "id": "B",
+          "text": "Number of tuples stored in the relation."
+        },
+        {
+          "id": "C",
+          "text": "Number of entries in the relation."
+        },
+        {
+          "id": "D",
+          "text": "Number of distinct domains of its relation schema. CS Page 6 of 83"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Suppose two hosts are connected by a point-to-point link and they are configured\nto use Stop-and-Wait protocol for reliable data transfer. Identify in which one of\nthe following scenarios, the utilization of the link is the lowest.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Longer link length and lower transmission rate"
+        },
+        {
+          "id": "B",
+          "text": "Longer link length and higher transmission rate"
+        },
+        {
+          "id": "C",
+          "text": "Shorter link length and lower transmission rate"
+        },
+        {
+          "id": "D",
+          "text": "Shorter link length and higher transmission rate CS Page 7 of 83"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let ⎡ ⎤\n1 2 3 4\n⎢ 4 1 2 3 ⎥\nA = ⎢ ⎣ 3 4 1 2 ⎥ ⎦\n2 3 4 1\nand ⎡ ⎤\n3 4 1 2\n⎢ 1 2 3 ⎥\nB = ⎢ ⎣ 4 1 2 3 4 ⎥ ⎦ .\n2 3 4 1\nLet det ( A ) and det ( B ) denote the determinants of the matrices A and B ,\nrespectively.\nWhich one of the options given below is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "det ( A ) = det ( B )"
+        },
+        {
+          "id": "B",
+          "text": "det ( B ) = − det ( A )"
+        },
+        {
+          "id": "C",
+          "text": "det ( A ) = 0"
+        },
+        {
+          "id": "D",
+          "text": "det ( AB ) = det ( A ) + det ( B ) CS Page 8 of 83"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following definition of a lexical token id for an identifier in a program-\nming language, using extended regular expressions:\nletter → [A-Za-z]\ndigit → [0-9]\nid → letter ( letter | digit ) ∗\nWhich one of the following Non-deterministic Finite-state Automata with \u0002 -\ntransitions accepts the set of valid identifiers? (A double-circle denotes a final\nstate)\nletter letter\ndigit",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "\u0002 \u0002 letter letter \u0002 digit"
+        },
+        {
+          "id": "B",
+          "text": "\u0002 letter \u0002 \u0002 letter \u0002 digit \u0002"
+        },
+        {
+          "id": "C",
+          "text": "\u0002 letter letter digit"
+        },
+        {
+          "id": "D",
+          "text": "CS Page 9 of 83"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An algorithm has to store several keys generated by an adversary in a hash\ntable. The adversary is malicious who tries to maximize the number of collisions.\nLet k be the number of keys, m be the number of slots in the hash table, and k > m .\nWhich one of the following is the best hashing strategy to counteract the adversary?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Division method, i.e., use the hash function h ( k ) = k mod m ."
+        },
+        {
+          "id": "B",
+          "text": "Multiplication method, i.e., use the hash function h ( k ) = \u0005 m ( kA − \u0005 kA \u0006 ) \u0006 , where A is a carefully chosen constant."
+        },
+        {
+          "id": "C",
+          "text": "Universal hashing method."
+        },
+        {
+          "id": "D",
+          "text": "If k is a prime number, use Division method. Otherwise, use Multiplication method. CS Page 11 of 83"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-cs-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following need to be saved on a context switch from one\nthread (T1) of a process to another thread (T2) of the same process?",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Page table base register"
+        },
+        {
+          "id": "B",
+          "text": "Stack pointer"
+        },
+        {
+          "id": "C",
+          "text": "Program counter"
+        },
+        {
+          "id": "D",
+          "text": "General purpose registers CS Page 13 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which one or more of the following options guarantee that a computer system will\ntransition from user mode to kernel mode?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.6,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Function Call"
+        },
+        {
+          "id": "B",
+          "text": "malloc Call"
+        },
+        {
+          "id": "C",
+          "text": "Page Fault"
+        },
+        {
+          "id": "D",
+          "text": "System Call CS"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements is/are CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The intersection of two regular languages is regular."
+        },
+        {
+          "id": "B",
+          "text": "The intersection of two context-free languages is context-free."
+        },
+        {
+          "id": "C",
+          "text": "The intersection of two recursive languages is recursive."
+        },
+        {
+          "id": "D",
+          "text": "The intersection of two recursively enumerable languages is recursively enumerable. CS Page 15 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Which of the following statements is/are INCORRECT about\nthe OSPF (Open Shortest Path First) routing protocol used in the Internet?",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "OSPF implements Bellman-Ford algorithm to find shortest paths."
+        },
+        {
+          "id": "B",
+          "text": "OSPF uses Dijkstra’s shortest path algorithm to implement least-cost path routing."
+        },
+        {
+          "id": "C",
+          "text": "OSPF is used as an inter-domain routing protocol."
+        },
+        {
+          "id": "D",
+          "text": "OSPF implements hierarchical routing. CS Page 16 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Geetha has a conjecture about integers, which is of the form\n( )\n∀ x P ( x ) = ⇒ ∃ yQ ( x, y ) ,\nwhere P is a statement about integers, and Q is a statement about pairs of integers.\nWhich of the following (one or more) option(s) would imply Geetha’s conjecture?\n( )",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∃ x P ( x ) ∧ ∀ yQ ( x, y )"
+        },
+        {
+          "id": "B",
+          "text": "∀ x ∀ yQ ( x, y ) ( )"
+        },
+        {
+          "id": "C",
+          "text": "∃ y ∀ x P ( x ) = ⇒ Q ( x, y ) ( )"
+        },
+        {
+          "id": "D",
+          "text": "∃ x P ( x ) ∧ ∃ yQ ( x, y ) CS Page 17 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let\nf ( x ) = x 3 + 15 x 2 − 33 x − 36\nbe a real-valued function.\nWhich of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "f ( x ) does not have a local maximum."
+        },
+        {
+          "id": "B",
+          "text": "f ( x ) has a local maximum."
+        },
+        {
+          "id": "C",
+          "text": "f ( x ) does not have a local minimum."
+        },
+        {
+          "id": "D",
+          "text": "f ( x ) has a local minimum. CS Page 19 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let f and g be functions of natural numbers given by f ( n ) = n and g ( n ) = n 2 .\nWhich of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "f ∈ O ( g )"
+        },
+        {
+          "id": "B",
+          "text": "f ∈ Ω( g )"
+        },
+        {
+          "id": "C",
+          "text": "f ∈ o ( g )"
+        },
+        {
+          "id": "D",
+          "text": "f ∈ Θ( g ) CS Page 20 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let A be the adjacency matrix of the graph with vertices { 1 , 2 , 3 , 4 , 5 } .\n3\n5 2 1\n4\nLet λ 1 , λ 2 , λ 3 , λ 4 , and λ 5 be the five eigenvalues of A . Note that these eigenvalues\nneed not be distinct.\nThe value of λ 1 + λ 2 + λ 3 + λ 4 + λ 5 = .\nCS Page 21 of 83",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The value of the definite integral\n∫ 3 ∫ 2 ∫ 1 ( )\n4 x 2 y − z 3 d z d y d x\n− 3 − 2 − 1\nis . (Rounded off to the nearest integer)\nCS Page 22 of 83",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a 3-stage pipelined processor having a delay of 10 ns (nanoseconds),\n20 ns, and 14 ns, for the first, second, and the third stages, respectively. Assume\nthat there is no other delay and the processor does not suffer from any pipeline\nhazards. Also assume that one instruction is fetched every cycle.\nThe total execution time for executing 100 instructions on this processor is\nns.\nCS Page 24 of 83",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 2040,
+        "max": 2040
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A keyboard connected to a computer is used at a rate of 1 keystroke per second.\nThe computer system polls the keyboard every 10 ms (milli seconds) to check for\na keystroke and consumes 100 μ s (micro seconds) for each poll. If it is determined\nafter polling that a key has been pressed, the system consumes an additional 200\nμ s to process the keystroke. Let T 1 denote the fraction of a second spent in polling\nand processing a keystroke.\nIn an alternative implementation, the system uses interrupts instead of polling.\nAn interrupt is raised for every keystroke. It takes a total of 1 ms for servicing an\ninterrupt and processing a keystroke. Let T 2 denote the fraction of a second spent\nin servicing the interrupt and processing a keystroke.\nT\nThe ratio 1 is . (Rounded off to one decimal place)\nT 2\nCS Page 25 of 83",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 10.2,
+        "max": 10.2
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The integer value printed by the ANSI-C program given below is .\n#include<stdio.h>\nint funcp(){\nstatic int x = 1;\nx++;\nreturn x;\n}\nint main(){\nint x,y;\nx = funcp();\ny = funcp()+x;\nprintf(\"%d\\n\", (x+y));\nreturn 0;\n}\nCS Page 26 of 83",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 7,
+        "max": 7
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the following program:\nint main() int f1() int f2(int X) int f3()\n{ { { {\nf1(); return(1); f3(); return(5);\nf2(2); } if (X==1) }\nf3(); return f1();\nreturn(0); else\n} return (X*f2(X-1));\n}\nWhich one of the following options represents the activation tree corresponding to\nthe main function?\nmain\nf1 f2 f3\nf3 f2",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "f3 f1 main f1 f2 f3"
+        },
+        {
+          "id": "B",
+          "text": "f3 f1 main f1 f2"
+        },
+        {
+          "id": "C",
+          "text": "f3 f1 main f1 f2 f3"
+        },
+        {
+          "id": "D",
+          "text": "f3 f2 f1 CS Page 28 of 83"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the control flow graph shown.\nENTRY\nB1\ni = m − 1\nj = n\na = 10\nB2\ni = i + 1\nj = j − 1\nB3\na = 20\nB4\ni = a + 1\nEXIT\nWhich one of the following choices correctly lists the set of live variables at the exit\npoint of each basic block?",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "B1: {} , B2: { a } , B3: { a } , B4: { a }"
+        },
+        {
+          "id": "B",
+          "text": "B1: { i , j } , B2: { a } , B3: { a } , B4: { i }"
+        },
+        {
+          "id": "C",
+          "text": "B1: { a , i , j } , B2: { a , i , j } , B3: { a , i } , B4: { a }"
+        },
+        {
+          "id": "D",
+          "text": "B1: { a , i , j } , B2: { a , j } , B3: { a , j } , B4: { a , i , j } CS Page 30 of 83"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the two functions incr and decr shown below.\nincr(){ decr(){\nwait(s); wait(s);\nX = X+1; X = X-1;\nsignal(s); signal(s);\n} }\nThere are 5 threads each invoking i ncr once, and 3 threads each invoking d ecr\nonce, on the same shared variable X . The initial value of X is 10.\nSuppose there are two implementations of the semaphore s , as follows:\nI-1: s is a binary semaphore initialized to 1.\nI-2: s is a counting semaphore initialized to 2.\nLet V1, V2 be the values of X at the end of execution of all the threads with\nimplementations I-1 , I-2 , respectively.\nWhich one of the following choices corresponds to the minimum possible values of\nV1, V2, respectively?",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15, 7"
+        },
+        {
+          "id": "B",
+          "text": "7, 7"
+        },
+        {
+          "id": "C",
+          "text": "12, 7"
+        },
+        {
+          "id": "D",
+          "text": "12, 8 CS Page 32 of 83"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the context-free grammar G below\nS → aSb | X\nX → aX | Xb | a | b ,\nwhere S and X are non-terminals, and a and b are terminal symbols. The starting\nnon-terminal is S .\nWhich one of the following statements is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The language generated by G is ( a + b ) ∗"
+        },
+        {
+          "id": "B",
+          "text": "The language generated by G is a ∗ ( a + b ) b ∗"
+        },
+        {
+          "id": "C",
+          "text": "The language generated by G is a ∗ b ∗ ( a + b )"
+        },
+        {
+          "id": "D",
+          "text": "The language generated by G is not a regular language CS Page 33 of 83"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the pushdown automaton (PDA) P below, which runs on the input alpha-\nbet { a, b } , has stack alphabet {⊥ , A } , and has three states { s, p, q } , with s being\nthe start state. A transition from state u to state v , labelled c/X/γ , where c is\nan input symbol or \u0002 , X is a stack symbol, and γ is a string of stack symbols,\nrepresents the fact that in state u , the PDA can read c from the input, with X on\nthe top of its stack, pop X from the stack, push in the string γ on the stack, and\ngo to state v . In the initial configuration, the stack has only the symbol ⊥ in it.\nThe PDA accepts by empty stack.\na/ ⊥ /A ⊥\na/A/AA b/A/\u0002\nb/A/\u0002\ns p\n\u0002/A/\u0002 \u0002/A/\u0002\nq\n\u0002/A/\u0002\n\u0002/ ⊥ /\u0002\nWhich one of the following options correctly describes the language accepted by P ?",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "{ a m b n | 1 ≤ m and n < m }"
+        },
+        {
+          "id": "B",
+          "text": "{ a m b n | 0 ≤ n ≤ m }"
+        },
+        {
+          "id": "C",
+          "text": "{ a m b n | 0 ≤ m and 0 ≤ n }"
+        },
+        {
+          "id": "D",
+          "text": "{ a m | 0 ≤ m } ∪ { b n | 0 ≤ n } CS Page 34 of 83"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the given C-code and its corresponding assembly code, with a few\noperands U1 – U4 being unknown. Some useful information as well as the semantics\nof each unique assembly instruction is annotated as inline comments in the code.\nThe memory is byte-addressable.\n//C-code ;assembly-code (; indicates comments)\n;r1-r5 are 32-bit integer registers\n;initialize r1=0, r2=10\n;initialize r3, r4 with base address of a, b\nint a[10], b[10], i; L01: jeq r1, r2, end ;if(r1==r2) goto end\n// int is 32-bit L02: lw r5, 0(r4) ;r5 <- Memory[r4+0]\nfor (i=0; i<10;i++) L03: shl r5, r5, U1 ;r5 <- r5 << U1\na[i] = b[i] * 8; L04: sw r5, 0(r3) ;Memory[r3+0] <- r5\nL05: add r3, r3, U2 ;r3 <- r3+U2\nL06: add r4, r4, U3\nL07: add r1, r1, 1\nL08: jmp U4 ;goto U4\nL09: end\nWhich one of the following options is a CORRECT replacement for operands in\nthe position ( U1 , U2 , U3 , U4 ) in the above assembly code?",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(8, 4, 1, L02 )"
+        },
+        {
+          "id": "B",
+          "text": "(3, 4, 4, L01 )"
+        },
+        {
+          "id": "C",
+          "text": "(8, 1, 1, L02 )"
+        },
+        {
+          "id": "D",
+          "text": "(3, 1, 1, L01 ) CS Page 35 of 83"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A 4 kilobyte (KB) byte-addressable memory is realized using four 1 KB memory\nblocks. Two input address lines (IA4 and IA3) are connected to the chip select\n(CS) port of these memory blocks through a decoder as shown in the figure. The\nremaining ten input address lines from IA11–IA0 are connected to the address\nport of these blocks. The chip select (CS) is active high.\nIA11 MSB\nIA10\nIA9\nIA8 10-bit\nIA7\nIA6 1KB memory 1KB memory 1KB memory 1KB memory\nIA5\nIA2\nIA1\nIA0 LSB\nAddr Addr Addr Addr\nDecoder X1 CS X2 CS X3 CS X4 CS\nQ0\nIA4 A1 Q1\nIA3 A0 Q2\nQ3\nThe input memory addresses (IA11–IA0), in decimal, for the starting locations\n(Addr=0) of each block (indicated as X1, X2, X3, X4 in the figure) are among the\noptions given below. Which one of the following options is CORRECT?",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(0, 1, 2, 3)"
+        },
+        {
+          "id": "B",
+          "text": "(0, 1024, 2048, 3072)"
+        },
+        {
+          "id": "C",
+          "text": "(0, 8, 16, 24)"
+        },
+        {
+          "id": "D",
+          "text": "(0, 0, 0, 0) CS Page 36 of 83"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a sequential digital circuit consisting of T flip-flops and D flip-flops as\nshown in the figure. CLKIN is the clock input to the circuit. At the beginning,\nQ1, Q2 and Q3 have values 0, 1 and 1, respectively.\nT D T\nQ Q1 Q Q2 Q Q3\nCLKIN CLK CLK CLK\nWhich one of the given values of (Q1, Q2, Q3) can NEVER be obtained with this\ndigital circuit?",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(0, 0, 1)"
+        },
+        {
+          "id": "B",
+          "text": "(1, 0, 0)"
+        },
+        {
+          "id": "C",
+          "text": "(1, 0, 1)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 1, 1) CS Page 38 of 83"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A Boolean digital circuit is composed using two 4-input multiplexers (M1 and M2)\nand one 2-input multiplexer (M3) as shown in the figure. X0–X7 are the inputs of\nthe multiplexers M1 and M2 and could be connected to either 0 or 1. The select\nlines of the multiplexers are connected to Boolean variables A, B and C as shown.\nMultiplexer\nX0 0\nM1\nX1 1\nQ\nX2 2\nMultiplexer\nX3 3 S1 S0 0\nA M3\nC Q\nMultiplexer\nX4 0 1 S\nX5 1 M2\nQ\nX6 2\nX7 3 S1 S0\nA\nC\nB\nWhich one of the following set of values of (X0, X1, X2, X3, X4, X5, X6, X7) will\nrealise the Boolean function A + A . C + A . B . C?",
+      "pdfMeta": {
+        "pageNumber": 46,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.62,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(1, 1, 0, 0, 1, 1, 1, 0)"
+        },
+        {
+          "id": "B",
+          "text": "(1, 1, 0, 0, 1, 1, 0, 1)"
+        },
+        {
+          "id": "C",
+          "text": "(1, 1, 0, 1, 1, 1, 0, 0)"
+        },
+        {
+          "id": "D",
+          "text": "(0, 0, 1, 1, 0, 1, 1, 1) CS"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the IEEE-754 single precision floating point numbers\nP= 0xC1800000 and Q= 0x3F5C2EF4 .\nWhich one of the following corresponds to the product of these numbers\n(i.e., P × Q), represented in the IEEE-754 single precision format?",
+      "pdfMeta": {
+        "pageNumber": 48,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0x404C2EF4"
+        },
+        {
+          "id": "B",
+          "text": "0x405C2EF4"
+        },
+        {
+          "id": "C",
+          "text": "0xC15C2EF4"
+        },
+        {
+          "id": "D",
+          "text": "0xC14C2EF4 CS Page 41 of 83"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let A be a priority queue for maintaining a set of elements. Suppose A is\nimplemented using a max-heap data structure. The operation Extract-Max( A )\nextracts and deletes the maximum element from A . The operation Insert( A , key )\ninserts a new element key in A . The properties of a max-heap are preserved at the\nend of each of these operations.\nWhen A contains n elements, which one of the following statements about the worst\ncase running time of these two operations is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 49,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Extract-Max( A ) and Insert( A , key ) run in O (1)."
+        },
+        {
+          "id": "B",
+          "text": "Both Extract-Max( A ) and Insert( A , key ) run in O (log( n ))."
+        },
+        {
+          "id": "C",
+          "text": "Extract-Max( A ) runs in O (1) whereas Insert( A , key ) runs in O ( n )."
+        },
+        {
+          "id": "D",
+          "text": "Extract-Max( A ) runs in O (1) whereas Insert( A , key ) runs in O (log( n )). CS Page 42 of 83"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the C function foo and the binary tree shown.\ntypedef struct node {\nint val; 10\nstruct node *left, *right;\n} node;\n5 11\nint foo(node *p) {\nint retval; 3 8 13\nif (p == NULL)\nreturn 0;\nelse {\nretval = p->val + foo(p->left) + foo(p->right);\nprintf(\"%d \", retval);\nreturn retval;\n}\n}\nWhen foo is called with a pointer to the root node of the given binary tree, what\nwill it print?",
+      "pdfMeta": {
+        "pageNumber": 50,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3 8 5 13 11 10"
+        },
+        {
+          "id": "B",
+          "text": "3 5 8 10 11 13"
+        },
+        {
+          "id": "C",
+          "text": "3 8 16 13 24 50"
+        },
+        {
+          "id": "D",
+          "text": "3 16 8 50 24 13 CS Page 43 of 83"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let U = { 1 , 2 , . . . , n } , where n is a large positive integer greater than 1000. Let\nk be a positive integer less than n . Let A, B be subsets of U with | A | = | B | = k\nand A ∩ B = ∅ . We say that a permutation of U separates A from B if one of the\nfollowing is true.\n- All members of A appear in the permutation before any of the members of B .\n- All members of B appear in the permutation before any of the members of A .\nHow many permutations of U separate A from B ?",
+      "pdfMeta": {
+        "pageNumber": 51,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "n ! ( ) n"
+        },
+        {
+          "id": "B",
+          "text": "( n − 2 k )! 2 k ( ) n"
+        },
+        {
+          "id": "C",
+          "text": "( n − 2 k )! ( k !) 2 2 k ( ) n"
+        },
+        {
+          "id": "D",
+          "text": "2 ( n − 2 k )! ( k !) 2 2 k CS Page 44 of 83"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-cs-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let f : A → B be an onto (or surjective) function, where A and B are nonempty\nsets. Define an equivalence relation ∼ on the set A as\na 1 ∼ a 2 if f ( a 1 ) = f ( a 2 ) ,\nwhere a 1 , a 2 ∈ A . Let E = { [ x ] : x ∈ A } be the set of all the equivalence classes\nunder ∼ . Define a new mapping F : E → B as\nF ([ x ]) = f ( x ) , for all the equivalence classes [ x ] in E .\nWhich of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 52,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "F is NOT well-defined."
+        },
+        {
+          "id": "B",
+          "text": "F is an onto (or surjective) function."
+        },
+        {
+          "id": "C",
+          "text": "F is a one-to-one (or injective) function."
+        },
+        {
+          "id": "D",
+          "text": "F is a bijective function. CS Page 45 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Suppose you are asked to design a new reliable byte-stream transport protocol\nlike TCP. This protocol, named myTCP , runs over a 100 Mbps network with Round\nTrip Time of 150 milliseconds and the maximum segment lifetime of 2 minutes.\nWhich of the following is/are valid lengths of the Sequence Number field in the\nmyTCP header?",
+      "pdfMeta": {
+        "pageNumber": 53,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "30 bits"
+        },
+        {
+          "id": "B",
+          "text": "32 bits"
+        },
+        {
+          "id": "C",
+          "text": "34 bits"
+        },
+        {
+          "id": "D",
+          "text": "36 bits CS Page 46 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let X be a set and 2 X denote the powerset of X .\nDefine a binary operation Δ on 2 X as follows:\nA Δ B = ( A − B ) ∪ ( B − A ) .\nLet H = (2 X , Δ). Which of the following statements about H is/are correct?",
+      "pdfMeta": {
+        "pageNumber": 54,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "H is a group."
+        },
+        {
+          "id": "B",
+          "text": "Every element in H has an inverse, but H is NOT a group."
+        },
+        {
+          "id": "C",
+          "text": "For every A ∈ 2 X , the inverse of A is the complement of A ."
+        },
+        {
+          "id": "D",
+          "text": "For every A ∈ 2 X , the inverse of A is A . CS Page 47 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Suppose in a web browser, you click on the www.gate-2023.in URL. The browser\ncache is empty. The IP address for this URL is not cached in your local host, so\na DNS lookup is triggered (by the local DNS server deployed on your local host)\nover the 3-tier DNS hierarchy in an iterative mode. No resource records are cached\nanywhere across all DNS servers.\nLet RTT denote the round trip time between your local host and DNS servers\nin the DNS hierarchy. The round trip time between the local host and the web\nserver hosting www.gate-2023.in is also equal to RTT. The HTML file associated\nwith the URL is small enough to have negligible transmission time and negligible\nrendering time by your web browser, which references 10 equally small objects on\nthe same web server.\nWhich of the following statements is/are CORRECT about the minimum elapsed\ntime between clicking on the URL and your browser fully rendering it?",
+      "pdfMeta": {
+        "pageNumber": 55,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7 RTTs, in case of non-persistent HTTP with 5 parallel TCP connections."
+        },
+        {
+          "id": "B",
+          "text": "5 RTTs, in case of persistent HTTP with pipelining."
+        },
+        {
+          "id": "C",
+          "text": "9 RTTs, in case of non-persistent HTTP with 5 parallel TCP connections."
+        },
+        {
+          "id": "D",
+          "text": "6 RTTs, in case of persistent HTTP with pipelining. CS Page 48 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider a random experiment where two fair coins are tossed. Let A be the event\nthat denotes HEAD on both the throws, B be the event that denotes HEAD on\nthe first throw, and C be the event that denotes HEAD on the second throw.\nWhich of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 56,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A and B are independent."
+        },
+        {
+          "id": "B",
+          "text": "A and C are independent."
+        },
+        {
+          "id": "C",
+          "text": "B and C are independent."
+        },
+        {
+          "id": "D",
+          "text": "Prob( B | C ) = Prob( B ) CS Page 49 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "C",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Consider functions Function 1 and Function 2 expressed in pseudocode as\nfollows:\nFunction 1 Function 2\nwhile n > 1 do for i = 1 to 100 ∗ n do\nfor i = 1 to n do x = x + 1;\nx = x + 1; end for\nend for\nn = \u0005 n/ 2 \u0006 ;\nend while\nLet f 1 ( n ) and f 2 ( n ) denote the number of times the statement “ x = x + 1” is\nexecuted in Function 1 and Function 2 , respectively.\nWhich of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 57,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "f 1 ( n ) ∈ Θ( f 2 ( n ))"
+        },
+        {
+          "id": "B",
+          "text": "f 1 ( n ) ∈ o ( f 2 ( n ))"
+        },
+        {
+          "id": "C",
+          "text": "f 1 ( n ) ∈ ω ( f 2 ( n ))"
+        },
+        {
+          "id": "D",
+          "text": "f 1 ( n ) ∈ O ( n ) CS Page 50 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let G be a simple, finite, undirected graph with vertex set { v 1 , . . . , v n } . Let Δ( G )\ndenote the maximum degree of G and let N = { 1 , 2 , . . . } denote the set of all possible\ncolors. Color the vertices of G using the following greedy strategy:\nfor i = 1 , . . . , n\ncolor( v i ) ← min { j ∈ N : no neighbour of v i is colored j }\nWhich of the following statements is/are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 58,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "This procedure results in a proper vertex coloring of G ."
+        },
+        {
+          "id": "B",
+          "text": "The number of colors used is at most Δ( G ) + 1."
+        },
+        {
+          "id": "C",
+          "text": "The number of colors used is at most Δ( G )."
+        },
+        {
+          "id": "D",
+          "text": "The number of colors used is equal to the chromatic number of G . CS Page 51 of 83"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Let U = { 1 , 2 , 3 } . Let 2 U denote the powerset of U . Consider an undirected graph\nG whose vertex set is 2 U . For any A, B ∈ 2 U , ( A, B ) is an edge in G if and only\nif (i) A \u0014 = B , and (ii) either A \u0002 B or B \u0002 A . For any vertex A in G , the set of\nall possible orderings in which the vertices of G can be visited in a Breadth First\nSearch (BFS) starting from A is denoted by B ( A ).\nIf ∅ denotes the empty set, then the cardinality of B ( ∅ ) is .\nCS Page 52 of 83",
+      "pdfMeta": {
+        "pageNumber": 59,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 5040,
+        "max": 5040
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the following two-dimensional array D in the C programming language,\nwhich is stored in row-major order:\nint D[ 128 ][ 128 ] ;\nDemand paging is used for allocating memory and each physical page frame holds\n512 elements of the array D . The Least Recently Used (LRU) page-replacement\npolicy is used by the operating system. A total of 30 physical page frames are\nallocated to a process which executes the following code snippet:\nfor (int i = 0; i < 128; i++)\nfor (int j = 0; j < 128; j++)\nD[j][i] *= 10;\nThe number of page faults generated during the execution of this code snippet is\n.\nCS Page 53 of 83",
+      "pdfMeta": {
+        "pageNumber": 60,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 4096,
+        "max": 4096
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a computer system with 57-bit virtual addressing using multi-level\ntree-structured page tables with L levels for virtual to physical address translation.\nThe page size is 4 KB (1 KB = 1024 B) and a page table entry at any of the levels\noccupies 8 bytes.\nThe value of L is .\nCS Page 54 of 83",
+      "pdfMeta": {
+        "pageNumber": 61,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 5,
+        "max": 5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a sequence a of elements a 0 = 1, a 1 = 5, a 2 = 7, a 3 = 8, a 4 = 9, and\na 5 = 2. The following operations are performed on a stack S and a queue Q , both\nof which are initially empty.\nI: push the elements of a from a 0 to a 5 in that order into S .\nII: enqueue the elements of a from a 0 to a 5 in that order into Q .\nIII: pop an element from S .\nIV: dequeue an element from Q .\nV: pop an element from S .\nVI: dequeue an element from Q .\nVII: dequeue an element from Q and push the same element into S .\nVIII: Repeat operation VII three times.\nIX: pop an element from S .\nX: pop an element from S .\nThe top element of S after executing the above operations is .\nCS Page 55 of 83",
+      "pdfMeta": {
+        "pageNumber": 62,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the syntax directed translation given by the following grammar and se-\nmantic rules. Here N , I , F and B are non-terminals. N is the starting non-terminal,\nand #, 0 and 1 are lexical tokens corresponding to input letters “#”, “0” and “1”,\nrespectively. X. val denotes the synthesized attribute (a numeric value) associated\nwith a non-terminal X . I 1 and F 1 denote occurrences of I and F on the right hand\nside of a production, respectively. For the tokens 0 and 1 , 0 . val = 0 and 1 . val = 1.\nN → I # F N. val = I. val + F. val\nI → I 1 B I. val = (2 I 1 . val ) + B. val\nI → B I. val = B. val\nF → B F 1 F. val = 1 2 ( B. val + F 1 . val )\nF → B F. val = 1 2 B. val\nB → 0 B. val = 0 . val\nB → 1 B. val = 1 . val\nThe value computed by the translation scheme for the input string\n10#011\nis . (Rounded off to three decimal places)\nCS Page 56 of 83",
+      "pdfMeta": {
+        "pageNumber": 63,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 2.374,
+        "max": 2.376
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the following table named Student in a relational database. The primary\nkey of this table is rollNum.\nStudent\nrollNum name gender marks\n1 Naman M 62\n2 Aliya F 70\n3 Aliya F 80\n4 James M 82\n5 Swati F 65\nThe SQL query below is executed on this database.\nSELECT *\nFROM Student\nWHERE gender = ‘F’ AND\nmarks > 65;\nThe number of rows returned by the query is .\nCS Page 57 of 83",
+      "pdfMeta": {
+        "pageNumber": 64,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a database of fixed-length records, stored as an ordered file. The database\nhas 25,000 records, with each record being 100 bytes, of which the primary key\noccupies 15 bytes. The data file is block-aligned in that each data record is fully\ncontained within a block. The database is indexed by a primary index file, which\nis also stored as a block-aligned ordered file. The figure below depicts this indexing\nscheme.\nData File\nPrimary Key Other Fields\n(15 Bytes) (85 Bytes)\nIndex File\nBlock Anchor Block\nPrimary Key Pointer\nSuppose the block size of the file system is 1024 bytes, and a pointer to a block\noccupies 5 bytes. The system uses binary search on the index file to search for a\nrecord with a given key. You may assume that a binary search on an index file of\nb blocks takes \u0015 log 2 b \u0016 block accesses in the worst case.\nGiven a key, the number of block accesses required to identify the block in the data\nfile that may contain a record with the key, in the worst case, is .\nCS Page 58 of 83",
+      "pdfMeta": {
+        "pageNumber": 65,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 6,
+        "max": 6
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the language L over the alphabet { 0 , 1 } , given below:\nL = { w ∈ { 0 , 1 } ∗ | w does not contain three or more consecutive 1’s } .\nThe minimum number of states in a Deterministic Finite-State Automaton (DFA)\nfor L is .\nCS Page 60 of 83",
+      "pdfMeta": {
+        "pageNumber": 67,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An 8-way set associative cache of size 64 KB (1 KB = 1024 bytes) is used in a\nsystem with 32-bit address. The address is sub-divided into TAG, INDEX, and\nBLOCK OFFSET.\nThe number of bits in the TAG is .\nCS Page 61 of 83",
+      "pdfMeta": {
+        "pageNumber": 68,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 19,
+        "max": 19
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-cs-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The forwarding table of a router is shown below.\nSubnet Number Subnet Mask Interface ID\n200.150.0.0 255.255.0.0 1\n200.150.64.0 255.255.224.0 2\n200.150.68.0 255.255.255.0 3\n200.150.68.64 255.255.255.224 4\nDefault 0\nA packet addressed to a destination address 200.150.68.118 arrives at the router.\nIt will be forwarded to the interface with ID .\nCS Page 62 of 83",
+      "pdfMeta": {
+        "pageNumber": 69,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1133,
+        "yEnd": 0.9359,
+        "pageWidth": 612,
+        "pageHeight": 792
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2023::CS",
+    "contentHash": "c2170087597455affd95bf8e667e8a5f92f4ae48248470932ec160adc21e0fc0",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CS_ANS_GATE2023.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:35.912Z"
+  },
+  "metadata": {
+    "year": "2023",
+    "language": "English",
+    "totalMarks": 97
+  }
+}

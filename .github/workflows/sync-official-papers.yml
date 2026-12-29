@@ -1,0 +1,175 @@
+name: Sync Official & Public PYQ Archive (Last 10 Years)
+
+on:
+  schedule:
+    # Daily automatic discovery & incremental 10-year backfill (03:00 UTC)
+    # Silently no-ops once all available papers (2016–present) are synced and deduplicated.
+    - cron: '0 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sources.json'
+      - 'scripts/official-portals.json'
+  workflow_dispatch:
+    inputs:
+      exam_filter:
+        description: 'Exam filter for multi-year discovery'
+        required: false
+        default: 'ALL'
+        type: choice
+        options:
+          - ALL
+          - GATE
+          - JEE_ADV
+          - JEE_MAIN
+          - NEET_UG
+          - SSC_CGL
+          - UPSC
+      min_year:
+        description: 'Oldest year to sync (default 2016 = last 10 years)'
+        required: false
+        default: '2016'
+        type: string
+      max_papers:
+        description: 'Max new papers to ingest in this run (0 = unlimited)'
+        required: false
+        default: '25'
+        type: string
+      render_mode:
+        description: 'auto (WebP crops), image (force WebP crops), or text (smallest repo footprint)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - image
+          - text
+      question_paper_url:
+        description: 'Optional direct HTTPS official PDF URL (*.gov.in, *.nic.in, *.ac.in)'
+        required: false
+        type: string
+      answer_key_url:
+        description: 'Optional direct HTTPS official answer key PDF URL'
+        required: false
+        type: string
+      title:
+        description: 'Paper title (when adding a direct URL)'
+        required: false
+        type: string
+      year:
+        description: 'Exam year (when adding a direct URL)'
+        required: false
+        type: string
+      authority:
+        description: 'Conducting authority (when adding a direct URL)'
+        required: false
+        type: string
+      commit_mode:
+        description: 'Publish mode after tests pass'
+        required: false
+        default: 'direct'
+        type: choice
+        options:
+          - direct
+          - pr
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-official-papers
+  cancel-in-progress: false
+
+jobs:
+  sync-papers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install PDF rasterization, WebP cropping & ZIP extraction tools
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y poppler-utils imagemagick unzip
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Discover & ingest 10-year PYQ archive (deduplicated)
+        env:
+          INPUT_EXAM: ${{ inputs.exam_filter || 'ALL' }}
+          INPUT_MIN_YEAR: ${{ inputs.min_year || '2016' }}
+          INPUT_MAX_PAPERS: ${{ inputs.max_papers || '25' }}
+          INPUT_MODE: ${{ inputs.render_mode || 'auto' }}
+          INPUT_Q_URL: ${{ inputs.question_paper_url }}
+          INPUT_K_URL: ${{ inputs.answer_key_url }}
+          INPUT_TITLE: ${{ inputs.title }}
+          INPUT_YEAR: ${{ inputs.year }}
+          INPUT_AUTHORITY: ${{ inputs.authority }}
+        run: |
+          if [ -n "$INPUT_Q_URL" ]; then
+            node scripts/sync-official-papers.mjs \
+              --add-url \
+              --question-url="$INPUT_Q_URL" \
+              --key-url="$INPUT_K_URL" \
+              --title="$INPUT_TITLE" \
+              --add-exam="$INPUT_EXAM" \
+              --year="$INPUT_YEAR" \
+              --authority="$INPUT_AUTHORITY" \
+              --mode="$INPUT_MODE"
+          else
+            node scripts/sync-official-papers.mjs \
+              --discover \
+              --exam="$INPUT_EXAM" \
+              --min-year="$INPUT_MIN_YEAR" \
+              --max-papers="$INPUT_MAX_PAPERS" \
+              --mode="$INPUT_MODE"
+          fi
+
+      - name: Validate official catalog, run unit tests & build
+        run: |
+          npm run papers:validate
+          npm test
+          npm run build
+
+      - name: Check for newly synced papers
+        id: git_check
+        run: |
+          if git status --porcelain public/papers scripts/sources.json | grep -q .; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit newly ingested official papers to main
+        if: steps.git_check.outputs.changed == 'true' && (inputs.commit_mode == '' || inputs.commit_mode == 'direct')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/papers scripts/sources.json
+          git commit -m "chore(papers): auto-sync official government PYQ archive"
+          git push
+
+      - name: Open Pull Request with newly ingested official papers
+        if: steps.git_check.outputs.changed == 'true' && inputs.commit_mode == 'pr'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="auto/official-papers-$(date -u +%Y%m%d-%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add public/papers scripts/sources.json
+          git commit -m "chore(papers): auto-sync official government PYQ archive"
+          git push -u origin "$BRANCH"
+          gh pr create \
+            --title "Auto-sync official government PYQ archive" \
+            --body "Automatically discovered, cropped, answer-key parsed, and validated from allowlisted official Indian government portals (\`*.gov.in\`, \`*.nic.in\`, \`*.ac.in\`). All \`papers:validate\`, \`npm test\`, and \`npm run build\` checks passed."

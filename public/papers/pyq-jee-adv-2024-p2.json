@@ -1,0 +1,1934 @@
+{
+  "id": "pyq-jee-adv-2024-p2",
+  "title": "JEE Advanced 2024 — P2",
+  "subtitle": "Official IITs / JAB (JEE Advanced Archive) Paper",
+  "examType": "JEE_ADV",
+  "defaultSkin": "nta",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565991274,
+  "sections": [
+    {
+      "id": "phy",
+      "name": "Physics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    },
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "defaultMarks": 4,
+      "defaultNegative": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-jee-adv-2024-p2-q1",
+      "number": 1,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Considering only the principal values of the inverse trigonometric functions, the value of\n \n 2  \n3\ntan sin  − 1 \n − 1\n5  − 2cos   \n    5  \nis\n7 − 7\n(A) (B)\n24 24\n− 5 5\n(C) (D)\n24 24",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2722,
+        "yEnd": 0.4893,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q2",
+      "number": 2,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let S =  ( , x y )   : x  0, y  0, y 2  4 , x y 2  12 − 2 x and 3 y + 8 x  5 8 .  If the area\nof the region S is  2, then  is equal to\n17 17 17 17\n(A) (B) (C) (D)\n2 3 4 5",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5148,
+        "yEnd": 0.6553,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q3",
+      "number": 3,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "2\nLet k  . If lim ( sin(sin kx ) + cos x + x ) x = e 6 , then the value of k is\nx → + 0\n(A) 1 (B) 2 (C) 3 (D) 4",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6753,
+        "yEnd": 0.7712,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q4",
+      "number": 4,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let f : → be a function defined by\n \n\nx 2 \nx  sin\n, if x  0,\nf ( ) =  x  \n  2\n  0, if x = 0.\nThen which of the following statements is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0551,
+        "yEnd": 0.3486,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "f ( ) x = 0 has infinitely many solutions in the interval  1    10 10 ,    ."
+        },
+        {
+          "id": "B",
+          "text": "f ( ) x = 0 has no solutions in the interval  1     ,    ."
+        },
+        {
+          "id": "C",
+          "text": "The set of solutions of f ( ) x = 0 in the interval  1   0, is finite.   10 10 "
+        },
+        {
+          "id": "D",
+          "text": "f ( ) x = 0 has more than 25 solutions in the interval  1 1  ,  .      2"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q5",
+      "number": 5,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let S be the set of all (   , )   such that\nsin( x 2 )(log e x )  sin   1 \nlim  x 2   = 0.\nx → x  (log (1 + \ne x ))\nThen which of the following is (are) correct?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5434,
+        "yEnd": 0.7494,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "( 1, 3) −  S"
+        },
+        {
+          "id": "B",
+          "text": "( 1, 1) −  S"
+        },
+        {
+          "id": "C",
+          "text": "(1, − 1)  S"
+        },
+        {
+          "id": "D",
+          "text": "(1, − 2)  S"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q6",
+      "number": 6,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "x − y\nA straight line drawn from the point P (1,3, 2), parallel to the line 2 = − 4 = z − 6 ,\n1 2 1\nintersects the plane L 1 : x − y + 3 z = 6 at the point Q . Another straight line which passes through\nQ and is perpendicular to the plane L 1 intersects the plane L 2 : 2 x − y + z = − 4 at the point R .\nThen which of the following statements is (are) TRUE?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.2984,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The length of the line segment PQ is 6"
+        },
+        {
+          "id": "B",
+          "text": "The coordinates of R are (1, 6,3)"
+        },
+        {
+          "id": "C",
+          "text": "The centroid of the triangle PQR is  4 14 5   , ,   3 3 3 "
+        },
+        {
+          "id": "D",
+          "text": "The perimeter of the triangle PQR is 2 + 6 + 11"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q7",
+      "number": 7,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let A B C\n1 , 1 , 1 be three points in the xy - plane. Suppose that the lines A C 1 1 and B C 1 1 are tangents to\nthe curve y 2 = 8 x at A 1 and B 1 , respectively. If O = (0, 0) and C 1 = − ( 4,0), then which of the\nfollowing statements is (are) TRUE?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3197,
+        "yEnd": 0.4995,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The length of the line segment OA 1 is 4 3"
+        },
+        {
+          "id": "B",
+          "text": "The length of the line segment A B 1 1 is 16"
+        },
+        {
+          "id": "C",
+          "text": "The orthocenter of the triangle A B C 1 1 1 is (0, 0)"
+        },
+        {
+          "id": "D",
+          "text": "The orthocenter of the triangle A B C 1 1 1 is (1, 0)"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q8",
+      "number": 8,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let f : → be a function such that f ( x + y ) = f ( ) x + f ( ) for all y x , y  , and\ng : → (0,  ) be a function such that g x ( + y ) = g x g y ( ) ( ) for all x y ,  . If\nf  − 3   − 1     \nthen the value of 1\n 5   3   f   + g ( − 2 ) − 8  g (0)\n  = 12 and g   = 2,\n  4  \nis ________.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2712,
+        "yEnd": 0.3931,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q9",
+      "number": 9,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A bag contains N balls out of which 3 balls are white, 6 balls are green, and the remaining balls\nare blue. Assume that the balls are identical otherwise. Three balls are drawn randomly one after\nthe other without replacement. For i = 1, 2,3, let W G i , i , and B i denote the events that the ball\ndrawn in the i th draw is a white ball, green ball, and blue ball, respectively. If the probability\n2 2\nP W ( 1 G 2 B 3 ) = and the conditional probability P B ( W G = ,\n)\n5 N 3 1 2\n9\nthen N equals ______.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4054,
+        "yEnd": 0.5544,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q10",
+      "number": 10,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let the function f : → be defined by\nsin x ( x 2023 + 2024 x + 2025 ) 2 ( x 2023 + 2024 x + 2025 )\nf ( ) x =\n+\ne  x (\nx 2 − x + 3 ) e  x ( x 2 − x + 3 ) .\nThen the number of solutions of f ( ) x = 0 in is ______.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5668,
+        "yEnd": 0.6945,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q11",
+      "number": 11,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let p = 2 i ˆ + ˆ j + 3 k ˆ and q = i ˆ − ˆ j + k ˆ . If for some real numbers   , , and  , we have\n15 i ˆ + 10 ˆ j + 6 k ˆ =  ( 2 p + q ) +  ( p − 2 q ) +  ( p  q ) ,\nthen the value of  is _______.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7156,
+        "yEnd": 0.7996,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q12",
+      "number": 12,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "1\nA normal with slope is drawn from the point (0, −  ) to the parabola x 2 = − 4 ay , where\n6\na  0. Let L be the line passing through (0, −  ) and parallel to the directrix of the parabola.\nSuppose that L intersects the parabola at two points A and B . Let r denote the length of the latus\nrectum and s denote the square of the length of the line segment AB . If r : s = 1:16, then the\nvalue of 24 a is __________.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.1897,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q13",
+      "number": 13,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Let the function f :[1,  → ) be defined by\n ( 1) − n + 1 2, if t = 2 n − 1, n  ,\nf t ( ) =   (\n2 n + 1 − t ) ( t − (2 n − 1) )\n  2 f (2 n − 1) + 2 f (2 n + 1), if 2 n − 1  t  2 n + 1, n  .\nx\nDefine g x ( ) =  f t ( ) dt , x  (1,  ). Let  denote the number of solutions of the equation\n1\ng x ( ) = 0 in the interval (1,8] and  = lim g x ( ) . Then the value of  +  is equal to _____.\nx → + 1 x − 1",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.202,
+        "yEnd": 0.3853,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q14",
+      "number": 14,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If n X ( ) = m C\n6 , then the value of m is __________.\nPARAGRAPH “I”\nLet S =  1, 2,3, 4,5,6  and X be the set of all relations R from S to S that satisfy both the following\nproperties:\ni. R has exactly 6 elements.\nii. For each ( , a b )  R , we have a − b  2.\nLet Y =  R  X : The range of R has exactly one element  and\nZ =  R  X : R is a function from S to S  .\nLet n A ( ) denote the number of elements in a set A .\n(There are two questions based on PARAGRAPH “I”, the question given below is one of them)",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5705,
+        "yEnd": 0.8721,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q15",
+      "number": 15,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If the value of n Y ( ) + n Z ( ) is k 2 , then | k | is _____________.\nPARAGRAPH “II”\nLet f : 0,    f x = sin 2 \ng : 0,  \n  → [0,1] be the function defined by ( ) x and let\n 2    2   → [0,  ) be\n x\nthe function defined by g x ( ) = − x 2 .\n2\n(There are two questions based on PARAGRAPH “II”, the question given below is one of them)",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.2928,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q16",
+      "number": 16,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": " \n2 2\nThe value of 2  f ( ) x g x dx ( ) −  g x dx ( ) is __________.\n0 0\nPARAGRAPH “II”\nLet   \n \nf : 0,   → [0,1] be the function defined by f ( ) x = sin 2 x and let \ng : 0,   → [0,  ) be\n 2   2 \n x\nthe function defined by g x ( ) = − x 2 .\n2\n(There are two questions based on PARAGRAPH “II”, the question given below is one of them)",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3012,
+        "yEnd": 0.5553,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q17",
+      "number": 17,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "\n16 2\nThe value of 3  f ( ) x g x dx ( ) is ____________.\n 0\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5637,
+        "yEnd": 0.8427,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q18",
+      "number": 18,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A region in the form of an equilateral triangle (in x - y plane) of height L has a uniform magnetic\nfield 𝐵⃗ pointing in the + z -direction. A conducting loop PQR , in the form of an equilateral triangle\nof the same height 𝐿 , is placed in the x - y plane with its vertex P at x = 0 in the orientation shown in\nthe figure. At 𝑡 = 0 , the loop starts entering the region of the magnetic field with a uniform velocity\n𝑣 along the + x- direction. The plane of the loop and its orientation remain unchanged throughout its\nmotion.\nWhich of the following graph best depicts the variation of the induced emf ( E ) in the loop as a\nfunction of the distance (𝑥) starting from 𝑥 = 0 ?\n(A) (B)\n(C) (D)",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2719,
+        "yEnd": 0.7797,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q19",
+      "number": 19,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A particle of mass 𝑚 is under the influence of the gravitational field of a body of mass 𝑀 (≫ 𝑚) .\nThe particle is moving in a circular orbit of radius 𝑟 0 with time period 𝑇 0 around the mass 𝑀 . Then,\nthe particle is subjected to an additional central force, corresponding to the potential energy\n𝑉 c (𝑟) = 𝑚𝛼/𝑟 3 , where 𝛼 is a positive constant of suitable dimensions and 𝑟 is the distance from\nthe center of the orbit. If the particle moves in the same circular orbit of radius 𝑟 0 in the combined\ngravitational potential due to 𝑀 and 𝑉 c (𝑟) , but with a new time period 𝑇 1 , then (𝑇 1 2 − 𝑇 0 2 )/𝑇 1 2 is\ngiven by\n[ 𝐺 is the gravitational constant.]\n(A) 3𝛼 (B) 𝛼 (C) 𝛼 2𝛼\n(D)\n𝐺𝑀𝑟 0 2 2𝐺𝑀𝑟 0 2 𝐺𝑀𝑟 2\n2\n0 𝐺𝑀𝑟\n0",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.085,
+        "yEnd": 0.288,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q20",
+      "number": 20,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A metal target with atomic number 𝑍 = 46 is bombarded with a high energy electron beam. The\nemission of X-rays from the target is analyzed. The ratio 𝑟 of the wavelengths of the 𝐾 𝛼 -line and\nthe cut-off is found to be 𝑟 = 2 . If the same electron beam bombards another metal target with\n𝑍 = 41 , the value of 𝑟 will be\n(A) 2.53 (B) 1.27 (C) 2.24 (D) 1.58",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3026,
+        "yEnd": 0.4395,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q21",
+      "number": 21,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A thin stiff insulated metal wire is bent into a circular loop with its two ends extending tangentially\nfrom the same point of the loop. The wire loop has mass 𝑚 and radius 𝑟 and it is in a uniform\nvertical magnetic field 𝐵 0 , as shown in the figure. Initially, it hangs vertically downwards, because\nof acceleration due to gravity 𝑔 , on two conducting supports at P and Q. When a current 𝐼 is passed\nthrough the loop, the loop turns about the line PQ by an angle 𝜃 given by\n(A) tan 𝜃 = 𝜋𝑟𝐼𝐵 0 /(𝑚𝑔) (B) tan 𝜃 = 2𝜋𝑟𝐼𝐵 0 /(𝑚𝑔)\n(C) tan 𝜃 = 𝜋𝑟𝐼𝐵 0 /(2𝑚𝑔) (D) tan 𝜃 = 𝑚𝑔/(𝜋𝑟𝐼𝐵 0 )",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4625,
+        "yEnd": 0.7361,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q22",
+      "number": 22,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A small electric dipole 𝑝 0 , having a moment of inertia I about its center, is kept at a distance r from\nthe center of a spherical shell of radius R . The surface charge density   is uniformly distributed on\nthe spherical shell. The dipole is initially oriented at a small angle 𝜃 a s shown in the figure. While\nstaying at a distance r , the dipole is free to rotate about its center.\nIf released from rest, then which of the following statement(s) is(are) correct?\n[ 𝜀 0 is the permittivity of free space. ]",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.5356,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The dipole will undergo small oscillations at any finite value of r ."
+        },
+        {
+          "id": "B",
+          "text": "The dipole will undergo small oscillations at any finite value of r > R ."
+        },
+        {
+          "id": "C",
+          "text": "The dipole will undergo small oscillations with an angular frequency of √ 2𝜎𝑝 0 at r = 2𝑅 . 𝜖 0 𝐼"
+        },
+        {
+          "id": "D",
+          "text": "The dipole will undergo small oscillations with an angular frequency of √ 𝜎𝑝 0 at r = 10 R. 100𝜖 0 𝐼"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q23",
+      "number": 23,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A table tennis ball has radius (3/2) × 10 −2 m and mass (22/7) × 10 −3 kg. It is slowly pushed\ndown into a swimming pool to a depth of 𝑑 = 0.7 m below the water surface and then released\nfrom rest. It emerges from the water surface at speed 𝑣 , without getting wet, and rises up to a height\n𝐻 . Which of the following option(s) is(are) correct?\n[Given: 𝜋 = 22/7 , 𝑔 = 10 m s −2 , density of water = 1 × 10 3 kg m −3 ,\nviscosity of water = 1 × 10 −3 Pa-s.]",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5584,
+        "yEnd": 0.7699,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The work done in pushing the ball to the depth 𝑑 is 0.077 J ."
+        },
+        {
+          "id": "B",
+          "text": "If we neglect the viscous force in water, then the speed 𝑣 = 7 m/s."
+        },
+        {
+          "id": "C",
+          "text": "If we neglect the viscous force in water, then the height 𝐻 = 1.4 m."
+        },
+        {
+          "id": "D",
+          "text": "The ratio of the magnitudes of the net force excluding the viscous force to the maximum viscous force in water is 500/9 ."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q24",
+      "number": 24,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A positive, singly ionized atom of mass number 𝐴 M is accelerated from rest by the voltage 192 V.\nThereafter, it enters a rectangular region of width 𝑤 with magnetic field 𝐵⃗ 0 = 0.1𝑘̂ Tesla, as\nshown in the figure. The ion finally hits a detector at the distance 𝑥 below its starting trajectory.\n[Given: Mass of neutron/proton = (5/3) × 10 −27 kg, charge of the electron = 1.6 × 10 −19 C.]\nWhich of the following option(s) is(are) correct?",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.5239,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The value of 𝑥 for 𝐻 + ion is 4 cm."
+        },
+        {
+          "id": "B",
+          "text": "The value of 𝑥 for an ion with 𝐴 M = 144 is 48 cm."
+        },
+        {
+          "id": "C",
+          "text": "For detecting ions with 1 ≤ 𝐴 M ≤ 196 , the minimum height (𝑥 1 − 𝑥 0 ) of the detector is 55 cm."
+        },
+        {
+          "id": "D",
+          "text": "The minimum width 𝑤 of the region of the magnetic field for detecting ions with 𝐴 M = 196 is 56 cm."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q25",
+      "number": 25,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The dimensions of a cone are measured using a scale with a least count of 2 mm. The diameter of\nthe base and the height are both measured to be 20 .0 cm. The maximum percentage error in the\ndetermination of the volume is ______.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.286,
+        "yEnd": 0.3617,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q26",
+      "number": 26,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A ball is thrown from the location ( 𝑥 0 , 𝑦 0 ) = (0,0) of a horizontal playground with an initial speed\n𝑣 0 at an angle 𝜃 0 from the +𝑥 -direction. The ball is to be hit by a stone, which is thrown at the\nsame time from the location ( 𝑥 1 , 𝑦 1 ) = ( 𝐿, 0 ) . The stone is thrown at an angle (180 − 𝜃 1 ) from\nthe +𝑥 -direction with a suitable initial speed. For a fixed 𝑣 0 , when (𝜃 0 , 𝜃 1 ) = (45 ° , 45 ° ) , the stone\nhits the ball after time 𝑇 1 , and when (𝜃 0 , 𝜃 1 ) = (60 ° , 30 ° ) , it hits the ball after time 𝑇 2 . In such a\ncase, (𝑇 1 /𝑇 2 ) 2 is ______.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3776,
+        "yEnd": 0.509,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q27",
+      "number": 27,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A charge is kept at the central point P of a cylindrical region. The two edges subtend a half-angle \nat P, as shown in the figure. When  = 30 ∘ , then the electric flux through the curved surface of\nthe cylinder is Φ . If  = 60 ∘ , then the electric flux through the curved surface becomes Φ/√𝑛 ,\nwhere the value of n is______.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5122,
+        "yEnd": 0.5933,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q28",
+      "number": 28,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Two equilateral-triangular prisms P 1 and P 2 are kept with their sides parallel to each other, in\nvacuum, as shown in the figure. A light ray enters prism P 1 at an angle of incidence 𝜃 such that the\noutgoing ray undergoes minimum deviation in prism P 2 . If the respective refractive indices of P 1\nand P 2 are √ 3 and √3 , then 𝜃 = sin −1 [√ 3 sin ( 𝜋 )] , where  the value of  is ______.\n2 2 𝛽",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0549,
+        "yEnd": 0.2359,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q29",
+      "number": 29,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "An infinitely long thin wire, having a uniform charge density per unit length of 5 nC/m, is passing\nthrough a spherical shell of radius 1 m, as shown in the figure. A 10 nC charge is distributed\nuniformly over the spherical shell. If the configuration of the charges remains static, the magnitude\nof the potential difference between points P and R, in Volt, is ______.\n[Given: In SI units 1 = 9 × 10 9 , ln 2 = 0.7 . Ignore the area pierced by the wire.]\n4πϵ 0",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3257,
+        "yEnd": 0.5696,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q30",
+      "number": 30,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A spherical soap bubble inside an air chamber at pressure 𝑃 0 = 10 5 Pa has a certain radius so that\nthe excess pressure inside the bubble is Δ𝑃 = 144 Pa. Now, the chamber pressure is reduced to\n8𝑃 0 /27 so that the bubble radius and its excess pressure change. In this process, all the\ntemperatures remain unchanged. Assume air to be an ideal gas and the excess pressure Δ𝑃 in both\nthe cases to be much smaller than the chamber pressure. The new excess pressure Δ𝑃 in Pa is\n______.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6967,
+        "yEnd": 0.8074,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q31",
+      "number": 31,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The 8 th bright fringe above the point O oscillates with time between two extreme positions. The\nseparation between these two extreme positions, in micrometer (𝜇m) , is ______.",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7229,
+        "yEnd": 0.7713,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q32",
+      "number": 32,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The maximum speed in 𝜇 m/s at which the 8 th bright fringe will move is __________.\nPARAGRAPH II\nTwo particles, 1 and 2, each of mass 𝑚 , are connected by a massless spring, and are on a horizontal\nfrictionless plane, as shown in the figure. Initially, the two particles, with their center of mass at 𝑥 0 , are\noscillating with amplitude 𝑎 and angular frequency 𝜔. Thus, their positions at time 𝑡 are given by\n𝑥 1 (𝑡) = (𝑥 0 + 𝑑) + 𝑎 sin 𝜔𝑡 and 𝑥 2 (𝑡) = (𝑥 0 − 𝑑) − 𝑎 sin 𝜔𝑡 , respectively, where 𝑑 > 2𝑎 . Particle 3 of\nmass 𝑚 moves towards this system with speed 𝑢 0 = 𝑎𝜔/2 , and undergoes instantaneous elastic collision\nwith particle 2, at time 𝑡 0 . Finally, particles 1 and 2 acquire a center of mass speed 𝑣 cm and oscillate with\namplitude 𝑏 and the same angular frequency 𝜔 .",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3727,
+        "yEnd": 0.6608,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q33",
+      "number": 33,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If the collision occurs at time 𝑡 0 = 0 , the value of 𝑣 cm /(𝑎𝜔 ) will be __________.",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7111,
+        "yEnd": 0.7472,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q34",
+      "number": 34,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "If the collision occurs at time 𝑡 0 = 𝜋/(2𝜔) , then the value of 4𝑏 2 /𝑎 2 will be ________.\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3133,
+        "yEnd": 0.6919,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q35",
+      "number": 35,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "According to Bohr’s model, the highest kinetic energy is associated with the electron in the",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2722,
+        "yEnd": 0.4044,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "first orbit of H atom"
+        },
+        {
+          "id": "B",
+          "text": "first orbit of He +"
+        },
+        {
+          "id": "C",
+          "text": "second orbit of He +"
+        },
+        {
+          "id": "D",
+          "text": "second orbit of Li 2+"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q36",
+      "number": 36,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In a metal deficient oxide sample, M X Y 2 O 4 ( M and Y are metals) , M is present in both +2 and +3\n1\noxidation states and Y is in +3 oxidation state. If the fraction of M 2+\nions present in M is , the\n3\nvalue of X is _____.\n(A) 0.25 (B) 0.33 (C) 0.67 (D) 0.75",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4161,
+        "yEnd": 0.5687,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q37",
+      "number": 37,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "In the following reaction sequence, the major product Q is\n(A) (B)\n(C) (D)",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5879,
+        "yEnd": 0.8062,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q38",
+      "number": 38,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "(A) [PF 4 ] + [PF 6 ] − and [PCl 4 ] + [PF 6 ] −\n(C) PF 3 and PCl 3",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.47,
+        "yStart": 0.0701,
+        "yEnd": 0.1522,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q39",
+      "number": 39,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "An aqueous solution of hydrazine (N 2 H 4 ) is electrochemically oxidized by O 2 , thereby releasing\nchemical energy in the form of electrical energy. One of the products generated from the\nelectrochemical reaction is N 2 (g).\nChoose the correct statement(s) about the above process",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5555,
+        "yEnd": 0.8108,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "OH − ions react with N 2 H 4 at the anode to form N 2 (g) and water, releasing 4 electrons to the anode."
+        },
+        {
+          "id": "B",
+          "text": "At the cathode, N 2 H 4 breaks to N 2 (g) and nascent hydrogen released at the electrode reacts with oxygen to form water."
+        },
+        {
+          "id": "C",
+          "text": "At the cathode, molecular oxygen gets converted to OH − ."
+        },
+        {
+          "id": "D",
+          "text": "Oxides of nitrogen are major by-products of the electrochemical process."
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q40",
+      "number": 40,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The option(s) with correct sequence of reagents for the conversion of P to Q is(are)",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0701,
+        "yEnd": 0.3138,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "i) Lindlar’s catalyst, H 2 ; ii) SnCl 2 /HCl; iii) NaBH 4 ; iv) H 3 O +"
+        },
+        {
+          "id": "B",
+          "text": "i) Lindlar’s catalyst, H 2 ; ii) H 3 O + ; iii) SnCl 2 /HCl; iv) NaBH 4"
+        },
+        {
+          "id": "C",
+          "text": "i) NaBH 4 ; ii) SnCl 2 /HCl; iii) H 3 O + ; iv) Lindlar’s catalyst, H 2"
+        },
+        {
+          "id": "D",
+          "text": "i) Lindlar’s catalyst, H 2 ; ii) NaBH 4 ; iii) SnCl 2 /HCl; iv) H 3 O +"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q41",
+      "number": 41,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The compound(s) having peroxide linkage is(are)",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3324,
+        "yEnd": 0.458,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "H 2 S 2 O 7"
+        },
+        {
+          "id": "B",
+          "text": "H 2 S 2 O 8"
+        },
+        {
+          "id": "C",
+          "text": "H 2 S 2 O 5"
+        },
+        {
+          "id": "D",
+          "text": "H 2 SO 5"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q42",
+      "number": 42,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "To form a complete monolayer of acetic acid on 1g of charcoal, 100 mL of 0.5 M acetic acid was\nused. Some of the acetic acid remained unadsorbed. To neutralize the unadsorbed acetic acid, 40\nmL of 1 M NaOH solution was required. If each molecule of acetic acid occupies P x 10 − 23 m 2\nsurface area on charcoal, the value of P is _____.\n[Use given data: Surface area of charcoal = 1.5 x 10 2 m 2 g − 1 ; Avogadro’s number (N A ) = 6.0 x 10 23\nmol − 1 ]",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2863,
+        "yEnd": 0.4597,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q43",
+      "number": 43,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Vessel-1 contains w 2 g of a non-volatile solute X dissolved in w 1 g of water. Vessel-2 contains w 2 g\nof another non-volatile solute Y dissolved in w 1 g of water. Both the vessels are at the same\ntemperature and pressure. The molar mass of X is 80% of that of Y . The van’t Hoff factor for X is\n1.2 times of that of Y for their respective concentrations.\nThe elevation of boiling point for solution in Vessel-1 is _____ % of the solution in Vessel-2.",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4872,
+        "yEnd": 0.6301,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q44",
+      "number": 44,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "For a double strand DNA, one strand is given below:\nThe amount of energy required to split the double strand DNA into two single strands is _____ kcal\nmol − 1 .\n[Given: Average energy per H-bond for A-T base pair = 1.0 kcal mol − 1 , G-C base pair = 1.5 kcal\nmol − 1 , and A-U base pair = 1.25 kcal mol − 1 . Ignore electrostatic repulsion between the phosphate\ngroups.]",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6536,
+        "yEnd": 0.8266,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q45",
+      "number": 45,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "A sample initially contains only U-238 isotope of uranium. With time, some of the U-238\nradioactively decays into Pb-206 while the rest of it remains undisintegrated.\nWhen the age of the sample is P x10 8 years, the ratio of mass of Pb-206 to that of U-238 in the\nsample is found to be 7. The value of P is _____.\n[Given: Half-life of U-238 is 4.5 x10 9 years; log e 2 = 0.693]",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0552,
+        "yEnd": 0.1983,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q46",
+      "number": 46,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Among [Co(CN) 4 ] 4− , [Co(CO) 3 (NO)], XeF 4 , [PCl 4 ] + , [PdCl 4 ] 2− , [ICl 4 ] − , [Cu(CN) 4 ] 3− and\nP 4 the total number of species with tetrahedral geometry is _____.",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2209,
+        "yEnd": 0.2917,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q47",
+      "number": 47,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "An organic compound P having molecular formula C 6 H 6 O 3 gives ferric chloride test and does not\nhave intramolecular hydrogen bond. The compound P reacts with 3 equivalents of NH 2 OH to\nproduce oxime Q . Treatment of P with excess methyl iodide in the presence of KOH produces\ncompound R as the major product. Reaction of R with excess iso -butylmagnesium bromide\nfollowed by treatment with H 3 O + gives compound S as the major product.\nThe total number of methyl ( − CH 3 ) group(s) in compound S is _____.",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3064,
+        "yEnd": 0.4763,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q48",
+      "number": 48,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "Sum of number of oxygen atoms in S and T is _____.\n“PARAGRAPH I”\nAn organic compound P with molecular formula C 9 H 18 O 2 decolorizes bromine water and also shows\npositive iodoform test. P on ozonolysis followed by treatment with H 2 O 2 gives Q and R . While compound\nQ shows positive iodoform test, compound R does not give positive iodoform test. Q and R on oxidation\nwith pyridinium chlorochromate (PCC) followed by heating give S and T , respectively. Both S and T show\npositive iodoform test.\nComplete copolymerization of 500 moles of Q and 500 moles of R gives one mole of a single acyclic\ncopolymer U .\n[Given, atomic mass: H =1, C = 12, O =16]",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6019,
+        "yEnd": 0.8685,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q49",
+      "number": 49,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The molecular weight of U is _____.",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.8768,
+        "yEnd": 0.9118,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q50",
+      "number": 50,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The number of moles of potassium iodide required to produce two moles of P is _____.\n“PARAGRAPH II”\nWhen potassium iodide is added to an aqueous solution of potassium ferricyanide, a reversible reaction is\nobserved in which a complex P is formed. In a strong acidic medium, the equilibrium shifts completely\ntowards P . Addition of zinc chloride to P in a slightly acidic medium results in a sparingly soluble complex\nQ .",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2367,
+        "yEnd": 0.4472,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    },
+    {
+      "id": "pyq-jee-adv-2024-p2-q51",
+      "number": 51,
+      "sectionId": "phy",
+      "type": "MCQ",
+      "text": "The number of zinc ions present in the molecular formula of Q is _____.\nEND OF THE QUESTION PAPER",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4667,
+        "yEnd": 0.836,
+        "pageWidth": 595.44,
+        "pageHeight": 841.68
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "marks": 4,
+      "negativeMarks": 1
+    }
+  ],
+  "officialSource": {
+    "authority": "IITs / JAB (JEE Advanced Archive)",
+    "sourceTier": "official",
+    "canonicalKey": "JEE_ADV::2024::P2",
+    "contentHash": "2f01767b18f95ff9dd520879ae139afd0ea824d95c41f885db618db1f4326b4b",
+    "questionPaperUrl": "https://jeeadv.ac.in/past_qps/2024_2_English.pdf",
+    "portalUrl": "https://jeeadv.ac.in/archive.html",
+    "syncedAt": "2026-12-29T17:39:51.274Z"
+  },
+  "metadata": {
+    "year": "2024",
+    "shift": "Paper 2",
+    "language": "English",
+    "totalMarks": 204
+  }
+}

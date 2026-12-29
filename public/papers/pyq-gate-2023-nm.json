@@ -1,0 +1,2268 @@
+{
+  "id": "pyq-gate-2023-nm",
+  "title": "GATE 2023 — NM",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper & Answer Key",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565677147,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2023-nm-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "“You are delaying the completion of the task. Send _______ contributions at the\nearliest.”",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1487,
+        "yEnd": 0.4802,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "you are"
+        },
+        {
+          "id": "B",
+          "text": "your"
+        },
+        {
+          "id": "C",
+          "text": "you’re"
+        },
+        {
+          "id": "D",
+          "text": "yore"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "References : ______ : : Guidelines : Implement\n(By word meaning)",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5376,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sight"
+        },
+        {
+          "id": "B",
+          "text": "Site"
+        },
+        {
+          "id": "C",
+          "text": "Cite"
+        },
+        {
+          "id": "D",
+          "text": "Plagiarise Page 1 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In the given figure, PQRS is a parallelogram with PS = 7 cm, PT = 4 cm and\nPV = 5 cm. What is the length of RS in cm? (The diagram is representative.)\nP 7\n5 90 °\n4\n90 ° V\nQ T R",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.61,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20 7"
+        },
+        {
+          "id": "B",
+          "text": "28 5"
+        },
+        {
+          "id": "C",
+          "text": "9 2"
+        },
+        {
+          "id": "D",
+          "text": "35 4 Page 2 of 45"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "In 2022, June Huh was awarded the Fields medal, which is the highest prize in\nMathematics.\nWhen he was younger, he was also a poet. He did not win any medals in the\nInternational Mathematics Olympiads. He dropped out of college.\nBased only on the above information, which one of the following statements can be\nlogically inferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Every Fields medalist has won a medal in an International Mathematics Olympiad."
+        },
+        {
+          "id": "B",
+          "text": "Everyone who has dropped out of college has won the Fields medal."
+        },
+        {
+          "id": "C",
+          "text": "All Fields medalists are part-time poets."
+        },
+        {
+          "id": "D",
+          "text": "Some Fields medalists have dropped out of college. Page 3 of 45"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)\nP N\nM\nQ",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6 Page 4 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Human beings are one among many creatures that inhabit an imagined world. In\nthis imagined world, some creatures are cruel. If in this imagined world, it is given\nthat the statement “Some human beings are not cruel creatures” is FALSE, then\nwhich of the following set of statement(s) can be logically inferred with certainty ?\n(i) All human beings are cruel creatures.\n(ii) Some human beings are cruel creatures.\n(iii) Some creatures that are cruel are human beings.\n(iv) No human beings are cruel creatures.",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.5351,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "only (i)"
+        },
+        {
+          "id": "B",
+          "text": "only (iii) and (iv)"
+        },
+        {
+          "id": "C",
+          "text": "only (i) and (ii)"
+        },
+        {
+          "id": "D",
+          "text": "(i), (ii) and (iii)"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q7",
+      "number": 7,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "To construct a wall, sand and cement are mixed in the ratio of 3:1. The cost of sand\nand that of cement are in the ratio of 1:2.\nIf the total cost of sand and cement to construct the wall is 1000 rupees, then what\nis the cost (in rupees) of cement used?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5792,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "400"
+        },
+        {
+          "id": "B",
+          "text": "600"
+        },
+        {
+          "id": "C",
+          "text": "800"
+        },
+        {
+          "id": "D",
+          "text": "200 Page 5 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Lanka, which is battling its worst economic crisis in decades, until the country has\nan adequate macroeconomic policy framework in place. In a statement, the World\nBank said Sri Lanka needed to adopt structural reforms that focus on economic\nstabilisation and tackle the root causes of its crisis. The latter has starved it of\nforeign exchange and led to shortages of food, fuel, and medicines. The bank is\nrepurposing resources under existing loans to help alleviate shortages of essential\nitems such as medicine, cooking gas, fertiliser, meals for children, and cash for\nvulnerable households.\nBased only on the above passage, which one of the following statements can be\ninferred with certainty ?",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.6096,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "According to the World Bank, the root cause of Sri Lanka’s economic crisis is that it does not have enough foreign exchange."
+        },
+        {
+          "id": "B",
+          "text": "The World Bank has stated that it will advise the Sri Lankan government about how to tackle the root causes of its economic crisis."
+        },
+        {
+          "id": "C",
+          "text": "According to the World Bank, Sri Lanka does not yet have an adequate macroeconomic policy framework."
+        },
+        {
+          "id": "D",
+          "text": "The World Bank has stated that it will provide Sri Lanka with additional funds for essentials such as food, fuel, and medicines."
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "The coefficient of 𝑥 4 in the polynomial (𝑥 − 1) 3 (𝑥 − 2) 3 is equal to _______.",
+      "pdfMeta": {
+        "pageNumber": 6,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6305,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "̶ 3"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "21 Page 6 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following shapes can be used to tile (completely cover by\nrepeating) a flat plane, extending to infinity in all directions, without leaving any\nempty spaces in between them? The copies of the shape used to tile are identical\nand are not allowed to overlap.",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "circle"
+        },
+        {
+          "id": "B",
+          "text": "regular octagon"
+        },
+        {
+          "id": "C",
+          "text": "regular pentagon"
+        },
+        {
+          "id": "D",
+          "text": "rhombus Page 7 of 45"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider the function 𝑧 = tan −1 ( 𝑥 ) , where 𝑥 = 𝑢 sin 𝑣 and 𝑦 = 𝑢 cos 𝑣 .\n𝑦\nThe partial derivative, 𝜕𝑧 is\n𝜕𝑣",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4939,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "2 Consider the function 𝑧 = 𝑥 3 − 2𝑥 2 𝑦 + 𝑥𝑦 2 + 1 . The directional derivative of\n𝑧 at the point (1, 2) along the direction 3𝑖̂ + 4𝑗̂ is",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.519,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "−1"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "−2 Page 8 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "3 The vapor quality of steam in the turbine of a Rankine cycle can be improved by\nemploying",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "regeneration of steam"
+        },
+        {
+          "id": "B",
+          "text": "intercooler"
+        },
+        {
+          "id": "C",
+          "text": "reheating"
+        },
+        {
+          "id": "D",
+          "text": "cogeneration Page 9 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "4 In the following “GZ (righting lever arm)” versus “angle of heel” curve, the point\n‘X’ indicates",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "angle of loll"
+        },
+        {
+          "id": "B",
+          "text": "angle of vanishing stability"
+        },
+        {
+          "id": "C",
+          "text": "deck edge immersion angle"
+        },
+        {
+          "id": "D",
+          "text": "trim angle Page 10 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Comparing a catamaran (with a separation between demi-hulls) and a mono-hull\ncraft of the same displacement and water plane area, the initial metacentric radius\nof the catamaran will be",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "same as that of the mono-hull"
+        },
+        {
+          "id": "B",
+          "text": "one-half of the mono-hull"
+        },
+        {
+          "id": "C",
+          "text": "greater than that of the mono-hull"
+        },
+        {
+          "id": "D",
+          "text": "one-third of the mono-hull Page 11 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The time series of rudder angle (δ) and heading angle (ψ) during a ship’s\nmaneuver are shown in the following figure. Identify the maneuver and the\nassociated parameters (p, q, r and s)",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "turning maneuver p: heading angle, q: rudder angle, r: 1 st overshoot angle, s: 2 nd overshoot angle"
+        },
+        {
+          "id": "B",
+          "text": "spiral maneuver p: heading angle, q: rudder angle, r: 1 st overshoot angle, s: 2 nd overshoot angle"
+        },
+        {
+          "id": "C",
+          "text": "zig-zag maneuver p: rudder angle, q: heading angle, r: 1 st overshoot angle, s: 2 nd overshoot angle"
+        },
+        {
+          "id": "D",
+          "text": "zig-zag maneuver p: heading angle, q: rudder angle, r: 1 st overshoot angle, s: 2 nd overshoot angle Page 12 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A closed system undergoing a thermodynamic cycle consisting of two reversible\nisothermal and two reversible adiabatic processes is shown in the following\nfigure. If 𝛿𝑄 is the infinitesimal heat transfer and T is the instantaneous\ntemperature, then the value of the contour integral ∮ 𝛿𝑄\nT",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "is positive"
+        },
+        {
+          "id": "B",
+          "text": "is negative"
+        },
+        {
+          "id": "C",
+          "text": "is zero"
+        },
+        {
+          "id": "D",
+          "text": "cannot be determined Page 13 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In a marine steam power cycle employing regeneration, the feed water heater for\nwaste heat recovery is placed after the",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4532,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "boiler"
+        },
+        {
+          "id": "B",
+          "text": "turbine"
+        },
+        {
+          "id": "C",
+          "text": "condenser"
+        },
+        {
+          "id": "D",
+          "text": "pump"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "From the following, choose the offshore platform that can be used ONLY for\noffshore drilling purpose.",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4918,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Jacket platform"
+        },
+        {
+          "id": "B",
+          "text": "Jackup platform"
+        },
+        {
+          "id": "C",
+          "text": "Tension leg platform"
+        },
+        {
+          "id": "D",
+          "text": "SPAR Page 14 of 45"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Which method among the following is based on the strain energy principle?",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4287,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Conjugate beam method"
+        },
+        {
+          "id": "B",
+          "text": "Castigliano’s method"
+        },
+        {
+          "id": "C",
+          "text": "Slope-deflection method"
+        },
+        {
+          "id": "D",
+          "text": "Moment distribution method"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "1 In dimensional analysis, according to Buckingham’s 𝜋 -theorem, if n is the total\nnumber of variables and m is the number of independent dimensions, then the\nmaximum number of independent dimensionless 𝜋 -groups will be",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4673,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑚 − 𝑛"
+        },
+        {
+          "id": "B",
+          "text": "𝑚𝑛"
+        },
+        {
+          "id": "C",
+          "text": "𝑚 + 𝑛"
+        },
+        {
+          "id": "D",
+          "text": "𝑛 − 𝑚 Page 15 of 45"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "2 A submerged cylinder of diameter 1 m is rotating clockwise at 100 rpm, in a flow\nwith a free stream velocity of 10 m/s. Assuming ideal flow, the number of\nstagnation points on the cylinder is",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "0 Page 16 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "3 The buoyancy curve variation of a ship floating in still water and in waves is\nshown in the following figure. The total area under each curve is the same. The\ncases ‘X’ and ‘Y’ correspond to",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "X: wave crest is amidships, Y: wave crest is amidships"
+        },
+        {
+          "id": "B",
+          "text": "X: wave trough is amidships, Y: wave trough is amidships"
+        },
+        {
+          "id": "C",
+          "text": "X: wave trough is amidships, Y: wave crest is amidships"
+        },
+        {
+          "id": "D",
+          "text": "X: wave crest is amidships, Y: wave trough is amidships Page 17 of 45"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2023-nm-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "Let 𝑋 be any random variable and 𝑌 = −2𝑋 + 3 .\nIf 𝐸[𝑌] = 1 and 𝐸[𝑌 2 ] = 9 , then which of the following are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.4701,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐸[𝑋] = 1"
+        },
+        {
+          "id": "B",
+          "text": "𝐸[𝑋] = −2"
+        },
+        {
+          "id": "C",
+          "text": "𝑉𝑎𝑟 (𝑋) = 1"
+        },
+        {
+          "id": "D",
+          "text": "𝑉𝑎𝑟 (𝑋) = 2"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "𝑑𝑧\nConsider the contour integral ∮ , along the curve |𝑧| = 3\noriented\n𝑧 4 +𝑧 3\n−2𝑧 2\nin the counterclockwise direction. If 𝑅𝑒𝑠[𝑓, 𝑧 0 ] denotes the residue of 𝑓(𝑧) at the\npoint 𝑧 0 , then which of the following are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5083,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑅𝑒𝑠[𝑓, 0] = −1/4"
+        },
+        {
+          "id": "B",
+          "text": "𝑅𝑒𝑠[𝑓, 1] = 1/3"
+        },
+        {
+          "id": "C",
+          "text": "𝑅𝑒𝑠[𝑓, −2] = −1/12"
+        },
+        {
+          "id": "D",
+          "text": "𝑅𝑒𝑠[𝑓, 2] = −1 Page 18 of 45"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A stationary ship has longitudinal symmetry. The surge, sway and heave motions\nare represented by indices 1-2 -3, respectively and roll, pitch and yaw motions are\nrepresented by indices 4-5-6, respectively. Which of the following are TRUE\nabout the added mass (A ij )?",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A 35 = A 53"
+        },
+        {
+          "id": "B",
+          "text": "A 62 = A 26"
+        },
+        {
+          "id": "C",
+          "text": "A 46 = A 64"
+        },
+        {
+          "id": "D",
+          "text": "A 33 = A 55 Page 19 of 45"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The failure modes that may be observed in a riveted joint to fasten two plate\nmembers, subjected to shear load are",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "bending of the rivet"
+        },
+        {
+          "id": "B",
+          "text": "shearing of the rivet"
+        },
+        {
+          "id": "C",
+          "text": "tensile failure of a plate member"
+        },
+        {
+          "id": "D",
+          "text": "tensile failure of the rivet Page 20 of 45"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "A rectangular barge is freely floating in a drydock as shown in the following\nfigure. For longitudinal strength analysis which of the following are TRUE?",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5847,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The barge is considered as a free-free beam"
+        },
+        {
+          "id": "B",
+          "text": "At aft and forward ends: shear force = 0, bending moment = 0"
+        },
+        {
+          "id": "C",
+          "text": "The barge is considered as a fixed-fixed beam"
+        },
+        {
+          "id": "D",
+          "text": "At aft and forward ends: shear force ≠ 0, bending moment ≠ 0"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A ship of length 180 m has a displacement of 14400 tonnes and is floating on an\neven keel in sea water of density 1025 kg/m 3 . The trim changes by 0.18 m when\na weight of 120 tonnes that is already onboard, is shifted 24 m forward. The\nlongitudinal metacentric height is ______ m.\nPage 21 of 45",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6234,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 200,
+        "max": 200
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A piezometer and a pitot tube measure the static and the total pressure of a fluid\nin a pipe flow respectively. The piezometer reads 100 kPa and the pitot tube shows\n200 kPa. The density of the fluid is 1000 kg/m 3 . The velocity of the flow is ______\nm/s (round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2336,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 13.5,
+        "max": 14.5
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "1 A Carnot heat engine operates between two reservoirs of temperatures 900 o C\n(T H ) and 30 o C (T L ). If the heat transferred during one cycle to the engine from\nT H is 150 kJ, then the energy rejected to T L is _________ kJ (round off to the\nnearest integer)",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2718,
+        "yEnd": 0.4151,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 38,
+        "max": 39
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "2 An oil tanker of breadth 20 m and having a displacement of 24000 tonnes in sea\nwater (density of sea water = 1025 kg/m 3 ) is carrying oil of relative density 0.8\nin 9 longitudinally distributed tanks which are all half-filled. Each longitudinal\ntank is 12 m long and 16 m wide. The apparent change in vertical center of gravity,\ndue to the presence of oil in the tanks is _______ m (round off to one decimal\nplace)",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4537,
+        "yEnd": 0.6454,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.1,
+        "max": 1.3
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "3 For a regular sinusoidal wave propagating in deep water having wave height of\n3.5 m and wave period of 9 s, the wave steepness is _______ (round off to three\ndecimal places)\nPage 22 of 45",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6839,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.025,
+        "max": 0.032
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "4 A solid cantilever shaft of diameter 0.1 m and length 2 m is subjected to a torque\nof 10 kN-m at the free end (shear modulus is 82 GPa). The maximum induced\nshear stress is ______ N/mm 2 (round off to the nearest integer).",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.2093,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 50,
+        "max": 52
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "5 If a random variable 𝑋 has the probability density function\n5 4\n𝑓(𝑥) = { 32 𝑥 if 0 ≤ 𝑥 ≤ 2\n0 otherwise\nand if 𝑌 = 𝑋 2 , then the expected value of 𝑌 is _________ (round off to one\ndecimal place)\nPage 23 of 45",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2479,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 2.8,
+        "max": 2.9
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The value of the surface integral ∬(𝑥 2 𝑑𝑦𝑑𝑧 + 𝑦 2 𝑑𝑧𝑑𝑥 + 𝑧 2 𝑑𝑥𝑑𝑦) over the\nsurface of the cube given by 0 ≤ 𝑥 ≤ 2, 0 ≤ 𝑦 ≤ 2, 0 ≤ 𝑧 ≤ 2 , is",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.118,
+        "yEnd": 0.4708,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "If the system of linear equations, 𝑥 − 𝑎𝑦 − 𝑧 = 0, 𝑎𝑥 − 𝑦 − 𝑧 = 0 ,\nx + 𝑦 − 𝑧 = 0 , has infinite number of solutions, then the possible values of 𝑎 are",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4963,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0, 1"
+        },
+        {
+          "id": "B",
+          "text": "-1, 2"
+        },
+        {
+          "id": "C",
+          "text": "-1, 1"
+        },
+        {
+          "id": "D",
+          "text": "0, -1 Page 24 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two 30 m long bilge keels of mass 40 tonnes each, are fitted at the turn of the\nbilge on port and starboard sides of a ship. The cross section of the bilge keel is\nshown in the following figure. Assume density of water = 1000 kg/m 3 . If the TPC\n(tonnes per centimeter) immersion of the ship is 50, then the change in the mean\ndraft is _____ cm",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0.8"
+        },
+        {
+          "id": "C",
+          "text": "0.6"
+        },
+        {
+          "id": "D",
+          "text": "1.6 Page 25 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The layout of a Tension Leg Platform (TLP) is shown in the following figure. It\nconsists of four interconnected pontoons at the bottom and four cylindrical columns,\nwhich support the working platform at the top. The density of sea water is\n1025 kg/m 3 . Neglect the weight and buoyancy of the tethers. During operation, the\nmaximum mass (in metric tonnes) of the entire structure must lie between",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18630 and 18635"
+        },
+        {
+          "id": "B",
+          "text": "28635 and 28640"
+        },
+        {
+          "id": "C",
+          "text": "25655 and 25660"
+        },
+        {
+          "id": "D",
+          "text": "24560 and 24565 Page 26 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The trajectory of a model ship during a pure sway PMM test is shown below.\nThe steady forward speed, u is 2.0 m/s. The maximum amplitude of sway motion,\n𝑦 𝑀𝑎𝑥 is 0.5 m and its period is 8 s. The magnitude of maximum drift angle, in\ndegrees (round off to the nearest integer), and the magnitude of maximum sway\nacceleration, in m/s 2 (round off to one decimal place), of the model respectively\nare",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11 and 0.3"
+        },
+        {
+          "id": "B",
+          "text": "13 and 0.5"
+        },
+        {
+          "id": "C",
+          "text": "15 and 0.2"
+        },
+        {
+          "id": "D",
+          "text": "9 and 0.1 Page 27 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A ship of length 125 m has a design speed of 25 knots (1 knot = 0.5144 m/s). A\n5.0 m long geometrically similar model with wetted surface area of 4 m 2 has a\ncoefficient of residuary resistance of 1.346 x 10 -3 at the corresponding speed. The\nship’s residuary resistance in kN (in sea water of density 1025 kg/m 3 ), and the\nmodel speed in knots (round off to the nearest integer) respectively are",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "285 and 5"
+        },
+        {
+          "id": "B",
+          "text": "17 and 5"
+        },
+        {
+          "id": "C",
+          "text": "285 and 1"
+        },
+        {
+          "id": "D",
+          "text": "17 and 1 Page 28 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A fully filled water tank OABCD has a circular arc (AB) of radius 10 m at the\nbottom as shown in the following figure. The height BC is 10 m. The length OA\nand CD are 5 m and 15 m, respectively. The density of the water is 𝜌 kg/m 3 and\nthe acceleration due to gravity is 𝑔 m/s 2 . The magnitude of the resultant\nhydrostatic force per unit width acting on AB in N/m lies between",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "190 𝜌𝑔 and 200 𝜌𝑔"
+        },
+        {
+          "id": "B",
+          "text": "210 𝜌𝑔 and 220 𝜌𝑔"
+        },
+        {
+          "id": "C",
+          "text": "230 𝜌𝑔 and 240 𝜌𝑔"
+        },
+        {
+          "id": "D",
+          "text": "250𝜌𝑔 and 260 𝜌𝑔 Page 29 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The velocity vector of a 2D flow field is given by\nThe acceleration is",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.53,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 𝑥 2 𝑡𝑦 𝒊̂ + (𝑥 2 + 4𝑥𝑦 2 𝑡) 𝒋̂"
+        },
+        {
+          "id": "B",
+          "text": "4 𝑥 2 𝑡𝑦 𝒊̂ − (𝑥 2 + 4𝑥𝑦 2 𝑡) 𝒋̂"
+        },
+        {
+          "id": "C",
+          "text": "4𝑥 2 𝑡𝑦 𝒊̂ + 𝑥 2 𝒋̂"
+        },
+        {
+          "id": "D",
+          "text": "𝑥 2 𝒋̂ Page 30 of"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Water is flowing with a free stream velocity of 0.25 m/s around a submerged flat\nplate of 2 m length (in the direction of flow) and 1 m width. The local shear stress\nat a distance x from the leading edge of the plate is given by\n0.332𝜌𝑢 2\n𝜏 =\n√𝑅𝑒 𝑥\nwhere 𝜌 = 1000 kg/m 3 is the density of the water, 𝑢 is the free stream velocity\nand 𝑅𝑒 𝑥 is the Reynolds number at 𝑥 . Assume that the flow is laminar, and the\nkinematic viscosity of water is 10 -6 m 2 /s. The drag force (in Newton) acting on\none side of the plate lies between",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0 and 0.05"
+        },
+        {
+          "id": "B",
+          "text": "0.05 and 0.10"
+        },
+        {
+          "id": "C",
+          "text": "0.10 and 0.15"
+        },
+        {
+          "id": "D",
+          "text": "0.15 and 0.20 Page 31 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a 2D ideal flow, let 𝜑 be the velocity potential and 𝜓 be the stream function.\nWhich one of the following is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "∇ 2 𝜑 = 0 and |∇𝜓| 2 = |∇𝜑| 2"
+        },
+        {
+          "id": "B",
+          "text": "∇ 2 𝜑 = 0 and ∇𝜓. ∇𝜑 ≠ 0"
+        },
+        {
+          "id": "C",
+          "text": "∇ 2 𝜓 = 0 and |∇𝜓| 2 ≠ |∇𝜑| 2"
+        },
+        {
+          "id": "D",
+          "text": "∇ 2 𝜓 = 0 and ∇𝜓 × ∇𝜑 = 0 Page 32 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A long body with elliptical cross section is held perpendicular to a 2D uniform\nsteady flow field of horizontal velocity 𝑈 ∞ as shown in the following figure. The\nheights of the control volume (bounded by the dashed lines) at the inlet and outlet\nare 2 h and 4 h , respectively. The profile of the horizontal velocity far downstream\nis given by 𝑈(𝑦) = 𝑈 ∞ 𝑦 . The density of the fluid is 𝜌 . The magnitude of the drag\n2ℎ\nforce per unit length acting on the body is",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2𝜌𝑈 ∞ 2 ℎ 3"
+        },
+        {
+          "id": "B",
+          "text": "𝜌𝑈 ∞ 2 ℎ 3"
+        },
+        {
+          "id": "C",
+          "text": "𝜌𝑈 ∞ 2 ℎ 2"
+        },
+        {
+          "id": "D",
+          "text": "2√2 𝜌𝑈 ∞ 2 ℎ 3 Page 33 of 45"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A ‘T’ section is welded to the flat bottom shell plate of a ship as shown in the\nfollowing figure (bottom shell longitudinal). The neutral axis of the ship’s\nmidship section is 14 m above the bottom shell plate. The distance (X) of neutral\naxis of the ‘T’ section from the ship’s neutral axis is ________ m (round off to\ntwo decimal places)",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12.63"
+        },
+        {
+          "id": "B",
+          "text": "13.63"
+        },
+        {
+          "id": "C",
+          "text": "15.24"
+        },
+        {
+          "id": "D",
+          "text": "11.24 Page 34 of 45"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "8 A vertical frictionless piston-cylinder arrangement contains air of mass 1 kg.\nDuring a process, 50 J of heat is transferred from outside to the system such that\nthe piston is raised slowly by 0.1 m from its initial equilibrium position. The mass\nof the piston is 1 kg, and the diameter is 0.1 m. Assume that g = 9.81 m/s 2 , and\nP atm = 100 kPa. The change in internal energy of the air in J (round off to two\ndecimal places) lies between",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "28.45 and 28.55"
+        },
+        {
+          "id": "B",
+          "text": "-28.55 and -28.45"
+        },
+        {
+          "id": "C",
+          "text": "-29.55 and -29.45"
+        },
+        {
+          "id": "D",
+          "text": "129.45 and 129.55 Page 35 of 45"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q49",
+      "number": 49,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "An insulated nozzle has an inlet cross-sectional area of 314 cm 2 . Air flows\nthrough the nozzle with an inlet temperature of 300 K at a steady rate of\n1.256 m 3 /s. The velocity at the exit is greater than that at the inlet by 210 m/s.\nAssume a constant C p = 1.004 kJ/kg-K. The temperature (in K) of air at the exit\nof the nozzle lies between",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.5138,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "330 and 331"
+        },
+        {
+          "id": "B",
+          "text": "269 and 270"
+        },
+        {
+          "id": "C",
+          "text": "320 and 321"
+        },
+        {
+          "id": "D",
+          "text": "277 and 278"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The heave natural frequencies of a Jacket structure, FPSO and a semi-\nsubmersible are  J ,  F and  S respectively . Each one of them has a pay load\ncapacity of 10000 tonnes. Which of the following is TRUE?",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5393,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " J <  F <  S"
+        },
+        {
+          "id": "B",
+          "text": " J >  F >  S"
+        },
+        {
+          "id": "C",
+          "text": " J <  S <  F"
+        },
+        {
+          "id": "D",
+          "text": " J >  S >  F Page 36 of 45"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A simply supported beam with an overhang has experienced the bending moment\nas shown below. The corresponding concentrated load is",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5 kN at mid span of PR"
+        },
+        {
+          "id": "B",
+          "text": "10 kN at Q"
+        },
+        {
+          "id": "C",
+          "text": "10 kN at mid span of RS"
+        },
+        {
+          "id": "D",
+          "text": "5 kN at S Page 37 of 45"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2023-nm-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "3 −1 −1 −1\nLet 𝐿 = ( −1 −1 −1 2 −1 3 0 0 ). Which of the following are TRUE?\n−1 0 −1 1\n0 0 0 0",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0898,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The matrix 𝐿 is row equivalent to ( −1 −1 −1 2 −1 3 0 0 ) −1 0 −1 1"
+        },
+        {
+          "id": "B",
+          "text": "The linear system 𝐿𝑥 = 𝑏 has a solution for all 𝑏 1"
+        },
+        {
+          "id": "C",
+          "text": "For 𝑏 ≠ ( 1 1 ) , the system 𝐿𝑥 = 𝑏 has a solution 1"
+        },
+        {
+          "id": "D",
+          "text": "Rank of the matrix 𝐿 is 3 Page 38 of 45"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "For a given time varying load applied on a single degree of freedom system, the\ndynamic response amplitude is always less than the static response amplitude if\nthe applied loading frequency is greater than 1.5 times the natural frequency of",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "the system"
+        },
+        {
+          "id": "B",
+          "text": "the damping is greater than 70% of critical damping"
+        },
+        {
+          "id": "C",
+          "text": "the damping is exactly 1/3 rd of critical damping the applied loading frequency is less than the natural frequency of the system"
+        },
+        {
+          "id": "D",
+          "text": "for an undamped system Page 39 of 45"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "MSQ",
+      "text": "The stress field,\n𝜎 𝑥 = 4𝑥 3 + 3𝑥 2 𝑦 + 5𝑥𝑦 2\n𝜎 𝑦 = −𝑥 3 + 6𝑥 2 𝑦 − 7𝑥𝑦 2\n𝜏 𝑥𝑦 = −5𝑥 2 𝑦 − 3𝑥𝑦 2\nwould satisfy the strain compatibility condition if",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.5496,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "both  x and  y are multiplied by ½"
+        },
+        {
+          "id": "B",
+          "text": "both  x and  y are multiplied by 2"
+        },
+        {
+          "id": "C",
+          "text": " xy is multiplied by ½"
+        },
+        {
+          "id": "D",
+          "text": " xy is multiplied by 2"
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ],
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "If 𝑦(𝑥) is the solution of the differential equation\n(1 + 𝑥 2 )𝑦 ′′ − 2𝑥𝑦 ′ = 0\nsatisfying 𝑦(0) = 0 and 𝑦 ′ (0) = 3 , then 𝑦(1) equals ________",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5746,
+        "yEnd": 0.7059,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a ship of length L = 100 m, the distance between the bow and stern pressure\nsystem is 0.942L. Assume g = 10 m/s 2 . The ship velocity corresponding to the\nprismatic hump of the wave making resistance curve is ________ m/s (round off\nto one decimal place)\nPage 40 of 45",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7445,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 9.9,
+        "max": 10.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A vessel of 100 m length has a constant triangular cross-section with a depth of\n12 m and breadth of 15 m as shown in following figure. The vessel has a vertical\ncenter of gravity (KG) = 6.675 m. The minimum draft (d), at which the vessel\nwill become stable is _______ m (round off to one decimal place)",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3232,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 7.1,
+        "max": 7.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "For a marine screw propeller, the open water characteristics at J = 0.6 are\nK T = 0.1336 and 10 K Q = 0.2010. The open water propeller efficiency 𝜂 𝑜 , is\n_______ (round off to two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4509,
+        "yEnd": 0.569,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.62,
+        "max": 0.65
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Saturated liquid water (m = 1 kg) initially at 0.101 MPa and 100 o C is heated at\nconstant pressure until the temperature increases to 500 o C. Assume a constant\nC p of steam = 1.9 kJ/kg-K, and enthalpy of vaporization, h fg = 2257 kJ/kg\nat 0.101 MPa. The change in entropy of the water is ________ kJ/K (round off to\ntwo decimal places)\nPage 41 of 45",
+      "pdfMeta": {
+        "pageNumber": 41,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6072,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 7.35,
+        "max": 7.55
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A simple vapor compression refrigeration cycle with ammonia as the working\nfluid operates between 30 o C and −10 ℃ as shown in the following figure. The\nsaturated liquid and vapor enthalpies at 30 o C and −10 ℃ are provided in the\ntable below. If the COP of the cycle is 5.6, the specific enthalpy at the inlet to the\ncondenser is ______ kJ/kg (round off to the nearest integer)\nTemperature ( o C) h f (kJ/kg) h g (kJ/kg)\n30 320 1460\n−10 130 1420\nPage 42 of 45",
+      "pdfMeta": {
+        "pageNumber": 42,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1615,
+        "max": 1617
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An air-standard diesel cycle, as shown in the following figure with a compression\nratio of 16, has an initial pressure 0.9 bar and temperature 300 K. Assume\n𝛾 = 1.4 and C p = 1.004 kJ/kg-K. If the heat added during the constant pressure\nprocess is 900 kJ/kg, then the peak temperature during the cycle is ________ K\n(round off to the nearest integer)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.3492,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1805,
+        "max": 1807
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A tsunami that originated off the Indonesian coast has propagated towards the\neast-coast of India. It enters the continental shelf at 150 km away from the coast\nof Chennai. If the average water depth is 80 m from the coast to the continental\nshelf and 20 minutes is the tsunami period, the time taken by the tsunami to reach\nthe coast of Chennai on entering the continental shelf is ______ hours (round off\nto two decimal places)",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4779,
+        "yEnd": 0.6697,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.45,
+        "max": 1.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A buoy of virtual mass 30 kg oscillates in a fluid medium as a single degree of\nfreedom system. If the total damping in the system is set as 188.5 N-s/m, such\nthat the oscillation just ceases to occur, then the natural period of the system is\n_________ s (round off to one decimal place)\nPage 43 of 45",
+      "pdfMeta": {
+        "pageNumber": 43,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7083,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 1.9,
+        "max": 2.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a truss as shown in the following figure. The length of each member is\n2 m. The area of cross section of each member is 100 mm 2 and Young’s modulus\nis 2 x 10 5 N/mm 2 . The vertical deflection at C is _______ mm (round off to one\ndecimal place)\nPage 44 of 45",
+      "pdfMeta": {
+        "pageNumber": 44,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0914,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.7,
+        "max": 0.8
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2023-nm-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A marker buoy of mass 1500 kg floating in sea water of density 1025 kg/m 3 ,\nconsists of a cylinder and cone as shown in the following figure. The buoy is\nsuitably ballasted to make it stable in the floating condition. The buoy is subjected\nto an external periodic excitation force in Newton, 𝐹 𝑒 (𝑡) = 2000 sin (1.25 𝑡) .\nIgnore damping effects and assume g = 9.81 m/s 2 , added mass = 25% of the mass\nof the buoy. The maximum heave response amplitude of the buoy is ________ m\n(round off to one decimal place)\nEND OF QUESTION PAPER\nPage 45 of 45",
+      "pdfMeta": {
+        "pageNumber": 45,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0907,
+        "yEnd": 0.9505,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92
+      },
+      "correctAnswer": {
+        "min": 0.9,
+        "max": 1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2023::NM",
+    "contentHash": "ac70adbea2cde1a68d12c8ea6c95430d644c0a0715327348c6f850cf66e4927b",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/nm_2023.pdf",
+    "answerKeyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/NM_ANS_GATE2023.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:37.147Z"
+  },
+  "metadata": {
+    "year": "2023",
+    "language": "English",
+    "totalMarks": 100
+  }
+}

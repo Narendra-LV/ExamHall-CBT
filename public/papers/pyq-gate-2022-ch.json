@@ -1,0 +1,2000 @@
+{
+  "id": "pyq-gate-2022-ch",
+  "title": "GATE 2022 — CH",
+  "subtitle": "Official IIT Guwahati (GATE 2026) Paper",
+  "examType": "GATE",
+  "defaultSkin": "gate",
+  "durationMinutes": 180,
+  "source": "official",
+  "createdAt": 1798565682281,
+  "sections": [
+    {
+      "id": "ga",
+      "name": "General Aptitude",
+      "defaultMarks": 1,
+      "defaultNegative": 0.33
+    },
+    {
+      "id": "core",
+      "name": "Core Subject",
+      "defaultMarks": 2,
+      "defaultNegative": 0.67
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-gate-2022-ch-q1",
+      "number": 1,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Inhaling the smoke from a burning _________ could _________ you quickly.",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1592,
+        "yEnd": 0.4408,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tire / tier"
+        },
+        {
+          "id": "B",
+          "text": "tire / tyre"
+        },
+        {
+          "id": "C",
+          "text": "tyre / tire"
+        },
+        {
+          "id": "D",
+          "text": "tyre / tier"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q2",
+      "number": 2,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A sphere of radius 𝑟 cm is packed in a box of cubical shape.\nWhat should be the minimum volume (in cm 3 ) of the box that can enclose the\nsphere?",
+      "pdfMeta": {
+        "pageNumber": 1,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4773,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑟 ଷ 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑟 ଷ"
+        },
+        {
+          "id": "C",
+          "text": "2𝑟 ଷ"
+        },
+        {
+          "id": "D",
+          "text": "8𝑟 ଷ Page 1"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q3",
+      "number": 3,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes,\nrespectively. Pipe R draws the water out from the storage tank at a rate of 34\nlitres per minute. P, Q and R operate at a constant rate.\nIf it takes one hour to completely empty a full storage tank with all the pipes\noperating simultaneously, what is the capacity of the storage tank (in litres)?",
+      "pdfMeta": {
+        "pageNumber": 2,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26.8"
+        },
+        {
+          "id": "B",
+          "text": "60.0"
+        },
+        {
+          "id": "C",
+          "text": "120.0"
+        },
+        {
+          "id": "D",
+          "text": "127.5 Page 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q4",
+      "number": 4,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Six persons P, Q, R, S, T and U are sitting around a circular table facing the\ncenter not necessarily in the same order. Consider the following statements:\n P sits next to S and T.\n Q sits diametrically opposite to P.\n The shortest distance between S and R is equal to the shortest distance\nbetween T and U.\nBased on the above statements, Q is a neighbor of",
+      "pdfMeta": {
+        "pageNumber": 3,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1411,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "U and S"
+        },
+        {
+          "id": "B",
+          "text": "R and T"
+        },
+        {
+          "id": "C",
+          "text": "R and U"
+        },
+        {
+          "id": "D",
+          "text": "P and S Page 3"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q5",
+      "number": 5,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "A building has several rooms and doors as shown in the top view of the building\ngiven below. The doors are closed initially.\nWhat is the minimum number of doors that need to be opened in order to go\nfrom the point P to the point Q?",
+      "pdfMeta": {
+        "pageNumber": 4,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1 Page 4"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q6",
+      "number": 6,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Rice, a versatile and inexpensive source of carbohydrate, is a critical component\nof diet worldwide. Climate change, causing extreme weather, poses a threat to\nsustained availability of rice. Scientists are working on developing Green Super\nRice (GSR), which is resilient under extreme weather conditions yet gives higher\nyields sustainably.\nWhich one of the following is the CORRECT logical inference based on the\ninformation given in the above passage?",
+      "pdfMeta": {
+        "pageNumber": 5,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1883,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "GSR is an alternative to regular rice, but it grows only in an extreme weather"
+        },
+        {
+          "id": "B",
+          "text": "GSR may be used in future in response to adverse effects of climate change"
+        },
+        {
+          "id": "C",
+          "text": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice"
+        },
+        {
+          "id": "D",
+          "text": "Regular rice will continue to provide good yields even in extreme weather Page 5"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q8",
+      "number": 8,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Consider the following inequalities.\n(i) 3𝑝 − 𝑞 < 4\n(ii) 3𝑞 − 𝑝 < 12\nWhich one of the following expressions below satisfies the above two\ninequalities?",
+      "pdfMeta": {
+        "pageNumber": 7,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1662,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑝 + 𝑞 < 8"
+        },
+        {
+          "id": "B",
+          "text": "𝑝 + 𝑞 = 8"
+        },
+        {
+          "id": "C",
+          "text": "8 ≤ 𝑝 + 𝑞 < 16"
+        },
+        {
+          "id": "D",
+          "text": "𝑝 + 𝑞 ≥ 16 Page 7"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q9",
+      "number": 9,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Given below are three statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some engineers are writers.\nStatement 2: No writer is an actor.\nStatement 3: All actors are engineers.\nConclusion I: Some writers are engineers.\nConclusion II: All engineers are actors.\nConclusion III: No actor is a writer.\nConclusion IV: Some actors are writers.\nWhich one of the following options can be logically inferred?",
+      "pdfMeta": {
+        "pageNumber": 8,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1241,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only conclusion I is correct"
+        },
+        {
+          "id": "B",
+          "text": "Only conclusion II and conclusion III are correct"
+        },
+        {
+          "id": "C",
+          "text": "Only conclusion I and conclusion III are correct"
+        },
+        {
+          "id": "D",
+          "text": "Either conclusion III or conclusion IV is correct Page 8"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q10",
+      "number": 10,
+      "sectionId": "ga",
+      "type": "MCQ",
+      "text": "Which one of the following sets of pieces can be assembled to form a square\nwith a single round hole near the center? Pieces cannot overlap.\n(A)\n(B)\n(C)\n(D)\nPage 9",
+      "pdfMeta": {
+        "pageNumber": 9,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.9282,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q11",
+      "number": 11,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The value of (1 + 𝑖) ଵଶ , where 𝑖 = √−1 , is",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.4895,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−64𝑖"
+        },
+        {
+          "id": "B",
+          "text": "64𝑖"
+        },
+        {
+          "id": "C",
+          "text": "64"
+        },
+        {
+          "id": "D",
+          "text": "−64 𝑥 1 3"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q12",
+      "number": 12,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Given matrix 𝐴 = ൥ 𝑦 2 6 ൩ , the ordered pair (𝑥, 𝑦) for which det(𝐴) = 0 is\n3 5 7",
+      "pdfMeta": {
+        "pageNumber": 10,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4826,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "(1,1)"
+        },
+        {
+          "id": "B",
+          "text": "(1,2)"
+        },
+        {
+          "id": "C",
+          "text": "(2,2)"
+        },
+        {
+          "id": "D",
+          "text": "(2,1) Page 10"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q13",
+      "number": 13,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Let 𝑓(𝑥) = 𝑒 ି |௫| , where 𝑥 is real. The value of ௗ௙ at 𝑥 = −1 is\nௗ௫",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1143,
+        "yEnd": 0.4089,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−𝑒"
+        },
+        {
+          "id": "B",
+          "text": "𝑒"
+        },
+        {
+          "id": "C",
+          "text": "1 ൗ 𝑒"
+        },
+        {
+          "id": "D",
+          "text": "− 1 ൗ 𝑒"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q14",
+      "number": 14,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The value of the real variable 𝑥 ≥ 0 , which maximizes the function\n𝑓(𝑥) = 𝑥 ௘ 𝑒 ି ௫ is",
+      "pdfMeta": {
+        "pageNumber": 11,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.437,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑒"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1 ൗ 𝑒"
+        },
+        {
+          "id": "D",
+          "text": "1 Page 11"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q15",
+      "number": 15,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "For a single component system at vapor-liquid equilibrium, the extensive variables\n𝐴 , 𝑉 , 𝑆 and 𝑁 denote the Helmholtz free energy, volume, entropy, and number of\nmoles, respectively, in a given phase. If superscripts (𝑣) and (𝑙) denote the vapor\nand liquid phase, respectively, the relation that is NOT CORRECT is",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.578,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝜕𝐴 (௟) 𝜕𝐴 (௩) ቆ = ቆ ቇ ቇ 𝜕𝑉 (௟) 𝜕𝑉 (௩) ் ,ே (೗) ் ,ே (ೡ)"
+        },
+        {
+          "id": "B",
+          "text": "𝜕𝐴 (௟) 𝜕𝐴 (௩) ቆ = ቆ ቇ ቇ 𝜕𝑁 (௟) 𝜕𝑁 (௩) ் ,௏ (೗) ் ,௏ (ೡ)"
+        },
+        {
+          "id": "C",
+          "text": "𝐴 + 𝑃𝑉 (௟) 𝐴 + 𝑃𝑉 (௩) ൬ ൰ = ൬ ൰ 𝑁 𝑁"
+        },
+        {
+          "id": "D",
+          "text": "𝐴 + 𝑇𝑆 (௟) 𝐴 + 𝑇𝑆 (௩) ൬ ൰ = ൬ ൰ 𝑁 𝑁"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q16",
+      "number": 16,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider turbulent flow in a pipe under isothermal conditions. Let r denote the\nradial coordinate and z denote the axial flow direction. On moving away from the\nwall towards the center of the pipe, the rz -component of the Reynolds stress",
+      "pdfMeta": {
+        "pageNumber": 12,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.607,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Increases and then decreases"
+        },
+        {
+          "id": "B",
+          "text": "Decreases and then increases"
+        },
+        {
+          "id": "C",
+          "text": "Remains unchanged"
+        },
+        {
+          "id": "D",
+          "text": "Only increases Page 12"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q17",
+      "number": 17,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider two stationary spherical pure water droplets of diameters 𝑑 ଵ and 2𝑑 ଵ . CO 2\ndiffuses into the droplets from the surroundings. If the rate of diffusion of CO 2 into\nthe smaller droplet is 𝑊 ଵ mol s -1 , the rate of diffusion of CO 2 into the larger droplet\nis",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.4863,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2𝑊 ଵ"
+        },
+        {
+          "id": "B",
+          "text": "4𝑊 ଵ"
+        },
+        {
+          "id": "C",
+          "text": "𝑊 ଵ"
+        },
+        {
+          "id": "D",
+          "text": "0.5𝑊 ଵ"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q18",
+      "number": 18,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In soap manufacturing, the triglycerides present in oils and fats are hydrolyzed to\nmainly produce",
+      "pdfMeta": {
+        "pageNumber": 13,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5152,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Fatty acids and glycerol"
+        },
+        {
+          "id": "B",
+          "text": "Glycerol only"
+        },
+        {
+          "id": "C",
+          "text": "Fatty acids only"
+        },
+        {
+          "id": "D",
+          "text": "Glycerol and paraffins Page 13"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q19",
+      "number": 19,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The chemical formula of Glauber’s salt, used in the Kraft process, is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.4072,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Na 2 CO 3 .10H 2 O"
+        },
+        {
+          "id": "B",
+          "text": "Na 2 S 2 O 4 .2H 2 O"
+        },
+        {
+          "id": "C",
+          "text": "Na 2 HPO 4 .2H 2 O"
+        },
+        {
+          "id": "D",
+          "text": "Na 2 SO 4 .10H 2 O"
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q20",
+      "number": 20,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Catalytic reforming is commonly used in the petroleum industry to improve fuel\nquality. The undesirable reaction in the catalytic reforming of naphtha is",
+      "pdfMeta": {
+        "pageNumber": 14,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.437,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hydrocracking of paraffins"
+        },
+        {
+          "id": "B",
+          "text": "Dehydrogenation of naphthenes"
+        },
+        {
+          "id": "C",
+          "text": "Isomerization of naphthenes"
+        },
+        {
+          "id": "D",
+          "text": "Cyclization of paraffins Page 14"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q21",
+      "number": 21,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A control system on the jacket side of a reactor is shown in the figure. Pressurized\nwater flows through the jacket to cool the reactor. The heated water flashes in the\nboiler. The exothermic reaction heat thus generates steam. Fresh boiler feed water\n(BFW) is added to make-up for the loss of water as steam. Assume that all control\nvalves are air-to-open. The controller action, ‘direct’ or ‘reverse’, is defined with\nrespect to the controller. Select the option that correctly specifies the action of the\ncontrollers.",
+      "pdfMeta": {
+        "pageNumber": 15,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1186,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "PC: Reverse, LC: Direct, TC: Reverse"
+        },
+        {
+          "id": "B",
+          "text": "PC: Direct, LC: Reverse, TC: Direct"
+        },
+        {
+          "id": "C",
+          "text": "PC: Direct, LC: Reverse, TC: Reverse"
+        },
+        {
+          "id": "D",
+          "text": "PC: Reverse, LC: Direct, TC: Direct Page 15"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q22",
+      "number": 22,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Liquid flowing through a heat exchanger (HX) is heated. A bypass stream is\nprovided to control the temperature of the heated exit stream. From the given\nplumbing options, the one that provides the most effective temperature control for\nlarge disturbances while avoiding vaporization in the heat exchanger is\n(A)\n(B)\n(C)\n(D)\nPage 16",
+      "pdfMeta": {
+        "pageNumber": 16,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1729,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q23",
+      "number": 23,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The appropriate feedforward compensator, 𝐺 ௙௙ , in the shown block diagram is",
+      "pdfMeta": {
+        "pageNumber": 17,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1729,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 (8𝑠 + 1) 𝐺 ௙௙ = 3 (5𝑠 + 1)"
+        },
+        {
+          "id": "B",
+          "text": "2 (8𝑠 + 1) 𝐺 ௙௙ = − 3 (5𝑠 + 1)"
+        },
+        {
+          "id": "C",
+          "text": "3 (5𝑠 + 1) 𝐺 ௙௙ = 𝑒 ି ௦ 2 (8𝑠 + 1)"
+        },
+        {
+          "id": "D",
+          "text": "3 (5𝑠 + 1) 𝐺 ௙௙ = − 𝑒 ି ௦ 2 (8𝑠 + 1) Page 17"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q24",
+      "number": 24,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Choose the option that correctly pairs the given measurement devices with the\nquantities they measure.\nS No Measurement\nDevice\nI Bourdon Gauge\nII Orifice Plate meter\nIII Pyrometer\nIV Colorimeter\nV Pirani Gauge",
+      "pdfMeta": {
+        "pageNumber": 18,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.545,
+        "yStart": 0.1729,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I-E II-C III-D IV-B V-A"
+        },
+        {
+          "id": "B",
+          "text": "I-C II-D III-A IV-B V-C"
+        },
+        {
+          "id": "C",
+          "text": "I-C II-D III-E IV-A V-D"
+        },
+        {
+          "id": "D",
+          "text": "I-D II-C III-A IV-E V-C Page 18"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q25",
+      "number": 25,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A simple distillation column is designed to separate an ideal binary mixture to\nspecified distillate and bottoms purities at a given column pressure. If RR min is the\nminimum reflux ratio for this separation, select the statement that is NOT\nCORRECT with regard to the variation in the total annualized cost (TAC) of the\ncolumn with reflux ratio (RR).",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2001,
+        "yEnd": 0.5543,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "TAC has a minimum with respect to RR"
+        },
+        {
+          "id": "B",
+          "text": "The sharpest rise in TAC occurs as RR approaches RR min from above"
+        },
+        {
+          "id": "C",
+          "text": "The sharpest decrease in TAC occurs as RR approaches RR min from above"
+        },
+        {
+          "id": "D",
+          "text": "TAC increases with RR for RR >> RR min"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q26",
+      "number": 26,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The reaction 𝐴 → 𝐵 is carried out isothermally on a porous catalyst. The intrinsic\nreaction rate is 𝑘𝐶 ஺ ଶ , where 𝑘 is the rate constant and 𝐶 ஺ is the concentration of 𝐴 .\nIf the reaction is strongly pore-diffusion controlled, the observed order of the\nreaction is",
+      "pdfMeta": {
+        "pageNumber": 19,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5841,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3 ൗ 2"
+        },
+        {
+          "id": "D",
+          "text": "√2 Page 19"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q27",
+      "number": 27,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "In an enzymatic reaction, an inhibitor (I) competes with the substrate (S) to bind\nwith the enzyme (E), thereby reducing the rate of product (P) formation. The\ncompetitive inhibition follows the reaction mechanism shown below. Let [S] and\n[I] be the concentration of S and I, respectively, and 𝑟 ௦ be the rate of consumption\nof S. Assuming pseudo-steady state, the correct plot of ଵି vs ଵ is\n௥ ೞ [ௌ]\n(A)\n(B)\n(C)\n(D)\nPage 20",
+      "pdfMeta": {
+        "pageNumber": 20,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1458,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A"
+        },
+        {
+          "id": "B",
+          "text": "Option B"
+        },
+        {
+          "id": "C",
+          "text": "Option C"
+        },
+        {
+          "id": "D",
+          "text": "Option D"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333
+    },
+    {
+      "id": "pyq-gate-2022-ch-q28",
+      "number": 28,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The area of a circular field is 25 m 2 . The radius, 𝑟 , is to be determined using the\nNewton-Raphson iterative method. For an initial guess of 𝑟 = 2.500 m, the revised\nestimate of 𝑟 after one iteration is ___________ m (rounded off to three decimal\nplaces).",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1454,
+        "yEnd": 0.2792,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2.83,
+        "max": 2.85
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q29",
+      "number": 29,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "5 moles of liquid benzene, 8 moles of liquid toluene and 7 moles of liquid xylene\nare mixed at 25 °C and 1 bar. Assuming the formation of an ideal solution and using\nthe universal gas constant 𝑅 = 8.314 J mol -1 K -1 , the total entropy change is\n__________ J K -1 (rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3324,
+        "yEnd": 0.4652,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 178.7,
+        "max": 180.7
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q30",
+      "number": 30,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A perfectly insulated double pipe heat exchanger is operating at steady state.\nSaturated steam enters the inner pipe at 100 °C and leaves as saturated water at\n100 °C. Cooling water enters the outer pipe at 75 °C and exits at 95 °C. The overall\nheat transfer coefficient is 1 kW m -2 K -1 and the heat transfer area is 1 m 2 . The\naverage specific heat capacity of water at constant pressure is 4.2 kJ kg -1 K -1 . The\nrequired cooling water flow rate is __________ kg s -1 (rounded off to two decimal\nplaces).",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5184,
+        "yEnd": 0.7,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.14,
+        "max": 0.15
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q31",
+      "number": 31,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider steady-state diffusion in a binary A-B liquid at constant temperature and\npressure. The mole-fraction of A at two different locations is 0.8 and 0.1. Let 𝑁 ஺ଵ\nbe the diffusive flux of A calculated assuming B to be non-diffusing, and 𝑁 ஺ଶ be the\ndiffusive flux of A calculated assuming equimolar counter-diffusion. The quantity\n(ே ಲభ ି ே ಲమ ) × 100 is____________(rounded off to one decimal place).\nே ಲభ\nPage 21",
+      "pdfMeta": {
+        "pageNumber": 21,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.7531,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 53,
+        "max": 54
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q32",
+      "number": 32,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider interphase mass transfer of a species 𝑆 between two immiscible liquids 𝐴\nand 𝐵 . The interfacial mass transfer coefficient of 𝑆 in liquid 𝐴 is twice of that in\nliquid 𝐵 . The equilibrium distribution of 𝑆 between the liquids is given by\n𝑦 ௌ ஺ = 0.5𝑦 ௌ ஻ , where 𝑦 ௌ ஺ and 𝑦 ௌ ஻ are the mole-fractions of 𝑆 in 𝐴 and 𝐵 , respectively.\nThe bulk phase mole-fraction of 𝑆 in 𝐴 and 𝐵 is 0.10 and 0.02, respectively. If the\nsteady-state flux of 𝑆 is estimated to be 10 kmol h -1 m -2 , the mass transfer coefficient\nof 𝑆 in 𝐴 is ________ kmol h -1 m -2 (rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1918,
+        "yEnd": 0.3763,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 221,
+        "max": 223
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q33",
+      "number": 33,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A wet solid containing 20% (w/w) moisture (based on mass of bone-dry solid) is\ndried in a tray-dryer. The critical moisture content of the solid is 10% (w/w). The\ndrying rate (kg m -2 s -1 ) is constant for the first 4 hours, and then decreases linearly\nto half the initial value in the next 1 hour. At the end of 5 hours of drying, the\npercentage moisture content of the solid is _________% (w/w) (rounded off to one\ndecimal place).",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4294,
+        "yEnd": 0.5947,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 8,
+        "max": 8.4
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q34",
+      "number": 34,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A process described by the transfer function\n(10 s  1)\nG p ( ) s \n(5 s  1)\nis forced by a unit step input at time 𝑡 = 0 . The output value immediately after the\nstep input (at 𝑡 = 0 ା ) is __________ (rounded off to the nearest integer).\nPage 22",
+      "pdfMeta": {
+        "pageNumber": 22,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.6478,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q35",
+      "number": 35,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A compressor with a life of 10 years costs Rs 10 lakhs. Its yearly operating cost is\nRs 0.5 lakh. If the annual compound interest rate is 8%, the amount needed at\npresent to fund perpetual operation of the compressor is Rs _________ lakhs\n(rounded to first decimal place).\nPage 23",
+      "pdfMeta": {
+        "pageNumber": 23,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2273,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 24.7,
+        "max": 25.1
+      },
+      "marks": 1,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q36",
+      "number": 36,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "The partial differential equation\n𝜕𝑢 1 𝜕 ଶ 𝑢\n=\n𝜕𝑡 𝜋 ଶ 𝜕𝑥 ଶ\nwhere, 𝑡 ≥ 0 and 𝑥 ∈ [0,1] , is subjected to the following initial and boundary\nconditions:\n𝑢(𝑥, 0) = sin ( 𝜋𝑥)\n𝑢(0, 𝑡) = 0\n𝑢(1, 𝑡) = 0\nThe value of 𝑡 at which ௨(଴.ହ,௧) = ଵ is\n௨(଴.ହ,଴) ௘",
+      "pdfMeta": {
+        "pageNumber": 24,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2273,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "𝑒"
+        },
+        {
+          "id": "C",
+          "text": "𝜋"
+        },
+        {
+          "id": "D",
+          "text": "1 ൗ 𝑒 Page 24"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q37",
+      "number": 37,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "𝑁 moles of an ideal gas undergo a two-step process as shown in the figure. Let 𝑃 ,\n𝑉 and 𝑇 denote the pressure, volume and temperature of the gas, respectively. The\ngas, initially at state-1 (𝑃 ଵ , 𝑉 ଵ , 𝑇 ଵ ) , undergoes an isochoric (constant volume)\nprocess to reach state-A, and then undergoes an isobaric (constant pressure)\nexpansion to reach state-2 (𝑃 ଶ , 𝑉 ଶ , 𝑇 ଶ ) . For an ideal gas, 𝐶 ௉ – 𝐶 ௏ = 𝑁𝑅 , where 𝐶 ௉\nand 𝐶 ௏ are the heat capacities at constant pressure and constant volume,\nrespectively, and assumed to be temperature independent. The heat gained by the\ngas in the two-step process is given by",
+      "pdfMeta": {
+        "pageNumber": 25,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2327,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑃 ଶ (𝑉 ଶ − 𝑉 ଵ ) + 𝐶 ௏ (𝑇 ଶ − 𝑇 ଵ )"
+        },
+        {
+          "id": "B",
+          "text": "𝑃 ଶ (𝑉 ଶ − 𝑉 ଵ ) + 𝐶 ௉ (𝑇 ଶ − 𝑇 ଵ )"
+        },
+        {
+          "id": "C",
+          "text": "𝐶 ௉ (𝑇 ଶ − 𝑇 ଵ ) + 𝐶 ௏ (𝑇 ଶ − 𝑇 ଵ )"
+        },
+        {
+          "id": "D",
+          "text": "𝑃 ଶ 𝑉 ଶ − 𝑃 ଵ 𝑉 ଵ Page 25"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q38",
+      "number": 38,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "A horizontal cylindrical water jet of diameter 𝐷 ଵ = 2 cm strikes a vertical solid\nplate with a hole of diameter 𝐷 ଶ = 1 cm, as shown in the figure. A part of the jet\npasses through the hole and the rest is deflected along the plate. The density of water\nis 1000 kg m -3 . If the speed of the jet is 20 m s -1 , the magnitude of the horizontal\nforce, in N, required to hold the plate stationary is",
+      "pdfMeta": {
+        "pageNumber": 26,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2327,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "30 "
+        },
+        {
+          "id": "B",
+          "text": "10 "
+        },
+        {
+          "id": "C",
+          "text": "20 "
+        },
+        {
+          "id": "D",
+          "text": "5  Page 26"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q39",
+      "number": 39,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a horizontal rod of radius 𝑎𝑅 (𝑎 < 1) in a stationary pipe of radius 𝑅 .\nThe rod is pulled coaxially at a constant velocity 𝑉 as shown in the figure. The\nannular region is filled with a Newtonian incompressible fluid of viscosity  . The\nsteady state fully developed axial velocity profile in the fluid is given by\nln( r / R )\nu r ( )  V , where r is the radial coordinate. Ignoring end effects, the\nln( ) a\nmagnitude of the pulling force per unit rod length is",
+      "pdfMeta": {
+        "pageNumber": 27,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2327,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": " V"
+        },
+        {
+          "id": "B",
+          "text": "2  V ln( ) a"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": " V ln( ) a Page 27"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q40",
+      "number": 40,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Consider a bare long copper wire of 1 mm diameter. Its surface temperature is 𝑇 ௦\nand the ambient temperature is 𝑇 ௔ ( 𝑇 ௦ > 𝑇 ௔ ). The wire is to be coated with a 2 mm\nthick insulation. The convective heat transfer coefficient is 20 W m -2 K -1 . Assume\nthat 𝑇 ௦ and 𝑇 ௔ remain unchanged. To reduce heat loss from the wire, the maximum\nallowed thermal conductivity of the insulating material, in W m -1 K -1 , rounded off\nto two decimal places, is",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1761,
+        "yEnd": 0.5472,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.02"
+        },
+        {
+          "id": "B",
+          "text": "0.04"
+        },
+        {
+          "id": "C",
+          "text": "0.10"
+        },
+        {
+          "id": "D",
+          "text": "0.01"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q41",
+      "number": 41,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Two large parallel planar walls are maintained at 1000 K and 500 K. Parallel\nradiation shields are to be installed between the two walls. Assume that the\nemissivities of the walls and the shields are equal. If the melting temperature of the\nshields is 900 K, the maximum number of shield(s) that can be installed between\nthe walls is (are)",
+      "pdfMeta": {
+        "pageNumber": 28,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5775,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3 Page 28"
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q42",
+      "number": 42,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Saturated steam condenses on a vertical plate maintained at a constant wall\ntemperature. If 𝑥 is the vertical distance from the top edge of the plate, then the local\nheat transfer coefficient ℎ(𝑥) ∝ Г(𝑥) ି ଵ /ଷ , where Г(𝑥) is the local mass flow rate\nof the condensate per unit plate width. The ratio of the average heat transfer\ncoefficient over the entire plate to the heat transfer coefficient at the bottom of the\nplate is",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1197,
+        "yEnd": 0.5056,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "4/3"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q43",
+      "number": 43,
+      "sectionId": "core",
+      "type": "MCQ",
+      "text": "Match the product in Group-1 with the manufacturing process in Group-2. The\ncorrect combination is\nGroup-1 Group-2\nP Nitric acid I Trona process\nQ Phosphoric acid II Twitchell process\nR Potassium chloride III Ostwald’s process\nS Stearic acid IV Haifa process",
+      "pdfMeta": {
+        "pageNumber": 29,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5503,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P-III, Q-I, R-IV, S-II"
+        },
+        {
+          "id": "B",
+          "text": "P-IV, Q-I, R-II, S-III"
+        },
+        {
+          "id": "C",
+          "text": "P-III, Q-IV, R-I, S-II"
+        },
+        {
+          "id": "D",
+          "text": "P-I, Q-IV, R-II, S-III Page 29"
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666
+    },
+    {
+      "id": "pyq-gate-2022-ch-q44",
+      "number": 44,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The directional derivative of f ( , x y z , )  4 x 2  2 y 2  z 2 at the point (1,1,1) in the\n\ndirection of the vector v  i ˆ  k ˆ is _________ (rounded off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.1995,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 4.2,
+        "max": 4.3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q45",
+      "number": 45,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a sphere of radius 4, centered at the origin, with outward unit normal n ˆ\n  2 xi ˆ  3 yj ˆ  4 zk ˆ \non its surface S . The value of the surface integral      n dA ˆ is\nS  4  \n___________ (rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2524,
+        "yEnd": 0.4017,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 191.9,
+        "max": 192.1
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q46",
+      "number": 46,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The equation dy  xy 2  2 y  x  4.5 with the initial condition y x (  0)  1 is to be\ndx\nsolved using a predictor-corrector approach. Use a predictor based on the implicit\nEuler’s method and a corrector based on the trapezoidal rule of integration, each\nwith a full-step size of 0.5. Considering only positive values of y , the value of y at\nx = 0.5 is ___________ (rounded off to three decimal places).\nPage 30",
+      "pdfMeta": {
+        "pageNumber": 30,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4548,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.86,
+        "max": 0.88
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q47",
+      "number": 47,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A substance at 4 °C has a thermal expansion coefficient 𝛽 = ଵ ቀ డ௩ ቁ = 0 K -1 , an\n௩ డ் ௉\nisothermal compressibility, 𝜅 ଵ డ௩\n் = − ቀ ቁ = 5 × 10\n−4 Pa -1 and a molar\n௩ డ௉ ்\nvolume 𝑣 = 18 × 10 ି ଺ m 3 mol -1 . If 𝑠 is the molar entropy, then at 4 °C, the quantity\nቂ𝑣 ቀ డ௦ ቁ ቃ evaluated for the substance is __________ J mol -1 K -1 (rounded off to\nడ௩ ்\nthe nearest integer).",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2886,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q48",
+      "number": 48,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The molar excess Gibbs free energy ( 𝑔 ா ) of a liquid mixture of A and B is given by\n𝑔 ா\n= 𝑥 𝑥 [𝐶 + 𝐶 (𝑥 − 𝑥 )]\n𝑅𝑇 ஺ ஻ ଵ ଶ ஺ ஻\nwhere 𝑥 ஺ and 𝑥 ஻ are the mole fraction of A and B , respectively, the universal gas\nconstant, 𝑅 = 8.314 J K -1 mol -1 , 𝑇 is the temperature in K, and 𝐶 ଵ , 𝐶 ଶ are\ntemperature-dependent parameters. At 300 K, 𝐶 ଵ = 0.45 and 𝐶 ଶ = −0.018 . If 𝛾 ஺\nand 𝛾 ஻ are the activity coefficients of A and B , respectively, the value of\nଵ 𝛾\nන ln ൬ ஺ ൰ 𝑑𝑥\n଴ 𝛾 ஻ ஺\nat 300 K and 1 bar is _________ (rounded off to the nearest integer).\nPage 31",
+      "pdfMeta": {
+        "pageNumber": 31,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3413,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q50",
+      "number": 50,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the process flowsheet in the figure. An irreversible liquid-phase reaction\n𝐴 → 𝐵 (reaction rate −𝑟 ஺ = 164 𝑥 ஺ kmol m -3 h -1 ) occurs in a 1 m 3 continuous stirred\ntank reactor (CSTR), where 𝑥 ஺ is the mole fraction of 𝐴 . A small amount of inert,\n𝐼 , is added to the reactor. The reactor effluent is separated in a perfect splitter to\nrecover pure 𝐵 product down the bottoms and a 𝐵 -free distillate. A fraction of the\ndistillate is purged and the rest is recycled back to the reactor. At a particular steady\nstate, the product rate is 100 kmol h -1 , the recycle rate is 200 kmol h -1 and the purge\nrate is 10 kmol h -1 . Given the above information, the inert feed rate into the process\nis ____________ kmol h -1 (rounded off to two decimal places).\nPage 32",
+      "pdfMeta": {
+        "pageNumber": 32,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3924,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.95,
+        "max": 1.05
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q51",
+      "number": 51,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Two reservoirs located at the same altitude are connected by a straight horizontal\npipe of length 120 m and inner diameter 0.5 m, as shown in the figure. A pump\ntransfers the liquid of density 800 kg m -3 at a flow rate of 1 m 3 s -1 from\nReservoir-1 to Reservoir-2. The liquid levels in Reservoir-1 and Reservoir-2 are\n2 m and 10 m, respectively. Assume that the reservoirs’ cross-section areas are large\nenough to neglect the liquid velocity at the top of the reservoirs. All minor losses\ncan be ignored. The acceleration due to gravity is 9.8 m s -2 . If the friction factor for\nthe pipe-flow is 0.01, the required power of the pump is _________ kW (rounded\noff to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3764,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 87,
+        "max": 88
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q52",
+      "number": 52,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A venturi meter (venturi coefficient, 𝐶 ௩ = 0.98 ) is connected to a pipe of inner\ndiameter 50 mm. Water (density 1000 kg m -3 ) is flowing through the pipe. The\npressure-drop measured across the venturi meter is 50 kPa. If the venturi throat\ndiameter is 20 mm, the estimated flow rate of water is _______  10 -3 m 3 s -1\n(rounded off to two decimal places).\nPage 33",
+      "pdfMeta": {
+        "pageNumber": 33,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.5001,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 3.1,
+        "max": 3.17
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q53",
+      "number": 53,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "In a constant-rate cake filtration operation, the collected filtrate volumes are 120 m 3\nand 240 m 3 at 1 min and 2 min, respectively. Assume the cake resistance to be\nconstant and the filter medium resistance to be negligible. If the pressure-drop\nacross the cake is 10 kPa at 1 min, its value at 2 min is _________ kPa (rounded off\nto the nearest integer).",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0906,
+        "yEnd": 0.2402,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 20,
+        "max": 20
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q54",
+      "number": 54,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A cylindrical fin of diameter 24 mm is attached horizontally to a vertical planar\nwall. The heat transfer rate from the fin to the surrounding air is 60% of the heat\ntransfer rate if the entire fin were at the wall temperature. If the fin effectiveness is\n10, its length is ___________ mm (rounded off to the nearest integer).",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.2933,
+        "yEnd": 0.4255,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 94,
+        "max": 94
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q55",
+      "number": 55,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "A single-effect evaporator with a heat transfer area of 70 m 2 concentrates a salt\nsolution using steam. The salt solution feed rate and temperature are 10000 kg h -1\nand 40 °C, respectively. The saturated steam feed rate and temperature are\n7500 kg h -1 and 150 °C, respectively. The boiling temperature of the solution in the\nevaporator is 80 °C. The average specific heat of the solution is 0.8 kcal kg -1 K -1 .\nThe latent heat of vaporization is 500 kcal kg -1 . If the steam-economy is 0.8, the\noverall heat transfer coefficient is ________ kcal h -1 m -2 K -1 (rounded off to the\nnearest integer).\nPage 34",
+      "pdfMeta": {
+        "pageNumber": 34,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4783,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 675,
+        "max": 680
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q56",
+      "number": 56,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An equimolar binary mixture is to be separated in a simple tray-distillation column.\nThe feed rate is 50 kmol min -1 . The mole fractions of the more volatile component\nin the top and bottom products are 0.90 and 0.01, respectively. The feed as well as\nthe reflux stream are saturated liquids. On application of the McCabe-Thiele\nmethod, the operating line for the stripping section is obtained as\n𝑦 = 1.5𝑥 − 0.005\nwhere 𝑦 and 𝑥 are the mole fractions of the more volatile component in the vapor\nand liquid phases, respectively. The reflux ratio is _______ (rounded off to two\ndecimal places).",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3207,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.61,
+        "max": 0.65
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q57",
+      "number": 57,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "The dry-bulb temperature of air in a room is 30 °C. The Antoine equation for water\nis given as\n4000\nP sat\nln  12.00 \nT  40\nwhere T is the temperature in K and P sat is the saturation vapor pressure in bar.\nThe latent heat of vaporization of water is 2000 kJ kg -1 , the humid heat is\n1.0 kJ kg -1 K -1 , and the molecular weights of air and water are 28 kg kmol -1 and\n18 kg kmol -1 , respectively. If the absolute humidity of air is 𝑌′ kg moisture per kg\ndry air, then for a wet-bulb depression of 9 °C, 1000 × 𝑌′ = _________________\n(rounded off to one decimal place).\nPage 35",
+      "pdfMeta": {
+        "pageNumber": 35,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3738,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 10,
+        "max": 12
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q58",
+      "number": 58,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "K\nIn the block diagram shown in the figure, the transfer function G  with\n(  s  1)\n𝐾 > 0 and 𝜏 > 0 . The maximum value of 𝐾 below which the system remains\nstable is __________ (rounded off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3066,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.7,
+        "max": 0.72
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q59",
+      "number": 59,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the tank level control system shown in the figure, where the cross-section\narea of the tank is 𝐴 . Assume perfect flow controllers (FC). The level controller\n(LC) is proportional-integral (PI). For an integral time, 𝜏 ூ , the level controller gain,\n𝐾 ௄ ೎ ఛ ಺\n௖ , is tuned for critical damping. The value of ஺ is ________ (rounded off to\nthe nearest integer).\nPage 36",
+      "pdfMeta": {
+        "pageNumber": 36,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.4357,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": -4,
+        "max": -4
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q60",
+      "number": 60,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider a single-input-single-output (SISO) system with the transfer function\n2( s  1)\nG p ( ) s \n 1  1\n\n s  1  s  1\n 2  4  \nwhere the time constants are in minutes. The system is forced by a unit step input at\ntime 𝑡 = 0 . The time at which the output response reaches the maximum is\n__________ minutes (rounded off to two decimal places).",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.3114,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 0.54,
+        "max": 0.56
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q61",
+      "number": 61,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Information for a proposed greenfield project is provided in the table. The discounted\ncash flow for the fourth year is Rs ________ crores (rounded off to one decimal\nplace).\nFixed capital investment (excluding land) Rs 250 crores\nSalvage value Rs 0\nYearly revenue from product sales Rs 120 crores\nYearly manufacturing cost (excluding Rs 30 crores\ndepreciation)\nInterest rate 10% compounded annually\nAnnual taxation rate 30%\nDepreciation method Double declining balance *\nover seven years\nPlant start-up 2 years after project initiation\n* 𝑑𝑘 = 2 𝐵𝑉𝑘−1 k : years post start-up d : Depreciation amount BV : Book value\n7\nPage 37",
+      "pdfMeta": {
+        "pageNumber": 37,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3646,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 52,
+        "max": 54
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q62",
+      "number": 62,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "Consider the process in the figure. The liquid phase elementary reactions\n𝐴 + 𝐵 → 𝑃 − 𝑟 ஻ଵ = 𝑘 ଵ 𝑥 ஺ 𝑥 ஻\n𝑃 + 𝐵 → 𝑆 − 𝑟 ஻ଶ = 𝑘 ଶ 𝑥 ௉ 𝑥 ஻\n𝑆 + 𝐴 → 2𝑃 − 𝑟 ௌଷ = 𝑘 ଷ 𝑥 ௌ 𝑥 ஺\noccur in the continuous stirred tank reactor (CSTR), where 𝑥 ௝ is the mole fraction\nof the 𝑗 th component ( 𝑗 = 𝐴, 𝐵, 𝑃, 𝑆 ) in the CSTR. It is given that 𝑘 ଶ = 𝑘 ଷ . All\nprocess feed, process exit and recycle streams are pure. At steady state, the net\ngeneration rate of the undesired product, 𝑆 , in the CSTR is zero. As 𝑞 = 𝑥 ஺ /𝑥 ஻\nis varied at constant reactor temperature, the reactor volume is adjusted to maintain\na constant single-pass conversion of 𝐵 . For a fixed product rate and 90%\nconversion of 𝐵 in the reactor, the value of 𝑞 that minimizes the sum of the molar\nflow rates of the 𝐴 and 𝑆 recycle streams is ________ (round off to one decimal\nplace).\nPage 38",
+      "pdfMeta": {
+        "pageNumber": 38,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1729,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q63",
+      "number": 63,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An elementary irreversible liquid-phase reaction, 2𝐴 → 𝐵 , is carried out under\nisothermal conditions in a 1 m 3 ideal plug flow reactor (PFR) as shown in the\nfigure. The volumetric flow rate of fresh 𝐴 , 𝑣 ଵ = 10 m 3 h -1 , and its concentration\n𝐶 ஺ଵ = 2 kmol m -3 . For a recycle ratio R  0 , the conversion of 𝐴 at location 2 with\nrespect to the fresh feed (location 1) is 50%. For R   , the corresponding\nconversion of 𝐴 is _________% (rounded off to one decimal place).",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.0913,
+        "yEnd": 0.2873,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 38,
+        "max": 38.5
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q64",
+      "number": 64,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An elementary irreversible gas-phase reaction, 𝐴 → 𝐵 + 𝐶 , is carried out at fixed\ntemperature and pressure in two separate ideal reactors: (i) a 10 m 3 plug flow\nreactor (PFR), (ii) a 10 m 3 continuous-stirred tank reactor (CSTR). If pure 𝐴 is fed\nat 5 m 3 h -1 to the PFR operating at 400 K, the conversion is 80%. If a mixture of\n50 mol% of 𝐴 and 50 mol% of an inert is fed at 5 m 3 h -1 to the CSTR operating at\n425 K, the conversion is 80%. The universal gas constant 𝑅 = 8.314 J mol -1 K -1 .\nAssuming the Arrhenius rate law, the estimated activation energy is\n__________kJ mol -1 (rounded off to one decimal place).\nPage 39",
+      "pdfMeta": {
+        "pageNumber": 39,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.3689,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 47,
+        "max": 49
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    },
+    {
+      "id": "pyq-gate-2022-ch-q65",
+      "number": 65,
+      "sectionId": "core",
+      "type": "NAT",
+      "text": "An elementary irreversible liquid-phase reaction, 2𝑃 ሱ⎯ሮ 𝑄 ௞ , where the rate\nconstant 𝑘 = 2 L mol -1 min -1 , takes place in an isothermal non-ideal reactor. The\nE-curve in a tracer experiment is shown in the figure. Pure 𝑃 (2 mol L -1 ) is fed to\nthe reactor. Using the segregated model, the percentage conversion of 𝑃 at the exit\nof the reactor is __________% (rounded off to the nearest integer).\nPage 40",
+      "pdfMeta": {
+        "pageNumber": 40,
+        "column": 0,
+        "xStart": 0.02,
+        "xEnd": 0.98,
+        "yStart": 0.1183,
+        "yEnd": 0.9504,
+        "pageWidth": 595.32001,
+        "pageHeight": 841.92004
+      },
+      "correctAnswer": {
+        "min": 50,
+        "max": 50
+      },
+      "marks": 2,
+      "negativeMarks": 0
+    }
+  ],
+  "officialSource": {
+    "authority": "IIT Guwahati (GATE 2026)",
+    "sourceTier": "official",
+    "canonicalKey": "GATE::2022::CH",
+    "contentHash": "0af0e2f0b4ca39d9cacfeb8524f56bac5156f7583d21cb1efc232b14cc5f44f8",
+    "questionPaperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ch_2022.pdf",
+    "answerKeyUrl": "https://gate.iitkgp.ac.in/documents/ANS/CH_ANS_GATE2022.pdf",
+    "portalUrl": "https://gate2026.iitg.ac.in",
+    "syncedAt": "2026-12-29T17:34:42.281Z"
+  },
+  "metadata": {
+    "year": "2022",
+    "language": "English",
+    "totalMarks": 96
+  }
+}
