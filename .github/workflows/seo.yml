@@ -1,0 +1,44 @@
+name: SEO Validation & IndexNow Ping
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seo-indexnow
+  cancel-in-progress: true
+
+jobs:
+  seo-verify-and-ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build & generate SEO artifacts
+        run: npm run build
+
+      - name: Validate technical SEO, schema, OG card, GA4 & crawlable HTML
+        run: npm run seo:validate
+
+      - name: Wait briefly for Cloudflare Pages edge propagation
+        run: sleep 25
+
+      - name: Verify live IndexNow key & ping IndexNow
+        run: |
+          KEY_FILE=$(ls public/*.txt | grep -E '[a-f0-9]{32}\.txt$' | head -n 1 | xargs basename)
+          curl -fsSL "https://examhall.kencha.pro/${KEY_FILE}" > /dev/null
+          npm run seo:ping

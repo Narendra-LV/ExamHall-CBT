@@ -34,6 +34,8 @@ interface HomeScreenProps {
   officialCatalog: OfficialCatalogEntry[];
   loadingOfficialId: string | null;
   officialLoadError: string | null;
+  initialTab?: 'papers' | 'pdf';
+  initialExamFilter?: 'ALL' | ExamType;
   builtinPapers: ExamPaper[];
   customPapers: ExamPaper[];
   sessions: ExamSession[];
@@ -63,6 +65,8 @@ export function HomeScreen({
   officialCatalog,
   loadingOfficialId,
   officialLoadError,
+  initialTab = 'papers',
+  initialExamFilter = 'ALL',
   builtinPapers,
   customPapers,
   sessions,
@@ -82,8 +86,8 @@ export function HomeScreen({
   onOpenHistory,
   onOpenBackup,
 }: HomeScreenProps) {
-  const [activeTab, setActiveTab] = useState<'papers' | 'pdf'>('papers');
-  const [officialFilter, setOfficialFilter] = useState<'ALL' | ExamType>('ALL');
+  const [activeTab, setActiveTab] = useState<'papers' | 'pdf'>(initialTab);
+  const [officialFilter, setOfficialFilter] = useState<'ALL' | ExamType>(initialExamFilter);
   const [officialYearFilter, setOfficialYearFilter] = useState<string>('ALL');
   const [officialRegionFilter, setOfficialRegionFilter] = useState<string>('ALL');
   const [officialLanguageFilter, setOfficialLanguageFilter] = useState<string>('ALL');
@@ -262,7 +266,15 @@ export function HomeScreen({
                 </span>
               </div>
               <p className="text-[11px] font-medium text-slate-500">
-                Open-source MIT • Zero login • Zero ads • Private in your browser
+                Open-source MIT • Zero login • Private in browser •{' '}
+                <a
+                  href="https://kencha.pro/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-indigo-700 hover:underline"
+                >
+                  Part of Kencha&apos;s Lab (kencha.pro)
+                </a>
               </p>
             </div>
           </div>
@@ -1133,9 +1145,49 @@ export function HomeScreen({
         )}
       </main>
 
-      <footer className="mt-10 border-t border-slate-200 bg-white px-4 py-5 text-center text-xs text-slate-500">
-        ExamHall CBT • Open Source (MIT License) • Zero servers, zero tracking, zero ads • Static
-        build ready for Cloudflare Pages &amp; GitHub Pages.
+      <footer className="mt-10 border-t border-slate-200 bg-white px-4 py-6 text-center text-xs text-slate-500">
+        <div className="mx-auto max-w-5xl space-y-2">
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 font-semibold text-slate-600">
+            <a href="/exams/gate/" className="hover:text-indigo-700 hover:underline">
+              GATE PYQ Archive
+            </a>
+            <a href="/exams/jee-advanced/" className="hover:text-indigo-700 hover:underline">
+              JEE Advanced PYQs
+            </a>
+            <a href="/exams/jee-main/" className="hover:text-indigo-700 hover:underline">
+              JEE Main CBT
+            </a>
+            <a href="/exams/neet-ug/" className="hover:text-indigo-700 hover:underline">
+              NEET UG CBT
+            </a>
+            <a href="/exams/ssc-cgl/" className="hover:text-indigo-700 hover:underline">
+              SSC CGL / TCS-iON
+            </a>
+            <a href="/pdf-to-mock/" className="hover:text-indigo-700 hover:underline">
+              PDF to Mock Converter
+            </a>
+          </div>
+          <p>
+            ExamHall CBT • Open Source (MIT License) • Zero servers, zero ads •{' '}
+            <a
+              href="https://kencha.pro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold text-indigo-700 hover:underline"
+            >
+              Part of Kencha&apos;s Lab (kencha.pro)
+            </a>{' '}
+            •{' '}
+            <a
+              href="https://github.com/Narendra-LV/ExamHall-CBT"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-slate-700 hover:underline"
+            >
+              GitHub
+            </a>
+          </p>
+        </div>
       </footer>
     </div>
   );

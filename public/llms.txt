@@ -1,0 +1,34 @@
+# ExamHall CBT
+
+> 100% client-side, zero-login, zero-ad, offline-first Computer-Based Test (CBT) exam simulator PWA for Indian competitive exams—part of Kencha's Lab (https://kencha.pro).
+
+- **Live URL:** https://examhall.kencha.pro/
+- **Source Code (MIT License):** https://github.com/Narendra-LV/ExamHall-CBT
+- **Parent Lab:** https://kencha.pro/
+
+## What ExamHall CBT Does
+ExamHall CBT lets JEE Main, JEE Advanced, NEET UG, GATE, SSC CGL / Banking, UPSC, and State CET/PSC aspirants take realistic timed Computer-Based Tests directly in the browser with zero server dependency and full on-device privacy (`IndexedDB`).
+
+### Key Capabilities
+1. **10-Year Official PYQ Archive (Auto-Synced & Deduplicated):**
+   - 197+ real official previous-year question papers (2017–2026) including GATE (all major engineering & science branches with official MCQ/MSQ/NAT answer keys & 1m/2m marking) and JEE Advanced (English & Hindi editions), lazy-loaded on demand and filterable by Exam, Year, State/Region, and Language.
+   - 3 built-in original quick-start mini-mocks for JEE Main (NTA), SSC CGL Tier-1 (TCS-iON), and GATE CS (GATE).
+2. **Drop Your Own PDF → Timed CBT Mock (100% Private On-Device):**
+   - Sequential page-by-page `pdfjs-dist` rendering with automatic 1-column / 2-column layout detection, English & Hindi anchor recognition (`Q.1`, `1.`, `Question Number : 1`, `प्र. 1`), scanned PDF fallback, Quick Crop Review scrubber (Merge, Split, Top/Bottom bound nudges, Delete + Undo), and Universal Answer Key Parser + OMR tap-grid.
+3. **3 Authentic Exam-Hall Simulator Skins:**
+   - **NTA Skin (JEE / NEET / State CET):** Exact 5-shape NTA question palette, countdown timer, section tabs, on-screen NAT keypad, Question Paper Overview, Fullscreen mode.
+   - **TCS-iON Skin (SSC / Banking / UPSC):** Classic two-pane blue layout, smooth PDF zoom controls, instant IndexedDB auto-save with seamless mid-exam reload resume.
+   - **GATE Skin:** Official-style layout with draggable floating Virtual Scientific Calculator (trig/inverse/hyperbolic in Deg/Rad, log/ln/log2, powers/roots/factorial, memory MC/MR/MS/M+/M-).
+4. **Post-Exam Analytics & Mistake Book Export:**
+   - Score, accuracy %, section breakdown, per-question time-spent bar chart flagging Slow & Wrong (time traps) vs Fast & Wrong (silly mistakes), filterable review mode, and 1-click Mistake Book export (Printable PDF, direct `.pdf`, Anki `.tsv`, `.csv`) + JSON backup/restore.
+
+## Public Pages
+- Home & Simulator: https://examhall.kencha.pro/
+- GATE Official PYQ Archive: https://examhall.kencha.pro/exams/gate/
+- JEE Advanced Official PYQ Archive (English & Hindi): https://examhall.kencha.pro/exams/jee-advanced/
+- JEE Main CBT Simulator: https://examhall.kencha.pro/exams/jee-main/
+- NEET UG CBT Simulator: https://examhall.kencha.pro/exams/neet-ug/
+- SSC CGL / Banking TCS-iON Simulator: https://examhall.kencha.pro/exams/ssc-cgl/
+- UPSC Prelims CBT Simulator: https://examhall.kencha.pro/exams/upsc/
+- Private PDF-to-Mock Converter: https://examhall.kencha.pro/pdf-to-mock/
+- Sitemap: https://examhall.kencha.pro/sitemap.xml

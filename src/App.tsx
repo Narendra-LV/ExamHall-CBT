@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import type { ExamPaper, ExamSession, ExamSkin, OfficialCatalogEntry, Question } from './types/exam';
+import type { ExamPaper, ExamSession, ExamSkin, ExamType, OfficialCatalogEntry, Question } from './types/exam';
 import { BUILTIN_PAPERS } from './data/papers';
 import { createInitialResponses } from './lib/scoring';
 import { fetchOfficialCatalogIndex, loadOfficialPaper } from './lib/officialCatalog';
@@ -52,6 +52,31 @@ export function App() {
   const [showBackup, setShowBackup] = useState(false);
   const [editingKeyPaper, setEditingKeyPaper] = useState<ExamPaper | null>(null);
 
+  const initialQuery = useMemo(() => {
+    if (typeof window === 'undefined') {
+      return { tab: 'papers' as const, exam: 'ALL' as const, paperId: null as string | null };
+    }
+    const params = new URLSearchParams(window.location.search);
+    const tab = params.get('tab') === 'pdf' ? ('pdf' as const) : ('papers' as const);
+    const rawExam = (params.get('exam') || 'ALL').toUpperCase();
+    const validExams: Array<'ALL' | ExamType> = [
+      'ALL',
+      'GATE',
+      'JEE_MAIN',
+      'JEE_ADV',
+      'NEET_UG',
+      'SSC_CGL',
+      'UPSC',
+      'STATE_CET',
+      'STATE_PSC',
+      'CUSTOM',
+    ];
+    const exam = validExams.includes(rawExam as 'ALL' | ExamType)
+      ? (rawExam as 'ALL' | ExamType)
+      : ('ALL' as const);
+    return { tab, exam, paperId: params.get('paper') };
+  }, []);
+
   const allPapers = useMemo(
     () => [...BUILTIN_PAPERS, ...Object.values(loadedOfficialPapers), ...customPapers],
     [loadedOfficialPapers, customPapers],
@@ -102,6 +127,38 @@ export function App() {
             setView('exam');
           } else {
             window.sessionStorage.removeItem(ACTIVE_SESSION_STORAGE_KEY);
+          }
+        } else if (initialQuery.paperId) {
+          const targetEntry = catalogIndex.papers.find((e) => e.id === initialQuery.paperId);
+          if (targetEntry) {
+            try {
+              const paper = await loadOfficialPaper(targetEntry);
+              if (!cancelled) {
+                setLoadedOfficialPapers((prev) => ({ ...prev, [paper.id]: paper }));
+                const now = Date.now();
+                const deepSession: ExamSession = {
+                  id: `session-${now}`,
+                  paperId: paper.id,
+                  skin: paper.defaultSkin,
+                  candidateName: (savedName || 'Aspirant').trim() || 'Aspirant',
+                  startedAt: now,
+                  lastUpdatedAt: now,
+                  remainingSeconds: Math.max(60, Math.round(paper.durationMinutes * 60)),
+                  currentQuestionIndex: 0,
+                  responses: createInitialResponses(paper.questions),
+                  isSubmitted: false,
+                };
+                setSelectedPaper(paper);
+                setCurrentSession(deepSession);
+                void saveSession(deepSession);
+                setSessions((prev) => [deepSession, ...prev]);
+                window.sessionStorage.setItem(ACTIVE_SESSION_STORAGE_KEY, deepSession.id);
+                window.history.replaceState({}, '', '/');
+                setView('exam');
+              }
+            } catch {
+              // stay on home screen if offline
+            }
           }
         }
       } catch {
@@ -310,6 +367,8 @@ export function App() {
           officialCatalog={officialCatalog}
           loadingOfficialId={loadingOfficialId}
           officialLoadError={officialLoadError}
+          initialTab={initialQuery.tab}
+          initialExamFilter={initialQuery.exam}
           builtinPapers={BUILTIN_PAPERS}
           customPapers={customPapers}
           sessions={sessions}
