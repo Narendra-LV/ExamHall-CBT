@@ -1,10 +1,21 @@
-const CACHE_NAME = 'examhall-cbt-v1';
+const CACHE_NAME = 'examhall-cbt-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(['./', './index.html', './manifest.webmanifest', './icons/icon.svg']).catch(() => {});
+      return cache
+        .addAll([
+          '/',
+          '/index.html',
+          '/manifest.webmanifest',
+          '/favicon.svg?v=2',
+          '/icons/icon.svg',
+          '/icons/icon-192.png',
+          '/icons/icon-512.png',
+          '/icons/kencha-lockup-light.svg',
+        ])
+        .catch(() => {});
     }),
   );
 });

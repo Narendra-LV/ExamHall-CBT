@@ -124,6 +124,7 @@ function buildStaticPageHtml({ canonicalUrl, title, description, schemaJson, bod
     <meta name="description" content="${escapeHtml(description)}" />
     <link rel="canonical" href="${canonicalUrl}" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/icons/icon-192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="ExamHall CBT — Kencha's Lab" />
@@ -164,7 +165,10 @@ function buildStaticPageHtml({ canonicalUrl, title, description, schemaJson, bod
   <body>
     <header>
       <div style="max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
-        <a href="/" style="color:#fff;font-size:18px">ExamHall CBT</a>
+        <a href="/" style="color:#fff;font-size:18px;display:inline-flex;align-items:center;gap:10px">
+          <img src="/favicon.svg?v=2" alt="" width="30" height="30" style="border-radius:8px;border:1px solid rgba(255,255,255,0.2);background:#f8fafc;display:block;object-fit:contain" />
+          <span>ExamHall CBT</span>
+        </a>
         <div style="display:flex;gap:16px;font-size:13px;flex-wrap:wrap">
           <a href="/exams/gate/">GATE</a>
           <a href="/exams/jee-advanced/">JEE Advanced</a>
@@ -178,9 +182,15 @@ function buildStaticPageHtml({ canonicalUrl, title, description, schemaJson, bod
     </header>
     <main>${bodyHtml}</main>
     <footer>
-      <p>
+      <div style="display:inline-flex;align-items:center;gap:8px;margin-bottom:8px">
+        <span style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#94a3b8">Part of</span>
+        <a href="https://kencha.pro/" rel="noopener" aria-label="Kencha's Lab (kencha.pro)" style="display:inline-flex;align-items:center">
+          <img src="/icons/kencha-lockup-light.svg" alt="Kencha's Lab" style="height:26px;width:auto;display:block" />
+        </a>
+      </div>
+      <p style="margin:0">
         <strong>ExamHall CBT</strong> — 100% Client-Side, Zero-Login, Offline-First Exam Simulator (MIT License) •
-        Part of <a href="https://kencha.pro/" rel="noopener">Kencha's Lab (kencha.pro)</a> •
+        <a href="https://kencha.pro/" rel="noopener">kencha.pro</a> •
         <a href="https://github.com/Narendra-LV/ExamHall-CBT" rel="noopener">GitHub</a>
       </p>
     </footer>
@@ -310,7 +320,10 @@ async function main() {
   const crawlableRootFallback = `<div id="root">
       <div style="max-width:1040px;margin:0 auto;padding:24px 16px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;color:#0f172a">
         <header style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2e8f0;padding-bottom:14px;margin-bottom:24px">
-          <strong>ExamHall CBT</strong>
+          <span style="display:inline-flex;align-items:center;gap:10px">
+            <img src="/icons/icon.svg?v=2" alt="ExamHall CBT" width="32" height="32" style="border-radius:8px;border:1px solid #e2e8f0;background:#f8fafc" />
+            <strong>ExamHall CBT</strong>
+          </span>
           <nav aria-label="Exam categories" style="display:flex;gap:14px;flex-wrap:wrap;font-size:14px">
             <a href="/exams/gate/">GATE PYQs</a>
             <a href="/exams/jee-advanced/">JEE Advanced PYQs</a>
@@ -351,8 +364,12 @@ async function main() {
             </ul>
           </section>
         </main>
-        <footer style="margin-top:32px;border-top:1px solid #e2e8f0;padding-top:16px;font-size:13px;color:#475569">
-          Part of <a href="https://kencha.pro/" rel="noopener">Kencha's Lab (kencha.pro)</a> • Open-Source MIT License
+        <footer style="margin-top:32px;border-top:1px solid #e2e8f0;padding-top:16px;font-size:13px;color:#475569;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+          <span>Part of</span>
+          <a href="https://kencha.pro/" rel="noopener" aria-label="Kencha's Lab (kencha.pro)">
+            <img src="/icons/kencha-lockup-light.svg" alt="Kencha's Lab" style="height:26px;width:auto;vertical-align:middle" />
+          </a>
+          <span>• Open-Source MIT License</span>
         </footer>
       </div>
     </div>`;

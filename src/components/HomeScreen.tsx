@@ -251,9 +251,9 @@ export function HomeScreen({
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
           <div className="flex items-center gap-2.5">
             <img
-              src="./icons/icon.svg"
-              alt="ExamHall CBT"
-              className="h-9 w-9 rounded-lg shadow-sm"
+              src="/icons/icon.svg?v=2"
+              alt="ExamHall CBT — Kencha's Lab"
+              className="h-9 w-9 shrink-0 rounded-lg border border-slate-200 bg-slate-50 object-contain shadow-sm"
             />
             <div>
               <div className="flex items-center gap-2">
@@ -1145,8 +1145,8 @@ export function HomeScreen({
         )}
       </main>
 
-      <footer className="mt-10 border-t border-slate-200 bg-white px-4 py-6 text-center text-xs text-slate-500">
-        <div className="mx-auto max-w-5xl space-y-2">
+      <footer className="mt-10 border-t border-slate-200 bg-white px-4 py-7 text-center text-xs text-slate-500">
+        <div className="mx-auto max-w-5xl space-y-3">
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 font-semibold text-slate-600">
             <a href="/exams/gate/" className="hover:text-indigo-700 hover:underline">
               GATE PYQ Archive
@@ -1167,6 +1167,24 @@ export function HomeScreen({
               PDF to Mock Converter
             </a>
           </div>
+          <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+              Part of
+            </span>
+            <a
+              href="https://kencha.pro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Kencha's Lab (kencha.pro)"
+              className="inline-flex items-center rounded-lg px-2 py-1 transition hover:bg-slate-100"
+            >
+              <img
+                src="/icons/kencha-lockup-light.svg"
+                alt="Kencha's Lab"
+                className="h-7 w-auto object-contain"
+              />
+            </a>
+          </div>
           <p>
             ExamHall CBT • Open Source (MIT License) • Zero servers, zero ads •{' '}
             <a
@@ -1175,7 +1193,7 @@ export function HomeScreen({
               rel="noopener noreferrer"
               className="font-bold text-indigo-700 hover:underline"
             >
-              Part of Kencha&apos;s Lab (kencha.pro)
+              kencha.pro
             </a>{' '}
             •{' '}
             <a
