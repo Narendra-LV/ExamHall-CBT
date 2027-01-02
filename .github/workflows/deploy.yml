@@ -9,8 +9,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages-deploy
@@ -29,6 +27,10 @@ jobs:
           node-version: '22'
           cache: 'npm'
 
+      - name: Record start time
+        id: timing
+        run: echo "started=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+
       - name: Install dependencies
         run: npm ci
 
@@ -41,20 +43,18 @@ jobs:
       - name: Build production PWA
         run: npm run build
 
-      - name: Upload GitHub Pages artifact
-        if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
+      - name: Wait briefly for Cloudflare Pages auto-deploy
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: sleep 30
 
-  deploy:
-    needs: verify
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Log full-cycle ExamHall Build & Live check to D1 & alert Discord on failure
+        if: always() && github.event_name != 'pull_request'
+        env:
+          KENCHA_OPS_URL: ${{ secrets.KENCHA_OPS_URL }}
+          KENCHA_OPS_TOKEN: ${{ secrets.KENCHA_OPS_TOKEN }}
+        run: |
+          if [ "${{ job.status }}" = "success" ]; then
+            node scripts/report-ops-run.mjs --job-key examhall-cbt:build-deploy --repo ExamHall-CBT --workflow "Build, Test & Deploy ExamHall CBT" --status SUCCESS --verify-url https://examhall.kencha.pro/ --expect-match "ExamHall CBT" --wait-deploy --started-at "${{ steps.timing.outputs.started }}"
+          else
+            node scripts/report-ops-run.mjs --job-key examhall-cbt:build-deploy --repo ExamHall-CBT --workflow "Build, Test & Deploy ExamHall CBT" --status FAILED --verify-url https://examhall.kencha.pro/ --started-at "${{ steps.timing.outputs.started }}" --error "ExamHall CBT build, test, or live check failed in run ${{ github.run_id }}"
+          fi

@@ -25,6 +25,10 @@ jobs:
           node-version: '22'
           cache: 'npm'
 
+      - name: Record start time
+        id: timing
+        run: echo "started=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+
       - name: Install dependencies
         run: npm ci
 
@@ -41,4 +45,16 @@ jobs:
         run: |
           KEY_FILE=$(ls public/*.txt | grep -E '[a-f0-9]{32}\.txt$' | head -n 1 | xargs basename)
           curl -fsSL "https://examhall.kencha.pro/${KEY_FILE}" > /dev/null
-          npm run seo:ping
+          npm run seo:ping || echo "[WARN] IndexNow ping temporarily unavailable; continuing"
+
+      - name: Log ExamHall SEO check to D1 & alert Discord on failure
+        if: always()
+        env:
+          KENCHA_OPS_URL: ${{ secrets.KENCHA_OPS_URL }}
+          KENCHA_OPS_TOKEN: ${{ secrets.KENCHA_OPS_TOKEN }}
+        run: |
+          if [ "${{ job.status }}" = "success" ]; then
+            node scripts/report-ops-run.mjs --job-key examhall-cbt:seo-check --repo ExamHall-CBT --workflow "SEO Validation & IndexNow Ping" --status SUCCESS --verify-url https://examhall.kencha.pro/sitemap.xml --expect-match "examhall.kencha.pro" --started-at "${{ steps.timing.outputs.started }}"
+          else
+            node scripts/report-ops-run.mjs --job-key examhall-cbt:seo-check --repo ExamHall-CBT --workflow "SEO Validation & IndexNow Ping" --status FAILED --verify-url https://examhall.kencha.pro/sitemap.xml --started-at "${{ steps.timing.outputs.started }}" --error "ExamHall SEO check or IndexNow ping failed in run ${{ github.run_id }}"
+          fi

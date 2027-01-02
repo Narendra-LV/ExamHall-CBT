@@ -103,6 +103,10 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Record start time
+        id: timing
+        run: echo "started=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+
       - name: Discover & ingest 10-year PYQ archive (deduplicated)
         env:
           INPUT_EXAM: ${{ inputs.exam_filter || 'ALL' }}
@@ -173,3 +177,19 @@ jobs:
           gh pr create \
             --title "Auto-sync official government PYQ archive" \
             --body "Automatically discovered, cropped, answer-key parsed, and validated from allowlisted official Indian government portals (\`*.gov.in\`, \`*.nic.in\`, \`*.ac.in\`). All \`papers:validate\`, \`npm test\`, and \`npm run build\` checks passed."
+
+      - name: Log full-cycle ExamHall PYQ sync to D1 & alert Discord on failure
+        if: always()
+        env:
+          KENCHA_OPS_URL: ${{ secrets.KENCHA_OPS_URL }}
+          KENCHA_OPS_TOKEN: ${{ secrets.KENCHA_OPS_TOKEN }}
+        run: |
+          if [ "${{ job.status }}" = "success" ]; then
+            if [ "${{ steps.git_check.outputs.changed }}" = "true" ]; then
+              node scripts/report-ops-run.mjs --job-key examhall-cbt:sync-papers --repo ExamHall-CBT --workflow "Sync Official & Public PYQ Archive (Last 10 Years)" --status SUCCESS --verify-url https://examhall.kencha.pro/papers/index.json --expect-date-file public/papers/index.json --expect-json-path updatedAt --wait-deploy --started-at "${{ steps.timing.outputs.started }}"
+            else
+              node scripts/report-ops-run.mjs --job-key examhall-cbt:sync-papers --repo ExamHall-CBT --workflow "Sync Official & Public PYQ Archive (Last 10 Years)" --status SUCCESS --verify-url https://examhall.kencha.pro/papers/index.json --expect-json-path updatedAt --started-at "${{ steps.timing.outputs.started }}"
+            fi
+          else
+            node scripts/report-ops-run.mjs --job-key examhall-cbt:sync-papers --repo ExamHall-CBT --workflow "Sync Official & Public PYQ Archive (Last 10 Years)" --status FAILED --verify-url https://examhall.kencha.pro/papers/index.json --started-at "${{ steps.timing.outputs.started }}" --error "ExamHall official PYQ sync failed on GitHub Actions run ${{ github.run_id }}"
+          fi
